@@ -1,0 +1,26 @@
+{
+ "sha256": "e2b6487c8f553946eea39f8f420ea65ac385ab0914259f205197307ff45edb91",
+ "url": "https://www.supermicro.com/manuals/motherboard/X12/MNL-2362.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "11:6aaac4109a54272741092db3",
+  "11:d86131530e936be367626923",
+  "11:f42053818658bb4f6129f2be",
+  "16:1579dccbd0b54f13d7915b64",
+  "16:2bcb45102fd7760add3fd09f",
+  "27:6aaac4109a54272741092db3",
+  "27:d86131530e936be367626923",
+  "27:f42053818658bb4f6129f2be",
+  "3:328f2b90fe01bad3b928ae90",
+  "3:48f826b5a7206d413138eeca",
+  "3:718072954eda095e6b8a6609",
+  "3:9233bbc7384ea486f9a6400f",
+  "3:abd6edbc96b464dda5c0e4f1",
+  "3:d73d9258de80db83e5db09eb",
+  "3:e2703c2a0629fd24e4171091",
+  "3:f1c05b8d389e1b6608840d51",
+  "45:48f826b5a7206d413138eeca",
+  "52:f6c257f3d94162e406d047c2"
+ ]
+}

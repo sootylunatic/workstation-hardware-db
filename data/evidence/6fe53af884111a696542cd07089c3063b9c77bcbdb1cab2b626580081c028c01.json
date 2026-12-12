@@ -1,0 +1,26 @@
+{
+ "sha256": "6fe53af884111a696542cd07089c3063b9c77bcbdb1cab2b626580081c028c01",
+ "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2657.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "13:870056fc77f237c9ecb11656",
+  "15:5eac578cfef340464cccf7f9",
+  "15:688cabb8958f44759abb6575",
+  "15:97b748086514c988ad7a3418",
+  "15:e0b01c8d80794f8cdeccc9f0",
+  "15:eca137c5f961003c76e8f7c2",
+  "31:a5be1159bb624e77a63536c7",
+  "32:3995e3b89c79afaf72e1f18b",
+  "3:3995e3b89c79afaf72e1f18b",
+  "3:4cd0de9e6fe75f39a4c803b7",
+  "3:ae91cb6e7105fd22029b51e7",
+  "3:b0fb583a121f962523413805",
+  "51:4c9a2963ab7db44a3663e5e9",
+  "51:e5e1e7b15dd6e4d3a8af63dc",
+  "52:0dc660a9e5d1fa7dd33ee310",
+  "64:6c61a8dc7595d78fc173194e",
+  "83:73ceb0c78547d270ea208057",
+  "83:d02aa39809982daa4d6391b1"
+ ]
+}

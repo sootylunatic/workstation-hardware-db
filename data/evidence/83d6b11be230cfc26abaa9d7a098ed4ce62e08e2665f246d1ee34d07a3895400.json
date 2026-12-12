@@ -1,0 +1,19 @@
+{
+ "sha256": "83d6b11be230cfc26abaa9d7a098ed4ce62e08e2665f246d1ee34d07a3895400",
+ "url": "https://www.supermicro.com/manuals/motherboard/Atom_on-chip/MNL-1616.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "11:f9c5c89a6130df1ac2acc66d",
+  "15:376173bc310b505df064f906",
+  "15:78bf6a7d9f8c5f37d63904df",
+  "15:be4613c3dd4e4db08072f9cd",
+  "15:da1609c602a746b4f506f527",
+  "15:e39a1efa7946d72d4c25cb69",
+  "15:e55140863b5bd5b48470e8ae",
+  "18:dcd42104fc2159b4ca963f40",
+  "25:2bcb45102fd7760add3fd09f",
+  "50:a355a114252f211e068c2c90",
+  "52:c77fa95868085ecad21e02e5"
+ ]
+}

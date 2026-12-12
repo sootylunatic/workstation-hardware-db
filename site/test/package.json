@@ -1,0 +1,6 @@
+{
+  "name": "hwdb-site-tests",
+  "private": true,
+  "description": "Browser engine parity + site smoke test (CI only; the site itself has no dependencies)",
+  "devDependencies": { "jsdom": "24.1.3" }
+}

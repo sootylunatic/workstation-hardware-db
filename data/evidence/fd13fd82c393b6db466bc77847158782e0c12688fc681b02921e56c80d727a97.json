@@ -1,0 +1,15 @@
+{
+ "sha256": "fd13fd82c393b6db466bc77847158782e0c12688fc681b02921e56c80d727a97",
+ "url": "https://www.supermicro.com/manuals/motherboard/ICH9/MNL-1166.pdf",
+ "verified_at": "2026-12-12T17:57:35+00:00",
+ "original_verified": true,
+ "quotes": [
+  "23:a0655eee83903e98b5b79912",
+  "30:7a635a94723b522cfde5bbda",
+  "30:c66434315f205a32478f6a05",
+  "30:da1609c602a746b4f506f527",
+  "3:a27dfcdf99f68b79cb75aa64",
+  "3:dd2fa1a35615011555a90aa0",
+  "3:ef75766cb165069f2c1812cb"
+ ]
+}

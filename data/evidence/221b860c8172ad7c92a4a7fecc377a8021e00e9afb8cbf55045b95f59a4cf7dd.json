@@ -1,0 +1,32 @@
+{
+ "sha256": "221b860c8172ad7c92a4a7fecc377a8021e00e9afb8cbf55045b95f59a4cf7dd",
+ "url": "https://www.supermicro.com/manuals/motherboard/Z490/MNL-2238.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "10:5597df14295e0ad676de0e6a",
+  "10:73c98c008e386aea5f9dabe1",
+  "10:bc2800345fe0db649fc8059e",
+  "10:ecd1cfe7c81462d8479bcb1a",
+  "10:f9ee03c4007aeb7fd2dc4969",
+  "11:5597df14295e0ad676de0e6a",
+  "11:73c98c008e386aea5f9dabe1",
+  "11:bc2800345fe0db649fc8059e",
+  "11:ecd1cfe7c81462d8479bcb1a",
+  "11:f9ee03c4007aeb7fd2dc4969",
+  "15:1e77b2adeb0dec23f3319e5c",
+  "15:2bcb45102fd7760add3fd09f",
+  "15:346959e92689273d811406d2",
+  "15:61802e68a540e15f99532621",
+  "15:6d328eecf6f9a2c5e57f3e1d",
+  "15:e5e1e7b15dd6e4d3a8af63dc",
+  "17:718072954eda095e6b8a6609",
+  "18:1e77b2adeb0dec23f3319e5c",
+  "18:718072954eda095e6b8a6609",
+  "3:0d76f7962a782d39e8af0111",
+  "3:1051cd60be39ec86a853e5c7",
+  "3:3bb8ba19a193f4fc9e47e68c",
+  "3:7f8d185c34633815bd1f8867",
+  "59:2e3f62bd86b3181607173da4"
+ ]
+}

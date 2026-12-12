@@ -1,0 +1,17 @@
+{
+ "sha256": "9fcb572e80909c2c0cd5e45a9a8ae85ec709ba05715049c07260d64c7fe74102",
+ "url": "https://www.supermicro.com/manuals/motherboard/C236/MNL-1792.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "12:0f90d3b1737dc6cc244cb194",
+  "12:3eb0a08834bbc57d5d2e2bcb",
+  "12:e55140863b5bd5b48470e8ae",
+  "12:fdedb64cb929064192c5d4f1",
+  "16:e17aa1547a0f7154b2439b1b",
+  "27:4ae6c7250238b6efcc436c69",
+  "3:718072954eda095e6b8a6609",
+  "3:8c46d1a5ff68cc1f5df309b2",
+  "49:2e3f62bd86b3181607173da4"
+ ]
+}

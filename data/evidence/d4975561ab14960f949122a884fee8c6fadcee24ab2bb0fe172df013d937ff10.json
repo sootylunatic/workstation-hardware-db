@@ -1,0 +1,29 @@
+{
+ "sha256": "d4975561ab14960f949122a884fee8c6fadcee24ab2bb0fe172df013d937ff10",
+ "url": "https://www.supermicro.com/manuals/motherboard/C236/MNL-1823.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "11:3330c6b3521630288031784e",
+  "11:a83efa29f47a98d4a082d34d",
+  "11:c29034fef4b7cb646010f180",
+  "11:c757960543c181092f86ce0a",
+  "11:fe85af72dd88a27491a1bdf6",
+  "15:046da4431147e432e26d45ec",
+  "15:1e7d4d59034cb3806cde1ed5",
+  "15:421ab555301959f46450e73e",
+  "15:d3e99fb1276d3dad675a6689",
+  "15:e55140863b5bd5b48470e8ae",
+  "19:e17aa1547a0f7154b2439b1b",
+  "32:2bcb45102fd7760add3fd09f",
+  "32:66ecb648032cc1dd528fc05c",
+  "32:e55140863b5bd5b48470e8ae",
+  "33:3330c6b3521630288031784e",
+  "33:a83efa29f47a98d4a082d34d",
+  "33:c29034fef4b7cb646010f180",
+  "33:fe85af72dd88a27491a1bdf6",
+  "3:718072954eda095e6b8a6609",
+  "53:d3e99fb1276d3dad675a6689",
+  "84:efee7fda295be1010b6af7d7"
+ ]
+}

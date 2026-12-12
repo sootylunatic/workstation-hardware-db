@@ -1,0 +1,19 @@
+{
+ "sha256": "69e179daf31904e628698307c02b8bb75888d1380d9f76fad1b41fb384956d96",
+ "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-w5012.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "1:3995e3b89c79afaf72e1f18b",
+  "1:5eac578cfef340464cccf7f9",
+  "2:5ddedc6a88906db7b65d9d98",
+  "2:8b55b073a9e1fd08e26e53d2",
+  "2:97b748086514c988ad7a3418",
+  "4:089681cec6753daf6642f955",
+  "4:18c08771a215eab4f253d412",
+  "4:7d16f1bd1fcd9153c52f20e1",
+  "4:ada63b3d7014d00c3ea9732e",
+  "4:d1ec83b4c600209432ca26af",
+  "5:9268a62d1a3789d61e742975"
+ ]
+}

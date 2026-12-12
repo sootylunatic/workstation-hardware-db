@@ -1,0 +1,33 @@
+{
+ "sha256": "53f976419eeafd797da619cd3aa72e9012edbacf7b7c7e650a1b59140c5df22f",
+ "url": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "10:0264b9c0b9a6849b8d8f0cae",
+  "10:14170cb230071f56eb3473ff",
+  "10:821a05b12a362c71fca80905",
+  "10:c0140a75a950266d9aca4491",
+  "10:db8af694a49c1eeaf1b1c348",
+  "13:31b370c979a003e10343fb81",
+  "13:3516ec0fdc3e5255763ba48e",
+  "13:3995e3b89c79afaf72e1f18b",
+  "13:5c11dd529c4efd86b3783895",
+  "13:6c61a8dc7595d78fc173194e",
+  "13:8b44608e203fa07c1872e5bc",
+  "13:ac26ae5449b5fb153f749e0f",
+  "13:ad9a9bc25e6b337f82c1891f",
+  "13:e9adbbffa6ad01fb7383da24",
+  "13:ea0e902cb7b609e04296e113",
+  "31:5f0b38442953220c507b19d4",
+  "33:0264b9c0b9a6849b8d8f0cae",
+  "33:043e05fe7e6e10d4fc612b33",
+  "33:14170cb230071f56eb3473ff",
+  "33:3995e3b89c79afaf72e1f18b",
+  "33:821a05b12a362c71fca80905",
+  "33:c0140a75a950266d9aca4491",
+  "33:db8af694a49c1eeaf1b1c348",
+  "42:54fb278a79c2a08d562dd462",
+  "42:a3d1c54cfbc2bc647cd7e4e5"
+ ]
+}

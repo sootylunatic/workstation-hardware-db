@@ -1,0 +1,15 @@
+# Coverage target per vendor; not a publishing gate any more (owner, 2026-12-11): every vendor below should have at least
+# `min_detailed` DETAILED records. A record is detailed when every field group that applies to
+# its category is filled (see src/hwdb/coverage.py). Edit this list to add/remove vendors.
+min_detailed: 50
+vendors:
+  - dell
+  - hp
+  - lenovo
+  - supermicro
+  - asrock-rack
+  - gigabyte
+  - asus
+  - msi
+  - fujitsu
+  - hpe

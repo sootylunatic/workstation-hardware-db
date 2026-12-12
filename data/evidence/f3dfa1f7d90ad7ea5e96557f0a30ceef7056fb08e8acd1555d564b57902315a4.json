@@ -1,0 +1,30 @@
+{
+ "sha256": "f3dfa1f7d90ad7ea5e96557f0a30ceef7056fb08e8acd1555d564b57902315a4",
+ "url": "https://www.supermicro.com/manuals/motherboard/X12/MNL-2339.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "10:1df940ccbe546380a6f64084",
+  "10:beed0e4a9c7f651de14c585e",
+  "10:e92dcd9b4a31d5afe1f24a2e",
+  "10:fd6bb8dce80a2cbe4be186f3",
+  "13:b77dd5c9e8bcd3f0fb7658af",
+  "13:cf41c246467671ace3e5a6b2",
+  "14:84c423b7532d5e42b6717a9f",
+  "14:c38c10ffbafa2c5751b08055",
+  "14:ef92d7222d87567ca54e5bea",
+  "3:307abdceb2e876690353173f",
+  "3:3e3b927ebc733fdecf553479",
+  "3:4c9a2963ab7db44a3663e5e9",
+  "3:718072954eda095e6b8a6609",
+  "3:b20cf47a95535ef61ed79d4b",
+  "3:f4a9dfdc7f3330c59bd6ae36",
+  "3:fa85208dfcacd08832b7cd52",
+  "62:1297d1d15dbde1da83bd6b44",
+  "63:40f44aac9c6e0f09c0f19284",
+  "69:2e3f62bd86b3181607173da4",
+  "90:beed0e4a9c7f651de14c585e",
+  "90:e92dcd9b4a31d5afe1f24a2e",
+  "90:fd6bb8dce80a2cbe4be186f3"
+ ]
+}

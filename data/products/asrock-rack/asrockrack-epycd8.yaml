@@ -1,0 +1,138 @@
+# Drafted by an LLM from the vendor manual on 2026-11-30.
+# Control record: all slots PCIe Gen3 — must never match a Gen4 search, even with a Rome (Gen4) CPU.
+schema_version: 1
+id: asrockrack-epycd8
+manufacturer: asrock-rack
+canonical_model: EPYCD8
+category: motherboard
+family: EPYCD8
+release_year: null
+lifecycle_status: unknown
+official_url: null
+sources:
+  - id: manual
+    url: https://download.asrock.com/Manual/EPYCD8.pdf
+    title: "EPYCD8-2T / EPYCD8 / EPYCD8-2T/R32 / EPYCD8/R32 User Manual"
+    source_type: manual
+    sha256: a6401e0e5aa58b3533c886b91ad29e7b6d7956d6bc0c678550067a1bb99c4135
+    fetched_at: "2026-11-30"
+
+variants:
+  - &base
+    id: epycd8-2t
+    revision: null
+    form_factor: ATX
+    dimensions_mm: "305 x 244"
+    socket: SP3
+    cpu_socket_count: 1
+    chipset: null
+    cpu_support:
+      - {family: EPYC 7001, pcie_gen: 3, notes: "manual: 'AMD EPYC 7000 series processor family (Naples)'"}
+    memory:
+      type: DDR4
+      supported_module_types: [RDIMM, LRDIMM]
+      ecc: null
+      channels_per_cpu: 8
+      max_active_channels_total: 8
+      dimm_slots: 8
+      max_capacity_gib: null
+      max_mts: 2666
+      configs:
+        - &cfg_naples {label: naples, vendor_status: supported, condition: "EPYC 7001 (Naples) CPU", module_types: [RDIMM, LRDIMM], max_mts: 2666,
+           notes: "RDIMM 8-32 GB, LRDIMM 64/128 GB per DIMM (p.8)"}
+    storage:
+      - {label: M2_1, kind: m2, protocols: [sata, pcie], pcie_generation: 3, pcie_lanes: 4, form_factors: ["2230", "2242", "2260", "2280"]}
+      - {label: M2_2, kind: m2, protocols: [sata, pcie], pcie_generation: 3, pcie_lanes: 4, form_factors: ["2230", "2242", "2260", "2280", "22110"]}
+      - {label: SATA_0_3, kind: mini_sas_hd, count: 4, protocols: [sata]}
+      - {label: SATA_4_7, kind: mini_sas_hd, count: 4, protocols: [sata]}
+      - {label: SATA_8, kind: sata, protocols: [sata], notes: "SATA DOM connector"}
+      - {label: OCU1, kind: oculink, protocols: [pcie], pcie_lanes: 4}
+      - {label: OCU2, kind: oculink, protocols: [pcie], pcie_lanes: 4}
+    slots:
+      - {label: PCIE1, physical_width: 16, generation: 3, electrical_lanes_max: 16, upstream_type: direct_cpu, cpu_index: 0}
+      - {label: PCIE2, physical_width: 8, generation: 3, electrical_lanes_max: 8, upstream_type: direct_cpu, cpu_index: 0}
+      - {label: PCIE3, physical_width: 16, generation: 3, electrical_lanes_max: 16, upstream_type: direct_cpu, cpu_index: 0}
+      - {label: PCIE4, physical_width: 8, generation: 3, electrical_lanes_max: 8, upstream_type: direct_cpu, cpu_index: 0}
+      - {label: PCIE5, physical_width: 16, generation: 3, electrical_lanes_max: 16, upstream_type: direct_cpu, cpu_index: 0}
+      - {label: PCIE6, physical_width: 8, generation: 3, electrical_lanes_max: 8, upstream_type: direct_cpu, cpu_index: 0}
+      - {label: PCIE7, physical_width: 16, generation: 3, electrical_lanes_max: 16, upstream_type: direct_cpu, cpu_index: 0}
+    topologies:
+      - name: all-slots
+        slots: [{slot: PCIE1}, {slot: PCIE2}, {slot: PCIE3}, {slot: PCIE4}, {slot: PCIE5}, {slot: PCIE6}, {slot: PCIE7}]
+    claims: &claims
+      - {field: slots.PCIE1.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE1 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE1.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE1 3.0 x16 x16 CPU"}
+      - {field: slots.PCIE1.upstream_type, value: direct_cpu, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE1 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE2.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE2 (PCIE 3.0 x8 slot, from CPU)"}
+      - {field: slots.PCIE2.electrical_lanes_max, value: 8, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE2 3.0 x8 x8 CPU"}
+      - {field: slots.PCIE3.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE3 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE3.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE3 3.0 x16 x16 CPU"}
+      - {field: slots.PCIE3.upstream_type, value: direct_cpu, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE3 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE4.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE4 (PCIE 3.0 x8 slot, from CPU)"}
+      - {field: slots.PCIE4.electrical_lanes_max, value: 8, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE4 3.0 x8 x8 CPU"}
+      - {field: slots.PCIE5.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE5 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE5.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE5 3.0 x16 x16 CPU"}
+      - {field: slots.PCIE5.upstream_type, value: direct_cpu, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE5 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE6.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE6 (PCIE 3.0 x8 slot, from CPU)"}
+      - {field: slots.PCIE6.electrical_lanes_max, value: 8, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE6 3.0 x8 x8 CPU"}
+      - {field: slots.PCIE7.generation, value: 3, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE7 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: slots.PCIE7.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE7 3.0 x16 x16 CPU"}
+      - {field: slots.PCIE7.upstream_type, value: direct_cpu, status: source_supported, method: llm, source: manual, page: 29, quote: "PCIE7 (PCIE 3.0 x16 slot, from CPU)"}
+      - {field: memory.channels_per_cpu, value: 8, status: source_supported, method: llm, source: manual, page: 8, quote: "Eight Channel DDR4 memory technology"}
+      - {field: memory.dimm_slots, value: 8, status: source_supported, method: llm, source: manual, page: 27, quote: "This motherboard provides eight 288-pin DDR4 (Double Data Rate 4) DIMM slots"}
+      - {field: cpu_support.EPYC 7001.pcie_gen, value: 3, status: unverified, method: llm, note: "AMD 7371 solution brief says Gen 3 for that 7001-series model; family-level value not yet sourced."}
+      - {field: cpu_support.EPYC 7001, value: true, status: source_supported, method: llm, source: manual, page: 8, quote: "AMD EPYC™ 7000 series processor family (Naples)"}
+      - {field: storage.M2_1.pcie_generation, value: 3, status: source_supported, method: llm, source: manual, page: 40, quote: "M.2 PCI Express module up to Gen3 x4 (32 Gb/s)"}
+      - {field: storage.M2_2.pcie_generation, value: 3, status: source_supported, method: llm, source: manual, page: 40, quote: "M.2 PCI Express module up to Gen3 x4 (32 Gb/s)"}
+      - {field: storage.M2_1.form_factors, value: ["2230", "2242", "2260", "2280"], status: source_supported, method: llm, source: manual, page: 14, quote: "M.2 Socket (M2_1) (Type 2230 / 2242 / 2260 / 2280)"}
+      - {field: storage.OCU1.pcie_lanes, value: 4, status: source_supported, method: llm, source: manual, page: 14, quote: "OCuLink x4 Connector (OCU1)"}
+      - {field: storage.OCU2.pcie_lanes, value: 4, status: source_supported, method: llm, source: manual, page: 14, quote: "OCuLink x4 Connector (OCU2)"}
+      - {field: storage.SATA_0_3.kind, value: mini_sas_hd, status: source_supported, method: llm, source: manual, page: 14, quote: "Mini-SAS HD Connector (SATA_0_3)"}
+      - {field: storage.SATA_4_7.kind, value: mini_sas_hd, status: source_supported, method: llm, source: manual, page: 14, quote: "Mini-SAS HD Connector (SATA_4_7)"}
+      - {field: storage.SATA_8.kind, value: sata, status: source_supported, method: llm, source: manual, page: 15, quote: "SATA DOM Connector, White (SATA_8)"}
+      - {field: memory.configs.naples.max_mts, value: 2666, status: source_supported, method: llm, source: manual, page: 8, quote: "RDIMM: 2666/2400MHz"}
+      - {field: topologies.all-slots, value: "sha256:24802129b1d27840", status: unverified, method: llm, note: "Spec p.8 and slot table p.29 list each slot as its own CPU link; no sharing note found. Placeholder fingerprint replaced by tooling."}
+
+  - <<: *base
+    id: epycd8
+  - <<: *base
+    id: epycd8-2t-r32
+    cpu_support:
+      - {family: EPYC 7001, pcie_gen: 3, notes: "manual: '(Naples & Rome)'"}
+      - {family: EPYC 7002, pcie_gen: 4, notes: "Rome is Gen4, but this board's slots are Gen3 per the manual"}
+    memory:
+      type: DDR4
+      supported_module_types: [RDIMM, LRDIMM]
+      channels_per_cpu: 8
+      max_active_channels_total: 8
+      dimm_slots: 8
+      max_mts: 3200
+      notes: "3200 MT/s and 64 GB RDIMM / 256 GB LRDIMM only with a Rome CPU (manual p.8)."
+      configs:
+        - *cfg_naples
+        - {label: rome, vendor_status: supported, condition: "EPYC 7002 (Rome) CPU", module_types: [RDIMM, LRDIMM], max_mts: 3200,
+           notes: "64 GB RDIMM / 256 GB LRDIMM and 3200 MT/s only with Rome (p.8)"}
+    extra_claims:
+      - {field: memory.configs.rome.max_mts, value: 3200, status: source_supported, method: llm, source: manual, page: 8, quote: "RDIMM: 3200*/2666/2400MHz"}
+  - <<: *base
+    id: epycd8-r32
+    cpu_support:
+      - {family: EPYC 7001, pcie_gen: 3}
+      - {family: EPYC 7002, pcie_gen: 4, notes: "Rome is Gen4, but this board's slots are Gen3 per the manual"}
+    memory:
+      type: DDR4
+      supported_module_types: [RDIMM, LRDIMM]
+      channels_per_cpu: 8
+      max_active_channels_total: 8
+      dimm_slots: 8
+      max_mts: 3200
+      notes: "3200 MT/s and 64 GB RDIMM / 256 GB LRDIMM only with a Rome CPU (manual p.8)."
+      configs:
+        - *cfg_naples
+        - {label: rome, vendor_status: supported, condition: "EPYC 7002 (Rome) CPU", module_types: [RDIMM, LRDIMM], max_mts: 3200,
+           notes: "64 GB RDIMM / 256 GB LRDIMM and 3200 MT/s only with Rome (p.8)"}
+    extra_claims:
+      - {field: memory.configs.rome.max_mts, value: 3200, status: source_supported, method: llm, source: manual, page: 8, quote: "RDIMM: 3200*/2666/2400MHz"}
+notes: >-
+  Gen3 control record. The R32 variants accept EPYC 7002 (Rome, a Gen4 CPU family) but the
+  board's slots remain Gen3 per the manual's slot table.

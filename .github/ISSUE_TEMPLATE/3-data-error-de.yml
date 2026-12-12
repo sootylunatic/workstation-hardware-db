@@ -1,0 +1,58 @@
+name: "Fehlerhafte Daten (Deutsch)"
+description: "Ein Wert stimmt nicht mit dem Herstellerdokument überein"
+title: "[data] <Produkt>: <Feld>"
+labels: ["data-error"]
+body:
+  - type: markdown
+    attributes:
+      value: "Danke! Wir können nur offizielle Herstellerquellen mit Seitenzahl und wörtlichem Zitat annehmen."
+  - type: input
+    id: product
+    attributes:
+      label: "Produkt"
+      description: "Datensatz-id oder Modellname (z. B. supermicro-h12ssl)"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: "Feld"
+      description: "z. B. elektrische Lanes von SLOT3, PCIe-Generation, max. Speicher"
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: "Aktueller Wert"
+  - type: input
+    id: correct
+    attributes:
+      label: "Richtiger Wert"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Quell-URL"
+      description: "Herstellerdokument (PDF oder Spezifikationsseite)"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: "Seite"
+      description: "Physische PDF-Seitenzahl"
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: "Wörtliches Zitat"
+      description: "Genau aus dem Dokument kopieren"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Anmerkungen"
+      description: "z. B. geteilte Slots, BIOS-Einstellung, Riser"

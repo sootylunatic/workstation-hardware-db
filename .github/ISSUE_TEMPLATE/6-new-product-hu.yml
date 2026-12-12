@@ -1,0 +1,25 @@
+name: "Új termék (Magyar)"
+description: "Hiányzó munkaállomás, alaplap vagy szerver"
+title: "[new] <gyártó> <modell>"
+labels: ["new-product"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: "Gyártó és modell"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Kategória"
+      options: ["workstation", "motherboard", "server"]
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Hivatalos dokumentumok"
+      description: "Kézikönyv, adatlap, QuickSpecs, PSREF linkek"
+    validations:
+      required: true

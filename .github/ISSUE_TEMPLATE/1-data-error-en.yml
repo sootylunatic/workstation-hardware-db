@@ -1,0 +1,58 @@
+name: "Wrong data (English)"
+description: "A value does not match the vendor document"
+title: "[data] <product>: <field>"
+labels: ["data-error"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! We can only accept official vendor sources, with a page number and a verbatim quote."
+  - type: input
+    id: product
+    attributes:
+      label: "Product"
+      description: "Record id or model name (e.g. supermicro-h12ssl)"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: "Field"
+      description: "e.g. SLOT3 electrical lanes, PCIe generation, max memory"
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: "Current value"
+  - type: input
+    id: correct
+    attributes:
+      label: "Correct value"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Source URL"
+      description: "Vendor document (PDF or spec page)"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "Physical PDF page number"
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: "Verbatim quote"
+      description: "Copy it exactly from the document"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Notes"
+      description: "e.g. slot sharing, BIOS setting, riser"

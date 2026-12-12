@@ -1,0 +1,21 @@
+{
+ "sha256": "8f5ee3639a02a1865545f052a1b81ce59d99291e2e840253961f1a4546cad393",
+ "url": "https://www.supermicro.com/manuals/motherboard/EPYC7000/MNL-2348.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "12:0aeb1eaecf0e86ff4eb389e5",
+  "12:18a085f943d75d624a18e6c5",
+  "12:1badde9b54a88df934cd0ff6",
+  "12:718072954eda095e6b8a6609",
+  "12:82f0921cb674bc8fddf7ff56",
+  "12:8825fd152c785184424f1d96",
+  "12:c38c10ffbafa2c5751b08055",
+  "12:e288ff0c3782ecf708f8aec5",
+  "12:eb7939f5ccb97ed5ec1e1733",
+  "30:31ffca9f3a009f24c0cd4e97",
+  "30:3a6c47622c5702335a437740",
+  "30:e2dff7425723c8a4f0e7eed1",
+  "3:30b5f69baab1c66aa0201c11"
+ ]
+}

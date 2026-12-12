@@ -1,0 +1,19 @@
+{
+ "sha256": "682b67064adf303830cc0124e628277c1962a178414b6887466d2825b37bb88d",
+ "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-tx2550-m4.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "1:4de30d48b563bfbe19b8ef05",
+  "1:718072954eda095e6b8a6609",
+  "2:ad9a9bc25e6b337f82c1891f",
+  "3:0e206ad0b8e29177a7aaecb7",
+  "3:53212f539ca2a739124e40c8",
+  "3:744c88fdc176f7d29d486567",
+  "3:96eede5d3da5a9eb8b0dde51",
+  "3:dbea30c580cd939a76689d0e",
+  "5:19aa5f9a70a230c5d29dabd9",
+  "5:df92c5c51a59f882aa0d25dc",
+  "5:f6bbc174b88e457154bc668e"
+ ]
+}

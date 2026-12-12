@@ -1,0 +1,28 @@
+{
+ "sha256": "b9d9593674ce79c2a61f5fe1045d700dff2bbebcb5e8dbfc72ac530f86d41e79",
+ "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2425.pdf",
+ "verified_at": "2026-12-12T16:22:37+00:00",
+ "original_verified": true,
+ "quotes": [
+  "10:6598fd80dce58490274e3ed0",
+  "10:77d740d8bd0e91094dbd2f7b",
+  "10:b0b51ca8c5d9dad28f84ac0c",
+  "10:d5a09387f64c479aad4738c0",
+  "11:6598fd80dce58490274e3ed0",
+  "11:77d740d8bd0e91094dbd2f7b",
+  "11:b0b51ca8c5d9dad28f84ac0c",
+  "11:d5a09387f64c479aad4738c0",
+  "16:5ff7968c3167ee4872bcb437",
+  "16:883782374f783c9d80414dab",
+  "16:e0b01c8d80794f8cdeccc9f0",
+  "16:f9f4c3bb838a480aca9c0e1e",
+  "3:02396580082708d97d2f22be",
+  "3:0d76f7962a782d39e8af0111",
+  "3:36f2371c21589b391a8e0e93",
+  "3:3995e3b89c79afaf72e1f18b",
+  "3:4b6a8faea21c3cfeeaff0935",
+  "3:6c61a8dc7595d78fc173194e",
+  "3:ae91cb6e7105fd22029b51e7",
+  "84:3ba9a51fdccf8034002bb0a4"
+ ]
+}

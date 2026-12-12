@@ -1,0 +1,58 @@
+name: "Hibás adat (Magyar)"
+description: "Egy érték nem egyezik a gyártói dokumentummal"
+title: "[data] <termék>: <mező>"
+labels: ["data-error"]
+body:
+  - type: markdown
+    attributes:
+      value: "Köszönjük! Csak hivatalos gyártói forrást tudunk elfogadni, oldalszámmal és szó szerinti idézettel."
+  - type: input
+    id: product
+    attributes:
+      label: "Termék"
+      description: "A rekord azonosítója vagy a modell neve (pl. supermicro-h12ssl)"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: "Mező"
+      description: "pl. SLOT3 elektromos sávszám, PCIe-generáció, max. memória"
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: "Jelenlegi érték"
+  - type: input
+    id: correct
+    attributes:
+      label: "Helyes érték"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Forrás URL"
+      description: "Gyártói dokumentum (PDF vagy specifikációs oldal)"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: "Oldal"
+      description: "A PDF fizikai oldalszáma"
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: "Szó szerinti idézet"
+      description: "Pontosan a dokumentumból másold ki"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Megjegyzés"
+      description: "pl. slotmegosztás, BIOS-beállítás, riser"

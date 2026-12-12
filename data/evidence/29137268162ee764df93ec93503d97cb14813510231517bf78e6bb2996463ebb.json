@@ -1,0 +1,30 @@
+{
+ "sha256": "29137268162ee764df93ec93503d97cb14813510231517bf78e6bb2996463ebb",
+ "url": "https://www.supermicro.com/manuals/motherboard/Z790/MNL-2547.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "10:75216581276594c3fcccbed6",
+  "10:e44dd91ed71951e1e29b4460",
+  "10:e76e8cdbf8b3ca22f2e93e3b",
+  "10:fbbda8724c6874c0055cc0a9",
+  "11:75216581276594c3fcccbed6",
+  "11:e44dd91ed71951e1e29b4460",
+  "11:e76e8cdbf8b3ca22f2e93e3b",
+  "11:fbbda8724c6874c0055cc0a9",
+  "15:0d76f7962a782d39e8af0111",
+  "15:346959e92689273d811406d2",
+  "15:38ba550a0fa6cafb63fbd849",
+  "15:3995e3b89c79afaf72e1f18b",
+  "15:6d328eecf6f9a2c5e57f3e1d",
+  "15:ae91cb6e7105fd22029b51e7",
+  "15:c1a0c3215dec34763761a913",
+  "15:d3e99fb1276d3dad675a6689",
+  "3:0d76f7962a782d39e8af0111",
+  "3:36f2371c21589b391a8e0e93",
+  "3:3995e3b89c79afaf72e1f18b",
+  "3:8ef7d8ab9e359083ce60e102",
+  "3:ae91cb6e7105fd22029b51e7",
+  "53:e512b6d9fe2557408326e225"
+ ]
+}

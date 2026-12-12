@@ -1,0 +1,147 @@
+# Drafted by an LLM from the vendor datasheet on 2026-11-30.
+# Rev. 1.x only. Rev. 3.x is a separate variant (different CPU support) — not yet sourced.
+# Topology existence claims: NOT yet human-verified.
+schema_version: 1
+id: gigabyte-mz32-ar0
+manufacturer: gigabyte
+canonical_model: MZ32-AR0
+category: motherboard
+family: MZ32
+release_year: null
+lifecycle_status: unknown
+official_url: https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ32-AR0-rev-10
+sources:
+  - id: datasheet-r1
+    url: "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE MZ32-AR0 (Rev. 1.x)_datasheet.pdf"
+    title: "MZ32-AR0 (Rev. 1.x) datasheet (last updated Aug 20, 2026)"
+    source_type: datasheet
+    sha256: 20a8690d77445af08deaa201c3d01ac840e5cda23b9ec6e9e7650dafca5fa265
+    fetched_at: "2026-11-30"
+  - id: amd-7002-ds
+    url: https://www.amd.com/content/dam/amd/en/documents/products/epyc/amd-epyc-7002-series-datasheet.pdf
+    title: "AMD EPYC 7002 Series datasheet"
+    source_type: datasheet
+    sha256: 86395da9c83eb47ae4f2fc466dda62438ce7b031257ac5efd3d134e5238fabf1
+    fetched_at: "2026-11-30"
+  - id: amd-7371-brief
+    url: https://www.amd.com/content/dam/amd/en/documents/epyc-business-docs/solution-briefs/amd_epyc_7371_processors_the_right_choice_for_hpc.pdf
+    title: "AMD EPYC 7371 solution brief"
+    source_type: other
+    sha256: 6915d03e7a6b5e247818e97edcf3c3793ebeedf989105d1dbf64197dd1874e64
+    fetched_at: "2026-11-30"
+
+variants:
+  - id: rev-1x
+    revision: "1.x"
+    form_factor: E-ATX
+    dimensions_mm: "305 x 330"
+    socket: SP3
+    cpu_socket_count: 1
+    chipset: System on Chip
+    cpu_support:
+      - {family: EPYC 7001, pcie_gen: 3}
+      - {family: EPYC 7002, pcie_gen: 4}
+    aliases:
+      - {alias: "9MZ32AR0MR-00-1", type: oem_part_number, locale: null}
+      - {alias: "9MZ32AR0NR-00-1", type: oem_part_number, locale: null}
+    memory:
+      type: DDR4
+      supported_module_types: [RDIMM, LRDIMM]
+      ecc: null
+      channels_per_cpu: 8
+      max_active_channels_total: 8
+      dimm_slots: 16
+      max_capacity_gib: null
+      max_mts: 3200
+    storage:
+      - {label: SlimSAS-NVMe, kind: slimsas, count: 4, protocols: [pcie], pcie_generation: 3, pcie_lanes: 4,
+         notes: "4 x SlimSAS 4i, one Gen3 x4 NVMe each; group label is ours (datasheet prints none). Shared with Slot_7."}
+      - {label: SlimSAS-SATA, kind: slimsas, count: 2, protocols: [sata], notes: "2 x SlimSAS 4i for 8 x SATA; group label is ours."}
+      - {label: M.2, kind: m2, count: 2, protocols: [pcie], pcie_generation: 3, pcie_lanes: 4, form_factors: ["2242", "2260", "2280"]}
+    slots:
+      - {label: Slot_1, physical_width: 16, generation: 3, electrical_lanes_max: 16, upstream_type: unknown}
+      - {label: Slot_2, physical_width: 8, generation: 3, electrical_lanes_max: 8, upstream_type: unknown}
+      - {label: Slot_3, physical_width: 16, generation: 4, electrical_lanes_max: 16, upstream_type: unknown}
+      - {label: Slot_4, physical_width: 16, generation: 4, electrical_lanes_max: 16, upstream_type: unknown}
+      - {label: Slot_5, physical_width: 16, generation: 4, electrical_lanes_max: 8, upstream_type: unknown}
+      - {label: Slot_6, physical_width: 16, generation: 4, electrical_lanes_max: 16, upstream_type: unknown}
+      - {label: Slot_7, physical_width: 16, generation: 4, electrical_lanes_max: 16, upstream_type: unknown,
+         notes: "Shared with 4 x NVMe; needs cables 25CFM-450820-A4R to enable."}
+    topologies:
+      - name: default
+        tradeoffs: ["Slot_2 x0 while Slot_1 runs x16"]
+        slots:
+          - {slot: Slot_1}
+          - {slot: Slot_2, enabled: false}
+          - {slot: Slot_3}
+          - {slot: Slot_4}
+          - {slot: Slot_5}
+          - {slot: Slot_6}
+          - {slot: Slot_7, enabled: false}
+      - name: slot7-cabled
+        requirements: {other: ["cables 25CFM-450820-A4R to enable Slot_7"]}
+        tradeoffs: ["Slot_2 x0 while Slot_1 runs x16"]
+        storage: [{interface: SlimSAS-NVMe, enabled: false}]
+        slots:
+          - {slot: Slot_1}
+          - {slot: Slot_2, enabled: false}
+          - {slot: Slot_3}
+          - {slot: Slot_4}
+          - {slot: Slot_5}
+          - {slot: Slot_6}
+          - {slot: Slot_7}
+      - name: slot1-slot2-x8x8
+        requirements: {other: ["Slot_1/Slot_2 x8/x8 switching mechanism not documented in datasheet"]}
+        slots:
+          - {slot: Slot_1, lanes: 8}
+          - {slot: Slot_2}
+          - {slot: Slot_3}
+          - {slot: Slot_4}
+          - {slot: Slot_5}
+          - {slot: Slot_6}
+          - {slot: Slot_7, enabled: false}
+    claims:
+      # --- chipset, storage
+      - {field: chipset, value: "System on Chip", status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "System on Chip"}
+      - {field: storage.SlimSAS-NVMe.pcie_generation, value: 3, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "4 x SlimSAS 4i connectors supporting PCIe Gen3 x4"}
+      - {field: storage.SlimSAS-NVMe.count, value: 4, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "4 x SlimSAS 4i for 4 x Gen3 NVMe"}
+      - {field: storage.SlimSAS-SATA.count, value: 2, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "2 x SlimSAS 4i for 8 x SATA"}
+      - {field: storage.M.2.pcie_generation, value: 3, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "2 x M.2 slots with PCIe Gen3 x4"}
+      - {field: storage.M.2.count, value: 2, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "2 x M.2 slots with PCIe Gen3 x4"}
+      - {field: topologies.slot7-cabled.storage.SlimSAS-NVMe.enabled, value: false, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_7: PCIe x16 (Gen4 x16), shared with 4 x NVMe"}
+      # --- supported CPU families and their PCIe generation
+      - {field: cpu_support.EPYC 7001, value: true, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "AMD EPYC 7001 Series processors"}
+      - {field: cpu_support.EPYC 7002, value: true, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "AMD EPYC 7002 Series processors"}
+      - {field: cpu_support.EPYC 7001.pcie_gen, value: 3, status: unverified, method: llm, note: "amd-7371-brief p.1 '33% more PCI Express® Gen 3 lanes' concerns the EPYC 7371 (a 7001-series model), not the whole family."}
+      - {field: cpu_support.EPYC 7002.pcie_gen, value: 4, status: source_supported, method: llm, source: amd-7002-ds, page: 1, quote: "hybrid multi-die design and PCIe® Gen4 I/O"}
+      - {field: slots.Slot_1.generation, value: 3, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_1: PCIe x16 (Gen3 x16 or x8), shared with Slot_2"}
+      - {field: slots.Slot_1.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_1: PCIe x16 (Gen3 x16 or x8), shared with Slot_2"}
+      - {field: slots.Slot_2.generation, value: 3, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_2: PCIe x8 (Gen3 x0 or x8)"}
+      - {field: slots.Slot_2.electrical_lanes_max, value: 8, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_2: PCIe x8 (Gen3 x0 or x8)"}
+      - {field: slots.Slot_3.generation, value: 4, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_3: PCIe x16 (Gen4 x16)"}
+      - {field: slots.Slot_3.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_3: PCIe x16 (Gen4 x16)"}
+      - {field: slots.Slot_4.generation, value: 4, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_4: PCIe x16 (Gen4 x16)"}
+      - {field: slots.Slot_4.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_4: PCIe x16 (Gen4 x16)"}
+      - {field: slots.Slot_5.generation, value: 4, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_5: PCIe x16 (Gen4 x8)"}
+      - {field: slots.Slot_5.electrical_lanes_max, value: 8, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_5: PCIe x16 (Gen4 x8)"}
+      - {field: slots.Slot_6.generation, value: 4, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_6: PCIe x16 (Gen4 x16)"}
+      - {field: slots.Slot_6.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_6: PCIe x16 (Gen4 x16)"}
+      - {field: slots.Slot_7.generation, value: 4, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_7: PCIe x16 (Gen4 x16), shared with 4 x NVMe"}
+      - {field: slots.Slot_7.electrical_lanes_max, value: 16, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_7: PCIe x16 (Gen4 x16), shared with 4 x NVMe"}
+      - {field: topologies.default.slots.Slot_7.enabled, value: false, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Cables to enable Slot_7: 25CFM-450820-A4R"}
+      - {field: topologies.slot1-slot2-x8x8.slots.Slot_1.lanes, value: 8, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Slot_1: PCIe x16 (Gen3 x16 or x8), shared with Slot_2"}
+      - {field: memory.channels_per_cpu, value: 8, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "8-Channel DDR4 RDIMM/LRDIMM per CPU with 16 x DIMMs"}
+      - {field: memory.dimm_slots, value: 16, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "8-Channel DDR4 RDIMM/LRDIMM per CPU with 16 x DIMMs"}
+      - {field: memory.max_mts, value: 3200, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "Up to 3200 MT/s"}
+      - {field: form_factor, value: E-ATX, status: source_supported, method: llm, source: datasheet-r1, page: 1, quote: "E-ATX (W305 x D330 mm)"}
+      - field: topologies.default
+        value: "sha256:f65fef0d3b741cef"
+        status: unverified
+        method: llm
+        note: >-
+          Datasheet lists per-slot links; only Slot_7 (shared with NVMe, needs cables) and
+          Slot_1/Slot_2 (shared) have sharing notes. A one-page datasheet is thin evidence for
+          simultaneity; check the user manual block diagram before verifying.
+      - {field: topologies.slot7-cabled, value: "sha256:c4552824da9d5350", status: unverified, method: llm, note: "Datasheet: 'Cables to enable Slot_7'. Confirm with manual."}
+      - {field: topologies.slot1-slot2-x8x8, value: "sha256:9c7ed1247afbc9b2", status: unverified, method: llm, note: "Datasheet: Slot_1 'Gen3 x16 or x8, shared with Slot_2'; Slot_2 'Gen3 x0 or x8'. Mechanism unknown."}
+notes: "Upstream type left unknown: the datasheet does not state lane origin per slot."

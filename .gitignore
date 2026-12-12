@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+/build/
+/archive/
+.env
+/backups/
+/site/test/node_modules/
+/CLAUDE.local.md
+/inbox/
+
+# macOS Finder metadata
+.DS_Store

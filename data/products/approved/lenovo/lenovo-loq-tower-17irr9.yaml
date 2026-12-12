@@ -1,0 +1,2310 @@
+# APPROVED in the admin editor (every field decided by a human); the pipeline skips it
+schema_version: 1
+id: lenovo-loq-tower-17irr9
+manufacturer: lenovo
+canonical_model: LOQ Tower 17IRR9
+category: consumer_pc
+official_url: https://psref.lenovo.com/Product/LOQ/LOQ_Tower_17IRR9
+sources:
+- id: doc
+  url: https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_17IRR9/LOQ_Tower_17IRR9_Spec.pdf
+  source_type: psref
+  sha256: a915f1ec5f9e1ec01a606e33155e87a98fb9f19ce9ad0a1c469c1b25480f030e
+  fetched_at: '2026-12-05T14:10:02+00:00'
+- id: intel-743844-ds
+  url: https://cdrdv2-public.intel.com/743844/743844-015.pdf
+  source_type: datasheet
+  sha256: 30644ce0bf2fe4eed956162f0d8d4fce4402e6694f1ea09be2b154517412f31e
+variants:
+- id: loq-tower-17irr9
+  cpu_socket_count: 1
+  slots:
+  - label: SLOT1
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+  - label: SLOT2
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: 1
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: SLOT1
+    - slot: SLOT2
+  claims:
+  - field: gpu_options.NVIDIA GeForce RTX 5060
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 GDDR7
+    section: Graphics (continuation)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.name
+    value: NVIDIA GeForce RTX 5060
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 GDDR7
+    section: Graphics (continuation)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.kind
+    value: discrete
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: NVIDIA 8G 7680x4320@120Hz with DSC(HDMI®); 3x DP 2.1b DirectX® Discrete 614
+    section: Graphics (row continues on page 3)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.memory_gib
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: NVIDIA 8G 7680x4320@120Hz with DSC(HDMI®); 3x DP 2.1b DirectX® Discrete 614
+    section: Graphics (row continues on page 3)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.memory_type
+    value: GDDR7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 GDDR7
+    section: Graphics (continuation)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.ai_tops
+    value: 614
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: NVIDIA 8G 7680x4320@120Hz with DSC(HDMI®); 3x DP 2.1b DirectX® Discrete 614
+    section: Graphics (row continues on page 3)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.name
+    value: NVIDIA GeForce RTX 5060 Ti 16GB
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.kind
+    value: discrete
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.memory_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.memory_type
+    value: GDDR7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.ai_tops
+    value: 759
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+  - field: power.psu_type
+    value: Fixed
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 300W Fixed 90%
+    section: Power Supply
+  - field: power.psu_watts
+    value: &id001
+    - 300
+    - 310
+    - 380
+    - 400
+    - 500
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 300W Fixed 90% 100-240V, 50-60Hz 310W Fixed 92% 100-240V, 50-60Hz 380W Fixed 92% 100-240V, 50-60Hz 400W Fixed 92%
+      100-240V, 50-60Hz 500W Fixed 92%
+    section: Power Supply
+  - field: storage.M.2.form_factors
+    value: &id002
+    - '2280'
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: M.2 2280 SSD PCIe® NVMe®
+    section: Storage Type
+  - field: storage.BAY-3.5.protocols
+    value: &id003
+    - sata
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: 3.5" SATA HDD SATA 6Gb/s
+    section: Storage Type
+  - field: bays.1x 3_5 disk bay.count
+    value: 1
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 1x 3.5" disk bay
+    section: Mechanical / Bays
+  - field: bays.1x 3_5 disk bay.kind
+    value: 3.5-inch
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 1x 3.5" disk bay
+    section: Mechanical / Bays
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0.speed_gbps
+    value: 0.48
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: 'USB 2.0: 480 Mbit/s'
+    section: Ports (nominal transfer rate)
+  - field: gpu_options.NVIDIA GeForce RTX 3050.ai_tops
+    value: 108
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: 3050 Discrete 6GB GDDR6 108
+    section: Graphics / AI TOPS (Peak)
+  - field: gpu_options.NVIDIA GeForce RTX 4060.ai_tops
+    value: 242
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: 4060 Discrete 8G GDDR6 242
+    section: Graphics / AI TOPS (Peak)
+  - field: gpu_options.NVIDIA GeForce RTX 4060 Ti.ai_tops
+    value: 353
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: 4060 Ti Discrete 8G GDDR6 353
+    section: Graphics / AI TOPS (Peak)
+  - field: gpu_options.NVIDIA GeForce RTX 5050.ai_tops
+    value: 421
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: 5050 Discrete 8GB GDDR6 421
+    section: Graphics / AI TOPS (Peak)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti.ai_tops
+    value: 759
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: 5060 Ti Discrete 8G GDDR7 759
+    section: Graphics / AI TOPS (Peak)
+  - field: other_hardware.Realtek ALC623-CG
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Realtek® ALC623-CG codec
+    section: Audio Chip
+  - field: other_hardware.Realtek ALC623-CG.name
+    value: Realtek ALC623-CG
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Realtek® ALC623-CG codec
+    section: Audio Chip
+  - field: other_hardware.Realtek ALC623-CG.kind
+    value: audio_codec
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Realtek® ALC623-CG codec
+    section: Audio Chip
+  - field: slots.SLOT1.generation
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: one pcie® 4.0 x16, full height •
+    reviewed_by: maintainer
+  - field: slots.SLOT1.electrical_lanes_max
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: one pcie® 4.0 x16, full height •
+    reviewed_by: maintainer
+  - field: slots.SLOT1.physical_width
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: one pcie® 4.0 x16, full height •
+    reviewed_by: maintainer
+  - field: slots.SLOT2.generation
+    value: 3
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: one pcie® 3.0 x1, full height •
+    reviewed_by: maintainer
+  - field: slots.SLOT2.electrical_lanes_max
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: one pcie® 3.0 x1, full height •
+    reviewed_by: maintainer
+  - field: slots.SLOT2.physical_width
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: one pcie® 3.0 x1, full height •
+    reviewed_by: maintainer
+  - field: cpu_support.Core Gen13
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-13400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.6ghz / e-core 3.3ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_support.Core Gen13.pcie_gen
+    value: 5
+    status: human_verified
+    method: parser
+    source: intel-743844-ds
+    page: 145
+    quote: the processor pci express* port supports gen 4 at 16gt/s uses a 128b/130b encoding and gen 5 at 32 gt/s
+    reviewed_by: maintainer
+  - field: cpu_support.Core Gen14
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_support.Core Gen14.pcie_gen
+    value: 5
+    status: human_verified
+    method: parser
+    source: intel-743844-ds
+    page: 145
+    quote: the processor pci express* port supports gen 4 at 16gt/s uses a 128b/130b encoding and gen 5 at 32 gt/s
+    reviewed_by: maintainer
+  - field: memory.type
+    value: DDR5
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: ddr5-5600 •
+    reviewed_by: maintainer
+  - field: memory.max_capacity_gib
+    value: 32
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: up to 32gb ddr5-5600
+    reviewed_by: maintainer
+  - field: memory.max_mts
+    value: 5600
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: ddr5-5600 •
+    reviewed_by: maintainer
+  - field: memory.channels_per_cpu
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: two ddr5 udimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: memory.dimm_slots
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: two ddr5 udimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: memory.ecc
+    value: false
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: non-ecc
+    reviewed_by: maintainer
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: two ddr5 udimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: storage.M.2.pcie_generation
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: m.2 2280 ssd pcie® nvme®, pcie® 4.0 x4 -
+    reviewed_by: maintainer
+  - field: storage.M.2.pcie_lanes
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: m.2 2280 ssd pcie® nvme®, pcie® 4.0 x4 -
+    reviewed_by: maintainer
+  - field: storage.M.2.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: two m.2 slots (one for wlan, one for ssd) •
+    reviewed_by: maintainer
+  - field: storage.BAY-3.5.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x 3.5" disk bay
+    reviewed_by: maintainer
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''13th / 14th generation intel coretm i5 / i7 processor'' (p.2) and no sign of a second
+      CPU in the document'
+  - field: gpu.max_gpu_count
+    value: 4
+    status: rejected
+    method: parser
+    source: doc
+    page: 3
+    quote: supports up to 4 independent displays via discrete graphics
+    note: The quote counts displays, not GPUs.
+  - field: power.max_psu_w
+    value: 500
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 500w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: form_factor
+    value: Tower (17L)
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: tower (17l)
+    reviewed_by: maintainer
+  - field: dimensions_mm
+    value: 376 x 170 x 279 mm (H x W x D)
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 170 x 279 x 376 mm (6.7 x 10.98 x 14.8 inches)
+    reviewed_by: maintainer
+  - field: chipset
+    value: Intel B760
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: intel® b760 chipset
+    reviewed_by: maintainer
+  - field: gpu.factory_configurable
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 3050 discrete 6gb gddr6 108 7680x4320@60hz(hdmi®), 7680x4320@60hz(dp), 2560x1660@60hz(dvi)
+      1x hdmi® 2.1 frl, 1x dp 1.4, 1x dvi directx® 12
+    reviewed_by: maintainer
+  - field: memory.speeds_mts
+    value:
+    - 4800
+    - 5600
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: ddr5-4800[3] • ddr5-5600 •
+    reviewed_by: maintainer
+  - field: power.builtin
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 500w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: tpm
+    value: Firmware TPM 2.0 integrated in processor
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: firmware tpm 2.0 integrated in processor
+    reviewed_by: maintainer
+  - field: weight_kg
+    value: 8.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: around 8.0 kg (17.6 lbs)
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-13400
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-13400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.6ghz / e-core 3.3ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-13400.cores
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-13400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.6ghz / e-core 3.3ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-13400.threads
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-13400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.6ghz / e-core 3.3ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-14400
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-14400.cores
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-14400.threads
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache intel® uhd graphics 730
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-14400F
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400f 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache -
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-14400F.cores
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400f 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache -
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-14400F.threads
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-14400f 10 (6 p-core + 4 e-core) 16 p-core 2.5ghz / e-core 1.8ghz p-core 4.7ghz / e-core 3.5ghz 9.5mb l2
+      cache / 20mb intel® smart cache -
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-13700
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-13700 16 (8 p-core + 8 e-core) 24 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.2ghz / p-core 5.1ghz
+      / e-core 4.1ghz 24mb l2 cache / 30mb intel® smart cache intel® uhd graphics 770
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-13700.cores
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-13700 16 (8 p-core + 8 e-core) 24 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.2ghz / p-core 5.1ghz
+      / e-core 4.1ghz 24mb l2 cache / 30mb intel® smart cache intel® uhd graphics 770
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-13700.threads
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-13700 16 (8 p-core + 8 e-core) 24 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.2ghz / p-core 5.1ghz
+      / e-core 4.1ghz 24mb l2 cache / 30mb intel® smart cache intel® uhd graphics 770
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-14700
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-14700 20 (8 p-core + 12 e-core) 28 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.2ghz 28mb l2 cache / 33mb intel® smart cache intel® uhd graphics 770
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-14700.cores
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-14700 20 (8 p-core + 12 e-core) 28 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.2ghz 28mb l2 cache / 33mb intel® smart cache intel® uhd graphics 770
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-14700.threads
+    value: 28
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-14700 20 (8 p-core + 12 e-core) 28 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.2ghz 28mb l2 cache / 33mb intel® smart cache intel® uhd graphics 770
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-14700F
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-14700f 20 (8 p-core + 12 e-core) 28 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.2ghz 28mb l2 cache / 33mb intel® smart cache -
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-14700F.cores
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-14700f 20 (8 p-core + 12 e-core) 28 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.2ghz 28mb l2 cache / 33mb intel® smart cache -
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-14700F.threads
+    value: 28
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-14700f 20 (8 p-core + 12 e-core) 28 p-core 2.1ghz / e-core 1.5ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.2ghz 28mb l2 cache / 33mb intel® smart cache -
+    reviewed_by: maintainer
+  - field: gpu_options.Intel UHD Graphics 730
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel® uhd graphics 730 integrated shared -2048x1536@50hz(vga), 3840x2160@60hz(hdmi®) 1x vga, 1x hdmi® 2.1 tmds
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.Intel UHD Graphics 730.kind
+    value: integrated
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel® uhd graphics 730 integrated shared -2048x1536@50hz(vga), 3840x2160@60hz(hdmi®) 1x vga, 1x hdmi® 2.1 tmds
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.Intel UHD Graphics 770
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel® uhd graphics 770 integrated shared -2048*1536@50hz(vga), 3840x2160@60hz(hdmi®) 1x vga, 1x hdmi® 2.1 tmds
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.Intel UHD Graphics 770.kind
+    value: integrated
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel® uhd graphics 770 integrated shared -2048*1536@50hz(vga), 3840x2160@60hz(hdmi®) 1x vga, 1x hdmi® 2.1 tmds
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 3050
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 3050 discrete 6gb gddr6 108 7680x4320@60hz(hdmi®), 7680x4320@60hz(dp), 2560x1660@60hz(dvi)
+      1x hdmi® 2.1 frl, 1x dp 1.4, 1x dvi directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 3050.kind
+    value: discrete
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 3050 discrete 6gb gddr6 108 7680x4320@60hz(hdmi®), 7680x4320@60hz(dp), 2560x1660@60hz(dvi)
+      1x hdmi® 2.1 frl, 1x dp 1.4, 1x dvi directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 3050.memory_gib
+    value: 6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 3050 discrete 6gb gddr6 108 7680x4320@60hz(hdmi®), 7680x4320@60hz(dp), 2560x1660@60hz(dvi)
+      1x hdmi® 2.1 frl, 1x dp 1.4, 1x dvi directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 3050.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 3050 discrete 6gb gddr6 108 7680x4320@60hz(hdmi®), 7680x4320@60hz(dp), 2560x1660@60hz(dvi)
+      1x hdmi® 2.1 frl, 1x dp 1.4, 1x dvi directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 discrete 8g gddr6 242 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc, hdr(dp)
+      1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060.kind
+    value: discrete
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 discrete 8g gddr6 242 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc, hdr(dp)
+      1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 discrete 8g gddr6 242 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc, hdr(dp)
+      1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 discrete 8g gddr6 242 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc, hdr(dp)
+      1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060 Ti
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 ti discrete 8g gddr6 353 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc,
+      hdr(dp) 1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060 Ti.kind
+    value: discrete
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 ti discrete 8g gddr6 353 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc,
+      hdr(dp) 1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060 Ti.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 ti discrete 8g gddr6 353 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc,
+      hdr(dp) 1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 4060 Ti.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 4060 ti discrete 8g gddr6 353 7680x4320@60hz with dsc, hdr(hdmi®), 7680x4320@60hz with dsc,
+      hdr(dp) 1x hdmi® 2.1a frl, 3x dp 1.4a directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5050
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 5050 discrete 8gb gddr6 421 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5050.kind
+    value: discrete
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 5050 discrete 8gb gddr6 421 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5050.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 5050 discrete 8gb gddr6 421 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5050.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: nvidia geforce rtxtm 5050 discrete 8gb gddr6 421 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: nvidia geforce rtxtm 5060 ti discrete 8g gddr7 759 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti.kind
+    value: discrete
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: nvidia geforce rtxtm 5060 ti discrete 8g gddr7 759 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: nvidia geforce rtxtm 5060 ti discrete 8g gddr7 759 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti.memory_type
+    value: GDDR7
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: nvidia geforce rtxtm 5060 ti discrete 8g gddr7 759 7680x4320@120hz with dsc(hdmi®); 7680x4320@165hz with dsc(dp)
+    reviewed_by: maintainer
+  - field: gpu_options.AMD Radeon RX 7600
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: amd radeontm rx 7600 discrete 8gb gddr6 -7680x4320@60hz(hdmi®), 7680x4320@120hz(dp) 3x dp 1.4a, 1x hdmi® 2.1 frl
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.AMD Radeon RX 7600.kind
+    value: discrete
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: amd radeontm rx 7600 discrete 8gb gddr6 -7680x4320@60hz(hdmi®), 7680x4320@120hz(dp) 3x dp 1.4a, 1x hdmi® 2.1 frl
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.AMD Radeon RX 7600.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: amd radeontm rx 7600 discrete 8gb gddr6 -7680x4320@60hz(hdmi®), 7680x4320@120hz(dp) 3x dp 1.4a, 1x hdmi® 2.1 frl
+      directx® 12
+    reviewed_by: maintainer
+  - field: gpu_options.AMD Radeon RX 7600.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: amd radeontm rx 7600 discrete 8gb gddr6 -7680x4320@60hz(hdmi®), 7680x4320@120hz(dp) 3x dp 1.4a, 1x hdmi® 2.1 frl
+      directx® 12
+    reviewed_by: maintainer
+  - field: bays.1x 3_5 disk bay
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x 3.5" disk bay
+    reviewed_by: maintainer
+  - field: psu_options.300W
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 300w fixed 90% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.300W.watts
+    value: 300
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 300w fixed 90% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.300W.kind
+    value: internal
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 300w fixed 90% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.300W.efficiency_pct
+    value: 90
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 300w fixed 90% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.310W
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 310w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.310W.watts
+    value: 310
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 310w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.310W.kind
+    value: internal
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 310w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.310W.efficiency_pct
+    value: 92
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 310w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.380W
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 380w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.380W.watts
+    value: 380
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 380w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.380W.kind
+    value: internal
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 380w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.380W.efficiency_pct
+    value: 92
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 380w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.400W
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 400w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.400W.watts
+    value: 400
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 400w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.400W.kind
+    value: internal
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 400w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.400W.efficiency_pct
+    value: 92
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 400w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.500W
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 500w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.500W.watts
+    value: 500
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 500w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.500W.kind
+    value: internal
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 500w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: psu_options.500W.efficiency_pct
+    value: 92
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 500w fixed 92% 100-240v, 50-60hz
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet 1x RJ-45
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: gigabit ethernet, 1x rj-45
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet 1x RJ-45.kind
+    value: onboard
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.5): read from the table layout'
+  - field: network.onboard Gigabit Ethernet 1x RJ-45.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: gigabit ethernet, 1x rj-45
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet 1x RJ-45.ports
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: gigabit ethernet, 1x rj-45
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_2 M_2 c
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: wi-fi® 6, 802.11ax 2x2 wi-fi® + bluetooth® 5.2, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_2 M_2 c.kind
+    value: wlan
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: wi-fi® 6, 802.11ax 2x2 wi-fi® + bluetooth® 5.2, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_2 M_2 c.controller
+    value: Wi-Fi 6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: wi-fi® 6, 802.11ax 2x2 wi-fi® + bluetooth® 5.2, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6E 802_11ax 2x2 Wi-Fi + Bluetooth 5_3 M_2
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: wi-fi® 6e, 802.11ax 2x2 wi-fi® + bluetooth® 5.3, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6E 802_11ax 2x2 Wi-Fi + Bluetooth 5_3 M_2.kind
+    value: wlan
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: wi-fi® 6e, 802.11ax 2x2 wi-fi® + bluetooth® 5.3, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6E 802_11ax 2x2 Wi-Fi + Bluetooth 5_3 M_2.controller
+    value: Wi-Fi 6E
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: wi-fi® 6e, 802.11ax 2x2 wi-fi® + bluetooth® 5.3, m.2 card •
+    reviewed_by: maintainer
+  - field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x usb-c® (usb 5gbps / usb 3.2 gen 1), with 15w charging •
+    reviewed_by: maintainer
+  - field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging.kind
+    value: usb_c
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x usb-c® (usb 5gbps / usb 3.2 gen 1), with 15w charging •
+    reviewed_by: maintainer
+  - field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x usb-c® (usb 5gbps / usb 3.2 gen 1), with 15w charging •
+    reviewed_by: maintainer
+  - field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging.standard
+    value: USB 3.2 Gen 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x usb-c® (usb 5gbps / usb 3.2 gen 1), with 15w charging •
+    reviewed_by: maintainer
+  - field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging.speed_gbps
+    value: 5.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x usb-c® (usb 5gbps / usb 3.2 gen 1), with 15w charging •
+    reviewed_by: maintainer
+  - field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging.location
+    value: front
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Front Ports
+    reviewed_by: maintainer
+  - field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 2x usb-a (usb 5gbps / usb 3.2 gen 1) •
+    reviewed_by: maintainer
+  - field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1.kind
+    value: usb_a
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 2x usb-a (usb 5gbps / usb 3.2 gen 1) •
+    reviewed_by: maintainer
+  - field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1.count
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 2x usb-a (usb 5gbps / usb 3.2 gen 1) •
+    reviewed_by: maintainer
+  - field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1.standard
+    value: USB 3.2 Gen 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 2x usb-a (usb 5gbps / usb 3.2 gen 1) •
+    reviewed_by: maintainer
+  - field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1.speed_gbps
+    value: 5.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 2x usb-a (usb 5gbps / usb 3.2 gen 1) •
+    reviewed_by: maintainer
+  - field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1.location
+    value: front
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Front Ports
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x headphone / microphone combo jack (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm.kind
+    value: audio
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x headphone / microphone combo jack (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x headphone / microphone combo jack (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm.location
+    value: front
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Front Ports
+    reviewed_by: maintainer
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 4x usb-a (hi-speed usb / usb 2.0) •
+    reviewed_by: maintainer
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0.kind
+    value: usb_a
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 4x usb-a (hi-speed usb / usb 2.0) •
+    reviewed_by: maintainer
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0.count
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 4x usb-a (hi-speed usb / usb 2.0) •
+    reviewed_by: maintainer
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0.standard
+    value: USB 2.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 4x usb-a (hi-speed usb / usb 2.0) •
+    reviewed_by: maintainer
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 2_1 TMDS
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x hdmi® 2.1 tmds •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 2_1 TMDS.kind
+    value: hdmi
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x hdmi® 2.1 tmds •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 2_1 TMDS.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x hdmi® 2.1 tmds •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 2_1 TMDS.standard
+    value: HDMI 2.1 TMDS
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x hdmi® 2.1 tmds •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 2_1 TMDS.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear VGA
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x vga •
+    reviewed_by: maintainer
+  - field: ports.rear VGA.kind
+    value: vga
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x vga •
+    reviewed_by: maintainer
+  - field: ports.rear VGA.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x vga •
+    reviewed_by: maintainer
+  - field: ports.rear VGA.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x ethernet (rj-45) •
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45.kind
+    value: rj45
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x ethernet (rj-45) •
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x ethernet (rj-45) •
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear headphone 3_5mm
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x headphone (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.rear headphone 3_5mm.kind
+    value: audio
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x headphone (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.rear headphone 3_5mm.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x headphone (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.rear headphone 3_5mm.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear power connector
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x power connector •
+    reviewed_by: maintainer
+  - field: ports.rear power connector.kind
+    value: power
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x power connector •
+    reviewed_by: maintainer
+  - field: ports.rear power connector.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 1x power connector •
+    reviewed_by: maintainer
+  - field: ports.rear power connector.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: socket
+    value: LGA1700
+    status: human_verified
+    method: parser
+    source: intel-743844-ds
+    page: 15
+    quote: s-processor lga1700
+    note: 'derived from the CPU family (Core Gen13, Core Gen14): socket stated by the CPU vendor; the board document names
+      no socket'
+    reviewed_by: maintainer
+  - field: topologies.all-slots
+    value: sha256:8d51df6b070272e0
+    status: unverified
+    method: parser
+  - field: other_hardware.Realtek ALC623-CG
+    value: true
+    source: doc
+    page: 4
+    quote: Realtek® ALC623-CG codec
+    section: Audio Chip
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: other_hardware.Realtek ALC623-CG.name
+    value: Realtek ALC623-CG
+    source: doc
+    page: 4
+    quote: Realtek® ALC623-CG codec
+    section: Audio Chip
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: other_hardware.Realtek ALC623-CG.kind
+    value: audio_codec
+    source: doc
+    page: 4
+    quote: Realtek® ALC623-CG codec
+    section: Audio Chip
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.300W.name
+    value: 300W Fixed 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.310W.name
+    value: 310W Fixed 92%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.380W.name
+    value: 380W Fixed 92%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.400W.name
+    value: 400W Fixed 92%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.500W.name
+    value: 500W Fixed 92%
+  - field: power.psu_watts
+    value: *id001
+    source: doc
+    page: 4
+    quote: 300W Fixed 90% 100-240V, 50-60Hz 310W Fixed 92% 100-240V, 50-60Hz 380W Fixed 92% 100-240V, 50-60Hz 400W Fixed 92%
+      100-240V, 50-60Hz 500W Fixed 92%
+    section: Power Supply
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: power.psu_type
+    value: Fixed
+    source: doc
+    page: 4
+    quote: 300W Fixed 90%
+    section: Power Supply
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet 1x RJ-45.name
+    value: Gigabit Ethernet, 1x RJ-45
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet 1x RJ-45.kind
+    value: onboard
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_2 M_2 c.name
+    value: Wi-Fi 6, 802.11ax 2x2 Wi-Fi + Bluetooth 5.2, M.2 card
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan Wi-Fi 6E 802_11ax 2x2 Wi-Fi + Bluetooth 5_3 M_2.name
+    value: Wi-Fi 6E, 802.11ax 2x2 Wi-Fi + Bluetooth 5.3, M.2 card
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0.speed_gbps
+    value: 0.48
+    source: doc
+    page: 5
+    quote: 'USB 2.0: 480 Mbit/s'
+    section: Ports (nominal transfer rate)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging.name
+    value: USB-C (USB 5Gbps / USB 3.2 Gen 1), with 15W charging
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.front USB-A USB 5Gbps / USB 3_2 Gen 1.name
+    value: USB-A (USB 5Gbps / USB 3.2 Gen 1)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.front headphone / microphone combo jack 3_5mm.name
+    value: headphone / microphone combo jack (3.5mm)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear USB-A Hi-Speed USB / USB 2_0.name
+    value: USB-A (Hi-Speed USB / USB 2.0)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear HDMI 2_1 TMDS.name
+    value: HDMI 2.1 TMDS
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear VGA.name
+    value: VGA
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear Ethernet RJ-45.name
+    value: Ethernet (RJ-45)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear headphone 3_5mm.name
+    value: headphone (3.5mm)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear power connector.name
+    value: power connector
+  - field: storage.M.2.form_factors
+    value: *id002
+    source: doc
+    page: 3
+    quote: M.2 2280 SSD PCIe® NVMe®
+    section: Storage Type
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: storage.BAY-3.5.protocols
+    value: *id003
+    source: doc
+    page: 3
+    quote: 3.5" SATA HDD SATA 6Gb/s
+    section: Storage Type
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.M.2.kind
+    value: m2
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.M.2.protocols
+    value: &id004
+    - pcie
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.BAY-3.5.kind
+    value: drive_bay
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.BAY-3.5.form_factors
+    value: &id005
+    - 3.5-inch
+  - field: bays.1x 3_5 disk bay.count
+    value: 1
+    source: doc
+    page: 4
+    quote: 1x 3.5" disk bay
+    section: Mechanical / Bays
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: bays.1x 3_5 disk bay.kind
+    value: 3.5-inch
+    source: doc
+    page: 4
+    quote: 1x 3.5" disk bay
+    section: Mechanical / Bays
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: bays.1x 3_5 disk bay.name
+    value: 1x 3.5" disk bay
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu.max_gpu_count
+    value: 1
+  - field: gpu.max_slot_width
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: not stated by the vendor
+  - field: gpu_options.NVIDIA GeForce RTX 5060
+    value: true
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 GDDR7
+    section: Graphics (continuation)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.name
+    value: NVIDIA GeForce RTX 5060
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 GDDR7
+    section: Graphics (continuation)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.kind
+    value: discrete
+    source: doc
+    page: 2
+    quote: NVIDIA 8G 7680x4320@120Hz with DSC(HDMI®); 3x DP 2.1b DirectX® Discrete 614
+    section: Graphics (row continues on page 3)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.memory_gib
+    value: 8
+    source: doc
+    page: 2
+    quote: NVIDIA 8G 7680x4320@120Hz with DSC(HDMI®); 3x DP 2.1b DirectX® Discrete 614
+    section: Graphics (row continues on page 3)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.memory_type
+    value: GDDR7
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 GDDR7
+    section: Graphics (continuation)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060.ai_tops
+    value: 614
+    source: doc
+    page: 2
+    quote: NVIDIA 8G 7680x4320@120Hz with DSC(HDMI®); 3x DP 2.1b DirectX® Discrete 614
+    section: Graphics (row continues on page 3)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB
+    value: true
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.name
+    value: NVIDIA GeForce RTX 5060 Ti 16GB
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.kind
+    value: discrete
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.memory_gib
+    value: 16
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.memory_type
+    value: GDDR7
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti 16GB.ai_tops
+    value: 759
+    source: doc
+    page: 3
+    quote: GeForce RTX™ 5060 Ti Discrete 16G GDDR7 759
+    section: Graphics
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 3050.ai_tops
+    value: 108
+    source: doc
+    page: 2
+    quote: 3050 Discrete 6GB GDDR6 108
+    section: Graphics / AI TOPS (Peak)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 4060.ai_tops
+    value: 242
+    source: doc
+    page: 2
+    quote: 4060 Discrete 8G GDDR6 242
+    section: Graphics / AI TOPS (Peak)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 4060 Ti.ai_tops
+    value: 353
+    source: doc
+    page: 2
+    quote: 4060 Ti Discrete 8G GDDR6 353
+    section: Graphics / AI TOPS (Peak)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5050.ai_tops
+    value: 421
+    source: doc
+    page: 2
+    quote: 5050 Discrete 8GB GDDR6 421
+    section: Graphics / AI TOPS (Peak)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: gpu_options.NVIDIA GeForce RTX 5060 Ti.ai_tops
+    value: 759
+    source: doc
+    page: 3
+    quote: 5060 Ti Discrete 8G GDDR7 759
+    section: Graphics / AI TOPS (Peak)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA GeForce RTX 3050.name
+    value: NVIDIA GeForce RTX 3050
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA GeForce RTX 4060.name
+    value: NVIDIA GeForce RTX 4060
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA GeForce RTX 4060 Ti.name
+    value: NVIDIA GeForce RTX 4060 Ti
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA GeForce RTX 5050.name
+    value: NVIDIA GeForce RTX 5050
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA GeForce RTX 5060 Ti.name
+    value: NVIDIA GeForce RTX 5060 Ti
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.AMD Radeon RX 7600.name
+    value: AMD Radeon RX 7600
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel UHD Graphics 730.name
+    value: Intel UHD Graphics 730
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel UHD Graphics 770.name
+    value: Intel UHD Graphics 770
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: memory.max_module_gib
+    value: 32
+  - field: npu.name
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - field: npu.tops
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i5-13400.name
+    value: Core i5-13400
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i5-14400.name
+    value: Core i5-14400
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i5-14400F.name
+    value: Core i5-14400F
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i7-13700.name
+    value: Core i7-13700
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i7-14700.name
+    value: Core i7-14700
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i7-14700F.name
+    value: Core i7-14700F
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_socket_count
+    value: 1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: chassis_type
+    value: tower
+  cpu_support:
+  - family: Core Gen13
+    pcie_gen: 5
+  - family: Core Gen14
+    pcie_gen: 5
+  memory:
+    type: DDR5
+    max_capacity_gib: 32
+    max_mts: 5600
+    channels_per_cpu: 2
+    dimm_slots: 2
+    ecc: false
+    supported_module_types:
+    - UDIMM
+    speeds_mts:
+    - 4800
+    - 5600
+    max_module_gib: 32
+  storage:
+  - notes: auto-draft; label is generic
+    label: M.2
+    kind: m2
+    count: 1
+    protocols: *id004
+    pcie_generation: 4
+    pcie_lanes: 4
+    form_factors:
+    - '2280'
+  - notes: 'auto-draft; drive bays: the largest stated configuration'
+    label: BAY-3.5
+    kind: drive_bay
+    count: 1
+    protocols:
+    - sata
+    form_factors: *id005
+  gpu:
+    max_gpu_count: 1
+    notes: Lenovo specifies up to four independent displays; maximum GPU count is unspecified.
+    factory_configurable: true
+    max_slot_width: null
+  power:
+    max_psu_w: 500
+    builtin: true
+    psu_type: Fixed
+    psu_watts:
+    - 300
+    - 310
+    - 380
+    - 400
+    - 500
+  form_factor: Tower (17L)
+  chassis_type: tower
+  dimensions_mm: 376 x 170 x 279 mm (H x W x D)
+  chipset: Intel B760
+  tpm: Firmware TPM 2.0 integrated in processor
+  weight_kg: 8.0
+  cpu_options:
+  - label: Core i5-13400
+    name: Core i5-13400
+    cores: 10
+    threads: 16
+  - label: Core i5-14400
+    name: Core i5-14400
+    cores: 10
+    threads: 16
+  - label: Core i5-14400F
+    name: Core i5-14400F
+    cores: 10
+    threads: 16
+  - label: Core i7-13700
+    name: Core i7-13700
+    cores: 16
+    threads: 24
+  - label: Core i7-14700
+    name: Core i7-14700
+    cores: 20
+    threads: 28
+  - label: Core i7-14700F
+    name: Core i7-14700F
+    cores: 20
+    threads: 28
+  gpu_options:
+  - label: Intel UHD Graphics 730
+    kind: integrated
+    name: Intel UHD Graphics 730
+  - label: Intel UHD Graphics 770
+    kind: integrated
+    name: Intel UHD Graphics 770
+  - label: NVIDIA GeForce RTX 3050
+    kind: discrete
+    name: NVIDIA GeForce RTX 3050
+    memory_gib: 6
+    memory_type: GDDR6
+    ai_tops: 108
+  - label: NVIDIA GeForce RTX 4060
+    kind: discrete
+    name: NVIDIA GeForce RTX 4060
+    memory_gib: 8
+    memory_type: GDDR6
+    ai_tops: 242
+  - label: NVIDIA GeForce RTX 4060 Ti
+    kind: discrete
+    name: NVIDIA GeForce RTX 4060 Ti
+    memory_gib: 8
+    memory_type: GDDR6
+    ai_tops: 353
+  - label: NVIDIA GeForce RTX 5050
+    kind: discrete
+    name: NVIDIA GeForce RTX 5050
+    memory_gib: 8
+    memory_type: GDDR6
+    ai_tops: 421
+  - label: NVIDIA GeForce RTX 5060 Ti
+    kind: discrete
+    name: NVIDIA GeForce RTX 5060 Ti
+    memory_gib: 8
+    memory_type: GDDR7
+    ai_tops: 759
+  - label: AMD Radeon RX 7600
+    kind: discrete
+    name: AMD Radeon RX 7600
+    memory_gib: 8
+    memory_type: GDDR6
+  - label: NVIDIA GeForce RTX 5060
+    kind: discrete
+    name: NVIDIA GeForce RTX 5060
+    memory_gib: 8
+    memory_type: GDDR7
+    ai_tops: 614
+  - label: NVIDIA GeForce RTX 5060 Ti 16GB
+    kind: discrete
+    name: NVIDIA GeForce RTX 5060 Ti 16GB
+    memory_gib: 16
+    memory_type: GDDR7
+    ai_tops: 759
+  bays:
+  - label: 1x 3_5 disk bay
+    name: 1x 3.5" disk bay
+    kind: 3.5-inch
+    count: 1
+  psu_options:
+  - label: 300W
+    name: 300W Fixed 90%
+    watts: 300
+    kind: internal
+    efficiency_pct: 90
+  - label: 310W
+    name: 310W Fixed 92%
+    watts: 310
+    kind: internal
+    efficiency_pct: 92
+  - label: 380W
+    name: 380W Fixed 92%
+    watts: 380
+    kind: internal
+    efficiency_pct: 92
+  - label: 400W
+    name: 400W Fixed 92%
+    watts: 400
+    kind: internal
+    efficiency_pct: 92
+  - label: 500W
+    name: 500W Fixed 92%
+    watts: 500
+    kind: internal
+    efficiency_pct: 92
+  network:
+  - label: onboard Gigabit Ethernet 1x RJ-45
+    name: Gigabit Ethernet, 1x RJ-45
+    kind: onboard
+    speed_gbps: 1.0
+    ports: 1
+  - label: wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_2 M_2 c
+    name: Wi-Fi 6, 802.11ax 2x2 Wi-Fi + Bluetooth 5.2, M.2 card
+    kind: wlan
+    controller: Wi-Fi 6
+  - label: wlan Wi-Fi 6E 802_11ax 2x2 Wi-Fi + Bluetooth 5_3 M_2
+    name: Wi-Fi 6E, 802.11ax 2x2 Wi-Fi + Bluetooth 5.3, M.2 card
+    kind: wlan
+    controller: Wi-Fi 6E
+  ports:
+  - label: front USB-C USB 5Gbps / USB 3_2 Gen 1 with 15W charging
+    name: USB-C (USB 5Gbps / USB 3.2 Gen 1), with 15W charging
+    kind: usb_c
+    count: 1
+    standard: USB 3.2 Gen 1
+    speed_gbps: 5.0
+    location: front
+  - label: front USB-A USB 5Gbps / USB 3_2 Gen 1
+    name: USB-A (USB 5Gbps / USB 3.2 Gen 1)
+    kind: usb_a
+    count: 2
+    standard: USB 3.2 Gen 1
+    speed_gbps: 5.0
+    location: front
+  - label: front headphone / microphone combo jack 3_5mm
+    name: headphone / microphone combo jack (3.5mm)
+    kind: audio
+    count: 1
+    location: front
+  - label: rear USB-A Hi-Speed USB / USB 2_0
+    name: USB-A (Hi-Speed USB / USB 2.0)
+    kind: usb_a
+    count: 4
+    standard: USB 2.0
+    speed_gbps: 0.48
+    location: rear
+  - label: rear HDMI 2_1 TMDS
+    name: HDMI 2.1 TMDS
+    kind: hdmi
+    count: 1
+    standard: HDMI 2.1 TMDS
+    location: rear
+  - label: rear VGA
+    name: VGA
+    kind: vga
+    count: 1
+    location: rear
+  - label: rear Ethernet RJ-45
+    name: Ethernet (RJ-45)
+    kind: rj45
+    count: 1
+    location: rear
+  - label: rear headphone 3_5mm
+    name: headphone (3.5mm)
+    kind: audio
+    count: 1
+    location: rear
+  - label: rear power connector
+    name: power connector
+    kind: power
+    count: 1
+    location: rear
+  socket: LGA1700
+  other_hardware:
+  - label: Realtek ALC623-CG
+    name: Realtek ALC623-CG
+    kind: audio_codec
+  field_states:
+    management: none
+    raid: none
+    gpu.max_slot_width: not_stated
+    npu.name: none
+    npu.tops: none
+  management: []
+  raid: []
+  npu:
+    name: null
+    tops: null
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed. Patterns: dell-spec-table, psref-layout.
+  From the CPU vendor''s family specification: socket (LGA1700) from the CPU family. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'
+approved_at: '2026-12-10T16:07:22Z'

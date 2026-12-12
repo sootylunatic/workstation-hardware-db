@@ -1,0 +1,25 @@
+name: "New product (English)"
+description: "Missing workstation, motherboard or server"
+title: "[new] <vendor> <model>"
+labels: ["new-product"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: "Vendor and model"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category"
+      options: ["workstation", "motherboard", "server"]
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Official documents"
+      description: "Manual, datasheet, QuickSpecs, PSREF links"
+    validations:
+      required: true

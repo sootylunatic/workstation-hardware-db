@@ -1,0 +1,27 @@
+{
+ "sha256": "5eb9341190f4a1ce73138e67030099134b35bd30ab89a1dafa4a2bcee89ef6bd",
+ "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2481.pdf",
+ "verified_at": "2026-12-06T19:09:13+00:00",
+ "original_verified": true,
+ "quotes": [
+  "10:0c03e711c4615b0d727ae4d2",
+  "10:3c37cd9bd406fc1b8cc4c5ec",
+  "10:3dcb0411ac828f33ba68547e",
+  "10:6adf3b4ad3ff91bc90d92d07",
+  "10:bcaf3e6b8639c69f0759558b",
+  "10:c4e6ae7b53a52712a23ea7bf",
+  "10:c997aa810f7b2868fb32382b",
+  "15:c38c10ffbafa2c5751b08055",
+  "3:31ffca9f3a009f24c0cd4e97",
+  "3:3995e3b89c79afaf72e1f18b",
+  "3:3de0a98f9f56b846c48c30a0",
+  "3:9263761b78f518ae6cad72cd",
+  "3:97ad1f593965ee6b461dfaec",
+  "3:ad380763d364d7308b73fb25",
+  "3:ca1b22989b01f85e7d3e60ef",
+  "3:e288ff0c3782ecf708f8aec5",
+  "80:4c9a2963ab7db44a3663e5e9",
+  "82:d3db641b9a2376a274d30b0c",
+  "93:6c61a8dc7595d78fc173194e"
+ ]
+}

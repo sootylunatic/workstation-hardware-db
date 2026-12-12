@@ -1,0 +1,28 @@
+{
+ "sha256": "1ce219db9924c14e6dedc909a862855089df225f7ebf51146406beb27da76ad3",
+ "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-1982.pdf",
+ "verified_at": "2026-12-11T18:10:17+00:00",
+ "original_verified": true,
+ "quotes": [
+  "12:a83efa29f47a98d4a082d34d",
+  "12:d34c3698f08d6e79775ce844",
+  "15:36ec3946a99793d58aad2eae",
+  "26:1e2ded1957c9bf0f803747a3",
+  "3:718072954eda095e6b8a6609",
+  "3:7fbadaa49b11bc0d2dde7865",
+  "3:a78ffa272f0e0a365dbd2222",
+  "3:beb39aae6e56f27390cfce3c",
+  "40:8b44608e203fa07c1872e5bc",
+  "47:9e39397ade23a243b246b41a",
+  "48:7f6980329d8106b143203e44",
+  "48:bc2800345fe0db649fc8059e",
+  "50:341aeb75b7dba3cb28abf8b9",
+  "50:7f6980329d8106b143203e44",
+  "50:9a8b33b636fe2cddfd7f946f",
+  "50:bc2800345fe0db649fc8059e",
+  "50:c574ab785bcc77d5b7235228",
+  "64:3a5240d9dfc91f494495aa53",
+  "64:df5e2353e498790b679983b2",
+  "66:3330c6b3521630288031784e"
+ ]
+}

@@ -1,0 +1,1447 @@
+# APPROVED in the admin editor (every field decided by a human); the pipeline skips it
+schema_version: 1
+id: lenovo-ideacentre-mini-5-01imh05
+manufacturer: lenovo
+canonical_model: IdeaCentre Mini 5 01IMH05
+category: consumer_pc
+official_url: https://psref.lenovo.com/WDProduct/IdeaCentre/IdeaCentre_Mini_5_01IMH05
+sources:
+- id: doc
+  url: https://psref.lenovo.com/syspool/Sys/PDF/IdeaCentre/IdeaCentre_Mini_5_01IMH05/IdeaCentre_Mini_5_01IMH05_Spec.pdf
+  source_type: psref
+  sha256: e8a5820bdb73442414e2449967e3cb5a577f254d7dc85d4cd1b34a35dbed12d9
+  fetched_at: '2026-12-05T14:08:43+00:00'
+- id: intel-core10-ds
+  url: https://cdrdv2-public.intel.com/615211/615211-008.pdf
+  source_type: datasheet
+  sha256: 0468134adb02156c2addbc3494f111b3cbf166a09469f63b0dc31a5c34120de9
+variants:
+- id: ideacentre-mini-5-01imh05
+  cpu_socket_count: 1
+  slots: []
+  topologies: []
+  claims:
+  - field: storage.M.2.count
+    value: 1
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Two M.2 slots (one for WLAN, one for SSD)
+    section: Expansion Slots
+  - field: storage.M.2.protocols
+    value: &id001
+    - pcie
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: M.2 2242 SSD PCIe® NVMe®
+    section: Storage Type
+  - field: storage.M.2.form_factors
+    value: &id002
+    - '2242'
+    - '2280'
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: 'M.2 2242 SSD
+
+      PCIe® NVMe® -
+
+      -
+
+      M.2 2280 SSD'
+    section: Storage Type
+  - field: power.psu_type
+    value: External adapter
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: 90W Adapter
+    section: Power Supply
+  - field: power.psu_watts
+    value: &id004
+    - 90
+    - 130
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: '90W
+
+      Adapter -
+
+      -
+
+      130W
+
+      Adapter'
+    section: Power Supply
+  - field: storage.BAY-2.5.protocols
+    value: &id003
+    - sata
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: 2.5" SATA HDD SATA 6Gb/s
+    section: Storage Type
+  - field: bays.1x 2_5 disk bay.count
+    value: 1
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 1x 2.5" disk bay
+    section: Mechanical / Bays
+  - field: bays.1x 2_5 disk bay.kind
+    value: 2.5-inch
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 1x 2.5" disk bay
+    section: Mechanical / Bays
+  - field: ports.front USB 3_2 Gen 1.speed_gbps
+    value: 5.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 'formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+  - field: ports.front USB-C 3_2 Gen 1.speed_gbps
+    value: 5.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 'formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+  - field: ports.rear USB 3_2 Gen 1.speed_gbps
+    value: 5.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: 'formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+  - field: other_hardware.Realtek ALC233VB
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Realtek® ALC233VB codec
+    section: Audio Chip
+  - field: other_hardware.Realtek ALC233VB.name
+    value: Realtek ALC233VB
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Realtek® ALC233VB codec
+    section: Audio Chip
+  - field: other_hardware.Realtek ALC233VB.kind
+    value: audio_codec
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Realtek® ALC233VB codec
+    section: Audio Chip
+  - field: cpu_support.Core Gen10
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100 4 8 3.6ghz 4.3ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_support.Core Gen10.pcie_gen
+    value: 3
+    status: human_verified
+    method: parser
+    source: intel-core10-ds
+    page: 28
+    quote: The processor PCI Express* ports support Gen 3.at 8 GT/s
+    reviewed_by: maintainer
+  - field: memory.type
+    value: DDR4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: ddr4-2933 •
+    reviewed_by: maintainer
+  - field: memory.max_capacity_gib
+    value: 32
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: up to 32gb ddr4-2933
+    reviewed_by: maintainer
+  - field: memory.max_mts
+    value: 2933
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: ddr4-2933 •
+    reviewed_by: maintainer
+  - field: memory.channels_per_cpu
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: two ddr4 so-dimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: memory.dimm_slots
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: two ddr4 so-dimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: memory.ecc
+    value: false
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: non-ecc
+    reviewed_by: maintainer
+  - field: memory.supported_module_types
+    value:
+    - SODIMM
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: two ddr4 so-dimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: storage.M.2.count
+    value: 2
+    status: rejected
+    method: parser
+    source: doc
+    page: 4
+    quote: two m.2 slots
+    note: Two is the total including the separate WLAN slot.
+  - field: storage.BAY-2.5.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x 2.5" disk bay
+    reviewed_by: maintainer
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''10th generation intel® coretm i3 / i5 / i7 processor'' (p.2) and no sign of a second
+      CPU in the document'
+  - field: power.max_psu_w
+    value: 130
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 130w adapter --
+    reviewed_by: maintainer
+  - field: form_factor
+    value: Tiny (1L)
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: tiny (1l)
+    reviewed_by: maintainer
+  - field: dimensions_mm
+    value: 40 x 194 x 182.4 mm (H x W x D)
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 194 x 182.4 x 40 mm (7.64 x 7.18 x 1.57 inches)
+    reviewed_by: maintainer
+  - field: chipset
+    value: Intel H470
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel h470 chipset
+    reviewed_by: maintainer
+  - field: memory.speeds_mts
+    value:
+    - 2666
+    - 2933
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: ddr4-2666 •
+    reviewed_by: maintainer
+  - field: power.builtin
+    value: false
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 130w adapter --
+    reviewed_by: maintainer
+  - field: weight_kg
+    value: 1.478
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: around 1.478 kg (3.258 lbs)
+    reviewed_by: maintainer
+  - field: cpu_options.Core i3-10100
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100 4 8 3.6ghz 4.3ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i3-10100.cores
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100 4 8 3.6ghz 4.3ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i3-10100.threads
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100 4 8 3.6ghz 4.3ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i3-10100T
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100t 4 8 3.0ghz 3.8ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i3-10100T.cores
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100t 4 8 3.0ghz 3.8ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i3-10100T.threads
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i3-10100t 4 8 3.0ghz 3.8ghz 6mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-10400
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-10400 6 12 2.9ghz 4.3ghz 12mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-10400.cores
+    value: 6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-10400 6 12 2.9ghz 4.3ghz 12mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-10400.threads
+    value: 12
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-10400 6 12 2.9ghz 4.3ghz 12mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-10400T
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-10400t 6 12 2.0ghz 3.6ghz 12mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-10400T.cores
+    value: 6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-10400t 6 12 2.0ghz 3.6ghz 12mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i5-10400T.threads
+    value: 12
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i5-10400t 6 12 2.0ghz 3.6ghz 12mb ddr4-2666 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-10700T
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-10700t 8 16 2.0ghz 4.5ghz 16mb ddr4-2933 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-10700T.cores
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-10700t 8 16 2.0ghz 4.5ghz 16mb ddr4-2933 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: cpu_options.Core i7-10700T.threads
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core i7-10700t 8 16 2.0ghz 4.5ghz 16mb ddr4-2933 intel uhd graphics 630
+    reviewed_by: maintainer
+  - field: gpu_options.Intel UHD Graphics 630
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel uhd graphics 630 integrated shared 1x hdmi® 1.4, 1x dp 1.2 3840x2160@30hz(hdmi), 3840x2160@60hz(dp) directx®
+      12
+    reviewed_by: maintainer
+  - field: gpu_options.Intel UHD Graphics 630.kind
+    value: integrated
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: intel uhd graphics 630 integrated shared 1x hdmi® 1.4, 1x dp 1.2 3840x2160@30hz(hdmi), 3840x2160@60hz(dp) directx®
+      12
+    reviewed_by: maintainer
+  - field: bays.1x 2_5 disk bay
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x 2.5" disk bay
+    reviewed_by: maintainer
+  - field: psu_options.90W-external
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 90w adapter --
+    reviewed_by: maintainer
+  - field: psu_options.90W-external.watts
+    value: 90
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 90w adapter --
+    reviewed_by: maintainer
+  - field: psu_options.90W-external.kind
+    value: external
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 90w adapter --
+    reviewed_by: maintainer
+  - field: psu_options.130W-external
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 130w adapter --
+    reviewed_by: maintainer
+  - field: psu_options.130W-external.watts
+    value: 130
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 130w adapter --
+    reviewed_by: maintainer
+  - field: psu_options.130W-external.kind
+    value: external
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: 130w adapter --
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet 1x RJ-45
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: gigabit ethernet, 1x rj-45
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet 1x RJ-45.kind
+    value: onboard
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: network.onboard Gigabit Ethernet 1x RJ-45.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: gigabit ethernet, 1x rj-45
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet 1x RJ-45.ports
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: gigabit ethernet, 1x rj-45
+    reviewed_by: maintainer
+  - field: network.wlan 802_11ac 2x2 Wi-Fi + Bluetooth 5_0 M_2 card
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 802.11ac 2x2 wi-fi® + bluetooth 5.0, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan 802_11ac 2x2 Wi-Fi + Bluetooth 5_0 M_2 card.kind
+    value: wlan
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 802.11ac 2x2 wi-fi® + bluetooth 5.0, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan 802_11ac 2x2 Wi-Fi + Bluetooth 5_0 M_2 card.controller
+    value: 802.11ac 2x2 Wi-Fi + Bluetooth 5.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 802.11ac 2x2 wi-fi® + bluetooth 5.0, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_0 M_2 c
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: wi-fi 6, 802.11ax 2x2 wi-fi + bluetooth 5.0, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_0 M_2 c.kind
+    value: wlan
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: wi-fi 6, 802.11ax 2x2 wi-fi + bluetooth 5.0, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_0 M_2 c.controller
+    value: Wi-Fi 6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: wi-fi 6, 802.11ax 2x2 wi-fi + bluetooth 5.0, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_1 M_2 c
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: wi-fi 6, 802.11ax 2x2 wi-fi + bluetooth 5.1, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_1 M_2 c.kind
+    value: wlan
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: wi-fi 6, 802.11ax 2x2 wi-fi + bluetooth 5.1, m.2 card •
+    reviewed_by: maintainer
+  - field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_1 M_2 c.controller
+    value: Wi-Fi 6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: wi-fi 6, 802.11ax 2x2 wi-fi + bluetooth 5.1, m.2 card •
+    reviewed_by: maintainer
+  - field: ports.front USB 3_2 Gen 1
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB 3_2 Gen 1.kind
+    value: usb
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB 3_2 Gen 1.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB 3_2 Gen 1.standard
+    value: USB 3.2 Gen 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB 3_2 Gen 1.location
+    value: front
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Front Ports
+    reviewed_by: maintainer
+  - field: ports.front USB-C 3_2 Gen 1
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb-c® 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB-C 3_2 Gen 1.kind
+    value: usb_c
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb-c® 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB-C 3_2 Gen 1.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb-c® 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB-C 3_2 Gen 1.standard
+    value: USB 3.2 Gen 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x usb-c® 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.front USB-C 3_2 Gen 1.location
+    value: front
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Front Ports
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x headphone / microphone combo jack (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm.kind
+    value: audio
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x headphone / microphone combo jack (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x headphone / microphone combo jack (3.5mm) •
+    reviewed_by: maintainer
+  - field: ports.front headphone / microphone combo jack 3_5mm.location
+    value: front
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Front Ports
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 1_4
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x hdmi 1.4 •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 1_4.kind
+    value: hdmi
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x hdmi 1.4 •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 1_4.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x hdmi 1.4 •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 1_4.standard
+    value: HDMI 1.4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x hdmi 1.4 •
+    reviewed_by: maintainer
+  - field: ports.rear HDMI 1_4.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear DisplayPort 1_2
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x displayporttm 1.2 •
+    reviewed_by: maintainer
+  - field: ports.rear DisplayPort 1_2.kind
+    value: displayport
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x displayporttm 1.2 •
+    reviewed_by: maintainer
+  - field: ports.rear DisplayPort 1_2.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x displayporttm 1.2 •
+    reviewed_by: maintainer
+  - field: ports.rear DisplayPort 1_2.standard
+    value: DisplayPort 1.2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x displayporttm 1.2 •
+    reviewed_by: maintainer
+  - field: ports.rear DisplayPort 1_2.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear USB 3_2 Gen 1
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 4x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.rear USB 3_2 Gen 1.kind
+    value: usb
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 4x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.rear USB 3_2 Gen 1.count
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 4x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.rear USB 3_2 Gen 1.standard
+    value: USB 3.2 Gen 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 4x usb 3.2 gen 1 •
+    reviewed_by: maintainer
+  - field: ports.rear USB 3_2 Gen 1.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x ethernet (rj-45) •
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45.kind
+    value: rj45
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x ethernet (rj-45) •
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x ethernet (rj-45) •
+    reviewed_by: maintainer
+  - field: ports.rear Ethernet RJ-45.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: ports.rear power connector
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x power connector •
+    reviewed_by: maintainer
+  - field: ports.rear power connector.kind
+    value: power
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x power connector •
+    reviewed_by: maintainer
+  - field: ports.rear power connector.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: 1x power connector •
+    reviewed_by: maintainer
+  - field: ports.rear power connector.location
+    value: rear
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: Rear Ports
+    reviewed_by: maintainer
+  - field: socket
+    value: LGA1200
+    status: human_verified
+    method: parser
+    source: intel-core10-ds
+    page: 14
+    quote: lga package (lga1200) for s-processor line
+    note: 'derived from the CPU family (Core Gen10): socket stated by the CPU vendor; the board document names no socket'
+    reviewed_by: maintainer
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: chassis_type
+    value: mini
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_socket_count
+    value: 1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i3-10100.name
+    value: Core i3-10100
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i3-10100T.name
+    value: Core i3-10100T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i5-10400.name
+    value: Core i5-10400
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i5-10400T.name
+    value: Core i5-10400T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core i7-10700T.name
+    value: Core i7-10700T
+  - field: npu.name
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - field: npu.tops
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: memory.max_module_gib
+    value: 32
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel UHD Graphics 630.name
+    value: Intel UHD Graphics 630
+  - field: gpu.factory_configurable
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - field: gpu.max_gpu_count
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - field: gpu.max_slot_width
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: officially none
+  - field: storage.M.2.count
+    value: 1
+    source: doc
+    page: 4
+    quote: Two M.2 slots (one for WLAN, one for SSD)
+    section: Expansion Slots
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: storage.M.2.protocols
+    value: *id001
+    source: doc
+    page: 3
+    quote: M.2 2242 SSD PCIe® NVMe®
+    section: Storage Type
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: storage.M.2.form_factors
+    value: *id002
+    source: doc
+    page: 3
+    quote: 'M.2 2242 SSD
+
+      PCIe® NVMe® -
+
+      -
+
+      M.2 2280 SSD'
+    section: Storage Type
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: storage.BAY-2.5.protocols
+    value: *id003
+    source: doc
+    page: 3
+    quote: 2.5" SATA HDD SATA 6Gb/s
+    section: Storage Type
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.M.2.kind
+    value: m2
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.BAY-2.5.kind
+    value: drive_bay
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.BAY-2.5.form_factors
+    value: &id005
+    - 2.5-inch
+  - field: bays.1x 2_5 disk bay.count
+    value: 1
+    source: doc
+    page: 4
+    quote: 1x 2.5" disk bay
+    section: Mechanical / Bays
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: bays.1x 2_5 disk bay.kind
+    value: 2.5-inch
+    source: doc
+    page: 4
+    quote: 1x 2.5" disk bay
+    section: Mechanical / Bays
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: bays.1x 2_5 disk bay.name
+    value: 1x 2.5" disk bay
+  - field: ports.front USB 3_2 Gen 1.speed_gbps
+    value: 5.0
+    source: doc
+    page: 4
+    quote: 'formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: ports.front USB-C 3_2 Gen 1.speed_gbps
+    value: 5.0
+    source: doc
+    page: 4
+    quote: 'formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: ports.rear USB 3_2 Gen 1.speed_gbps
+    value: 5.0
+    source: doc
+    page: 4
+    quote: 'formerly USB 3.0 / USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.front USB 3_2 Gen 1.name
+    value: USB 3.2 Gen 1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.front USB-C 3_2 Gen 1.name
+    value: USB-C 3.2 Gen 1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.front headphone / microphone combo jack 3_5mm.name
+    value: headphone / microphone combo jack (3.5mm)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear HDMI 1_4.name
+    value: HDMI 1.4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear DisplayPort 1_2.name
+    value: DisplayPort 1.2
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear USB 3_2 Gen 1.name
+    value: USB 3.2 Gen 1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear Ethernet RJ-45.name
+    value: Ethernet (RJ-45)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: ports.rear power connector.name
+    value: power connector
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet 1x RJ-45.name
+    value: Gigabit Ethernet, 1x RJ-45
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet 1x RJ-45.kind
+    value: onboard
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan 802_11ac 2x2 Wi-Fi + Bluetooth 5_0 M_2 card.name
+    value: 802.11ac 2x2 Wi-Fi + Bluetooth 5.0, M.2 card
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_0 M_2 c.name
+    value: Wi-Fi 6, 802.11ax 2x2 Wi-Fi + Bluetooth 5.0, M.2 card
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_1 M_2 c.name
+    value: Wi-Fi 6, 802.11ax 2x2 Wi-Fi + Bluetooth 5.1, M.2 card
+  - field: power.psu_watts
+    value: *id004
+    source: doc
+    page: 3
+    quote: '90W
+
+      Adapter -
+
+      -
+
+      130W
+
+      Adapter'
+    section: Power Supply
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: power.psu_type
+    value: External adapter
+    source: doc
+    page: 3
+    quote: 90W Adapter
+    section: Power Supply
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.90W-external.name
+    value: 90W Adapter -
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.130W-external.name
+    value: 130W Adapter -
+  - field: other_hardware.Realtek ALC233VB
+    value: true
+    source: doc
+    page: 3
+    quote: Realtek® ALC233VB codec
+    section: Audio Chip
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: other_hardware.Realtek ALC233VB.name
+    value: Realtek ALC233VB
+    source: doc
+    page: 3
+    quote: Realtek® ALC233VB codec
+    section: Audio Chip
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - field: other_hardware.Realtek ALC233VB.kind
+    value: audio_codec
+    source: doc
+    page: 3
+    quote: Realtek® ALC233VB codec
+    section: Audio Chip
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: tpm
+    value: '2.0'
+  cpu_support:
+  - family: Core Gen10
+    pcie_gen: 3
+  memory:
+    type: DDR4
+    max_capacity_gib: 32
+    max_mts: 2933
+    channels_per_cpu: 2
+    dimm_slots: 2
+    ecc: false
+    supported_module_types:
+    - SODIMM
+    speeds_mts:
+    - 2666
+    - 2933
+    max_module_gib: 32
+  storage:
+  - notes: Only the SSD connector is counted; the other M.2 slot is for WLAN.
+    label: M.2
+    kind: m2
+    count: 1
+    protocols:
+    - pcie
+    form_factors:
+    - '2242'
+    - '2280'
+  - notes: 'auto-draft; drive bays: the largest stated configuration'
+    label: BAY-2.5
+    kind: drive_bay
+    count: 1
+    protocols:
+    - sata
+    form_factors: *id005
+  power:
+    max_psu_w: 130
+    builtin: false
+    psu_type: External adapter
+    psu_watts:
+    - 90
+    - 130
+  form_factor: Tiny (1L)
+  chassis_type: mini
+  dimensions_mm: 40 x 194 x 182.4 mm (H x W x D)
+  chipset: Intel H470
+  weight_kg: 1.478
+  cpu_options:
+  - label: Core i3-10100
+    name: Core i3-10100
+    cores: 4
+    threads: 8
+  - label: Core i3-10100T
+    name: Core i3-10100T
+    cores: 4
+    threads: 8
+  - label: Core i5-10400
+    name: Core i5-10400
+    cores: 6
+    threads: 12
+  - label: Core i5-10400T
+    name: Core i5-10400T
+    cores: 6
+    threads: 12
+  - label: Core i7-10700T
+    name: Core i7-10700T
+    cores: 8
+    threads: 16
+  gpu_options:
+  - label: Intel UHD Graphics 630
+    kind: integrated
+    name: Intel UHD Graphics 630
+  bays:
+  - label: 1x 2_5 disk bay
+    name: 1x 2.5" disk bay
+    kind: 2.5-inch
+    count: 1
+  psu_options:
+  - label: 90W-external
+    name: 90W Adapter -
+    watts: 90
+    kind: external
+  - label: 130W-external
+    name: 130W Adapter -
+    watts: 130
+    kind: external
+  network:
+  - label: onboard Gigabit Ethernet 1x RJ-45
+    name: Gigabit Ethernet, 1x RJ-45
+    kind: onboard
+    speed_gbps: 1.0
+    ports: 1
+  - label: wlan 802_11ac 2x2 Wi-Fi + Bluetooth 5_0 M_2 card
+    name: 802.11ac 2x2 Wi-Fi + Bluetooth 5.0, M.2 card
+    kind: wlan
+    controller: 802.11ac 2x2 Wi-Fi + Bluetooth 5.0
+  - label: wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_0 M_2 c
+    name: Wi-Fi 6, 802.11ax 2x2 Wi-Fi + Bluetooth 5.0, M.2 card
+    kind: wlan
+    controller: Wi-Fi 6
+  - label: wlan Wi-Fi 6 802_11ax 2x2 Wi-Fi + Bluetooth 5_1 M_2 c
+    name: Wi-Fi 6, 802.11ax 2x2 Wi-Fi + Bluetooth 5.1, M.2 card
+    kind: wlan
+    controller: Wi-Fi 6
+  ports:
+  - label: front USB 3_2 Gen 1
+    name: USB 3.2 Gen 1
+    kind: usb
+    count: 1
+    standard: USB 3.2 Gen 1
+    speed_gbps: 5.0
+    location: front
+  - label: front USB-C 3_2 Gen 1
+    name: USB-C 3.2 Gen 1
+    kind: usb_c
+    count: 1
+    standard: USB 3.2 Gen 1
+    speed_gbps: 5.0
+    location: front
+  - label: front headphone / microphone combo jack 3_5mm
+    name: headphone / microphone combo jack (3.5mm)
+    kind: audio
+    count: 1
+    location: front
+  - label: rear HDMI 1_4
+    name: HDMI 1.4
+    kind: hdmi
+    count: 1
+    standard: HDMI 1.4
+    location: rear
+  - label: rear DisplayPort 1_2
+    name: DisplayPort 1.2
+    kind: displayport
+    count: 1
+    standard: DisplayPort 1.2
+    location: rear
+  - label: rear USB 3_2 Gen 1
+    name: USB 3.2 Gen 1
+    kind: usb
+    count: 4
+    standard: USB 3.2 Gen 1
+    speed_gbps: 5.0
+    location: rear
+  - label: rear Ethernet RJ-45
+    name: Ethernet (RJ-45)
+    kind: rj45
+    count: 1
+    location: rear
+  - label: rear power connector
+    name: power connector
+    kind: power
+    count: 1
+    location: rear
+  socket: LGA1200
+  other_hardware:
+  - label: Realtek ALC233VB
+    name: Realtek ALC233VB
+    kind: audio_codec
+  field_states:
+    npu.name: none
+    npu.tops: none
+    dgpu: none
+    gpu.factory_configurable: none
+    gpu.max_gpu_count: none
+    gpu.max_slot_width: none
+    slots: none
+    raid: none
+    management: none
+  npu:
+    name: null
+    tops: null
+  gpu:
+    factory_configurable: null
+    max_gpu_count: null
+    max_slot_width: null
+  raid: []
+  management: []
+  tpm: '2.0'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed. PARTIAL: no PCIe slot table recognised
+  in the document, slots and topology unknown. Patterns: dell-spec-table, psref-layout. Notes: memory speeds per CPU model
+  (processor table): 2666, 2933 MT/s. From the CPU vendor''s family specification: socket (LGA1200) from the CPU family'
+approved_at: '2026-12-10T15:56:52Z'
