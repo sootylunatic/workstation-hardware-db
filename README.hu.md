@@ -10,8 +10,9 @@ alig találni valamit.
 > hivatkozott forrást.
 
 <p align="center">
-  <b>Keresés:</b> a repó GitHub Pages oldala (English, Deutsch, Magyar)
-  <!-- screenshot of the site goes here once the public repo and Pages are live -->
+  <b>Keresés:</b> <a href="https://sootylunatic.github.io/workstation-hardware-db/">https://sootylunatic.github.io/workstation-hardware-db/</a> (English, Deutsch, Magyar)
+  <br><br>
+  <a href="https://sootylunatic.github.io/workstation-hardware-db/"><img src="docs/img/site.png" alt="A keresőoldal: PCIe-keresés gyorskeresésekkel és szűrőkkel" width="900"></a>
 </p>
 
 ## Lefedettség

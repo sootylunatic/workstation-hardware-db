@@ -9,8 +9,9 @@ Heim- und Edge-PCs**: aktuelle Modelle und ältere, zu denen man kaum noch etwas
 > bitte die verlinkte Quelle prüfen.
 
 <p align="center">
-  <b>Suche:</b> die GitHub-Pages-Seite dieses Repositorys (English, Deutsch, Magyar)
-  <!-- screenshot of the site goes here once the public repo and Pages are live -->
+  <b>Suche:</b> <a href="https://sootylunatic.github.io/workstation-hardware-db/">https://sootylunatic.github.io/workstation-hardware-db/</a> (English, Deutsch, Magyar)
+  <br><br>
+  <a href="https://sootylunatic.github.io/workstation-hardware-db/"><img src="docs/img/site.png" alt="Suchseite: PCIe-Suche mit Schnellsuchen und Filtern" width="900"></a>
 </p>
 
 ## Abdeckung
