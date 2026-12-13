@@ -16,6 +16,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: storage.M.2.count
+    value: 3
+    status: source_supported
+    method: llm
+    source: doc
+    page: 24
+    quote: '(1) M.2 2280 Storage (PCIe Gen4 x4) (1) M.2 2280 Storage (PCIe Gen4 x4) (1) M.2 2280 Storage (PCIe Gen4 x4) '
+    section: QuickSpecs – System board connectors
   - field: memory.max_mts
     value: 5600
     status: source_supported
@@ -141,7 +149,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 3
     protocols:
     - pcie
     pcie_generation: 4

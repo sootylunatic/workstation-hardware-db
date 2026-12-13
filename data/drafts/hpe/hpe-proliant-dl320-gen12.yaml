@@ -20,6 +20,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 7
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: management.iLO 7.name
+    value: HPE iLO 7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 25
+    quote: Embedded TPM 2.0 (Trusted Platform Module)
+    section: Embedded TPM
   - field: memory.max_mts
     value: 6400
     status: source_supported
@@ -116,6 +140,10 @@ variants:
   power:
     max_psu_w: 2400
   dimensions_mm: 42.9 x 434.6 x 607.5 mm (H x W x D)
+  management:
+  - label: iLO 7
+    name: HPE iLO 7
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

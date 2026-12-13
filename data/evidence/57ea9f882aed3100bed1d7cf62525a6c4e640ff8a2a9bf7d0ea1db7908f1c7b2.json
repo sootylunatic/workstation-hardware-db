@@ -1,7 +1,7 @@
 {
  "sha256": "57ea9f882aed3100bed1d7cf62525a6c4e640ff8a2a9bf7d0ea1db7908f1c7b2",
  "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c621-64l-sage/techspec/",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-13T09:48:43+00:00",
  "original_verified": true,
  "quotes": [
   "1:0bb7b06fc67b12d3afb0b26b",
@@ -11,11 +11,15 @@
   "1:307308847d020a67615820fd",
   "1:639f3fee5e35e9d828e0b423",
   "1:66f2a4733ff43f9600537668",
+  "1:68ad4ef21306c582abc80f83",
+  "1:7d1f24fec9b3b0b1532c5736",
   "1:7db877fa91153f26283c110d",
   "1:8a07f476b10a0191f49dc136",
   "1:8acfc3c9031f8ce75117d92b",
+  "1:aaa3eff382f00c89b005bbda",
   "1:c094d64eae2c2600101c9072",
   "1:c8a1ab163968c5187bf9ed97",
+  "1:cd68ec16652190779caf326f",
   "1:d6080b8691325d9001febabb",
   "1:dad758d2d3509d2ea6601bb2",
   "1:e0d311f32076b62da20e6224"

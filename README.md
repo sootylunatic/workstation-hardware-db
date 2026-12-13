@@ -23,20 +23,20 @@ rack workstation stays a workstation; the physical shape is the chassis and form
 site shows the current counts. Missing a machine? Open a **"New product"** issue.
 
 <!-- coverage:start -->
-As of 2026-12-11.
+As of 2026-12-13.
 
 | Vendor | Records | Coverage | Filled | Reviewed |
 |---|--:|---|---|---|
 | Dell | 506 | `██░░░░░░░░` 16% | `███░░░░░░░` 26% | `░░░░░░░░░░` 0% |
-| HP | 212 | `█░░░░░░░░░` 10% | `██░░░░░░░░` 21% | `░░░░░░░░░░` 0% |
+| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 23% | `░░░░░░░░░░` 0% |
 | Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
 | Supermicro | 634 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
 | ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
 | GIGABYTE | 97 | `░░░░░░░░░░` 0% | `██████░░░░` 60% | `░░░░░░░░░░` 1% |
-| ASUS | 123 | `███░░░░░░░` 30% | `██████░░░░` 65% | `░░░░░░░░░░` 0% |
+| ASUS | 684 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
 | MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |
-| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 51% | `░░░░░░░░░░` 0% |
+| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
 | TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 80% | `░░░░░░░░░░` 0% |
 
 *Coverage*: detailed records against the target of 50 per vendor. *Filled*: share of the field groups (PCIe, memory, CPU, chipset, storage; for systems also chassis and power) proven by a quote found in the document or by human review. *Reviewed*: records checked field by field by the maintainer; the rest are automatic drafts.

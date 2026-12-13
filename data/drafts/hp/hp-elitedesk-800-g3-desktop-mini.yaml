@@ -16,6 +16,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 33
+    quote: Slots 2 Maximum Memory 32 GB
+    section: Manual – Desktop Mini memory
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -72,6 +80,7 @@ variants:
     max_mts: 2400
     max_capacity_gib: 32
     supported_module_types: *id001
+    dimm_slots: 2
   storage:
   - label: SATA
     kind: sata

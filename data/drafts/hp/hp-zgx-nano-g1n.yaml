@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Maximum Memory 128GB
+    section: System maximum memory
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: Integrated TPM 2.0
+    section: Embedded TPM
   - field: cpu_support.NVIDIA Grace
     value: true
     status: source_supported
@@ -75,6 +91,7 @@ variants:
     pcie_gen: 5
   memory:
     supported_module_types: *id001
+    max_capacity_gib: 128
   storage:
   - label: M.2
     kind: m2
@@ -87,6 +104,7 @@ variants:
   power:
     max_psu_w: 240
   dimensions_mm: 140 x 122.455 mm (board L x W)
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 8533 on p.5 (probable document

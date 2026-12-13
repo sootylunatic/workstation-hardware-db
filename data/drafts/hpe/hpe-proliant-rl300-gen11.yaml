@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
   - field: cpu_support.Ampere Altra
     value: true
     status: source_supported
@@ -102,6 +118,9 @@ variants:
   power:
     max_psu_w: 800
   dimensions_mm: 42.9 x 434.6 x 646.9 mm (H x W x D)
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

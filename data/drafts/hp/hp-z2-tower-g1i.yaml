@@ -46,6 +46,14 @@ variants:
     - slot: SLOT3
     - slot: SLOT4
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 21
+    quote: Integrated TPM 2.0 Convertible to FIPS 140-2 Certified modeThe TPM module disa
+    section: Embedded TPM
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -261,5 +269,6 @@ variants:
   dimensions_mm: 388 x 175 x 426 mm (H x W x D)
   chipset: Intel W880
   socket: LGA1851
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, lenovo-slot-list'

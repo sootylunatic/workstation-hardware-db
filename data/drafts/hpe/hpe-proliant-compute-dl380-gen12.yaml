@@ -87,6 +87,22 @@ variants:
         part numbers on the slots); other riser options give other slot sets; that
         all positions combine is not verified (auto-draft)
   claims:
+  - field: management.iLO 7
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 15
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: management.iLO 7.name
+    value: HPE iLO 7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 15
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
   - field: slots.SLOT2.generation
     value: 5
     status: source_supported
@@ -807,6 +823,9 @@ variants:
     max_psu_w: 1600
   form_factor: 2U
   dimensions_mm: 87.5 x 448 x 727 mm (H x W x D)
+  management:
+  - label: iLO 7
+    name: HPE iLO 7
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: riser-tables. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM)'

@@ -32,6 +32,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Maximum Capacity (LRDIMM) 256GB (8 x 32GB RDIMM @2133MHz)
+    section: Maximum memory population
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
+  - field: form_factor
+    value: 1U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
   - field: cpu_support.Xeon E5-1600
     value: true
     status: source_supported
@@ -174,9 +198,12 @@ variants:
     dimm_slots: 8
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 900
   dimensions_mm: 42.9 x 434.6 x 607.6 mm (H x W x D)
+  chassis_type: rack
+  form_factor: 1U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: slot-number-table. Not recorded: slot set dropped: 1 slot(s) found but

@@ -38,6 +38,30 @@ variants:
     - slot: SLOT3
     - slot: SLOT6
   claims:
+  - field: management.iLO 7
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: management.iLO 7.name
+    value: HPE iLO 7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 24
+    quote: Embedded TPM 2.0 (Trusted Platform Module)
+    section: Embedded TPM
   - field: slots.SLOT3.generation
     value: 5
     status: source_supported
@@ -203,6 +227,10 @@ variants:
   form_factor: 2U RACK
   chassis_type: rack
   dimensions_mm: 87.5 x 448 x 639.5 mm (H x W x D)
+  management:
+  - label: iLO 7
+    name: HPE iLO 7
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM)'

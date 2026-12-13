@@ -398,7 +398,7 @@ variants:
   form_factor: 2U
   dimensions_mm: 840 x 449 x 88.1 mm (as stated, axis order not given)
   socket: SP5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

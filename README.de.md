@@ -24,20 +24,20 @@ Formfaktor. Die Seite zeigt die aktuellen Zahlen. Fehlt ein Rechner? Öffne ein
 **„Neues Produkt“**-Issue.
 
 <!-- coverage:start -->
-Stand: 2026-12-11.
+Stand: 2026-12-13.
 
 | Hersteller | Datensätze | Abdeckung | Ausgefüllt | Geprüft |
 |---|--:|---|---|---|
 | Dell | 506 | `██░░░░░░░░` 16% | `███░░░░░░░` 26% | `░░░░░░░░░░` 0% |
-| HP | 212 | `█░░░░░░░░░` 10% | `██░░░░░░░░` 21% | `░░░░░░░░░░` 0% |
+| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 23% | `░░░░░░░░░░` 0% |
 | Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
 | Supermicro | 634 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
 | ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
 | GIGABYTE | 97 | `░░░░░░░░░░` 0% | `██████░░░░` 60% | `░░░░░░░░░░` 1% |
-| ASUS | 123 | `███░░░░░░░` 30% | `██████░░░░` 65% | `░░░░░░░░░░` 0% |
+| ASUS | 684 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
 | MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |
-| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 51% | `░░░░░░░░░░` 0% |
+| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
 | TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 80% | `░░░░░░░░░░` 0% |
 
 *Abdeckung*: detaillierte Datensätze gemessen am Ziel von 50 je Hersteller. *Ausgefüllt*: Anteil der Feldgruppen (PCIe, Speicher, CPU, Chipsatz, Laufwerke; bei Systemen auch Gehäuse und Stromversorgung), die durch ein im Dokument gefundenes Zitat oder eine manuelle Prüfung belegt sind. *Geprüft*: vom Maintainer Feld für Feld geprüfte Datensätze; der Rest sind automatische Entwürfe.

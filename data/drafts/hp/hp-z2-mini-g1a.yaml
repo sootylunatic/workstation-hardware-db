@@ -30,6 +30,30 @@ variants:
     - slot: PCIE1
     - slot: PCIE2
   claims:
+  - field: form_factor
+    value: MINI (DESKTOP MINI)
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP Z2 Mini G1a
+    section: HP model name
+  - field: chassis_type
+    value: mini
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP Z2 Mini G1a
+    section: HP model name
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Integrated TPM 2.0
+    section: Embedded TPM
   - field: slots.PCIE1.generation
     value: 4
     status: source_supported
@@ -117,6 +141,9 @@ variants:
     notes: auto-draft; label is generic, count not stated
   power:
     max_psu_w: 300
+  form_factor: MINI (DESKTOP MINI)
+  chassis_type: mini
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-groups. Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'

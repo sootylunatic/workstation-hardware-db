@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DDR4-2666 (Transfer rates up to 2666 MT/s), 64 GB, 2 DIMM
+    section: QuickSpecs – Memory Type, small form factor column
+  - field: memory.max_capacity_gib
+    value: 64
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DDR4-2666 (Transfer rates up to 2666 MT/s), 64 GB, 2 DIMM
+    section: QuickSpecs – Memory Type, small form factor column
   - field: form_factor
     value: SFF
     status: source_supported
@@ -25,6 +41,9 @@ variants:
     quote: hp prodesk 405 g6 small form factor pc
   form_factor: SFF
   chassis_type: sff
+  memory:
+    dimm_slots: 2
+    max_capacity_gib: 64
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

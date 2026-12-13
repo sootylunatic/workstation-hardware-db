@@ -16,6 +16,33 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: (ProDesk 400 and 480 models) The memory sockets on the system board can be populated with up to two industry-standard
+      DIMMs. These memory sockets are populated with at least one preinstalled DIMM. To achieve the maximum memory support,
+      you can populate the system board with up to 32-GB of memory
+    section: Manual – model-specific memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Manual – shared memory specifications
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: industry-standard 288-pin ● unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Manual – shared memory specifications
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -63,6 +90,10 @@ variants:
     type: DDR4
     max_mts: 2133
     dimm_slots: 2
+    max_capacity_gib: 32
+    ecc: false
+    supported_module_types:
+    - UDIMM
   storage:
   - label: SATA
     kind: sata

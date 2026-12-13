@@ -16,6 +16,47 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: SFF
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: HP EliteDesk 8 SFF G1i
+    section: HP model name
+  - field: chassis_type
+    value: sff
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: HP EliteDesk 8 SFF G1i
+    section: HP model name
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-5600 (Transfer rates up to 5600 MT/s), Max 128 GB, 4 UDIMM
+    section: QuickSpecs – Memory Type, small form factor column
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-5600 (Transfer rates up to 5600 MT/s), Max 128 GB, 4 UDIMM
+    section: QuickSpecs – Memory Type, small form factor column
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-5600 (Transfer rates up to 5600 MT/s), Max 128 GB, 4 UDIMM
+    section: QuickSpecs – Memory Type, small form factor column
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -33,6 +74,12 @@ variants:
   memory:
     type: DDR5
     max_mts: 5600
+    dimm_slots: 4
+    max_capacity_gib: 128
+    supported_module_types:
+    - UDIMM
+  form_factor: SFF
+  chassis_type: sff
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: max_psu_w ''1. not available with 280w and 400w power

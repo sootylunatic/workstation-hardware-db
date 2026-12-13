@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: Maximum RAM Supported 8 GB
+    section: System maximum memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: RAM Type DDR3-SDRAM DIMMs, PC2-10600 (1333 MHz) non-ECC
+    section: Required desktop memory
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -54,6 +70,8 @@ variants:
   memory:
     type: DDR3
     max_mts: 1333
+    max_capacity_gib: 8
+    ecc: false
   power:
     max_psu_w: 300
   form_factor: TOWER (MICROTOWER)

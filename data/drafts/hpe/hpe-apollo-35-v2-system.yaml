@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.ASPEED AST2500
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Integrated ASPEED AST2500 BMC
+    section: QuickSpecs – Embedded management
+  - field: management.ASPEED AST2500.name
+    value: ASPEED AST2500 BMC
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Integrated ASPEED AST2500 BMC
+    section: QuickSpecs – Embedded management
   - field: cpu_support.EPYC 7000
     value: true
     status: source_supported
@@ -100,6 +116,9 @@ variants:
   power:
     max_psu_w: 2600
   dimensions_mm: 88 x 438 x 723.9 mm (H x W x D)
+  management:
+  - label: ASPEED AST2500
+    name: ASPEED AST2500 BMC
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

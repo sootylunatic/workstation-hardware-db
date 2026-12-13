@@ -1,13 +1,18 @@
 {
  "sha256": "9e14831c0c2ea0c0859623b2eddd4ac282bd6e61662deb0d816faa4c0abfb89e",
  "url": "https://h10032.www1.hp.com/ctg/Manual/c04529168.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-13T07:29:52Z",
  "original_verified": true,
  "quotes": [
+  "11:447b27ac24e0093915832733",
+  "11:580b70e9255066c9ea4060cb",
+  "11:d6d5ff73d9c6cb43e5de65c3",
   "13:789081e7b59926e6af3d174b",
   "145:2db95370afc5a7394fe3021d",
   "147:423c8cf5fe2534e41c74b660",
   "1:26714a506bca398d5d7d84b7",
+  "32:38883700bd4221f57867df38",
+  "32:e7a0f182b798b8c9de6564ba",
   "32:e81d9defcc4050301a156229",
   "33:1f126ce961488fae637ead86",
   "6:da1609c602a746b4f506f527"

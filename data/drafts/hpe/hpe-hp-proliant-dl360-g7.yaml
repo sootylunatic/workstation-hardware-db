@@ -20,6 +20,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel 5520
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Chipset Intel® 5520 Chipset
+    section: Platform chipset
+  - field: management.iLO 3
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HP Integrated Lights-Out 3
+    section: Integrated Lights-Out
+  - field: management.iLO 3.name
+    value: HP Integrated Lights-Out 3
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HP Integrated Lights-Out 3
+    section: Integrated Lights-Out
   - field: cpu_support.Xeon 5600
     value: true
     status: source_supported
@@ -119,6 +143,10 @@ variants:
   form_factor: 1U RACK
   chassis_type: rack
   dimensions_mm: 43.2 x 426.2 x 692.2 mm (H x W x D)
+  chipset: Intel 5520
+  management:
+  - label: iLO 3
+    name: HP Integrated Lights-Out 3
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

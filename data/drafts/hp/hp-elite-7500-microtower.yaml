@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 65
+    quote: Four DIMM slots for HP Pro 3305, HP Elite 7300, and HP Elite 7500
+    section: Manual – Microtower memory
+  - field: memory.max_capacity_gib
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 65
+    quote: 8 GB for HP Pro 3300, HP Elite 7300, and HP Elite 7500
+    section: Manual – Microtower memory
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -47,6 +63,8 @@ variants:
       cm
   memory:
     type: DDR3
+    dimm_slots: 4
+    max_capacity_gib: 8
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
   dimensions_mm: 382 x 173 x 421 mm (H x W x D)

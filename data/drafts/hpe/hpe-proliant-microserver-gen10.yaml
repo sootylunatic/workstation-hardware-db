@@ -30,6 +30,30 @@ variants:
     - slot: SLOT1
     - slot: SLOT2
   claims:
+  - field: form_factor
+    value: Ultra Micro Tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Form Factor Ultra Micro Tower
+    section: QuickSpecs – Form Factor
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Form Factor Ultra Micro Tower
+    section: QuickSpecs – Form Factor
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: 32GB of maximum memory is available with the installation of 2 x 16 GB UDIMM Memory kits
+    section: QuickSpecs – Maximum Memory
   - field: slots.SLOT1.generation
     value: 3
     status: source_supported
@@ -135,8 +159,11 @@ variants:
     ecc: true
     dimm_slots: 2
     supported_module_types: *id001
+    max_module_gib: 16
   power:
     max_psu_w: 200
   dimensions_mm: 235 x 230 x 254 mm (H x W x D)
+  form_factor: Ultra Micro Tower
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: slot-number-table'

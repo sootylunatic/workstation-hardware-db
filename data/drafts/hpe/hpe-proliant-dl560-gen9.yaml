@@ -54,6 +54,22 @@ variants:
     - slot: SLOT6
     - slot: SLOT7
   claims:
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HPE iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
   - field: slots.SLOT4.generation
     value: 3
     status: source_supported
@@ -267,6 +283,9 @@ variants:
   chassis_type: rack
   chipset: Intel C610
   socket: LGA2011
+  management:
+  - label: iLO 4
+    name: HPE iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA2011) from the CPU family'

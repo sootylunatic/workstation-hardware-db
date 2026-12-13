@@ -16,6 +16,31 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 52
+    quote: memory sockets on the system board can be populated with up to four industry-standard DIMMs
+    section: System memory sockets
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 52
+    quote: ● unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Required desktop memory
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 52
+    quote: industry-standard 240-pin ● unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Required desktop memory
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -40,6 +65,11 @@ variants:
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
   dimensions_mm: 355 x 170 x 340 mm (H x W x D)
+  memory:
+    dimm_slots: 4
+    ecc: false
+    supported_module_types:
+    - UDIMM
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: hp-cases'

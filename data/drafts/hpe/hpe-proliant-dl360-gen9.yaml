@@ -28,6 +28,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Maximum Capacity (LRDIMM) 3TB (24 x 128GB LRDIMM)
+    section: Maximum memory population
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
+  - field: form_factor
+    value: 1U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
   - field: cpu_support.Xeon E5-2600
     value: true
     status: source_supported
@@ -137,9 +161,12 @@ variants:
     max_mts: 2400
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 128
   power:
     max_psu_w: 1400
   chipset: Intel C610
+  chassis_type: rack
+  form_factor: 1U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

@@ -20,6 +20,46 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum Capacity (UDIMM) 64GB (4 x 16GB UDIMM @2400MHz)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HP iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
+  - field: form_factor
+    value: 1U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
   - field: cpu_support.Xeon E3-1200
     value: true
     status: source_supported
@@ -120,11 +160,17 @@ variants:
     dimm_slots: 4
     ecc: true
     supported_module_types: *id001
+    max_module_gib: 16
   power:
     max_psu_w: 900
   dimensions_mm: 43.2 x 434.6 x 382.2 mm (H x W x D)
   chipset: Intel C232
   socket: LGA1155
+  management:
+  - label: iLO 4
+    name: HP iLO 4
+  chassis_type: rack
+  form_factor: 1U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA1155)

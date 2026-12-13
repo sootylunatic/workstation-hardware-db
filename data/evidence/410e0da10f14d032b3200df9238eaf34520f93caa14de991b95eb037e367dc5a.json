@@ -1,16 +1,23 @@
 {
  "sha256": "410e0da10f14d032b3200df9238eaf34520f93caa14de991b95eb037e367dc5a",
  "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-x299-sage-ii/techspec/",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-13T09:48:43+00:00",
  "original_verified": true,
  "quotes": [
   "1:2360d28aaf9e451cb6f91c69",
+  "1:3aaeaf6479a0c93433430e92",
   "1:40eff15ffc3ae01b08cb0f01",
   "1:4c3f1354effab8323afa172a",
   "1:5dd7da8cc18638371b63d788",
   "1:718072954eda095e6b8a6609",
+  "1:72046b7457cf0ea14e272f50",
   "1:8a07f476b10a0191f49dc136",
   "1:beb39aae6e56f27390cfce3c",
-  "1:e3477927c56fcbe6ba172bc6"
+  "1:c866878d28631e0571d8b88b",
+  "1:d8e82422e5045b69adf65bc2",
+  "1:dd982319dc620b2fff0ed43a",
+  "1:e3477927c56fcbe6ba172bc6",
+  "1:f8288844eba925fa319713d8",
+  "1:f9bcd25f12ff69f8e09a6a4b"
  ]
 }

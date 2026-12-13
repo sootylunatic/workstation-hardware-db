@@ -20,6 +20,38 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HP Elite Tower 680 G9
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HP Elite Tower 680 G9
+    section: HP model name
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-4800 UDIMM module, Max 128 GB, 4 DIMM slots
+    section: QuickSpecs – Memory Type, tower column
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-4800 UDIMM module, Max 128 GB, 4 DIMM slots
+    section: QuickSpecs – Memory Type, tower column
   - field: cpu_support.Core Gen13
     value: true
     status: source_supported
@@ -70,7 +102,11 @@ variants:
   memory:
     type: DDR5
     max_mts: 4800
+    dimm_slots: 4
+    max_capacity_gib: 128
   socket: LGA1700
+  form_factor: TOWER
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: memory.dimm_slots ''4 dimm slots'' (p.14): a column per

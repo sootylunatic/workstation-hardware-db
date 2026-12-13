@@ -16,6 +16,33 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 41
+    quote: HP ProDesk 400 G2 and 480 G2 models The memory sockets on the system board can be populated with up to two industry-standard
+      DIMMs. These memory sockets are populated with at least one preinstalled DIMM. To achieve the maximum memory support,
+      you can populate the system board with up to 16-GB of memory
+    section: Manual – model-specific memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 41
+    quote: unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Manual – shared memory specifications
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 41
+    quote: industry-standard 240-pin ● unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Manual – shared memory specifications
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -70,6 +97,10 @@ variants:
     type: DDR3
     max_mts: 1600
     dimm_slots: 2
+    max_capacity_gib: 16
+    ecc: false
+    supported_module_types:
+    - UDIMM
   storage:
   - label: SATA
     kind: sata

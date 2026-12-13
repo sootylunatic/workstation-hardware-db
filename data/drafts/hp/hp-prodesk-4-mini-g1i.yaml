@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: MINI (DESKTOP MINI)
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP ProDesk 4 Mini G1i
+    section: HP model name
+  - field: chassis_type
+    value: mini
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP ProDesk 4 Mini G1i
+    section: HP model name
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -33,6 +49,8 @@ variants:
   memory:
     type: DDR5
     max_mts: 5600
+  form_factor: MINI (DESKTOP MINI)
+  chassis_type: mini
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: max_psu_w ''2. only available with 400w power supply.''

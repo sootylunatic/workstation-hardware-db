@@ -32,6 +32,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: Embedded TPM 2.0 Support.
+    section: Embedded TPM
   - field: cpu_support.Xeon Scalable Gen4
     value: true
     status: source_supported
@@ -182,6 +206,10 @@ variants:
   dimensions_mm: 42.8 x 434.6 x 605.1 mm (H x W x D)
   chipset: Intel C741
   socket: LGA4677
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

@@ -40,6 +40,54 @@ variants:
     - slot: SLOT1
     - slot: SLOT2
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Memory Protection • ECC
+    section: Memory protection
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: • Maximum capacity (UDIMM) 64 GB (4 x 16 GB UDIMM @ 2666 MT/s)
+    section: Maximum memory population
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
+  - field: form_factor
+    value: 1U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Form Factor Rack (1U)
+    section: HPE form factor
   - field: slots.SLOT1.generation
     value: 3
     status: source_supported
@@ -234,6 +282,8 @@ variants:
     channels_per_cpu: 2
     max_mts: 2666
     supported_module_types: *id001
+    ecc: true
+    max_module_gib: 16
   storage:
   - label: M.2
     kind: m2
@@ -245,6 +295,11 @@ variants:
   dimensions_mm: 43.2 x 434.6 x 382.2 mm (H x W x D)
   chipset: Intel C242
   socket: LGA1151
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
+  chassis_type: rack
+  form_factor: 1U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   socket (LGA1151) from the CPU family'

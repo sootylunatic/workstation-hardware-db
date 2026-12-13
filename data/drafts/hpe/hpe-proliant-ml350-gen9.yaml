@@ -62,6 +62,14 @@ variants:
     - slot: SLOT8
     - slot: SLOT9
   claims:
+  - field: memory.max_module_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: Maximum Capacity (LRDIMM) 3TB (24 x 128GB LRDIMM)
+    section: Maximum memory population
   - field: slots.SLOT6.generation
     value: 3
     status: source_supported
@@ -337,6 +345,7 @@ variants:
     max_mts: 2400
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 128
   power:
     max_psu_w: 1400
   form_factor: TOWER

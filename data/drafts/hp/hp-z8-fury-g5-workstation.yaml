@@ -74,6 +74,22 @@ variants:
     - slot: SLOT7
     - slot: SLOT8
   claims:
+  - field: memory.max_capacity_gib
+    value: 2048
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: Maximum Memory 2TB
+    section: System maximum memory
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 20
+    quote: Integrated TPM 2.0.
+    section: Embedded TPM
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -331,6 +347,7 @@ variants:
     ecc: true
     channels_per_cpu: 8
     supported_module_types: *id001
+    max_capacity_gib: 2048
   storage:
   - label: SATA
     kind: sata
@@ -345,6 +362,7 @@ variants:
   dimensions_mm: 444.5 x 215.9 x 551.2 mm (H x W x D)
   chipset: Intel W790
   socket: LGA4677
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, hp-quickspecs. From the CPU vendor''s family specification:
   memory channels per CPU (8) from the CPU family'

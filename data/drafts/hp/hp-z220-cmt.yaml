@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER (CONVERTIBLE MINITOWER)
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP Z220 CMT
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP Z220 CMT
+    section: HP model name
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -33,6 +49,8 @@ variants:
   memory:
     type: DDR3
     max_mts: 1600
+  form_factor: TOWER (CONVERTIBLE MINITOWER)
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: form_factor ''hp z220 sff, z220 cmt, z420,

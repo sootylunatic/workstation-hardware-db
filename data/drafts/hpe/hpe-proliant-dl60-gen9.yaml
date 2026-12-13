@@ -32,6 +32,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum Capacity (LRDIMM) 256GB (8 x 32GB LRDIMM @2400MHz)
+    section: Maximum memory population
   - field: cpu_support.Xeon E5-2600
     value: true
     status: source_supported
@@ -165,6 +173,7 @@ variants:
     dimm_slots: 4
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 900
   form_factor: 1U RACK

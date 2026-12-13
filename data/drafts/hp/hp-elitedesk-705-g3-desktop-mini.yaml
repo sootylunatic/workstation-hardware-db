@@ -16,6 +16,86 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 45
+    quote: Compliance unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Required desktop memory
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 45
+    quote: memory module slots on the system board can be populated with up to two industry-standard memory modules
+    section: System memory sockets
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear VGA
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA monitor port
+    section: Rear panel components
+  - field: ports.Rear VGA.name
+    value: VGA monitor port
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA monitor port
+    section: Rear panel components
+  - field: ports.Rear VGA.kind
+    value: vga
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA monitor port
+    section: Rear panel components
+  - field: ports.Rear VGA.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA monitor port
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -64,6 +144,8 @@ variants:
     max_mts: 2133
     max_capacity_gib: 16
     supported_module_types: *id001
+    ecc: false
+    dimm_slots: 2
   storage:
   - label: SATA
     kind: sata
@@ -73,6 +155,17 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
+  ports:
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: null
+  - label: Rear VGA
+    name: VGA monitor port
+    kind: vga
+    location: rear
+    count: null
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

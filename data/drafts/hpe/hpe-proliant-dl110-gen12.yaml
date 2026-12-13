@@ -32,6 +32,22 @@ variants:
     slots:
     - slot: SLOT2
   claims:
+  - field: management.iLO 7
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: management.iLO 7.name
+    value: HPE iLO 7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
   - field: slots.SLOT2.generation
     value: 5
     status: source_supported
@@ -156,6 +172,9 @@ variants:
   power:
     max_psu_w: 1300
   dimensions_mm: 42.9 x 434.6 x 472.8 mm (H x W x D)
+  management:
+  - label: iLO 7
+    name: HPE iLO 7
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM)'

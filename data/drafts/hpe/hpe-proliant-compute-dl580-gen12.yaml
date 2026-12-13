@@ -20,6 +20,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 20
+    quote: Embedded TPM 2.0 (Trusted Platform Module)
+    section: Embedded TPM
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -322,6 +330,7 @@ variants:
     count: 1
     standard: USB 3.2
     location: internal
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: ports. Not recorded: memory channels: ''8 channels per processor'' (p.8)

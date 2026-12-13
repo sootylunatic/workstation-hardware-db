@@ -1,7 +1,7 @@
 {
  "sha256": "837acaf0a87bbc1664dca1da34cce0c39517ad035f98e4d7234ea6b3d21ab4be",
  "url": "https://support.hpe.com/hpesc/public/api/document/a00021851enw",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-13T07:30:01Z",
  "original_verified": true,
  "quotes": [
   "17:b521a389983fd0b9be4c94ea",
@@ -14,6 +14,7 @@
   "6:08dd9bdda1ee5e7002d1479f",
   "6:36592a1ddb49af6bf9a40e64",
   "6:400a3521f29d99eea2042945",
-  "6:db4d7fda73921fc0404ad04c"
+  "6:db4d7fda73921fc0404ad04c",
+  "6:f1ddf6615410fb35f3b25317"
  ]
 }

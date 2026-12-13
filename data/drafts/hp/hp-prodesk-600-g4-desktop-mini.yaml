@@ -16,6 +16,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: Compliance Unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Required desktop memory
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -79,6 +87,7 @@ variants:
     max_capacity_gib: 32
     channels_per_cpu: 2
     supported_module_types: *id001
+    ecc: false
   storage:
   - label: SATA
     kind: sata

@@ -6,26 +6,158 @@ canonical_model: Pro WS C422-ACE
 category: motherboard
 sources:
 - id: doc
+  url: https://dlcdnets.asus.com/pub/ASUS/mb/LGA2066/Pro_WS_C422-ACE/E15412_Pro_WS_C422-ACE_UM_WEB.pdf
+  source_type: manual
+  sha256: c310f8b5bf349950a6f8cc1e97ad0e28afc82a4ffd4ca698274593bbba6117c4
+  fetched_at: '2026-12-13T18:36:39+00:00'
+- id: intel-core-x-ds
+  url: https://cdrdv2-public.intel.com/335899/335899-006.pdf
+  source_type: datasheet
+  sha256: f2cc46d0331fcc13349bb09f9e5b6a5a5e5dad5c0e5e69a2dc558de901c9c24a
+- id: samsung-dram-modules
+  url: https://semiconductor.samsung.com/dram/module/
+  source_type: datasheet
+  sha256: 75e03483e5d4f2f67e5c985c04a7a896d68b645122e057dfd11a6987c10064ca
+- id: doc2
   url: https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c422-ace/techspec/
   source_type: product_page
   sha256: f67e3de7197b0cc1a118306cb5ead4c7e7ed2c6a9d862b8246dcde20829d5e1f
   fetched_at: '2026-12-04T04:02:48+00:00'
 variants:
 - id: pro-ws-c422-ace
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
+  - field: cpu_support.Core X-series
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: coretm x-series
+  - field: cpu_support.Core X-series.pcie_gen
+    value: 3
+    status: source_supported
+    method: parser
+    source: intel-core-x-ds
+    page: 7
+    quote: up to 44 lanes of PCI Express* 3.0 links capable of 8.0 GT/s
+  - field: memory.type
+    value: DDR4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: ddr4
+  - field: memory.max_mts
+    value: 2933
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2933/2666/2400/2133 mhz
+  - field: memory.max_capacity_gib
+    value: 512
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: max. 512gb
+  - field: memory.channels_per_cpu
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 7
+    quote: 8-channel
+  - field: memory.supported_module_types
+    value: &id001
+    - RDIMM
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: "- 8 x \adimm, max. 512gb, ddr4 2933/2666/2400/2133 mhz rdimm, lr-dimm"
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: parser
+    source: samsung-dram-modules
+    page: 1
+    quote: with ecc support and x4/x8 organizations across single- and multi-rank
+      options, rdimm provides dependable performance
+    note: "derived from the module type: the document names RDIMM ('- 8 x \adimm,\
+      \ max. 512gb, ddr4 2933/2666/2400/2133 mhz rdimm, lr-dimm', p.6); RDIMM modules\
+      \ carry ECC (module-type source)"
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''lga2066 socket'' (p.13) and no sign of a second
+      CPU in the document'
+  - field: power.max_psu_w
+    value: 350
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: a minimum power of 350 w. this psu type has 24-pin and 8-pin power plugs.
   - field: form_factor
     value: ATX
     status: source_supported
     method: parser
     source: doc
+    page: 10
+    quote: 'form factor
+
+      atx'
+  - field: chipset
+    value: Intel C422
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: chipset intel® c422 chipset
+  - field: socket
+    value: LGA2066
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: lga2066 socket
+  - field: memory.max_capacity_gib
+    value: 512
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 1
+    quote: memory channels:8ddr4 (quad channel), max memory size:512gb
+  - field: form_factor
+    value: ATX
+    status: source_supported
+    method: parser
+    source: doc2
     page: 1
     quote: 'form factor
 
       atx'
+  cpu_support:
+  - family: Core X-series
+    pcie_gen: 3
+  memory:
+    type: DDR4
+    max_mts: 2933
+    max_capacity_gib: 512
+    channels_per_cpu: 8
+    supported_module_types: *id001
+    ecc: true
+  power:
+    max_psu_w: 350
   form_factor: ATX
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+  chipset: Intel C422
+  socket: LGA2066
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
+  the module type (RDIMM) MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c422-ace/techspec/.'

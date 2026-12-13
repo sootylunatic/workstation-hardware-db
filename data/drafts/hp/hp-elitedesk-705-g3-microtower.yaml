@@ -16,6 +16,78 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 31
+    quote: ● unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Required desktop memory
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear VGA
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: VGA monitor connector
+    section: Rear panel components
+  - field: ports.Rear VGA.name
+    value: VGA monitor connector
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: VGA monitor connector
+    section: Rear panel components
+  - field: ports.Rear VGA.kind
+    value: vga
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: VGA monitor connector
+    section: Rear panel components
+  - field: ports.Rear VGA.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: VGA monitor connector
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -84,6 +156,7 @@ variants:
     max_mts: 2133
     max_capacity_gib: 64
     dimm_slots: 4
+    ecc: false
   storage:
   - label: SATA
     kind: sata
@@ -96,6 +169,17 @@ variants:
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
   dimensions_mm: 355 x 170 x 340 mm (H x W x D)
+  ports:
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: null
+  - label: Rear VGA
+    name: VGA monitor connector
+    kind: vga
+    location: rear
+    count: null
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: hp-cases'

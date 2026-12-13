@@ -32,6 +32,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: memory.max_module_gib
+    value: 256
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: Maximum capacity 8.0 TB 32 x 256 GB RDIMM up to 5600 MT/s
+    section: Maximum memory population
   - field: cpu_support.Xeon Scalable Gen4
     value: true
     status: source_supported
@@ -160,9 +184,13 @@ variants:
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 256
   dimensions_mm: 63.5 x 214 x 600 mm (H x W x D)
   chipset: Intel C741
   socket: LGA4677
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

@@ -16,6 +16,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 60
+    quote: computer has 2 SODIMM slots
+    section: System memory sockets
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -73,6 +81,7 @@ variants:
     max_mts: 2400
     max_capacity_gib: 32
     supported_module_types: *id001
+    dimm_slots: 2
   power:
     max_psu_w: 200
   form_factor: MINI (DESKTOP MINI)

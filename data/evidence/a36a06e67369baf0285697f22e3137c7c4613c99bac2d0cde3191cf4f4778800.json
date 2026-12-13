@@ -1,20 +1,26 @@
 {
  "sha256": "a36a06e67369baf0285697f22e3137c7c4613c99bac2d0cde3191cf4f4778800",
  "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-13T09:48:43+00:00",
  "original_verified": true,
  "quotes": [
+  "1:195b8ca78ecf56aac6c2b282",
+  "1:330a48be31ce45d50142ed45",
   "1:3995e3b89c79afaf72e1f18b",
   "1:4d9ba5769f668b80d3ac0928",
   "1:531d120b5d34fd9684cc5fba",
   "1:5d97cfb1abdf98a577bad73a",
   "1:75acd1f4e05c29f265fc6ff6",
+  "1:7719ab70537962df67fddd46",
   "1:7db4b36d26d542c80318df78",
   "1:8265e709d8f9b55c4390ef90",
+  "1:8dedaf19617549996a9fb44e",
   "1:ab7a52a958ba0eb135d043a7",
   "1:af47d51db00080818bc1fae4",
   "1:d0dc68ee0fdcf6eb7bbc898d",
   "1:e6687fb00ebc9455b50411cc",
-  "1:edc0bc335ceef0cb2ea52225"
+  "1:e882005dfad72c975a612fac",
+  "1:edc0bc335ceef0cb2ea52225",
+  "1:f13ab4b2bda5f03d41f51330"
  ]
 }

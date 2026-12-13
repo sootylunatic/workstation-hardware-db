@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.Embedded BMC
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE Compute XD690 baseboard management controller The embedded baseboard management controller (BMC)
+    section: QuickSpecs – Server management
+  - field: management.Embedded BMC.name
+    value: HPE Compute XD690 baseboard management controller
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE Compute XD690 baseboard management controller The embedded baseboard management controller (BMC)
+    section: QuickSpecs – Server management
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -89,6 +105,9 @@ variants:
     supported_module_types: *id001
     ecc: true
   dimensions_mm: 441.7 x 447 x 800 mm (H x W x D)
+  management:
+  - label: Embedded BMC
+    name: HPE Compute XD690 baseboard management controller
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

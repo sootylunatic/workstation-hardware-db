@@ -16,6 +16,39 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 112
+    quote: memory sockets on the system board can be populated with up to four industry-standard DIMMs
+    section: System memory sockets
+  - field: memory.max_capacity_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 112
+    quote: maximum memory support, you can populate the system board with up to 32-GB of memory
+    section: System maximum memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 112
+    quote: ● unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Required desktop memory
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 112
+    quote: industry-standard 240-pin ● unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Required desktop memory
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -41,6 +74,12 @@ variants:
   form_factor: SFF
   chassis_type: sff
   dimensions_mm: 100 x 338 x 379 mm (H x W x D)
+  memory:
+    dimm_slots: 4
+    max_capacity_gib: 32
+    ecc: false
+    supported_module_types:
+    - UDIMM
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: hp-cases'

@@ -20,6 +20,47 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: HP Pro Tower 400 G9
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: HP Pro Tower 400 G9
+    section: HP model name
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: DDR5-4800 (Transfer rates up to 4800 MT/s), Max 64 GB, 2 U-DIMM
+    section: QuickSpecs – Memory, SFF/Tower columns
+  - field: memory.max_capacity_gib
+    value: 64
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: DDR5-4800 (Transfer rates up to 4800 MT/s), Max 64 GB, 2 U-DIMM
+    section: QuickSpecs – Memory, SFF/Tower columns
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: DDR5-4800 (Transfer rates up to 4800 MT/s), Max 64 GB, 2 U-DIMM
+    section: QuickSpecs – Memory, SFF/Tower columns
   - field: cpu_support.Core Gen14
     value: true
     status: source_supported
@@ -70,7 +111,13 @@ variants:
   memory:
     type: DDR4
     max_mts: 5600
+    dimm_slots: 2
+    max_capacity_gib: 64
+    supported_module_types:
+    - UDIMM
   socket: LGA1700
+  form_factor: TOWER
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: dimensions ''dimensions (w x h x d) 5.04

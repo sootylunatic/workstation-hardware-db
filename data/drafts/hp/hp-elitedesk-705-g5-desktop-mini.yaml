@@ -16,6 +16,78 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 48
+    quote: Compliance unbuffered non-ECC PC4-21300 DDR4-2666 MHz-compliant
+    section: Required desktop memory
+  - field: ports.Front USB-C
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: USB Type-C port
+    section: Front panel components
+  - field: ports.Front USB-C.name
+    value: USB Type-C port
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: USB Type-C port
+    section: Front panel components
+  - field: ports.Front USB-C.kind
+    value: usb_c
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: USB Type-C port
+    section: Front panel components
+  - field: ports.Front USB-C.location
+    value: front
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: USB Type-C port
+    section: Front panel components
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 13
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 13
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 13
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 13
+    quote: RJ-45 (network) jack
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -70,6 +142,7 @@ variants:
     max_mts: 2666
     max_capacity_gib: 32
     supported_module_types: *id001
+    ecc: false
   storage:
   - label: SATA
     kind: sata
@@ -79,6 +152,17 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
+  ports:
+  - label: Front USB-C
+    name: USB Type-C port
+    kind: usb_c
+    location: front
+    count: null
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: null
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

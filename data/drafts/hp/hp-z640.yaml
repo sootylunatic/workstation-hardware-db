@@ -24,6 +24,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel C612
+    status: source_supported
+    method: llm
+    source: doc
+    page: 23
+    quote: Intel Series C612 chipset
+    section: Manual – Z640 specifications
   - field: cpu_support.Xeon E5-1600
     value: true
     status: source_supported
@@ -120,6 +128,7 @@ variants:
   power:
     max_psu_w: 925
   socket: LGA2011
+  chipset: Intel C612
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: socket (LGA2011) from the

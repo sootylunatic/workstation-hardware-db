@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP Z1 Tower G1i
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP Z1 Tower G1i
+    section: HP model name
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -81,6 +97,8 @@ variants:
   power:
     max_psu_w: 500
   chipset: Intel Q870
+  form_factor: TOWER
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: dimensions ''dimensions (w x h x d) 5.04

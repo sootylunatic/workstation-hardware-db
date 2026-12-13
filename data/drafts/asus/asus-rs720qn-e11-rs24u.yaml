@@ -159,6 +159,6 @@ variants:
     max_psu_w: 3000
   form_factor: 2U
   dimensions_mm: 800 x 444 x 88.15 mm (as stated, axis order not given)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

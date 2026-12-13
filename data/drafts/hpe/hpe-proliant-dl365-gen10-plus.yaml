@@ -45,6 +45,22 @@ variants:
         part numbers on the slots); other riser options give other slot sets; that
         all positions combine is not verified (auto-draft)
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
   - field: slots.SLOT3.generation
     value: 4
     status: source_supported
@@ -277,6 +293,9 @@ variants:
     max_psu_w: 1600
   dimensions_mm: 42.8 x 434.6 x 741.9 mm (H x W x D)
   socket: SP3
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: riser-tables. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM); socket (SP3) from the CPU family'

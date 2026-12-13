@@ -16,6 +16,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 47
+    quote: up to two industry-standard SODIMMs
+    section: Manual – Desktop Mini memory
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -65,6 +73,7 @@ variants:
     max_mts: 2133
     max_capacity_gib: 32
     supported_module_types: *id001
+    dimm_slots: 2
   storage:
   - label: SATA
     kind: sata

@@ -28,6 +28,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Maximum Capacity (RDIMM) 256GB (8 x 32GB RDIMM @2133MHz)
+    section: Maximum memory population
   - field: cpu_support.Xeon E5-1600
     value: true
     status: source_supported
@@ -167,6 +175,7 @@ variants:
     dimm_slots: 8
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 750
   form_factor: TOWER

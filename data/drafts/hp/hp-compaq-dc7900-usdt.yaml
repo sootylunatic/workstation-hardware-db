@@ -16,6 +16,39 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: Maximum memory 2 SODIMM 8 GB 4 DIMM 16 GB 4 DIMM 16 GB
+    section: Manual – Feature differences by form factor, USDT column
+  - field: memory.max_capacity_gib
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: Maximum memory 2 SODIMM 8 GB 4 DIMM 16 GB 4 DIMM 16 GB
+    section: Manual – Feature differences by form factor, USDT column
+  - field: memory.supported_module_types
+    value:
+    - SODIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: Maximum memory 2 SODIMM 8 GB 4 DIMM 16 GB 4 DIMM 16 GB
+    section: Manual – Feature differences by form factor, USDT column
+  - field: chipset
+    value: Intel Q45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 23
+    quote: The Intel Q45 Express chipset consists of a Graphics Memory Controller Hub
+    section: Manual – System architecture
   - field: storage.SATA.count
     value: 3
     status: source_supported
@@ -30,6 +63,12 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  memory:
+    dimm_slots: 2
+    max_capacity_gib: 8
+    supported_module_types:
+    - SODIMM
+  chipset: Intel Q45
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: form_factor ''and capabilities of the hp

@@ -32,6 +32,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
   - field: cpu_support.Xeon Scalable Gen4
     value: true
     status: source_supported
@@ -175,6 +191,9 @@ variants:
     max_psu_w: 1600
   chipset: Intel C741
   socket: LGA4677
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

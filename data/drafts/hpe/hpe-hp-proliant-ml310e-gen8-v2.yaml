@@ -46,6 +46,30 @@ variants:
     - slot: SLOT3
     - slot: SLOT4
   claims:
+  - field: memory.max_module_gib
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum Capacity (UDIMM) 32 GB (4 x 8 GB UDIMM)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HPE iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
   - field: slots.SLOT1.electrical_lanes_max
     value: 4
     status: source_supported
@@ -193,9 +217,13 @@ variants:
     channels_per_cpu: 2
     max_capacity_gib: 32
     supported_module_types: *id001
+    max_module_gib: 8
   power:
     max_psu_w: 460
   dimensions_mm: 368.2 x 175 x 475.2 mm (H x W x D)
   chipset: Intel C222
+  management:
+  - label: iLO 4
+    name: HPE iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-slots, dell-spec-table'

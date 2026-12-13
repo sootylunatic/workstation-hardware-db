@@ -69,6 +69,22 @@ variants:
         part numbers on the slots); other riser options give other slot sets; that
         all positions combine is not verified (auto-draft)
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
   - field: slots.SLOT1.generation
     value: 3
     status: source_supported
@@ -533,6 +549,9 @@ variants:
   chassis_type: rack
   chipset: Intel C621
   socket: LGA3647
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, riser-tables. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

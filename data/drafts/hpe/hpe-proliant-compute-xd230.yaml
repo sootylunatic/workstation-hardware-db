@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.HPE iLO
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: On System Management Chipset HPE iLO ASIC
+    section: QuickSpecs – On System Management Chipset
+  - field: management.HPE iLO.name
+    value: HPE iLO ASIC
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: On System Management Chipset HPE iLO ASIC
+    section: QuickSpecs – On System Management Chipset
   - field: cpu_support.Xeon Scalable Gen6
     value: true
     status: source_supported
@@ -85,6 +101,9 @@ variants:
     ecc: true
   power:
     max_psu_w: 2800
+  management:
+  - label: HPE iLO
+    name: HPE iLO ASIC
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

@@ -16,6 +16,31 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 21
+    quote: maximum memory support, you can populate the system board with up to 16-GB of memory
+    section: System maximum memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 21
+    quote: ● unbuffered non-ECC PC3-8500 DDR3-1066 MHz-compliant or PC3-10600 DDR3-1333 MHz-
+    section: Required desktop memory
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 21
+    quote: industry-standard 240-pin ● unbuffered non-ECC PC3-8500 DDR3-1066 MHz-compliant or PC3-10600 DDR3-1333 MHz-
+    section: Required desktop memory
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -48,6 +73,10 @@ variants:
     type: DDR3
     max_mts: 1333
     dimm_slots: 4
+    max_capacity_gib: 16
+    ecc: false
+    supported_module_types:
+    - UDIMM
   form_factor: SFF
   chassis_type: sff
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

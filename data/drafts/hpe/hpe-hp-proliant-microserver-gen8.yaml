@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HPE iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
   - field: cpu_support.Xeon E3-1200 v2
     value: true
     status: source_supported
@@ -131,6 +147,9 @@ variants:
     max_psu_w: 200
   dimensions_mm: 232.4 x 230 x 245 mm (H x W x D)
   chipset: Intel C204
+  management:
+  - label: iLO 4
+    name: HPE iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

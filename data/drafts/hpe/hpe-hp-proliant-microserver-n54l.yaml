@@ -30,6 +30,30 @@ variants:
     - slot: SLOT1
     - slot: SLOT2
   claims:
+  - field: form_factor
+    value: Ultra Micro Tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Form Factor Ultra Micro Tower
+    section: QuickSpecs – Form Factor
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Form Factor Ultra Micro Tower
+    section: QuickSpecs – Form Factor
+  - field: chipset
+    value: AMD RS785E/SB820M
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Chipset AMD RS785E/SB820M
+    section: QuickSpecs – Standard Features
   - field: slots.SLOT1.generation
     value: 2
     status: source_supported
@@ -132,5 +156,8 @@ variants:
   power:
     max_psu_w: 150
   dimensions_mm: 267 x 210 x 260 mm (H x W x D)
+  form_factor: Ultra Micro Tower
+  chassis_type: tower
+  chipset: AMD RS785E/SB820M
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: lenovo-slot-list'

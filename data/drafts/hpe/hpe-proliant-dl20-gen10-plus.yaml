@@ -40,6 +40,30 @@ variants:
     - slot: SLOT1
     - slot: SLOT2
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: • Maximum capacity (UDIMM) 128 GB (4 x 32GB UDIMM @ 2933 MT/s)
+    section: Maximum memory population
   - field: slots.SLOT1.generation
     value: 4
     status: source_supported
@@ -236,6 +260,7 @@ variants:
     channels_per_cpu: 2
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 1000
   form_factor: 1U RACK
@@ -243,6 +268,9 @@ variants:
   dimensions_mm: 43.2 x 434.6 x 382.2 mm (H x W x D)
   chipset: Intel C256
   socket: LGA1200
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   ECC (yes) from the chipset (Intel C256); socket (LGA1200) from the CPU family'

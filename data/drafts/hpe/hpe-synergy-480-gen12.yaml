@@ -28,6 +28,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 7
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: management.iLO 7.name
+    value: HPE iLO 7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: memory.max_module_gib
+    value: 256
+    status: source_supported
+    method: llm
+    source: doc
+    page: 13
+    quote: Maximum capacity 8.0 TB 32 x 256 GB RDIMM and up to 6400 MT/s (depending on processor configuration)
+    section: Maximum memory population
   - field: cpu_support.Xeon 6500
     value: true
     status: source_supported
@@ -121,8 +145,12 @@ variants:
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 256
   dimensions_mm: 63.5 x 214 x 600 mm (H x W x D)
   socket: LGA4710
+  management:
+  - label: iLO 7
+    name: HPE iLO 7
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

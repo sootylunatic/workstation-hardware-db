@@ -6,6 +6,19 @@ canonical_model: Pro WS C246-ACE
 category: motherboard
 sources:
 - id: doc
+  url: https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/Pro_WS_C246-ACE/E15411_Pro_WS_C246-ACE_UM_WEB.pdf
+  source_type: manual
+  sha256: e9dc7a8e57b4c861c1ba38b12344c801b7170985e0edbb87940a647fbb45bafc
+  fetched_at: '2026-12-13T18:36:36+00:00'
+- id: intel-xeon-e2200-brief
+  url: https://www.intel.com/content/dam/www/public/us/en/documents/product-briefs/xeon-e-2200-processor-brief.pdf
+  source_type: datasheet
+  sha256: e3afcfdec163046769e94939ae6075fb290d87d167eb40a6d9bde895e9d5931c
+- id: intel-ark-c246
+  url: https://www.intel.com/content/www/us/en/products/sku/147326/intel-c246-chipset/specifications.html
+  source_type: datasheet
+  sha256: 8c5aff59ecdd3e7cb335cb55756bdb58379a1f817ba95807298307f7b7197ae1
+- id: doc2
   url: https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c246-ace/techspec/
   source_type: product_page
   sha256: e7083ec94b76a352459afd559fb8c15d98f42be09560628e27603f337bd20ccc
@@ -24,11 +37,114 @@ variants:
   slots: []
   topologies: []
   claims:
-  - field: cpu_support.Xeon E-2100
+  - field: cpu_support.Xeon E-2200
     value: true
     status: source_supported
     method: parser
     source: doc
+    page: 6
+    quote: xeon® processor e-2200
+  - field: cpu_support.Xeon E-2200.pcie_gen
+    value: 3
+    status: source_supported
+    method: parser
+    source: intel-xeon-e2200-brief
+    page: 5
+    quote: Up to 16 Lanes PCI Express* 3.0
+  - field: memory.type
+    value: DDR4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: ddr4
+  - field: memory.max_mts
+    value: 2666
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2666/2400/2133 mhz
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: max. 128gb
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 4 x dimm
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: parser
+    source: intel-xeon-e2200-brief
+    page: 5
+    quote: up to two channels ddr4-2666 with ecc
+    note: 'inferred, derived from the CPU family (Xeon E-2200): 2 channels per CPU
+      (CPU vendor), 4 DIMM slots per CPU = 2 per channel; the board''s channel wiring
+      is not stated'
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: parser
+    source: intel-ark-c246
+    page: 1
+    quote: ecc memory supported ‡ yes
+    note: 'derived from the chipset: the document names Intel C246 (''chipset intel®
+      c246 chipset'', p.6); the chipset vendor states ECC memory support'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''lga1151 socket'' (p.13) and no sign of a second
+      CPU in the document'
+  - field: power.max_psu_w
+    value: 350
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: a minimum power of 350 w. this psu type has 24-pin and 8-pin power plugs.
+  - field: form_factor
+    value: ATX
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'form factor
+
+      atx'
+  - field: chipset
+    value: Intel C246
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: chipset intel® c246 chipset
+  - field: socket
+    value: LGA1151
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: lga1151 socket
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: every CPU family the document names (Xeon E-2100) is for one-CPU
+      systems only, and no sign of a second CPU in the document'
+  - field: cpu_support.Xeon E-2100
+    value: true
+    status: source_supported
+    method: parser
+    source: doc2
     page: 1
     quote: xeon® processor e-2100
   - field: cpu_support.Xeon E-2100.pcie_gen
@@ -38,17 +154,11 @@ variants:
     source: intel-xeon-e2100-brief
     page: 4
     quote: PCI Express* 3.0 - Up to 40 lanes (CPU + chipset)
-  - field: cpu_socket_count
-    value: 1
-    status: unverified
-    method: parser
-    note: 'inferred: every CPU family the document names (Xeon E-2100) is for one-CPU
-      systems only, and no sign of a second CPU in the document'
   - field: form_factor
     value: ATX
     status: source_supported
     method: parser
-    source: doc
+    source: doc2
     page: 1
     quote: 'form factor
 
@@ -63,11 +173,25 @@ variants:
     note: 'derived from the CPU family (Xeon E-2100): socket stated by the CPU vendor;
       the board document names no socket'
   cpu_support:
+  - family: Xeon E-2200
+    pcie_gen: 3
   - family: Xeon E-2100
     pcie_gen: 3
+  memory:
+    type: DDR4
+    max_mts: 2666
+    max_capacity_gib: 128
+    dimm_slots: 4
+    channels_per_cpu: 2
+    ecc: true
+  power:
+    max_psu_w: 350
   form_factor: ATX
+  chipset: Intel C246
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: socket (LGA1151) from the
-  CPU family'
+  Patterns: dell-spec-table. Not recorded: memory channels: ''8-channel'' (p.7): the
+  desktop CPU families have two. From the CPU vendor''s family specification: memory
+  channels per CPU (2) from the CPU family; ECC (yes) from the chipset (Intel C246)
+  MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c246-ace/techspec/.'

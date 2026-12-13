@@ -24,6 +24,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 19
+    quote: Integrated TPM 2.0
+    section: Embedded TPM
   - field: cpu_support.Threadripper PRO 7000
     value: true
     status: source_supported
@@ -177,6 +185,7 @@ variants:
   dimensions_mm: 444.5 x 169 x 465 mm (H x W x D)
   chipset: AMD PRO 695
   socket: SP6
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

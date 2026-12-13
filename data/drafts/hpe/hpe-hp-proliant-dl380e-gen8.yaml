@@ -54,6 +54,30 @@ variants:
       - 'document describes riser slots (p.4: ''riser slots''); slot-to-riser mapping
         not verified (auto-draft)'
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum Capacity (LRDIMM) 384GB (12 x 32GB LRDIMM @1333MHz)
+    section: Maximum memory population
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 15
+    quote: Form Factor Rack (2U)
+    section: HPE form factor
+  - field: form_factor
+    value: 2U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 15
+    quote: Form Factor Rack (2U)
+    section: HPE form factor
   - field: slots.SLOT2.generation
     value: 3
     status: source_supported
@@ -254,9 +278,12 @@ variants:
     max_capacity_gib: 32
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 1200
   socket: LGA1356
+  chassis_type: rack
+  form_factor: 2U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM); socket (LGA1356) from the CPU family'

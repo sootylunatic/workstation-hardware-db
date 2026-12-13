@@ -48,6 +48,30 @@ variants:
     - slot: SLOT1
     - slot: SLOT2
   claims:
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: − Embedded TPM 2.0 support.
+    section: Embedded TPM
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -274,6 +298,10 @@ variants:
   dimensions_mm: 42.9 x 434.6 x 753.1 mm (H x W x D)
   chipset: Intel C741
   socket: LGA4677
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA4677) from the CPU family'

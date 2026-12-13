@@ -195,7 +195,7 @@ variants:
   chassis_type: mini
   chipset: Intel W680
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   Patterns: asus-groups, dell-spec-table. From the CPU vendor''s family specification:
   ECC (yes) from the chipset (Intel W680). Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

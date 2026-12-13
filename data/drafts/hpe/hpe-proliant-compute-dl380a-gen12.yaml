@@ -99,6 +99,38 @@ variants:
         part numbers on the slots); other riser options give other slot sets; that
         all positions combine is not verified (auto-draft)
   claims:
+  - field: management.iLO 6 P74461-B21
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: 'HPE iLO 6 ASIC (ROM ID: U70) for HPE ProLiant Compute DL380a Gen12 8DW CTO Server – PN: P74461-B21'
+    section: QuickSpecs – On System Management Chipset, P74461-B21
+  - field: management.iLO 6 P74461-B21.name
+    value: 'HPE iLO 6 ASIC (ROM ID: U70) for P74461-B21'
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: 'HPE iLO 6 ASIC (ROM ID: U70) for HPE ProLiant Compute DL380a Gen12 8DW CTO Server – PN: P74461-B21'
+    section: QuickSpecs – On System Management Chipset, P74461-B21
+  - field: management.iLO 7 P76706-B21
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: 'HPE iLO 7 ASIC (ROM ID: U72) for HPE ProLiant Compute DL380a Gen12 8DW/16SW CTO Server – PN: P76706-B21'
+    section: QuickSpecs – On System Management Chipset, P76706-B21
+  - field: management.iLO 7 P76706-B21.name
+    value: 'HPE iLO 7 ASIC (ROM ID: U72) for P76706-B21'
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: 'HPE iLO 7 ASIC (ROM ID: U72) for HPE ProLiant Compute DL380a Gen12 8DW/16SW CTO Server – PN: P76706-B21'
+    section: QuickSpecs – On System Management Chipset, P76706-B21
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -845,6 +877,11 @@ variants:
     max_psu_w: 2800
   dimensions_mm: 174.7 x 447.8 x 802.6 mm (H x W x D)
   socket: LGA4710
+  management:
+  - label: iLO 6 P74461-B21
+    name: 'HPE iLO 6 ASIC (ROM ID: U70) for P74461-B21'
+  - label: iLO 7 P76706-B21
+    name: 'HPE iLO 7 ASIC (ROM ID: U72) for P76706-B21'
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: riser-tables. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM); socket (LGA4710) from the CPU family'

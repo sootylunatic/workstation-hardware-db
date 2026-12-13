@@ -52,6 +52,14 @@ variants:
     - slot: SLOT4
     - slot: SLOT5
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 26
+    quote: Integrated TPM 2.0.
+    section: Embedded TPM
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -304,5 +312,6 @@ variants:
   dimensions_mm: 438.2 x 175.0 x 469.9 mm (H x W x D)
   chipset: Intel W890
   socket: LGA4710
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, hp-quickspecs'

@@ -16,6 +16,70 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 Network Connector
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 Network Connector
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 Network Connector
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 Network Connector
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: RJ-45 Network Connector
+    section: Rear panel components
+  - field: ports.Rear VGA
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA Monitor Connector
+    section: Rear panel components
+  - field: ports.Rear VGA.name
+    value: VGA Monitor Connector
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA Monitor Connector
+    section: Rear panel components
+  - field: ports.Rear VGA.kind
+    value: vga
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA Monitor Connector
+    section: Rear panel components
+  - field: ports.Rear VGA.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: VGA Monitor Connector
+    section: Rear panel components
   - field: memory.max_capacity_gib
     value: 8
     status: source_supported
@@ -42,6 +106,17 @@ variants:
     dimm_slots: 4
   form_factor: SFF
   chassis_type: sff
+  ports:
+  - label: Rear RJ-45
+    name: RJ-45 Network Connector
+    kind: rj45
+    location: rear
+    count: null
+  - label: Rear VGA
+    name: VGA Monitor Connector
+    kind: vga
+    location: rear
+    count: null
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

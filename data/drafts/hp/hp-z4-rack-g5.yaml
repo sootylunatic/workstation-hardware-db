@@ -24,6 +24,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Integrated TPM 2.0.
+    section: Embedded TPM
   - field: cpu_support.Xeon W-2400
     value: true
     status: source_supported
@@ -207,6 +215,7 @@ variants:
     max_psu_w: 675
   chipset: Intel W790
   socket: LGA4677
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels

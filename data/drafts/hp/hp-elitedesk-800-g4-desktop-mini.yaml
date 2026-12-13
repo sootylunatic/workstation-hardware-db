@@ -20,6 +20,31 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: DDR4-2666 (Transfer rates up to 2666 MT/s), 32 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
+  - field: memory.max_capacity_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: DDR4-2666 (Transfer rates up to 2666 MT/s), 32 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
+  - field: memory.supported_module_types
+    value:
+    - SODIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: DDR4-2666 (Transfer rates up to 2666 MT/s), 32 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
   - field: cpu_support.Core Gen8
     value: true
     status: source_supported
@@ -76,6 +101,10 @@ variants:
   memory:
     type: DDR4
     max_mts: 2666
+    dimm_slots: 2
+    max_capacity_gib: 32
+    supported_module_types:
+    - SODIMM
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
   socket: LGA1151

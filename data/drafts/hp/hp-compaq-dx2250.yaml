@@ -16,6 +16,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 70
+    quote: memory sockets on the system board can be populated with up to two industry-standard DIMMs
+    section: System memory sockets
   - field: memory.max_capacity_gib
     value: 2
     status: source_supported
@@ -25,6 +33,7 @@ variants:
     quote: up to 2 gb
   memory:
     max_capacity_gib: 2
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

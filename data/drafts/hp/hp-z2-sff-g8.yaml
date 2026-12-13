@@ -20,6 +20,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Memory slots 4 DIMM
+    section: System memory sockets
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -77,6 +85,7 @@ variants:
     max_mts: 3200
     max_capacity_gib: 128
     ecc: true
+    dimm_slots: 4
   power:
     max_psu_w: 450
   form_factor: SFF

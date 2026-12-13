@@ -61,6 +61,30 @@ variants:
         part numbers on the slots); other riser options give other slot sets; that
         all positions combine is not verified (auto-draft)
   claims:
+  - field: memory.max_module_gib
+    value: 256
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: Maximum capacity 16.0 TB 64 x 256 GB RDIMM @ 4800 MT/s
+    section: Maximum memory population
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -426,6 +450,7 @@ variants:
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 256
   storage:
   - label: SATA
     kind: sata
@@ -437,6 +462,9 @@ variants:
     max_psu_w: 2200
   chipset: Intel C741
   socket: LGA4677
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, riser-tables. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA4677) from the CPU family'

@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -130,6 +146,9 @@ variants:
   chassis_type: tower
   dimensions_mm: 440 x 195 x 480.5 mm (H x W x D)
   chipset: Intel C621
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

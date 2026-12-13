@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: MINI (DESKTOP MINI)
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP EliteDesk 8 Mini G2a
+    section: HP model name
+  - field: chassis_type
+    value: mini
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP EliteDesk 8 Mini G2a
+    section: HP model name
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -50,6 +66,8 @@ variants:
     max_mts: 5600
     max_capacity_gib: 64
     supported_module_types: *id001
+  form_factor: MINI (DESKTOP MINI)
+  chassis_type: mini
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: dimensions ''dimensions (wxdxh) 117 x 160 x 20 mm'' (p.44):

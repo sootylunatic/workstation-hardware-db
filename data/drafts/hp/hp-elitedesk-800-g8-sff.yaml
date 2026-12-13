@@ -16,6 +16,54 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.configs.64 GB.max_capacity_gib
+    value: 64
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 64 GB, 4 DIMM
+    section: QuickSpecs – Memory, SFF column
+  - field: memory.configs.64 GB.max_mts
+    value: 3200
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 64 GB, 4 DIMM
+    section: QuickSpecs – Memory, SFF column
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200 (Transfer rates up to 2933 MT/s), 128 GB, 4 DIMM
+    section: QuickSpecs – Memory, SFF column
+  - field: memory.configs.128 GB.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200 (Transfer rates up to 2933 MT/s), 128 GB, 4 DIMM
+    section: QuickSpecs – Memory, SFF column
+  - field: memory.configs.128 GB.max_mts
+    value: 2933
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200 (Transfer rates up to 2933 MT/s), 128 GB, 4 DIMM
+    section: QuickSpecs – Memory, SFF column
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 64 GB, 4 DIMM
+    section: QuickSpecs – Memory Type, small form factor column
   - field: form_factor
     value: SFF
     status: source_supported
@@ -25,6 +73,16 @@ variants:
     quote: hp elitedesk 800 g8 small form factor pc
   form_factor: SFF
   chassis_type: sff
+  memory:
+    dimm_slots: 4
+    max_capacity_gib: 128
+    configs:
+    - label: 64 GB
+      max_capacity_gib: 64
+      max_mts: 3200
+    - label: 128 GB
+      max_capacity_gib: 128
+      max_mts: 2933
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: form_factor ''hp elitedesk 800 g8 desktop

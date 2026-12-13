@@ -71,6 +71,14 @@ variants:
     - slot: SLOT6
     - slot: SLOT7
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 20
+    quote: Integrated TPM 2.0.
+    section: Embedded TPM
   - field: slots.SLOT1.generation
     value: 4
     status: source_supported
@@ -363,6 +371,7 @@ variants:
   dimensions_mm: 444.5 x 215.9 x 551.2 mm (H x W x D)
   chipset: Intel C741
   socket: LGA4677
+  tpm: TPM 2.0
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, hp-quickspecs. From the CPU vendor''s family specification:
   memory channels per CPU (8) from the CPU family'

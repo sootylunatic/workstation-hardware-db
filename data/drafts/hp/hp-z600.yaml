@@ -20,6 +20,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel 5520
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: Chipset Chipset Chipset Chipset Intel® 5520
+    section: Platform chipset
   - field: cpu_support.Xeon 5500
     value: true
     status: source_supported
@@ -126,6 +134,7 @@ variants:
   form_factor: ATX
   dimensions_mm: 440 x 445.1 x 165.3 mm (H x W x D)
   socket: LGA1366
+  chipset: Intel 5520
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

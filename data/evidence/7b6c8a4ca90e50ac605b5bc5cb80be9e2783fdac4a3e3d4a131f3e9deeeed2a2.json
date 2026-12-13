@@ -1,7 +1,7 @@
 {
  "sha256": "7b6c8a4ca90e50ac605b5bc5cb80be9e2783fdac4a3e3d4a131f3e9deeeed2a2",
  "url": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c08017769",
- "verified_at": "2026-12-12T20:00:20+00:00",
+ "verified_at": "2026-12-13T07:29:51Z",
  "original_verified": true,
  "quotes": [
   "13:3995e3b89c79afaf72e1f18b",
@@ -10,6 +10,8 @@
   "1:d95fd335c9863dcaaf101b77",
   "21:3995e3b89c79afaf72e1f18b",
   "21:3de0a98f9f56b846c48c30a0",
+  "21:49bd2f68ecc0033265d71ca7",
+  "21:b141d8c476fe49e13cfaf08b",
   "3:07a6c39f75a52ac06c240cb3"
  ]
 }

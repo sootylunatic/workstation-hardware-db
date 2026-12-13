@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel 5520
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Chipset Intel® 5520 Chipset
+    section: Platform chipset
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum (RDIMM) 288 GB (18 x 16 GB)
+    section: Maximum memory population
   - field: cpu_support.Xeon 5600
     value: true
     status: source_supported
@@ -106,11 +122,13 @@ variants:
     dimm_slots: 3
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 16
   power:
     max_psu_w: 1200
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 470 x 218 x 596 mm (H x W x D)
+  chipset: Intel 5520
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

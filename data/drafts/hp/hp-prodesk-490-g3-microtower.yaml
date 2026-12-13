@@ -16,6 +16,33 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 64
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: "(ProDesk 490 models) The memory sockets on the system board can be populated with up to four industry-\nstandard\
+      \ DIMMs. These memory sockets are populated with at least one preinstalled DIMM. To achieve the \nmaximum memory\
+      \ support, you can populate the system board with up to 64-GB of memory"
+    section: Manual – model-specific memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Manual – shared memory specifications
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: industry-standard 288-pin ● unbuffered non-ECC PC4-17000 DDR4-2133 MHz-compliant
+    section: Manual – shared memory specifications
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -63,6 +90,10 @@ variants:
     type: DDR4
     max_mts: 2133
     dimm_slots: 2
+    max_capacity_gib: 64
+    ecc: false
+    supported_module_types:
+    - UDIMM
   storage:
   - label: SATA
     kind: sata

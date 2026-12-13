@@ -46,6 +46,38 @@ variants:
     - slot: SLOT3
     - slot: SLOT4
   claims:
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 18
+    quote: RJ-45 network connector
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 network connector
+    status: source_supported
+    method: llm
+    source: doc
+    page: 18
+    quote: RJ-45 network connector
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 18
+    quote: RJ-45 network connector
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 18
+    quote: RJ-45 network connector
+    section: Rear panel components
   - field: slots.SLOT1.electrical_lanes_max
     value: 1
     status: source_supported
@@ -198,6 +230,12 @@ variants:
   form_factor: TOWER (CONVERTIBLE MINITOWER)
   chassis_type: tower
   socket: LGA1155
+  ports:
+  - label: Rear RJ-45
+    name: RJ-45 network connector
+    kind: rj45
+    location: rear
+    count: null
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-slots. From the CPU vendor''s family specification: socket (LGA1155)
   from the CPU family'

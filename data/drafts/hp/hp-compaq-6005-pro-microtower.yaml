@@ -16,6 +16,38 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: Maximum RAM Supported 16 GB
+    section: System maximum memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: RAM Type DDR3-SDRAM DIMMs, PC2-10600 (1333 MHz) non-ECC
+    section: Required desktop memory
+  - field: chipset
+    value: AMD 785G
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: Chipset AMD 785G
+    section: Platform chipset
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: DIMM1 - 4 Memory slots
+    section: System memory sockets
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -53,10 +85,14 @@ variants:
   memory:
     type: DDR3
     max_mts: 1333
+    max_capacity_gib: 16
+    ecc: false
+    dimm_slots: 4
   power:
     max_psu_w: 320
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
+  chipset: AMD 785G
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

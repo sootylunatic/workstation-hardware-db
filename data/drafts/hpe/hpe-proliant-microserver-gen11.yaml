@@ -38,6 +38,46 @@ variants:
     - slot: SLOT1
     - slot: SLOT2
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: Embedded TPM 2.0 support.
+    section: Embedded TPM
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: Memory Protection − ECC
+    section: Memory protection
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: Maximum Capacity 128GB (4 x 32GB UDIMM @4400 MT/s)
+    section: Maximum memory population
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -200,11 +240,17 @@ variants:
     max_capacity_gib: 128
     channels_per_cpu: 2
     supported_module_types: *id001
+    ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 180
   dimensions_mm: 154 x 261 x 249 mm (H x W x D)
   chipset: Intel C262
   socket: LGA1700
+  tpm: TPM 2.0
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   socket (LGA1700) from the CPU family'

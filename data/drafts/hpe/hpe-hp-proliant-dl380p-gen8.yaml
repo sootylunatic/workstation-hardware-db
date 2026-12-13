@@ -28,6 +28,46 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Maximum Capacity (LRDIMM) 768GB (24 x 32GB LRDIMM @1066MHz)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HP iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Form Factor Rack (2U)
+    section: HPE form factor
+  - field: form_factor
+    value: 2U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Form Factor Rack (2U)
+    section: HPE form factor
   - field: cpu_support.Xeon E5-2600
     value: true
     status: source_supported
@@ -150,11 +190,17 @@ variants:
     max_capacity_gib: 32
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 1200
   dimensions_mm: 87.3 x 445.5 x 698.5 mm (H x W x D)
   chipset: Intel C600
   socket: LGA2011
+  management:
+  - label: iLO 4
+    name: HP iLO 4
+  chassis_type: rack
+  form_factor: 2U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2603 on p.60 (probable

@@ -1,18 +1,22 @@
 {
  "sha256": "dafb051a7aed5d494d477b32603af7165e1dc7616b18656516028ea8ca00074c",
  "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx80e-sage-se-wifi/techspec/",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-13T09:48:43+00:00",
  "original_verified": true,
  "quotes": [
+  "1:1a6e71bb8a2e841530e3faab",
   "1:4c3f1354effab8323afa172a",
   "1:5c3c2854f24abdf518e6b7ba",
   "1:6a2716441fd44bbadcdf1367",
   "1:6d2bbad4dd47976286b2be2e",
   "1:718072954eda095e6b8a6609",
+  "1:73a1b15bb41e57728a6ff39a",
   "1:75bd042b99636888a3395256",
   "1:78f7e5d193cbc37a1c2d3994",
+  "1:9e0994cf4e93111f6a928a92",
   "1:d78fa066442b74560ccfbd47",
   "1:db6c5237f730f050deba5be3",
-  "1:dc7a32373bd1b1ab0d59aaea"
+  "1:dc7a32373bd1b1ab0d59aaea",
+  "1:e0e89631210e525250a5db41"
  ]
 }

@@ -16,6 +16,41 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.supported_module_types
+    value:
+    - SODIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 159
+    quote: 'computer comes with double data rate 3 synchronous dynamic random access memory (DDR3-
+
+      SDRAM) small outline dual inline memory modules (SODIMMs)'
+    section: System memory modules
+  - field: memory.max_capacity_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 159
+    quote: maximum memory support, you can populate the system board with up to 16-GB of memory
+    section: System maximum memory
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 159
+    quote: ● unbuffered non-ECC PC3-12800 DDR3-1600 MHz-compliant
+    section: Required desktop memory
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 160
+    quote: There are two SODIMM sockets on the system board
+    section: System memory sockets
   - field: form_factor
     value: ULTRA-SLIM DESKTOP
     status: source_supported
@@ -34,6 +69,12 @@ variants:
   form_factor: ULTRA-SLIM DESKTOP
   chassis_type: sff
   dimensions_mm: 66 x 251 x 254 mm (H x W x D)
+  memory:
+    supported_module_types:
+    - SODIMM
+    max_capacity_gib: 16
+    ecc: false
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: hp-cases'

@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-4800 UDIMM module, Max 128 GB, 4 DIMM slots
+    section: QuickSpecs – Memory Type, small form factor column
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: DDR5-4800 UDIMM module, Max 128 GB, 4 DIMM slots
+    section: QuickSpecs – Memory Type, small form factor column
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -40,6 +56,8 @@ variants:
   memory:
     type: DDR5
     max_mts: 4800
+    dimm_slots: 4
+    max_capacity_gib: 128
   form_factor: SFF
   chassis_type: sff
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

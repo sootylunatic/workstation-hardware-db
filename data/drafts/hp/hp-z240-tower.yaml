@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP Z240 Tower
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP Z240 Tower
+    section: HP model name
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -47,6 +63,8 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  form_factor: TOWER
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: max_psu_w ''400 w, 92% efficient, compatible with energy

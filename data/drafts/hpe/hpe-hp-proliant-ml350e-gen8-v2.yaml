@@ -62,6 +62,30 @@ variants:
     - slot: SLOT5
     - slot: SLOT6
   claims:
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum (RDIMM) 192 GB (12 x 16 GB)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HP iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HP iLO 4 On System Management
+    section: Embedded management
   - field: slots.SLOT1.generation
     value: 3
     status: source_supported
@@ -297,11 +321,15 @@ variants:
     dimm_slots: 12
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 16
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 430 x 200 x 630 mm (H x W x D)
   chipset: Intel C600
   socket: LGA1356
+  management:
+  - label: iLO 4
+    name: HP iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA1356) from the CPU family'

@@ -24,6 +24,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Maximum Capacity (LRDIMM) 384GB (12 x 32GB LRDIMM @1333MHz)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HP iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HP iLO 4 On System Management
+    section: Embedded management
   - field: cpu_support.Xeon E5-2400
     value: true
     status: source_supported
@@ -153,6 +177,7 @@ variants:
     max_capacity_gib: 32
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 460
   form_factor: 1U RACK
@@ -160,6 +185,9 @@ variants:
   dimensions_mm: 43.2 x 434.6 x 699 mm (H x W x D)
   chipset: Intel C600
   socket: LGA1356
+  management:
+  - label: iLO 4
+    name: HP iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

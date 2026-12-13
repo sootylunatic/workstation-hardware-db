@@ -32,6 +32,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
   - field: cpu_support.Xeon Scalable Gen1
     value: true
     status: source_supported
@@ -185,6 +201,9 @@ variants:
   dimensions_mm: 87.5 x 445.4 x 634.7 mm (H x W x D)
   chipset: Intel C622
   socket: LGA3647
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from

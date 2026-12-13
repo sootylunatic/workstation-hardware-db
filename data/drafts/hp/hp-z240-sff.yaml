@@ -20,6 +20,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: SFF
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP Z240 SFF
+    section: HP model name
+  - field: chassis_type
+    value: sff
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP Z240 SFF
+    section: HP model name
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -49,6 +65,8 @@ variants:
     type: DDR4
     max_mts: 2133
     ecc: true
+  form_factor: SFF
+  chassis_type: sff
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: max_psu_w ''240 w, 92% efficient, compatible with energy

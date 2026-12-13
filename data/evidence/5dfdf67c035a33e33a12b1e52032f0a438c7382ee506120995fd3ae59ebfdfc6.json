@@ -1,7 +1,7 @@
 {
  "sha256": "5dfdf67c035a33e33a12b1e52032f0a438c7382ee506120995fd3ae59ebfdfc6",
  "url": "https://h10032.www1.hp.com/ctg/Manual/c05350570.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-13T07:29:53Z",
  "original_verified": true,
  "quotes": [
   "18:718072954eda095e6b8a6609",
@@ -9,6 +9,7 @@
   "18:8cd06ac5fca17a667e8997c4",
   "18:c05f224e3ff8bcb01a2066b8",
   "1:d9ae2a818a695d65af5d6425",
+  "60:35ee226405ea10f1951cda45",
   "7:5224dface918391b4e957efa"
  ]
 }

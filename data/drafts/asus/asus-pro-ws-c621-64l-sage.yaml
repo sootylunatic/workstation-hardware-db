@@ -244,6 +244,117 @@ variants:
     quote: 'form factor
 
       ceb'
+  - field: ports.rear usb 3_2 gen1 ports
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen1 ports
+  - field: ports.rear usb 3_2 gen1 ports.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen1 ports
+  - field: ports.rear usb 3_2 gen1 ports.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen1 ports
+  - field: ports.rear usb 3_2 gen1 ports.standard
+    value: USB 3.2 Gen 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen1 ports
+  - field: ports.rear usb 3_2 gen1 ports.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear gigabit lan ports rj45
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x gigabit lan ports (rj45)
+  - field: ports.rear gigabit lan ports rj45.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x gigabit lan ports (rj45)
+  - field: ports.rear gigabit lan ports rj45.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x gigabit lan ports (rj45)
+  - field: ports.rear gigabit lan ports rj45.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear audio jacks 7_1-channel hd audio
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 5 x audio jacks (7.1-channel hd audio)
+  - field: ports.rear audio jacks 7_1-channel hd audio.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 5 x audio jacks (7.1-channel hd audio)
+  - field: ports.rear audio jacks 7_1-channel hd audio.count
+    value: 5
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 5 x audio jacks (7.1-channel hd audio)
+  - field: ports.rear audio jacks 7_1-channel hd audio.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear optical s/pdif output
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif output
+  - field: ports.rear optical s/pdif output.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif output
+  - field: ports.rear optical s/pdif output.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif output
+  - field: ports.rear optical s/pdif output.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
   - field: socket
     value: LGA3647
     status: source_supported
@@ -279,7 +390,29 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: CEB
+  ports:
+  - label: rear usb 3_2 gen1 ports
+    name: usb 3.2 gen1 ports
+    kind: usb
+    count: 4
+    standard: USB 3.2 Gen 1
+    location: rear
+  - label: rear gigabit lan ports rj45
+    name: gigabit lan ports (rj45)
+    kind: rj45
+    count: 2
+    location: rear
+  - label: rear audio jacks 7_1-channel hd audio
+    name: audio jacks (7.1-channel hd audio)
+    kind: audio
+    count: 5
+    location: rear
+  - label: rear optical s/pdif output
+    name: optical s/pdif output
+    kind: audio
+    count: 1
+    location: rear
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  Patterns: asus-techspec-ports, slot-locations. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM)'

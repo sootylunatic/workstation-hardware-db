@@ -16,6 +16,86 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 39
+    quote: Compliance unbuffered non-ECC PC4-21333 DDR4-2666 MHz-compliant
+    section: Required desktop memory
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear DisplayPort
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.name
+    value: DisplayPort monitor connectors
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.kind
+    value: displayport
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.count
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -79,6 +159,7 @@ variants:
     max_capacity_gib: 32
     channels_per_cpu: 2
     supported_module_types: *id001
+    ecc: false
   storage:
   - label: SATA
     kind: sata
@@ -88,6 +169,17 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
+  ports:
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: null
+  - label: Rear DisplayPort
+    name: DisplayPort monitor connectors
+    kind: displayport
+    location: rear
+    count: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

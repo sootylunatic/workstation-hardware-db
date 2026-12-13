@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 43
+    quote: The memory sockets on the system board can be populated with up to two industry-standard SODIMMs
+    section: Manual – Desktop Mini memory
+  - field: memory.max_capacity_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 43
+    quote: maximum memory support, you can populate the system board with up to 16-GB of memory
+    section: Manual – Desktop Mini memory
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -50,6 +66,8 @@ variants:
     type: DDR3
     max_mts: 1600
     supported_module_types: *id001
+    dimm_slots: 2
+    max_capacity_gib: 16
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

@@ -16,6 +16,64 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP EliteDesk 800 G4 Tower
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HP EliteDesk 800 G4 Tower
+    section: HP model name
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: DDR4-2666 (Transfer rates up to 2666 MT/s), 64 GB, 4 DIMM
+    section: QuickSpecs – Memory Type, tower column
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 115
+    quote: 128GB memory (4 x 32GB) on 800 G4 TWR
+    section: QuickSpecs – Summary of Changes
+  - field: storage.M.2 SSD.kind
+    value: m2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: (2) internal M.2 SSD storage (2230 or 2280 connector)
+    section: QuickSpecs – TOWER overview, slots
+  - field: storage.M.2 SSD.count
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: (2) internal M.2 SSD storage (2230 or 2280 connector)
+    section: QuickSpecs – TOWER overview, slots
+  - field: storage.M.2 SSD.form_factors
+    value:
+    - '2230'
+    - '2280'
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: (2) internal M.2 SSD storage (2230 or 2280 connector)
+    section: QuickSpecs – TOWER overview, slots
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -33,6 +91,17 @@ variants:
   memory:
     type: DDR4
     max_mts: 4000
+    dimm_slots: 4
+    max_capacity_gib: 128
+  form_factor: TOWER
+  chassis_type: tower
+  storage:
+  - label: M.2 SSD
+    kind: m2
+    count: 2
+    form_factors:
+    - '2230'
+    - '2280'
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: dimensions ''dimensions (w x h x d) 5.04

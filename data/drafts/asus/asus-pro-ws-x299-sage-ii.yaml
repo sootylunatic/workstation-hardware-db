@@ -91,6 +91,216 @@ variants:
     source: doc
     page: 1
     quote: chipset intel® x299
+  - field: ports.rear usb 3_2 gen 2teal bluetype-a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2(teal blue)type-a
+  - field: ports.rear usb 3_2 gen 2teal bluetype-a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2(teal blue)type-a
+  - field: ports.rear usb 3_2 gen 2teal bluetype-a.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2(teal blue)type-a
+  - field: ports.rear usb 3_2 gen 2teal bluetype-a.standard
+    value: USB 3.2 Gen 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2(teal blue)type-a
+  - field: ports.rear usb 3_2 gen 2teal bluetype-a.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear usb 3_2 gen 1 blue
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 6 x usb 3.2 gen 1 (blue)
+  - field: ports.rear usb 3_2 gen 1 blue.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 6 x usb 3.2 gen 1 (blue)
+  - field: ports.rear usb 3_2 gen 1 blue.count
+    value: 6
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 6 x usb 3.2 gen 1 (blue)
+  - field: ports.rear usb 3_2 gen 1 blue.standard
+    value: USB 3.2 Gen 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 6 x usb 3.2 gen 1 (blue)
+  - field: ports.rear usb 3_2 gen 1 blue.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear usb 3_2 gen 2 blackusb type-ctm
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2 (black)usb type-ctm,
+  - field: ports.rear usb 3_2 gen 2 blackusb type-ctm.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2 (black)usb type-ctm,
+  - field: ports.rear usb 3_2 gen 2 blackusb type-ctm.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2 (black)usb type-ctm,
+  - field: ports.rear usb 3_2 gen 2 blackusb type-ctm.standard
+    value: USB 3.2 Gen 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2 (black)usb type-ctm,
+  - field: ports.rear usb 3_2 gen 2 blackusb type-ctm.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear usb 2_0 one port can be switched to usb bios flashback
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 2.0 (one port can be switched to usb bios flashbacktm)
+  - field: ports.rear usb 2_0 one port can be switched to usb bios flashback.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 2.0 (one port can be switched to usb bios flashbacktm)
+  - field: ports.rear usb 2_0 one port can be switched to usb bios flashback.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 2.0 (one port can be switched to usb bios flashbacktm)
+  - field: ports.rear usb 2_0 one port can be switched to usb bios flashback.standard
+    value: USB 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 2.0 (one port can be switched to usb bios flashbacktm)
+  - field: ports.rear usb 2_0 one port can be switched to usb bios flashback.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear lan rj45 ports
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x lan (rj45) port(s)
+  - field: ports.rear lan rj45 ports.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x lan (rj45) port(s)
+  - field: ports.rear lan rj45 ports.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x lan (rj45) port(s)
+  - field: ports.rear lan rj45 ports.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear optical s/pdif out
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif out
+  - field: ports.rear optical s/pdif out.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif out
+  - field: ports.rear optical s/pdif out.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif out
+  - field: ports.rear optical s/pdif out.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear 8-channel audio i/o
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 8-channel audio i/o
+  - field: ports.rear 8-channel audio i/o.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 8-channel audio i/o
+  - field: ports.rear 8-channel audio i/o.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 8-channel audio i/o
+  - field: ports.rear 8-channel audio i/o.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
   - field: socket
     value: LGA2066
     status: source_supported
@@ -111,8 +321,48 @@ variants:
     dimm_slots: 8
   form_factor: CEB
   chipset: Intel X299
+  ports:
+  - label: rear usb 3_2 gen 2teal bluetype-a
+    name: usb 3.2 gen 2(teal blue)type-a
+    kind: usb_a
+    count: 1
+    standard: USB 3.2 Gen 2
+    location: rear
+  - label: rear usb 3_2 gen 1 blue
+    name: usb 3.2 gen 1 (blue)
+    kind: usb
+    count: 6
+    standard: USB 3.2 Gen 1
+    location: rear
+  - label: rear usb 3_2 gen 2 blackusb type-ctm
+    name: usb 3.2 gen 2 (black)usb type-ctm
+    kind: usb
+    count: 1
+    standard: USB 3.2 Gen 2
+    location: rear
+  - label: rear usb 2_0 one port can be switched to usb bios flashback
+    name: usb 2.0 (one port can be switched to usb bios flashback)
+    kind: usb
+    count: 4
+    standard: USB 2.0
+    location: rear
+  - label: rear lan rj45 ports
+    name: lan (rj45) port(s)
+    kind: rj45
+    count: 2
+    location: rear
+  - label: rear optical s/pdif out
+    name: optical s/pdif out
+    kind: audio
+    count: 1
+    location: rear
+  - label: rear 8-channel audio i/o
+    name: 8-channel audio i/o
+    kind: audio
+    count: 1
+    location: rear
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA2066)
-  from the CPU family'
+  Patterns: asus-techspec-ports, dell-spec-table. From the CPU vendor''s family specification:
+  socket (LGA2066) from the CPU family'

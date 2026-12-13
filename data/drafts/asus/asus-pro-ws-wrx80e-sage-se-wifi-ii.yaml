@@ -296,6 +296,117 @@ variants:
     source: doc
     page: 1
     quote: chipset amd wrx80 chipset
+  - field: ports.rear usb 3_2 gen 2x2 ports 1 x usb type-c
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2x2 port(s) (1 x usb type-c®)
+  - field: ports.rear usb 3_2 gen 2x2 ports 1 x usb type-c.kind
+    value: usb_c
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2x2 port(s) (1 x usb type-c®)
+  - field: ports.rear usb 3_2 gen 2x2 ports 1 x usb type-c.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2x2 port(s) (1 x usb type-c®)
+  - field: ports.rear usb 3_2 gen 2x2 ports 1 x usb type-c.standard
+    value: USB 3.2 Gen 2x2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 3.2 gen 2x2 port(s) (1 x usb type-c®)
+  - field: ports.rear usb 3_2 gen 2x2 ports 1 x usb type-c.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear intel x550-at2 dual 10gb ethernet ports
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x intel® x550-at2 dual 10gb ethernet ports
+  - field: ports.rear intel x550-at2 dual 10gb ethernet ports.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x intel® x550-at2 dual 10gb ethernet ports
+  - field: ports.rear intel x550-at2 dual 10gb ethernet ports.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x intel® x550-at2 dual 10gb ethernet ports
+  - field: ports.rear intel x550-at2 dual 10gb ethernet ports.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear audio jacks
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 5 x audio jacks
+  - field: ports.rear audio jacks.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 5 x audio jacks
+  - field: ports.rear audio jacks.count
+    value: 5
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 5 x audio jacks
+  - field: ports.rear audio jacks.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
+  - field: ports.rear optical s/pdif out port
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif out port
+  - field: ports.rear optical s/pdif out port.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif out port
+  - field: ports.rear optical s/pdif out port.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x optical s/pdif out port
+  - field: ports.rear optical s/pdif out port.location
+    value: rear
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.1): read from the table layout'
   - field: socket
     value: SWRX8
     status: source_supported
@@ -323,7 +434,29 @@ variants:
     notes: auto-draft; label is generic, count not stated
   form_factor: EATX
   chipset: AMD WRX80
+  ports:
+  - label: rear usb 3_2 gen 2x2 ports 1 x usb type-c
+    name: usb 3.2 gen 2x2 port(s) (1 x usb type-c)
+    kind: usb_c
+    count: 1
+    standard: USB 3.2 Gen 2x2
+    location: rear
+  - label: rear intel x550-at2 dual 10gb ethernet ports
+    name: intel x550-at2 dual 10gb ethernet ports
+    kind: rj45
+    count: 2
+    location: rear
+  - label: rear audio jacks
+    name: audio jacks
+    kind: audio
+    count: 5
+    location: rear
+  - label: rear optical s/pdif out port
+    name: optical s/pdif out port
+    kind: audio
+    count: 1
+    location: rear
   socket: SWRX8
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  Patterns: asus-groups, asus-techspec-ports, dell-spec-table. Slot labels PCIE1..n
+  are DERIVED (document order); the source lists slot groups without labels'

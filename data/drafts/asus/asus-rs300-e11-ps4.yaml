@@ -35,6 +35,10 @@ variants:
     - slot: PCIE1
     - slot: PCIE2
     - slot: PCIE3
+    requirements:
+      other:
+      - 'manual covers 2 models (RS300-E11-PS4, RS300-E11-RS4): slot set not verified
+        for this model (auto-draft)'
   claims:
   - field: slots.PCIE1.generation
     value: 4
@@ -173,7 +177,7 @@ variants:
     page: 2
     quote: socket lga 1200
   - field: topologies.all-slots
-    value: sha256:3dd8cb3e83f376fa
+    value: sha256:fbf99e753b80766a
     status: unverified
     method: parser
   memory:
@@ -193,6 +197,6 @@ variants:
   form_factor: 1U
   dimensions_mm: 497 x 439.5 x 44 mm (as stated, axis order not given)
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

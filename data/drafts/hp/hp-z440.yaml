@@ -24,6 +24,33 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel C612
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: Intel Series C612 chipset
+    section: Manual – Z440 specifications
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: Up to 128 GB system memory (16 GB DIMMs)
+    section: Manual – Z440 memory technology
+  - field: power.psu_watts
+    value:
+    - 525
+    - 700
+    status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: 700 W Gold, 90% efficient, wide-ranging, active Power Factor Correction, two auxiliary dongles on two 12V rails,
+      ERP 0.5W, Built-in-Self Test (BIST) ● 525 W Bronze, 85% efficient
+    section: Manual – Z440 power supply
   - field: cpu_support.Xeon E5-1600
     value: true
     status: source_supported
@@ -109,9 +136,14 @@ variants:
     ecc: true
     dimm_slots: 8
     supported_module_types: *id001
+    max_module_gib: 16
   power:
     max_psu_w: 700
+    psu_watts:
+    - 525
+    - 700
   socket: LGA2011
+  chipset: Intel C612
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: socket (LGA2011) from the

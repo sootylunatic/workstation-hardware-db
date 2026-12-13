@@ -60,6 +60,22 @@ variants:
       - 'document describes riser slots (p.46: ''riser slot''); slot-to-riser mapping
         not verified (auto-draft)'
   claims:
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
   - field: slots.SLOT2.generation
     value: 5
     status: source_supported
@@ -307,6 +323,9 @@ variants:
   chassis_type: rack
   dimensions_mm: 87.5 x 448 x 646 mm (H x W x D)
   socket: SP5
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM)'

@@ -16,6 +16,31 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 64 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
+  - field: memory.max_capacity_gib
+    value: 64
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 64 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
+  - field: memory.supported_module_types
+    value:
+    - SODIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 64 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
   - field: cpu_support.Ryzen 4000
     value: true
     status: source_supported
@@ -56,6 +81,10 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
+    dimm_slots: 2
+    max_capacity_gib: 64
+    supported_module_types:
+    - SODIMM
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

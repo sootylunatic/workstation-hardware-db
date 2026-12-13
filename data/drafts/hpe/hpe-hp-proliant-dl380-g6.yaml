@@ -24,6 +24,38 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel 5520
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Chipset Chipset Chipset Chipset Intel® 5520 Chipset
+    section: Platform chipset
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum (RDIMM) 192GB (12 x 16GB)
+    section: Maximum memory population
+  - field: chassis_type
+    value: rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: Form Factor Form Factor Form Factor Form Factor Rack (2U)
+    section: HPE form factor
+  - field: form_factor
+    value: 2U Rack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: Form Factor Form Factor Form Factor Form Factor Rack (2U)
+    section: HPE form factor
   - field: cpu_support.Xeon 5500
     value: true
     status: source_supported
@@ -112,9 +144,13 @@ variants:
     dimm_slots: 18
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 16
   power:
     max_psu_w: 1200
   dimensions_mm: 85.9 x 445.5 x 692.2 mm (H x W x D)
+  chipset: Intel 5520
+  chassis_type: rack
+  form_factor: 2U Rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

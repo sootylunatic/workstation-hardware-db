@@ -24,20 +24,20 @@ rackes munkaállomás munkaállomás marad; a fizikai alakot a ház és a formá
 aktuális számokat az oldal mutatja. Hiányzik egy gép? Nyiss egy **„Új termék”** issue-t.
 
 <!-- coverage:start -->
-Állapot: 2026-12-11.
+Állapot: 2026-12-13.
 
 | Gyártó | Rekord | Lefedettség | Kitöltöttség | Ellenőrizve |
 |---|--:|---|---|---|
 | Dell | 506 | `██░░░░░░░░` 16% | `███░░░░░░░` 26% | `░░░░░░░░░░` 0% |
-| HP | 212 | `█░░░░░░░░░` 10% | `██░░░░░░░░` 21% | `░░░░░░░░░░` 0% |
+| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 23% | `░░░░░░░░░░` 0% |
 | Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
 | Supermicro | 634 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
 | ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
 | GIGABYTE | 97 | `░░░░░░░░░░` 0% | `██████░░░░` 60% | `░░░░░░░░░░` 1% |
-| ASUS | 123 | `███░░░░░░░` 30% | `██████░░░░` 65% | `░░░░░░░░░░` 0% |
+| ASUS | 684 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
 | MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |
-| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 51% | `░░░░░░░░░░` 0% |
+| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
 | TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 80% | `░░░░░░░░░░` 0% |
 
 *Lefedettség*: részletes rekordok a gyártónkénti 50 darabos célhoz mérve. *Kitöltöttség*: a mezőcsoportok (PCIe, memória, CPU, chipset, tárolók; rendszereknél a ház és a tápellátás is) hányadát igazolja a dokumentumban megtalált idézet vagy emberi ellenőrzés. *Ellenőrizve*: a karbantartó által mezőnként ellenőrzött rekordok; a többi automatikus vázlat.

@@ -16,6 +16,126 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: ports.Front USB-C
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: (3) USB Type-C charging port (8)
+    section: Front panel components
+  - field: ports.Front USB-C.name
+    value: USB Type-C charging port
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: (3) USB Type-C charging port (8)
+    section: Front panel components
+  - field: ports.Front USB-C.kind
+    value: usb_c
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: (3) USB Type-C charging port (8)
+    section: Front panel components
+  - field: ports.Front USB-C.location
+    value: front
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: (3) USB Type-C charging port (8)
+    section: Front panel components
+  - field: ports.Front USB-C.count
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: (3) USB Type-C charging port (8)
+    section: Front panel components
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (3) RJ-45 (network) jack (8)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (3) RJ-45 (network) jack (8)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (3) RJ-45 (network) jack (8)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (3) RJ-45 (network) jack (8)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.count
+    value: 8
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (3) RJ-45 (network) jack (8)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (5) DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.name
+    value: DisplayPort monitor connectors
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (5) DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.kind
+    value: displayport
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (5) DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (5) DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.count
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: (5) DisplayPort monitor connectors (2)
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -66,6 +186,22 @@ variants:
   form_factor: SFF
   chassis_type: sff
   dimensions_mm: 95 x 270 x 300 mm (H x W x D)
+  ports:
+  - label: Front USB-C
+    name: USB Type-C charging port
+    kind: usb_c
+    location: front
+    count: 8
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: 8
+  - label: Rear DisplayPort
+    name: DisplayPort monitor connectors
+    kind: displayport
+    location: rear
+    count: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, hp-cases'

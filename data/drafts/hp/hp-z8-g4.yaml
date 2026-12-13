@@ -24,6 +24,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 24
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Memory slots 24 DIMM
+    section: System memory sockets
+  - field: memory.max_capacity_gib
+    value: 3072
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Maximum memory 3 TB DDR4-2666 ECC SDRAM; 1.5 TB DDR4-2933 ECC SDRAM
+    section: System maximum memory
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Maximum memory 3 TB DDR4-2666 ECC SDRAM; 1.5 TB DDR4-2933 ECC SDRAM
+    section: System maximum memory
   - field: cpu_support.Xeon Scalable Gen2
     value: true
     status: source_supported
@@ -83,6 +107,9 @@ variants:
   memory:
     type: DDR4
     max_mts: 2933
+    dimm_slots: 24
+    max_capacity_gib: 3072
+    ecc: true
   power:
     max_psu_w: 1700
   chipset: Intel C622

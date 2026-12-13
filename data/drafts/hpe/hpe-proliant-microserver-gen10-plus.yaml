@@ -24,6 +24,38 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Memory Protection • ECC
+    section: Memory protection
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Maximum Capacity 32GB (2 x 16GB UDIMM @2666 MT/s)
+    section: Maximum memory population
   - field: cpu_support.Xeon E-2200
     value: true
     status: source_supported
@@ -131,11 +163,16 @@ variants:
     max_capacity_gib: 32
     channels_per_cpu: 2
     supported_module_types: *id001
+    ecc: true
+    max_module_gib: 16
   power:
     max_psu_w: 180
   dimensions_mm: 118.9 x 245 x 245 mm (H x W x D)
   chipset: Intel C242
   socket: LGA1151
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels

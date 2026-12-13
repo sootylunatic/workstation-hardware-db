@@ -20,6 +20,14 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: chipset
+    value: Intel 5520
+    status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: Chipset Chipset Chipset Chipset Intel® 5520
+    section: Platform chipset
   - field: cpu_support.Xeon 5500
     value: true
     status: source_supported
@@ -141,6 +149,7 @@ variants:
     max_psu_w: 1250
   dimensions_mm: 444 x 203 x 525 mm (H x W x D)
   socket: LGA1366
+  chipset: Intel 5520
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 1067 on p.18 (probable document

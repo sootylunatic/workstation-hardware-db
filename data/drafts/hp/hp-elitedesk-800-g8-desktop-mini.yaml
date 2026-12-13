@@ -20,6 +20,31 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200, 64 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
+  - field: memory.max_capacity_gib
+    value: 64
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200, 64 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
+  - field: memory.supported_module_types
+    value:
+    - SODIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 17
+    quote: DDR4-3200, 64 GB, 2 SODIMM
+    section: QuickSpecs – Memory Type, desktop mini column
   - field: cpu_support.Core Gen11
     value: true
     status: source_supported
@@ -76,6 +101,10 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
+    dimm_slots: 2
+    max_capacity_gib: 64
+    supported_module_types:
+    - SODIMM
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
   socket: LGA1200

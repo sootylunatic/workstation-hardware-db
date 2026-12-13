@@ -37,6 +37,30 @@ variants:
     slots:
     - slot: SLOT9
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Maximum Capacity (LRIDMM) 768GB (24 x 32GB LRDIMM @1866MHz)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HP iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HP iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HP iLO 4 On System Management
+    section: Embedded management
   - field: slots.SLOT9.generation
     value: 3
     status: source_supported
@@ -189,6 +213,7 @@ variants:
     max_mts: 1866
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 1200
   form_factor: TOWER
@@ -196,6 +221,9 @@ variants:
   dimensions_mm: 462 x 218 x 740 mm (H x W x D)
   chipset: Intel C600
   socket: LGA2011
+  management:
+  - label: iLO 4
+    name: HP iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. Not recorded: nonstandard memory speed
   2603 on p.51 (probable document typo); nonstandard memory speed 2620 on p.51 (probable

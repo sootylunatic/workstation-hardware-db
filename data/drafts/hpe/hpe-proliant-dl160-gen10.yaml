@@ -44,6 +44,22 @@ variants:
       - 'document describes riser slots (p.9: ''riser slot''); slot-to-riser mapping
         not verified (auto-draft)'
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
   - field: slots.SLOT2.generation
     value: 3
     status: source_supported
@@ -227,6 +243,9 @@ variants:
   dimensions_mm: 42.9 x 434.6 x 614.9 mm (H x W x D)
   chipset: Intel C622
   socket: LGA3647
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, supermicro. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

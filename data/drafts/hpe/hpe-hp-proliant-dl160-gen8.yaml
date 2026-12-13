@@ -28,6 +28,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: Maximum (LRDIMM) 768 GB (24 x 32 GB)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HPE iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
   - field: cpu_support.Xeon E5-2600
     value: true
     status: source_supported
@@ -127,9 +151,13 @@ variants:
     max_capacity_gib: 768
     supported_module_types: *id001
     ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 500
   socket: LGA2011
+  management:
+  - label: iLO 4
+    name: HPE iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 2603 on p.49 (probable document

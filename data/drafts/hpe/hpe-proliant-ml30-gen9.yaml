@@ -20,6 +20,30 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: Maximum Capacity (UDIMM) 64GB (4 x 16GB UDIMM @2400MHz)
+    section: Maximum memory population
+  - field: management.iLO 4
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
+  - field: management.iLO 4.name
+    value: HPE iLO 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 4 On System Management
+    section: Embedded management
   - field: cpu_support.Xeon E3-1200
     value: true
     status: source_supported
@@ -125,6 +149,7 @@ variants:
     dimm_slots: 4
     max_capacity_gib: 64
     supported_module_types: *id001
+    max_module_gib: 16
   storage:
   - label: SATA
     kind: sata
@@ -139,6 +164,9 @@ variants:
   dimensions_mm: 368.2 x 175 x 475.2 mm (H x W x D)
   chipset: Intel C236
   socket: LGA1155
+  management:
+  - label: iLO 4
+    name: HPE iLO 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA1155)

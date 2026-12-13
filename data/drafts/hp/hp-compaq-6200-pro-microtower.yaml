@@ -16,6 +16,31 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.max_capacity_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 143
+    quote: maximum memory support, you can populate the system board with up to 16-GB of memory
+    section: Manual – Memory, chassis-specific chapter
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 143
+    quote: unbuffered non-ECC PC3-8500 DDR3-1066 MHz-compliant
+    section: Manual – Memory, chassis-specific chapter
+  - field: memory.supported_module_types
+    value:
+    - UDIMM
+    status: source_supported
+    method: llm
+    source: doc
+    page: 143
+    quote: industry-standard 240-pin ● unbuffered non-ECC PC3-8500 DDR3-1066 MHz-compliant
+    section: Manual – Memory, chassis-specific chapter
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -63,6 +88,10 @@ variants:
     type: DDR3
     max_mts: 1333
     dimm_slots: 4
+    max_capacity_gib: 16
+    ecc: false
+    supported_module_types:
+    - UDIMM
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
   dimensions_mm: 377 x 177 x 431 mm (H x W x D)

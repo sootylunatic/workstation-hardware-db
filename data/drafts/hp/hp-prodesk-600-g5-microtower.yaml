@@ -16,6 +16,46 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: (7) RJ-45 (network) jack (3)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: (7) RJ-45 (network) jack (3)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: (7) RJ-45 (network) jack (3)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: (7) RJ-45 (network) jack (3)
+    section: Rear panel components
+  - field: ports.Rear RJ-45.count
+    value: 3
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: (7) RJ-45 (network) jack (3)
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -57,6 +97,12 @@ variants:
     supported_module_types: *id001
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
+  ports:
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: 3
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

@@ -24,6 +24,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: management.iLO 7
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
+  - field: management.iLO 7.name
+    value: HPE iLO 7
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: HPE iLO 7 ASIC
+    section: Embedded management
   - field: cpu_support.EPYC 9005
     value: true
     status: source_supported
@@ -128,6 +144,9 @@ variants:
   form_factor: 2U RACK
   chassis_type: rack
   socket: SP5
+  management:
+  - label: iLO 7
+    name: HPE iLO 7
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

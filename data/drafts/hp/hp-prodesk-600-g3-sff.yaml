@@ -16,6 +16,126 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.ecc
+    value: false
+    status: source_supported
+    method: llm
+    source: doc
+    page: 34
+    quote: ● Unbuffered non-ECC PC4-19200 DDR4-2400 MHz-compliant
+    section: Required desktop memory
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 35
+    quote: There are four memory sockets on the system board
+    section: System memory sockets
+  - field: ports.Front USB-C
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: USB Type-C charging port
+    section: Front panel components
+  - field: ports.Front USB-C.name
+    value: USB Type-C charging port
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: USB Type-C charging port
+    section: Front panel components
+  - field: ports.Front USB-C.kind
+    value: usb_c
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: USB Type-C charging port
+    section: Front panel components
+  - field: ports.Front USB-C.location
+    value: front
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: USB Type-C charging port
+    section: Front panel components
+  - field: ports.Rear RJ-45
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.name
+    value: RJ-45 (network) jack
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.kind
+    value: rj45
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear RJ-45.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: RJ-45 (network) jack
+    section: Rear panel components
+  - field: ports.Rear DisplayPort
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.name
+    value: DisplayPort monitor connectors
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.kind
+    value: displayport
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.location
+    value: rear
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
+  - field: ports.Rear DisplayPort.count
+    value: 2
+    status: source_supported
+    method: llm
+    source: doc
+    page: 11
+    quote: DisplayPort monitor connectors (2)
+    section: Rear panel components
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -77,6 +197,8 @@ variants:
     type: DDR4
     max_mts: 2400
     max_capacity_gib: 64
+    ecc: false
+    dimm_slots: 4
   storage:
   - label: SATA
     kind: sata
@@ -89,6 +211,22 @@ variants:
   form_factor: SFF
   chassis_type: sff
   dimensions_mm: 95 x 270 x 296 mm (H x W x D)
+  ports:
+  - label: Front USB-C
+    name: USB Type-C charging port
+    kind: usb_c
+    location: front
+    count: null
+  - label: Rear RJ-45
+    name: RJ-45 (network) jack
+    kind: rj45
+    location: rear
+    count: null
+  - label: Rear DisplayPort
+    name: DisplayPort monitor connectors
+    kind: displayport
+    location: rear
+    count: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, hp-cases'

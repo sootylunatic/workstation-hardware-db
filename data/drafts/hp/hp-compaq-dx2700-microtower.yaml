@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: form_factor
+    value: TOWER (MICROTOWER)
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP Compaq dx2700 MT
+    section: HP model name
+  - field: chassis_type
+    value: tower
+    status: source_supported
+    method: llm
+    source: doc
+    page: 1
+    quote: HP Compaq dx2700 MT
+    section: HP model name
   - field: storage.SATA.count
     value: 1
     status: source_supported
@@ -30,6 +46,8 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  form_factor: TOWER (MICROTOWER)
+  chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: form_factor ''hp compaq dx2700 mt/dx2708

@@ -32,6 +32,30 @@ variants:
     slots:
     - slot: SLOT2
   claims:
+  - field: tpm
+    value: TPM 2.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 2
+    quote: Embedded TPM 2.0
+    section: Embedded TPM
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
   - field: slots.SLOT2.generation
     value: 4
     status: source_supported
@@ -162,6 +186,10 @@ variants:
     max_psu_w: 1000
   dimensions_mm: 42.9 x 441.6 x 431.8 mm (H x W x D)
   socket: LGA4189
+  tpm: TPM 2.0
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM); socket (LGA4189) from the CPU family'

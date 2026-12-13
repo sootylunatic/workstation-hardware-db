@@ -33,6 +33,78 @@ variants:
     slots:
     - slot: SLOT1
   claims:
+  - field: network.Embedded Ethernet
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: − Embedded 1GbE 4-port NIC with support of PCIe and OCP NICs.
+    section: Embedded network
+  - field: network.Embedded Ethernet.name
+    value: Embedded 1GbE 4-port NIC
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: − Embedded 1GbE 4-port NIC with support of PCIe and OCP NICs.
+    section: Embedded network
+  - field: network.Embedded Ethernet.kind
+    value: onboard
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: − Embedded 1GbE 4-port NIC with support of PCIe and OCP NICs.
+    section: Embedded network
+  - field: network.Embedded Ethernet.speed_gbps
+    value: 1.0
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: − Embedded 1GbE 4-port NIC with support of PCIe and OCP NICs.
+    section: Embedded network
+  - field: network.Embedded Ethernet.ports
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: − Embedded 1GbE 4-port NIC with support of PCIe and OCP NICs.
+    section: Embedded network
+  - field: management.iLO 6
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: management.iLO 6.name
+    value: HPE iLO 6
+    status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: HPE iLO 6 ASIC
+    section: Embedded management
+  - field: memory.ecc
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: Memory Protection − ECC
+    section: Memory protection
+  - field: memory.max_module_gib
+    value: 32
+    status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: Maximum Capacity (UDIMM) 128 GB (4 x 32 GB UDIMM @ 4400 MT/s)
+    section: Maximum memory population
   - field: slots.SLOT1.generation
     value: 5
     status: source_supported
@@ -196,6 +268,8 @@ variants:
     max_capacity_gib: 128
     channels_per_cpu: 2
     supported_module_types: *id001
+    ecc: true
+    max_module_gib: 32
   power:
     max_psu_w: 1000
   form_factor: 1U RACK
@@ -203,6 +277,15 @@ variants:
   dimensions_mm: 43.2 x 434.6 x 378.4 mm (H x W x D)
   chipset: Intel C262
   socket: LGA1700
+  network:
+  - label: Embedded Ethernet
+    name: Embedded 1GbE 4-port NIC
+    kind: onboard
+    speed_gbps: 1.0
+    ports: 4
+  management:
+  - label: iLO 6
+    name: HPE iLO 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   socket (LGA1700) from the CPU family'

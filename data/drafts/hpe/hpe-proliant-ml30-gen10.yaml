@@ -54,6 +54,30 @@ variants:
     - slot: SLOT3
     - slot: SLOT4
   claims:
+  - field: management.iLO 5
+    value: true
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: management.iLO 5.name
+    value: HPE iLO 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: HPE iLO 5 ASIC
+    section: Embedded management
+  - field: memory.max_module_gib
+    value: 16
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Maximum Capacity (UDIMM) 64GB (4 x 16GB UDIMM @2666 MT/s)
+    section: Maximum memory population
   - field: slots.SLOT1.generation
     value: 3
     status: source_supported
@@ -353,6 +377,7 @@ variants:
     ecc: true
     dimm_slots: 4
     supported_module_types: *id001
+    max_module_gib: 16
   storage:
   - label: M.2
     kind: m2
@@ -375,6 +400,9 @@ variants:
   dimensions_mm: 368.3 x 175 x 475 mm (H x W x D)
   chipset: Intel C246
   socket: LGA1151
+  management:
+  - label: iLO 5
+    name: HPE iLO 5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   Patterns: dell-spec-table, slot-number-table. From the CPU vendor''s family specification:
   socket (LGA1151) from the CPU family'

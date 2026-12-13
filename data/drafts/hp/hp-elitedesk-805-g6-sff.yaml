@@ -16,6 +16,22 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.dimm_slots
+    value: 4
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 128 GB, 4 DIMM
+    section: QuickSpecs – Memory Type, small form factor column
+  - field: memory.max_capacity_gib
+    value: 128
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: DDR4-3200 (Transfer rates up to 3200 MT/s), 128 GB, 4 DIMM
+    section: QuickSpecs – Memory Type, small form factor column
   - field: form_factor
     value: SFF
     status: source_supported
@@ -25,6 +41,9 @@ variants:
     quote: hp elitedesk 805 g6 small form factor business pc
   form_factor: SFF
   chassis_type: sff
+  memory:
+    dimm_slots: 4
+    max_capacity_gib: 128
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: form_factor ''hp elitedesk 805 g6 desktop
