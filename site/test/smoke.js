@@ -29,6 +29,19 @@ function boot(hash) {
 }
 const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
 
+// CPU maker facet: family / processor names first, socket name only as a fallback
+{
+  const F = require(path.resolve(dir, "facets.js")).BY_KEY.cpu_maker;
+  const row = (v) => ({ entry: { record: { variants: [{ id: "v", ...v }] }, derived: {} }, variant: "v" });
+  const cases = [[{ cpu_support: [{ family: "EPYC 9004" }] }, "AMD"], [{ cpu_options: [{ name: "Core i5-13500" }] }, "Intel"],
+    [{ socket: "LGA1718" }, "AMD"], [{ socket: "LGA4677" }, "Intel"], [{ socket: "LGA4926" }, ""],
+    [{ cpu_options: [{ name: "PRO A10-9700E" }] }, "AMD"], [{ cpu_support: [{ family: "NVIDIA Grace" }] }, "NVIDIA"], [{}, ""]];
+  for (const [v, want] of cases) {
+    const got = F.get(row(v)).join("+");
+    if (got !== want) fail(`cpu_maker ${JSON.stringify(v)}: ${got} != ${want}`);
+  }
+}
+
 (async () => {
   let w = await boot("#browse=0");
   let d = w.document;

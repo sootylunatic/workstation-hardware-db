@@ -31,6 +31,22 @@
     return t.length ? "mc_unbuffered" : null;
   }
 
+  // CPU maker, from the CPU families and processor names of the record, else from an unambiguous socket name
+  // (LGA sockets are Intel's except AMD's LGA1718 = AM5, LGA4094 = SP3, LGA6096 = SP5, LGA4844 = SP6 and Ampere's LGA4926)
+  const CPU_MAKERS = [["Intel", /\b(xeon|core|pentium|celeron|atom|intel)\b|^(ald-|twl-)?n\d{2,3}\b/i],
+    ["AMD", /\b(epyc|ryzen|threadripper|opteron|athlon|amd)\b|\ba(4|6|8|9|10|12)-\d{4}/i], ["NVIDIA", /\b(nvidia|grace)\b/i],
+    ["Ampere", /\b(ampere|altra)\b/i], ["Qualcomm", /\b(snapdragon|qualcomm)\b/i]];
+  const AMD_SOCKETS = /^(am4|am5|sp3|sp5|sp6|sp7|str5|swrx8|strx4|tr4|lga1718|lga4094|lga6096|lga4844)$/i;
+  function cpuMakers(v) {
+    const names = [...(v.cpu_support || []).map((c) => c.family), ...(v.cpu_options || []).map((c) => c.name)];
+    const found = uniq(names.flatMap((n) => CPU_MAKERS.filter(([, re]) => re.test(n || "")).map(([m]) => m)));
+    if (found.length) return found;
+    const s = v.socket || "";
+    if (AMD_SOCKETS.test(s)) return ["AMD"];
+    if (/^lga\d/i.test(s) && !/^lga4926/i.test(s)) return ["Intel"];
+    return [];
+  }
+
   // key, group, kind ("set" | "min"), value(s) of a row, threshold list for "min", sort for "set"
   const FACETS = [
     { key: "vendor", group: "general", kind: "set", get: (r) => [r.entry.record.manufacturer] },
@@ -43,6 +59,7 @@
       const miss = Object.entries(cov).filter(([, ok]) => !ok).map(([g]) => g);
       return Object.keys(cov).length ? (miss.length ? miss : ["complete"]) : [];
     } },
+    { key: "cpu_maker", group: "cpu", kind: "set", get: (r) => cpuMakers(variantOf(r)) },
     { key: "socket", group: "cpu", kind: "set", get: (r) => [variantOf(r).socket] },
     { key: "cpu_count", group: "cpu", kind: "set", sort: "num", get: (r) => [variantOf(r).cpu_socket_count] },
     { key: "cpu_family", group: "cpu", kind: "set", get: (r) => (variantOf(r).cpu_support || []).map((c) => c.family) },
