@@ -10,7 +10,7 @@
   const LANGS = ["en", "de", "hu"];  // primary language first
   const ISSUE_FORM = { en: "1-data-error-en.yml", de: "3-data-error-de.yml", hu: "5-data-error-hu.yml" };
   const DEFAULTS = { lang: "en", min_slots: 2, min_lanes: 16, min_gen: 4, mode: "strict", direct: 0, ev: 0,
-                     cond: 1, unk: 0, cat: "", vendor: "", text: "", browse: 0, f: "", item: "" };
+                     cond: 1, unk: 0, cat: "", vendor: "", text: "", browse: 1, f: "", item: "" };  // opens on Browse: every model
   const S = Object.assign({}, DEFAULTS);
   const compare = [], moreOpen = new Set(), closedGroups = new Set();
   let catalog = null, rows = [], filtersOpen = null, lastBase = [], currentRows = [], nResults = 0;

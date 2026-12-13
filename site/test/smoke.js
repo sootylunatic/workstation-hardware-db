@@ -30,7 +30,7 @@ function boot(hash) {
 const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
 
 (async () => {
-  let w = await boot("");
+  let w = await boot("#browse=0");
   let d = w.document;
   const cards = d.querySelectorAll("article.card");
   const count = d.querySelector(".count").textContent;
@@ -73,7 +73,7 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   console.log("market:", m.join("  "));
 
   // XSS probe: search for the hostile record, open its details
-  w = await boot("#min_slots=1&min_lanes=8&min_gen=3&unk=1&text=evil");
+  w = await boot("#browse=0&min_slots=1&min_lanes=8&min_gen=3&unk=1&text=evil");
   d = w.document;
   const evilCard = [...d.querySelectorAll("article.card")].find((c) => c.textContent.includes("EVILMODEL"));
   if (!evilCard) fail("hostile record not found by search");
@@ -88,6 +88,9 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
 
   // browse mode: every model without a PCIe condition (also those no PCIe filter can reach)
   const nRows = catalog.products.reduce((n, p) => n + Object.keys(p.derived).length, 0);
+  // the page opens on Browse (owner 2026-12-13: every model visible, not only a PCIe preset's hits)
+  const plain = (await boot("")).document.querySelectorAll("article.card").length;
+  if (plain !== nRows) fail(`the default view shows ${plain} of ${nRows} rows (expected Browse)`);
   w = await boot("#browse=1");
   d = w.document;
   const bcards = d.querySelectorAll("article.card");
@@ -128,7 +131,7 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   w.document.querySelector("article.card h3 a").click();
   await new Promise((r) => setTimeout(r, 5));
   if (!w.document.querySelector(".drawer table.spec") || !w.location.hash.includes("item=")) fail("model side panel did not open");
-  const loose = await boot("#min_slots=1&min_lanes=8&min_gen=3&unk=1&cond=1");
+  const loose = await boot("#browse=0&min_slots=1&min_lanes=8&min_gen=3&unk=1&cond=1");
   const reach = new Set([...loose.document.querySelectorAll("article.card h3")].map((h) => h.textContent));
   const hidden = [...bcards].map((c) => c.querySelector("h3").textContent).filter((x) => !reach.has(x));
   console.log("browse-only models (not reachable by the loosest PCIe search):", hidden.length);
@@ -153,7 +156,7 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   if (w.location.hash.includes("browse=1")) fail("PCIe-search button did not leave browse mode");
 
   // filters: 4 GPUs, direct CPU only
-  w = await boot("#min_slots=4&direct=1");
+  w = await boot("#browse=0&min_slots=4&direct=1");
   console.log("4x direct-cpu:", w.document.querySelector(".count").textContent);
   console.log(process.exitCode ? "SMOKE FAILED" : "SMOKE OK");
 })();
