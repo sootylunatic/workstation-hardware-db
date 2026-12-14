@@ -32,5 +32,5 @@ cp site/index.html site/style.css site/app.js site/engine.js site/facets.js site
    build/public/catalog.json build/public/product.schema.json build/site/
 cp LICENSE build/site/LICENSE-code.txt && cp data/LICENSE.md build/site/LICENSE-data.md
 step npm      sh -c 'cd site/test && npm ci --ignore-scripts --silent'
-step smoke    node site/test/smoke.js build/site
+step smoke    node --max-old-space-size=6144 site/test/smoke.js build/site
 echo "site ready: build/site ($(du -sh build/site | cut -f1))"
