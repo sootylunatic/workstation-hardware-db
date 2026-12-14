@@ -1,14 +1,10 @@
 {
  "sha256": "55e457a57453d7d9da837c929e060fda0484fa9eed57b08323e2d78cb31460d0",
  "url": "https://servers.asus.com/products/servers/gpu-servers/XR-R1I12B-M1BLFS",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-14T11:34:35+00:00",
  "original_verified": true,
  "quotes": [
-  "1:0358a9df08d0784dc598ef43",
-  "1:10a95d4ce03f771fd13603f5",
   "1:3995e3b89c79afaf72e1f18b",
-  "1:3b8b8141d52c538246ecc104",
-  "1:79577b6a3a48b2d2a08964ab",
   "1:cef94cf385bd8294e08434a6"
  ]
 }

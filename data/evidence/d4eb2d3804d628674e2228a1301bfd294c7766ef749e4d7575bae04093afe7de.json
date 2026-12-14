@@ -1,12 +1,17 @@
 {
  "sha256": "d4eb2d3804d628674e2228a1301bfd294c7766ef749e4d7575bae04093afe7de",
  "url": "https://dlcdnwebimgs.asus.com/files/media/b6cbb23f-5496-48b9-a3f5-810ed4917ef1/pe3100g-datasheet.pdf",
- "verified_at": "2026-12-13T18:41:41+00:00",
+ "verified_at": "2026-12-14T12:52:53+00:00",
  "original_verified": true,
  "quotes": [
+  "1:0e34d52b3c7a9321ad5113e0",
   "1:3995e3b89c79afaf72e1f18b",
+  "1:399cc0064172a77196d948fe",
+  "1:4570a731df163eaedbab68b1",
   "1:48225211e1d62eba5df56f4a",
   "1:510c30bacf79b7b6bc79baf6",
-  "1:5c3bca1f7e43217b4e9fc138"
+  "1:5c3bca1f7e43217b4e9fc138",
+  "1:c600f494c43eba40b877afd1",
+  "1:dec724fee785a8804afd2112"
  ]
 }

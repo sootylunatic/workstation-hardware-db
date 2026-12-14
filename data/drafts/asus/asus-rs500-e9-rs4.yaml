@@ -213,7 +213,7 @@ variants:
   power:
     max_psu_w: 770
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'

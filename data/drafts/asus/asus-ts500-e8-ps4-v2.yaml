@@ -370,7 +370,7 @@ variants:
     max_psu_w: 500
   dimensions_mm: 455 x 217.5 x 545 mm (as stated, axis order not given)
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

@@ -127,6 +127,65 @@ variants:
     source: doc
     page: 2
     quote: dimension 430mm x 438.5mm x 87mm
+  - field: ports.front usb 3_2 gen1 ports
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.standard
+    value: USB 3.2 Gen 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.location
+    value: front
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.2): read from the table layout'
+  - field: ports.front vga port
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1 x vga port
+  - field: ports.front vga port.kind
+    value: vga
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1 x vga port
+  - field: ports.front vga port.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1 x vga port
+  - field: ports.front vga port.location
+    value: front
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.2): read from the table layout'
   - field: socket
     value: LGA4677
     status: source_supported
@@ -157,8 +216,20 @@ variants:
     max_psu_w: 2000
   form_factor: 2U
   dimensions_mm: 430 x 438.5 x 87 mm (as stated, axis order not given)
+  ports:
+  - label: front usb 3_2 gen1 ports
+    name: usb 3.2 gen1 ports
+    kind: usb
+    count: 2
+    standard: USB 3.2 Gen 1
+    location: front
+  - label: front vga port
+    name: vga port
+    kind: vga
+    count: 1
+    location: front
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: ECC from the module type
-  (RDIMM)'
+  Patterns: asus-techspec-ports. From the CPU vendor''s family specification: ECC
+  from the module type (RDIMM)'

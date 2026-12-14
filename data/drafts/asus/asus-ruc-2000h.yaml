@@ -37,6 +37,13 @@ variants:
     source: doc
     page: 1
     quote: max. 64gb
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x so-dimm (supports ddr5 non-ecc, up to 6400 mhz, max. 64gb)
   - field: memory.supported_module_types
     value: &id001
     - SODIMM
@@ -59,10 +66,214 @@ variants:
     source: doc
     page: 1
     quote: m.2 2280 m-key (pcie gen4x4
+  - field: ports.port hdmi
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x hdmi
+  - field: ports.port hdmi.kind
+    value: hdmi
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x hdmi
+  - field: ports.port hdmi.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x hdmi
+  - field: ports.port 10 gbe rj45 rtl8127
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 10 gbe, rj45 (rtl8127)
+  - field: ports.port 10 gbe rj45 rtl8127.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 10 gbe, rj45 (rtl8127)
+  - field: ports.port 10 gbe rj45 rtl8127.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 10 gbe, rj45 (rtl8127)
+  - field: ports.port 2_5 gbe rj45 intel i226-it
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2.5 gbe, rj45 (intel® i226-it)
+  - field: ports.port 2_5 gbe rj45 intel i226-it.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2.5 gbe, rj45 (intel® i226-it)
+  - field: ports.port 2_5 gbe rj45 intel i226-it.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2.5 gbe, rj45 (intel® i226-it)
+  - field: ports.port usb 3_2 gen 2 10gbps
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2 (10gbps)
+  - field: ports.port usb 3_2 gen 2 10gbps.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2 (10gbps)
+  - field: ports.port usb 3_2 gen 2 10gbps.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2 (10gbps)
+  - field: ports.port usb 3_2 gen 2 10gbps.standard
+    value: USB 3.2 Gen 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2 (10gbps)
+  - field: ports.port usb 3_2 gen 2 10gbps.speed_gbps
+    value: 10.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2 (10gbps)
+  - field: ports.port usb 2_0
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0
+  - field: ports.port usb 2_0.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0
+  - field: ports.port usb 2_0.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0
+  - field: ports.port usb 2_0.standard
+    value: USB 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0
+  - field: ports.port usb 2_0 internal type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 2.0 (internal type a)
+  - field: ports.port usb 2_0 internal type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 2.0 (internal type a)
+  - field: ports.port usb 2_0 internal type a.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 2.0 (internal type a)
+  - field: ports.port usb 2_0 internal type a.standard
+    value: USB 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x usb 2.0 (internal type a)
+  - field: ports.port rs-232/422/485 com1 with 5v/12v power support
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x rs-232/422/485 (com1 with 5v/12v power support)
+  - field: ports.port rs-232/422/485 com1 with 5v/12v power support.kind
+    value: serial
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x rs-232/422/485 (com1 with 5v/12v power support)
+  - field: ports.port rs-232/422/485 com1 with 5v/12v power support.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x rs-232/422/485 (com1 with 5v/12v power support)
+  - field: ports.port line-out
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out
+  - field: ports.port line-out.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out
+  - field: ports.port line-out.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out
+  - field: cpu_options.Core Ultra X7 358H
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core ultra x7 358h
   memory:
     type: DDR5
     max_mts: 6400
     max_capacity_gib: 64
+    dimm_slots: 2
     supported_module_types: *id001
   storage:
   - label: M.2
@@ -73,6 +284,46 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  ports:
+  - label: port hdmi
+    name: hdmi
+    kind: hdmi
+    count: 2
+  - label: port 10 gbe rj45 rtl8127
+    name: 10 gbe, rj45 (rtl8127)
+    kind: rj45
+    count: 1
+  - label: port 2_5 gbe rj45 intel i226-it
+    name: 2.5 gbe, rj45 (intel i226-it)
+    kind: rj45
+    count: 1
+  - label: port usb 3_2 gen 2 10gbps
+    name: usb 3.2 gen 2 (10gbps)
+    kind: usb
+    count: 4
+    standard: USB 3.2 Gen 2
+    speed_gbps: 10.0
+  - label: port usb 2_0
+    name: usb 2.0
+    kind: usb
+    count: 2
+    standard: USB 2.0
+  - label: port usb 2_0 internal type a
+    name: usb 2.0 (internal type a)
+    kind: usb_a
+    count: 1
+    standard: USB 2.0
+  - label: port rs-232/422/485 com1 with 5v/12v power support
+    name: rs-232/422/485 (com1 with 5v/12v power support)
+    kind: serial
+    count: 2
+  - label: port line-out
+    name: line-out
+    kind: audio
+    count: 1
+  cpu_options:
+  - label: Core Ultra X7 358H
+    name: Core Ultra X7 358H
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: asus-techspec-cpu, asus-techspec-ports'

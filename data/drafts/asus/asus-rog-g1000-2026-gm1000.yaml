@@ -191,7 +191,7 @@ variants:
     max_psu_w: 2000
   form_factor: DESKTOP
   chassis_type: desktop
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-slots, dell-spec-table. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels MERGED from 2 documents;
   also: product_page https://rog.asus.com/desktops/full-tower/rog-g1000-2026-gm1000/spec/.'

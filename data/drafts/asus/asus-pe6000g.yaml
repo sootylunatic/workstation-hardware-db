@@ -90,6 +90,13 @@ variants:
     source: doc
     page: 1
     quote: max. 64gb
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x so-dimm, ddr5 up to 4800mhz mhz, ecc/ non ecc, max. 64gb
   - field: memory.supported_module_types
     value: &id001
     - SODIMM
@@ -105,6 +112,433 @@ variants:
     note: 'inferred: every CPU family the document names (Core Gen12, Core Gen13,
       Core Gen14) is for one-CPU systems only, and no sign of a second CPU in the
       document'
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz.kind
+    value: hdmi
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz.standard
+    value: HDMI 1.4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port intel i219-lm 1 gbe support pxe boot rj45 wake on lan
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x intel® i219-lm (1 gbe), support pxe boot, rj45, wake on lan
+  - field: ports.port intel i219-lm 1 gbe support pxe boot rj45 wake on lan.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x intel® i219-lm (1 gbe), support pxe boot, rj45, wake on lan
+  - field: ports.port intel i219-lm 1 gbe support pxe boot rj45 wake on lan.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x intel® i219-lm (1 gbe), support pxe boot, rj45, wake on lan
+  - field: ports.port intel i226-it 2_5 gbe support pxe boot rj45 wake on lan
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x intel® i226-it (2.5 gbe), support pxe boot, rj45, wake on lan
+  - field: ports.port intel i226-it 2_5 gbe support pxe boot rj45 wake on lan.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x intel® i226-it (2.5 gbe), support pxe boot, rj45, wake on lan
+  - field: ports.port intel i226-it 2_5 gbe support pxe boot rj45 wake on lan.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x intel® i226-it (2.5 gbe), support pxe boot, rj45, wake on lan
+  - field: ports.port usb 3_2 gen2x2 20g type c
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x usb 3.2 gen2x2 (20g), type c
+  - field: ports.port usb 3_2 gen2x2 20g type c.kind
+    value: usb_c
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x usb 3.2 gen2x2 (20g), type c
+  - field: ports.port usb 3_2 gen2x2 20g type c.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x usb 3.2 gen2x2 (20g), type c
+  - field: ports.port usb 3_2 gen2x2 20g type c.standard
+    value: USB 3.2 Gen 2x2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1x usb 3.2 gen2x2 (20g), type c
+  - field: ports.port usb 3_2 gen2x1 10g type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x usb 3.2 gen2x1 (10g) ,type a
+  - field: ports.port usb 3_2 gen2x1 10g type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x usb 3.2 gen2x1 (10g) ,type a
+  - field: ports.port usb 3_2 gen2x1 10g type a.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x usb 3.2 gen2x1 (10g) ,type a
+  - field: ports.port usb 3_2 gen2x1 10g type a.standard
+    value: USB 3.2 Gen 2x1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x usb 3.2 gen2x1 (10g) ,type a
+  - field: ports.port usb 3_2 gen1 5g type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb 3.2 gen1 (5g), type a
+  - field: ports.port usb 3_2 gen1 5g type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb 3.2 gen1 (5g), type a
+  - field: ports.port usb 3_2 gen1 5g type a.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb 3.2 gen1 (5g), type a
+  - field: ports.port usb 3_2 gen1 5g type a.standard
+    value: USB 3.2 Gen 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb 3.2 gen1 (5g), type a
+  - field: ports.port usb2_0 type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb2.0, type a
+  - field: ports.port usb2_0 type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb2.0, type a
+  - field: ports.port usb2_0 type a.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb2.0, type a
+  - field: ports.port usb2_0 type a.standard
+    value: USB 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x usb2.0, type a
+  - field: ports.port com rs-232/422/485 db9
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.kind
+    value: serial
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2x com: rs-232/422/485, db9'
+  - field: cpu_options.Core 7 251E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 7 251e
+  - field: cpu_options.Core 7 251TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 7 251te
+  - field: cpu_options.Core 5 221E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 5 221e
+  - field: cpu_options.Core 5 221TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 5 221te
+  - field: cpu_options.Core 5 211E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 5 211e
+  - field: cpu_options.Core 5 211TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 5 211te
+  - field: cpu_options.Core 3 201E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core 3 201e
+  - field: cpu_options.Core3 201TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core3 201te
+  - field: cpu_options.Core i9-14900
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i9-14900
+  - field: cpu_options.Core i9-14900T
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i9-14900t
+  - field: cpu_options.Core i7-14700
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-14700
+  - field: cpu_options.Core i7-14700T
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-14700t
+  - field: cpu_options.Core i5-14500
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-14500
+  - field: cpu_options.Core i5-14500T
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-14500t
+  - field: cpu_options.Core i3-14100
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-14100
+  - field: cpu_options.Core i3-14100T
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-14100t
+  - field: cpu_options.Core i9-13900E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i9-13900e
+  - field: cpu_options.Core i9-13900TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i9-13900te
+  - field: cpu_options.Core i7-13700E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-13700e
+  - field: cpu_options.Core i7-13700TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-13700te
+  - field: cpu_options.Core i5-13500E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-13500e
+  - field: cpu_options.Core i5-13500TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-13500te
+  - field: cpu_options.Core i3-13100E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-13100e
+  - field: cpu_options.Core i3-13100TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-13100te
+  - field: cpu_options.Core i9-12900E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i9-12900e
+  - field: cpu_options.Core i9-12900TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i9-12900te
+  - field: cpu_options.Core i7-12700E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-12700e
+  - field: cpu_options.Core i7-12700TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-12700te
+  - field: cpu_options.Core i5-12500E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-12500e
+  - field: cpu_options.Core i5-12500TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-12500te
+  - field: cpu_options.Core i3-12100E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-12100e
+  - field: cpu_options.Core i3-12100TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-12100te
   - field: socket
     value: LGA1700
     status: source_supported
@@ -125,9 +559,113 @@ variants:
     type: DDR5
     max_mts: 4800
     max_capacity_gib: 64
+    dimm_slots: 2
     supported_module_types: *id001
+  ports:
+  - label: port hdmi 1_4 supports up to 4096 x 2160 30 hz
+    name: hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+    kind: hdmi
+    count: 2
+    standard: HDMI 1.4
+  - label: port intel i219-lm 1 gbe support pxe boot rj45 wake on lan
+    name: intel i219-lm (1 gbe), support pxe boot, rj45, wake on lan
+    kind: rj45
+    count: 1
+  - label: port intel i226-it 2_5 gbe support pxe boot rj45 wake on lan
+    name: intel i226-it (2.5 gbe), support pxe boot, rj45, wake on lan
+    kind: rj45
+    count: 1
+  - label: port usb 3_2 gen2x2 20g type c
+    name: usb 3.2 gen2x2 (20g), type c
+    kind: usb_c
+    count: 1
+    standard: USB 3.2 Gen 2x2
+  - label: port usb 3_2 gen2x1 10g type a
+    name: usb 3.2 gen2x1 (10g) ,type a
+    kind: usb_a
+    count: 4
+    standard: USB 3.2 Gen 2x1
+  - label: port usb 3_2 gen1 5g type a
+    name: usb 3.2 gen1 (5g), type a
+    kind: usb_a
+    count: 2
+    standard: USB 3.2 Gen 1
+  - label: port usb2_0 type a
+    name: usb2.0, type a
+    kind: usb_a
+    count: 2
+    standard: USB 2.0
+  - label: port com rs-232/422/485 db9
+    name: 'com: rs-232/422/485, db9'
+    kind: serial
+    count: 2
+  cpu_options:
+  - label: Core 7 251E
+    name: Core 7 251E
+  - label: Core 7 251TE
+    name: Core 7 251TE
+  - label: Core 5 221E
+    name: Core 5 221E
+  - label: Core 5 221TE
+    name: Core 5 221TE
+  - label: Core 5 211E
+    name: Core 5 211E
+  - label: Core 5 211TE
+    name: Core 5 211TE
+  - label: Core 3 201E
+    name: Core 3 201E
+  - label: Core3 201TE
+    name: Core3 201TE
+  - label: Core i9-14900
+    name: Core i9-14900
+  - label: Core i9-14900T
+    name: Core i9-14900T
+  - label: Core i7-14700
+    name: Core i7-14700
+  - label: Core i7-14700T
+    name: Core i7-14700T
+  - label: Core i5-14500
+    name: Core i5-14500
+  - label: Core i5-14500T
+    name: Core i5-14500T
+  - label: Core i3-14100
+    name: Core i3-14100
+  - label: Core i3-14100T
+    name: Core i3-14100T
+  - label: Core i9-13900E
+    name: Core i9-13900E
+  - label: Core i9-13900TE
+    name: Core i9-13900TE
+  - label: Core i7-13700E
+    name: Core i7-13700E
+  - label: Core i7-13700TE
+    name: Core i7-13700TE
+  - label: Core i5-13500E
+    name: Core i5-13500E
+  - label: Core i5-13500TE
+    name: Core i5-13500TE
+  - label: Core i3-13100E
+    name: Core i3-13100E
+  - label: Core i3-13100TE
+    name: Core i3-13100TE
+  - label: Core i9-12900E
+    name: Core i9-12900E
+  - label: Core i9-12900TE
+    name: Core i9-12900TE
+  - label: Core i7-12700E
+    name: Core i7-12700E
+  - label: Core i7-12700TE
+    name: Core i7-12700TE
+  - label: Core i5-12500E
+    name: Core i5-12500E
+  - label: Core i5-12500TE
+    name: Core i5-12500TE
+  - label: Core i3-12100E
+    name: Core i3-12100E
+  - label: Core i3-12100TE
+    name: Core i3-12100TE
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: socket (LGA1700) from the
-  CPU family'
+  Patterns: asus-techspec-cpu, asus-techspec-ports. From the CPU vendor''s family
+  specification: socket (LGA1700) from the CPU family'

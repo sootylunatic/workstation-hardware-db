@@ -98,7 +98,7 @@ variants:
   power:
     max_psu_w: 400
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 1067 on p.87 (probable document
   typo)'

@@ -259,6 +259,6 @@ variants:
   form_factor: ATX
   chipset: Intel C422
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: dell-spec-table, supermicro. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

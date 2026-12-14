@@ -189,7 +189,7 @@ variants:
   form_factor: ATX
   chipset: Intel C246
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: memory channels: ''8-channel'' (p.7): the
   desktop CPU families have two. From the CPU vendor''s family specification: memory

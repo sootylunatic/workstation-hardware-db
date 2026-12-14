@@ -384,6 +384,6 @@ variants:
     kind: ps2
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

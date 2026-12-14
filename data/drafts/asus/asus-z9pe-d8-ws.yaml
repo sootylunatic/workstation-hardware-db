@@ -277,7 +277,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel C602
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2000
   on p.78 (probable document typo); nonstandard memory speed 2000 on p.80 (probable
   document typo). From the CPU vendor''s family specification: ECC from the module

@@ -158,6 +158,6 @@ variants:
     name: Ryzen 7 5800X Desktop
   - label: Ryzen 7 3700X
     name: Ryzen 7 3700X
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-slots, dell-spec-table. Slot labels PCIE1..n
   are DERIVED (document order); the source lists slot groups without labels'

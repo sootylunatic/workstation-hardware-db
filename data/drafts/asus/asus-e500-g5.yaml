@@ -90,7 +90,7 @@ variants:
     notes: auto-draft; label is generic, count not stated
   power:
     max_psu_w: 700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 8533 on p.76 (probable document
   typo)'

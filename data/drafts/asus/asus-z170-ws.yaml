@@ -168,7 +168,7 @@ variants:
   form_factor: ATX
   chipset: Intel Z170
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 3466
   on p.19 (probable document typo); nonstandard memory speed 4266 on p.92 (probable
   document typo)'

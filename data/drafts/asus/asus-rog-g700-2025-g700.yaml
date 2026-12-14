@@ -415,7 +415,7 @@ variants:
     cores: 24
     threads: 24
   socket: LGA1851
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   From the CPU vendor''s family specification: ECC (no) from the chipset (Intel B860);
   socket (LGA1851) from the CPU family. Slot labels PCIE1..n are DERIVED (document

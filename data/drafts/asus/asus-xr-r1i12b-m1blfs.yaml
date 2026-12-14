@@ -10,73 +10,12 @@ sources:
   source_type: product_page
   sha256: 55e457a57453d7d9da837c929e060fda0484fa9eed57b08323e2d78cb31460d0
   fetched_at: '2026-12-13T09:40:21+00:00'
-- id: nvidia-grace-tuning
-  url: https://docs.nvidia.com/dccpu/grace-perf-tuning-guide/index.html
-  source_type: datasheet
-  sha256: 9fc609bc7442170939efba06aa2b3a0548c6e0e83f8b924bdb4e93386f664b33
-- id: intel-xeon-e2300-brief
-  url: https://www.intel.com/content/dam/www/central-libraries/us/en/documents/xeon-e-2300-server-processor-product-brief.pdf
-  source_type: datasheet
-  sha256: 7f7eb9e8daddeff27b94329523ffa1ddfa3775590d61af39e837d776b99a9833
-- id: intel-xeon-gen5-brief
-  url: https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2023-11/5th-gen-xeon-processors-product-brief.pdf
-  source_type: datasheet
-  sha256: 4008e3dbf6f7f23fa0d6b7c51d1d8018ed1c8c8a37af9bfeb2c834b029f35ad8
 variants:
 - id: xr-r1i12b-m1blfs
   cpu_socket_count: 2
   slots: []
   topologies: []
   claims:
-  - field: cpu_support.NVIDIA Grace
-    value: true
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: nvidia grace
-  - field: cpu_support.NVIDIA Grace.pcie_gen
-    value: 5
-    status: source_supported
-    method: parser
-    source: nvidia-grace-tuning
-    page: 1
-    quote: The Grace CPU Superchip supports up to 128 lanes of PCIe Gen 5
-  - field: cpu_support.Xeon E-2300
-    value: true
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: xeon e-2300
-  - field: cpu_support.Xeon E-2300.pcie_gen
-    value: 4
-    status: source_supported
-    method: parser
-    source: intel-xeon-e2300-brief
-    page: 3
-    quote: PCI Express 4.0 – Up to 20 lanes (CPU)
-  - field: cpu_support.Xeon Scalable Gen3
-    value: true
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 3rd gen intel xeon scalable
-  - field: cpu_support.Xeon Scalable Gen5
-    value: true
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 5th gen intel® xeon® scalable
-  - field: cpu_support.Xeon Scalable Gen5.pcie_gen
-    value: 5
-    status: source_supported
-    method: parser
-    source: intel-xeon-gen5-brief
-    page: 4
-    quote: 5th Gen Intel Xeon processors have 80 lanes of PCIe 5.0
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -91,17 +30,8 @@ variants:
     source: doc
     page: 1
     quote: dual intel
-  cpu_support:
-  - family: NVIDIA Grace
-    pcie_gen: 5
-  - family: Xeon E-2300
-    pcie_gen: 4
-  - family: Xeon Scalable Gen3
-    pcie_gen: null
-  - family: Xeon Scalable Gen5
-    pcie_gen: 5
   memory:
     type: DDR5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

@@ -30,6 +30,13 @@ variants:
     source: doc
     page: 1
     quote: up to 64gb
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x so-dimm, up to 64gb ddr5 sdram (two sodimm slots)
   - field: memory.supported_module_types
     value: &id001
     - SODIMM
@@ -52,9 +59,101 @@ variants:
     source: doc
     page: 1
     quote: m.2 2280 m key nvme socket (pcie gen4 x4
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2304 30hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2304 @ 30hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2304 30hz.kind
+    value: hdmi
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2304 @ 30hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2304 30hz.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2304 @ 30hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2304 30hz.standard
+    value: HDMI 1.4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x hdmi 1.4, supports up to 4096 x 2304 @ 30hz
+  - field: ports.port dp ++ supports up to 4096 x 2304 60hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x dp ++, supports up to 4096 x 2304 @ 60hz
+  - field: ports.port dp ++ supports up to 4096 x 2304 60hz.kind
+    value: displayport
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x dp ++, supports up to 4096 x 2304 @ 60hz
+  - field: ports.port dp ++ supports up to 4096 x 2304 60hz.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x dp ++, supports up to 4096 x 2304 @ 60hz
+  - field: ports.port com rs-232/422/485 db9
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.kind
+    value: serial
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2x com: rs-232/422/485, db9'
+  - field: cpu_options.Core i7-12800HE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i7-12800he
+  - field: cpu_options.Core i5-12600HE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i5-12600he
+  - field: cpu_options.Core i3-12300HE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® core® i3-12300he
   memory:
     type: DDR5
     max_capacity_gib: 64
+    dimm_slots: 2
     supported_module_types: *id001
   storage:
   - label: M.2
@@ -65,6 +164,27 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  ports:
+  - label: port hdmi 1_4 supports up to 4096 x 2304 30hz
+    name: hdmi 1.4, supports up to 4096 x 2304 @ 30hz
+    kind: hdmi
+    count: 2
+    standard: HDMI 1.4
+  - label: port dp ++ supports up to 4096 x 2304 60hz
+    name: dp ++, supports up to 4096 x 2304 @ 60hz
+    kind: displayport
+    count: 2
+  - label: port com rs-232/422/485 db9
+    name: 'com: rs-232/422/485, db9'
+    kind: serial
+    count: 2
+  cpu_options:
+  - label: Core i7-12800HE
+    name: Core i7-12800HE
+  - label: Core i5-12600HE
+    name: Core i5-12600HE
+  - label: Core i3-12300HE
+    name: Core i3-12300HE
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: asus-techspec-cpu, asus-techspec-ports'

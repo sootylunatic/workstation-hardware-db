@@ -120,7 +120,7 @@ variants:
   form_factor: ATX
   chipset: AMD X570
   socket: AM4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2800 on p.6 (probable
   document typo); nonstandard memory speed 3000 on p.6 (probable document typo)'

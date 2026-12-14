@@ -128,6 +128,13 @@ variants:
     source: doc
     page: 2
     quote: 8-channel
+  - field: memory.max_capacity_gib
+    value: 2048
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: up to 2tb
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -175,6 +182,65 @@ variants:
     source: doc
     page: 2
     quote: 2x e1.s (optional) + 2x ext. sata for 1300w/long psu
+  - field: ports.front usb 3_2 gen1 ports
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.standard
+    value: USB 3.2 Gen 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x usb 3.2 gen1 ports
+  - field: ports.front usb 3_2 gen1 ports.location
+    value: front
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.2): read from the table layout'
+  - field: ports.front vga port
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1 x vga port
+  - field: ports.front vga port.kind
+    value: vga
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1 x vga port
+  - field: ports.front vga port.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1 x vga port
+  - field: ports.front vga port.location
+    value: front
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.2): read from the table layout'
   - field: socket
     value: LGA4677
     status: source_supported
@@ -194,6 +260,7 @@ variants:
     max_mts: 5600
     dimm_slots: 8
     channels_per_cpu: 8
+    max_capacity_gib: 2048
     supported_module_types: *id001
     ecc: true
   storage:
@@ -207,8 +274,20 @@ variants:
     notes: auto-draft; label is generic, count not stated
   power:
     max_psu_w: 1300
+  ports:
+  - label: front usb 3_2 gen1 ports
+    name: usb 3.2 gen1 ports
+    kind: usb
+    count: 2
+    standard: USB 3.2 Gen 1
+    location: front
+  - label: front vga port
+    name: vga port
+    kind: vga
+    count: 1
+    location: front
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
-  Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
-  from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
-  the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+  Patterns: asus-server-datasheet, asus-techspec-ports. From the CPU vendor''s family
+  specification: ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED
+  (document order); the source lists slot groups without labels'

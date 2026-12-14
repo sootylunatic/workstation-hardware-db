@@ -93,7 +93,7 @@ variants:
   dimensions_mm: 244 x 244 mm (board L x W)
   chipset: Intel Q270
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2300 on p.6 (probable
   document typo); nonstandard memory speed 3800 on p.19 (probable document typo).

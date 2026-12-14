@@ -43,7 +43,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 'max capacity: 128gb (64gb ddr5-6400 cso-dimm x 2)'
+    quote: 'max capacity: 128gb (64gb ddr5-7200 cso-dimm x 2)'
   - field: memory.supported_module_types
     value: &id001
     - CSODIMM
@@ -405,6 +405,6 @@ variants:
     name: Core Ultra 7 366H
   - label: CoreTM Ultra 5 335
     name: CoreTM Ultra 5 335
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, asus-techspec-ports'

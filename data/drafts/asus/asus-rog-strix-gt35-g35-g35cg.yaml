@@ -138,7 +138,7 @@ variants:
     name: Core i9-11900KF
     cores: 8
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, dell-spec-table. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family; socket (LGA1200) from the CPU family'

@@ -1,13 +1,22 @@
 {
  "sha256": "d7db4d69455338195df43b40ba209185d5a27fcae44c729a70c496c6a3d20631",
  "url": "https://dlcdnwebimgs.asus.com/files/media/202605/c27e4ef8-fb8d-47f4-9ec3-98e2bafa2155/ruc-2000H-datasheet.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-14T12:52:53+00:00",
  "original_verified": true,
  "quotes": [
+  "1:07607b98e2fcea56b148ce77",
+  "1:0faaae94b6118d8e81f83f4a",
+  "1:30d3e388e1f5369f34c207c9",
   "1:3995e3b89c79afaf72e1f18b",
+  "1:49063616d945072f1bf1856e",
+  "1:4c1da916b558578396f22df8",
   "1:4f86d1c26e51b81ded3c399b",
+  "1:58cbf558047de85ab9440dfc",
   "1:7a301f6de9b64b5129d18ba3",
   "1:7ae5690d7cfbe9e1f07a4d8e",
+  "1:879ae4860ca7fd057061145b",
+  "1:8f7538a4010db6b0d10489df",
+  "1:b4021fc716c43a37fbeff0c6",
   "1:c1de6c6b53d831d9b10419ef"
  ]
 }

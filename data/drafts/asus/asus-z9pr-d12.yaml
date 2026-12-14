@@ -324,7 +324,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: EEB
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-server-datasheet. Not recorded: nonstandard memory speed 2300 on
   p.70 (probable document typo); nonstandard memory speed 2600 on p.72 (probable document
   typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM).

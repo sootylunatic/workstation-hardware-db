@@ -151,7 +151,7 @@ variants:
   dimensions_mm: 244 x 240 mm (board L x W)
   chipset: AMD A320
   socket: AM4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/csm/prime-a320m-a-csm/techspec/.
   CONFLICTS (first document kept, all claims on record): storage.M.2.notes: "auto-draft;

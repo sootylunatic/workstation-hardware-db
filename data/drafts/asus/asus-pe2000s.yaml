@@ -44,6 +44,153 @@ variants:
     source: doc
     page: 1
     quote: 1 x sata 6gb/s connector
+  - field: ports.port hdmi 2_0 supports up to 4k x 2k 60 hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4k x 2k @ 60 hz
+  - field: ports.port hdmi 2_0 supports up to 4k x 2k 60 hz.kind
+    value: hdmi
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4k x 2k @ 60 hz
+  - field: ports.port hdmi 2_0 supports up to 4k x 2k 60 hz.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4k x 2k @ 60 hz
+  - field: ports.port hdmi 2_0 supports up to 4k x 2k 60 hz.standard
+    value: HDMI 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4k x 2k @ 60 hz
+  - field: ports.port 10/100/1000 mbps rj45 2 x intel i210at 1gb
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x 10/100/1000 mbps, rj45 (2 x intel i210at (1gb))
+  - field: ports.port 10/100/1000 mbps rj45 2 x intel i210at 1gb.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x 10/100/1000 mbps, rj45 (2 x intel i210at (1gb))
+  - field: ports.port 10/100/1000 mbps rj45 2 x intel i210at 1gb.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x 10/100/1000 mbps, rj45 (2 x intel i210at (1gb))
+  - field: ports.port usb 3_2 gen 2 type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 3_2 gen 2 type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 3_2 gen 2 type a.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 3_2 gen 2 type a.standard
+    value: USB 3.2 Gen 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 2_0 type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0, type a
+  - field: ports.port usb 2_0 type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0, type a
+  - field: ports.port usb 2_0 type a.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0, type a
+  - field: ports.port usb 2_0 type a.standard
+    value: USB 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 2.0, type a
+  - field: ports.port line-out phone jack
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, phone jack
+  - field: ports.port line-out phone jack.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, phone jack
+  - field: ports.port line-out phone jack.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, phone jack
+  - field: cpu_options.N200
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® processor n200
+  - field: cpu_options.Core i3-N305
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® coretmi3-n305
+  - field: cpu_options.Atom x7425E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel atom® x7425e
   memory:
     type: DDR5
     max_mts: 4800
@@ -55,6 +202,37 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  ports:
+  - label: port hdmi 2_0 supports up to 4k x 2k 60 hz
+    name: hdmi 2.0, supports up to 4k x 2k @ 60 hz
+    kind: hdmi
+    count: 1
+    standard: HDMI 2.0
+  - label: port 10/100/1000 mbps rj45 2 x intel i210at 1gb
+    name: 10/100/1000 mbps, rj45 (2 x intel i210at (1gb))
+    kind: rj45
+    count: 2
+  - label: port usb 3_2 gen 2 type a
+    name: usb 3.2 gen 2, type a
+    kind: usb_a
+    count: 4
+    standard: USB 3.2 Gen 2
+  - label: port usb 2_0 type a
+    name: usb 2.0, type a
+    kind: usb_a
+    count: 2
+    standard: USB 2.0
+  - label: port line-out phone jack
+    name: line-out, phone jack
+    kind: audio
+    count: 1
+  cpu_options:
+  - label: N200
+    name: N200
+  - label: Core i3-N305
+    name: Core i3-N305
+  - label: Atom x7425E
+    name: Atom x7425E
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: asus-techspec-cpu, asus-techspec-ports'

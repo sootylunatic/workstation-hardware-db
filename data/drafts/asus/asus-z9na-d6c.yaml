@@ -145,7 +145,7 @@ variants:
     max_mts: 1600
     supported_module_types: *id001
     ecc: true
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-server-datasheet. Not recorded: nonstandard memory speed 2300 on
   p.68 (probable document typo); nonstandard memory speed 2600 on p.70 (probable document
   typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM).

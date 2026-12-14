@@ -413,6 +413,6 @@ variants:
     count: 1
     location: rear
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-ports, slot-locations. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

@@ -980,7 +980,7 @@ variants:
     cores: 4
     threads: 8
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   From the CPU vendor''s family specification: ECC (no) from the chipset (Intel Q670);
   socket (LGA1700) from the CPU family. Slot labels PCIE1..n are DERIVED (document

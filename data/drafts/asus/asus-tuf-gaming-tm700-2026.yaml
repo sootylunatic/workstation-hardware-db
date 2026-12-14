@@ -777,7 +777,7 @@ variants:
     name: Ryzen 5 8400F
     cores: 6
     threads: 12
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups
   without labels'

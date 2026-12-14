@@ -45,11 +45,153 @@ variants:
     source: doc
     page: 1
     quote: 1 x so-dimm, ddr4 2400 mhz, supports up to 32gb
+  - field: ports.port dp 1_2a supports up to 4096 x 2160 60 hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2a, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port dp 1_2a supports up to 4096 x 2160 60 hz.kind
+    value: displayport
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2a, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port dp 1_2a supports up to 4096 x 2160 60 hz.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2a, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port dp 1_2a supports up to 4096 x 2160 60 hz.standard
+    value: DisplayPort 1.2a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2a, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port usb 3_2 gen 2 type a
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 3_2 gen 2 type a.kind
+    value: usb_a
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 3_2 gen 2 type a.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port usb 3_2 gen 2 type a.standard
+    value: USB 3.2 Gen 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen 2, type a
+  - field: ports.port line-out phone jack
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, phone jack
+  - field: ports.port line-out phone jack.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, phone jack
+  - field: ports.port line-out phone jack.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, phone jack
+  - field: ports.port com rs-232/422/485 db9
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2 x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.kind
+    value: serial
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2 x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '2 x com: rs-232/422/485, db9'
+  - field: ports.port 8bit gpio db9
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 8bit gpio, db9
+  - field: ports.port 8bit gpio db9.kind
+    value: serial
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 8bit gpio, db9
+  - field: ports.port 8bit gpio db9.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 8bit gpio, db9
   memory:
     type: DDR4
     max_mts: 2400
     max_capacity_gib: 32
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  ports:
+  - label: port dp 1_2a supports up to 4096 x 2160 60 hz
+    name: dp 1.2a, supports up to 4096 x 2160 @ 60 hz
+    kind: displayport
+    count: 1
+    standard: DisplayPort 1.2a
+  - label: port usb 3_2 gen 2 type a
+    name: usb 3.2 gen 2, type a
+    kind: usb_a
+    count: 4
+    standard: USB 3.2 Gen 2
+  - label: port line-out phone jack
+    name: line-out, phone jack
+    kind: audio
+    count: 1
+  - label: port com rs-232/422/485 db9
+    name: 'com: rs-232/422/485, db9'
+    kind: serial
+    count: 2
+  - label: port 8bit gpio db9
+    name: 8bit gpio, db9
+    kind: serial
+    count: 1
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: asus-techspec-ports'

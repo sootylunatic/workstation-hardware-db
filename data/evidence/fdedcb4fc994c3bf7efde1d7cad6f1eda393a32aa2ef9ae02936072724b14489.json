@@ -1,14 +1,10 @@
 {
  "sha256": "fdedcb4fc994c3bf7efde1d7cad6f1eda393a32aa2ef9ae02936072724b14489",
  "url": "https://servers.asus.com/products/servers/gpu-servers/XA-P2N-E2",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-14T11:34:35+00:00",
  "original_verified": true,
  "quotes": [
-  "1:0358a9df08d0784dc598ef43",
-  "1:10a95d4ce03f771fd13603f5",
   "1:2a2d071b3056c5600fe1704b",
-  "1:3b8b8141d52c538246ecc104",
-  "1:79577b6a3a48b2d2a08964ab",
   "1:939d3834fa43a7eb740e120d",
   "1:e0efa134dcee033b8a2b59c6"
  ]

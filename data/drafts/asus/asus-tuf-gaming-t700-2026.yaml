@@ -534,7 +534,7 @@ variants:
     name: Core i5-14400F
     cores: 10
     threads: 16
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   From the CPU vendor''s family specification: ECC (no) from the chipset (Intel B760).
   Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups

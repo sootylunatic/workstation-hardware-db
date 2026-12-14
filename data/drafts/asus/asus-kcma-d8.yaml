@@ -176,6 +176,6 @@ variants:
     dimm_slots: 8
     supported_module_types: *id001
   socket: LGA1207
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: slot-locations. Not recorded: nonstandard memory speed 2100 on p.78 (probable
   document typo)'

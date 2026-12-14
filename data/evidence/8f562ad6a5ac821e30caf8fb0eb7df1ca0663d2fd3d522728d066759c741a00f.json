@@ -1,14 +1,27 @@
 {
  "sha256": "8f562ad6a5ac821e30caf8fb0eb7df1ca0663d2fd3d522728d066759c741a00f",
  "url": "https://dlcdnwebimgs.asus.com/files/media/c905c330-b981-47fc-ba8a-4acd9f3e565f/pe2100u-datasheet.pdf",
- "verified_at": "2026-12-13T18:41:41+00:00",
+ "verified_at": "2026-12-14T12:52:53+00:00",
  "original_verified": true,
  "quotes": [
+  "1:0f964cdd262eef6ee7ac9ac7",
+  "1:22b388686c7dbb5922fc0f9a",
   "1:3995e3b89c79afaf72e1f18b",
   "1:3ee0a40aff1344c1f4bee2e8",
+  "1:426c95f7624b54d7a6567780",
   "1:48225211e1d62eba5df56f4a",
+  "1:5fddfa433bc978ead3fc8f4b",
   "1:7c2fcc0911060065dabedddd",
+  "1:80bfc6d2e5e6ee70ad15021a",
   "1:85a3582b8e2a1d9091dc25c2",
-  "1:c944aeb3e1ca65aece08c5ee"
+  "1:89b5a212f95c2908888baa2c",
+  "1:941d66365bbf6363b33237ed",
+  "1:a6e137f592a6cdca5b9d61e3",
+  "1:bbd04ef2a1fb7cce85aa4fcd",
+  "1:c6bf6317e74295dddbec4737",
+  "1:c944aeb3e1ca65aece08c5ee",
+  "1:d3b7f24a04bd620e647fdc6a",
+  "1:df7aabd154d255855b566b29",
+  "1:e6649b01ac0dedfba8d118e0"
  ]
 }

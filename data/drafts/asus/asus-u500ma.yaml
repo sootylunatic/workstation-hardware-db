@@ -119,7 +119,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 4x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
+    quote: 4x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
   - field: power.max_psu_w
     value: 550
     status: source_supported
@@ -731,7 +731,7 @@ variants:
     name: Ryzen 3 5300G Desktop
   - label: Ryzen 3 4300G
     name: Ryzen 3 4300G
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups
   without labels'

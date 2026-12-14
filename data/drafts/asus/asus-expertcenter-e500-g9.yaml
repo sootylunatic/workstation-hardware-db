@@ -140,7 +140,7 @@ variants:
   dimensions_mm: 463 x 190 x 435 mm (as stated, axis order not given)
   chipset: Intel W680
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC (yes)
   from the chipset (Intel W680)'

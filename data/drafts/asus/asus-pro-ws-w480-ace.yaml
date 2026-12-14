@@ -257,7 +257,7 @@ variants:
     name: intel 2.5gb ethernet
     kind: rj45
     count: 1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
   product_page https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-w480-ace/techspec/.'

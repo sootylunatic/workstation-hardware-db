@@ -159,7 +159,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel H610
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2500 on p.22 (probable
   document typo). From the CPU vendor''s family specification: ECC (no) from the chipset

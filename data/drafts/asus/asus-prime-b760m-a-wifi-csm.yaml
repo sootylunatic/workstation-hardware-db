@@ -440,7 +440,7 @@ variants:
     count: 1
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports, dell-spec-table. Not recorded: nonstandard
   memory speed 5000 on p.1 (probable document typo); nonstandard memory speed 5400
   on p.1 (probable document typo). From the CPU vendor''s family specification: ECC

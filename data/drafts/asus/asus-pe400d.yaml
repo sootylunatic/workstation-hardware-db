@@ -10,12 +10,30 @@ sources:
   source_type: datasheet
   sha256: dfeb220798f66f5beb446f56aabfb4c9a5c61ca1ec0341b95461c8088c72657a
   fetched_at: '2026-12-13T18:37:55+00:00'
+- id: intel-core10-ds
+  url: https://cdrdv2-public.intel.com/615211/615211-008.pdf
+  source_type: datasheet
+  sha256: 0468134adb02156c2addbc3494f111b3cbf166a09469f63b0dc31a5c34120de9
 variants:
 - id: pe400d
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
+  - field: cpu_support.Core Gen10
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® coretm i9-10900e
+  - field: cpu_support.Core Gen10.pcie_gen
+    value: 3
+    status: source_supported
+    method: parser
+    source: intel-core10-ds
+    page: 28
+    quote: The processor PCI Express* ports support Gen 3.at 8 GT/s
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -37,6 +55,23 @@ variants:
     source: doc
     page: 1
     quote: up to 64gb
+  - field: memory.dimm_slots
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x so-dimm, ddr4 2666/2400/2133 mhz, ecc (only for xeon cpu), max. 64gb
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: parser
+    source: intel-core10-ds
+    page: 17
+    quote: ddr4 protocols with two independent, 64-bit wide channels
+    note: 'inferred, derived from the CPU family (Core Gen10): 2 channels per CPU
+      (CPU vendor), 2 DIMM slots per CPU = 1 per channel; the board''s channel wiring
+      is not stated'
   - field: memory.supported_module_types
     value: &id001
     - SODIMM
@@ -45,11 +80,346 @@ variants:
     source: doc
     page: 1
     quote: 2 x so-dimm, ddr4 2666/2400/2133 mhz, ecc (only for xeon cpu), max. 64gb
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: every CPU family the document names (Core Gen10) is for one-CPU
+      systems only, and no sign of a second CPU in the document'
+  - field: ports.port hdmi 2_0 supports up to 4096 x 2160 60 hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port hdmi 2_0 supports up to 4096 x 2160 60 hz.kind
+    value: hdmi
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port hdmi 2_0 supports up to 4096 x 2160 60 hz.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port hdmi 2_0 supports up to 4096 x 2160 60 hz.standard
+    value: HDMI 2.0
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 2.0, supports up to 4096 x 2160 @ 60 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz.kind
+    value: hdmi
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port hdmi 1_4 supports up to 4096 x 2160 30 hz.standard
+    value: HDMI 1.4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+  - field: ports.port dp 1_2 supports up to 4096 x 2304 60 hz
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2, supports up to 4096 x 2304 @ 60 hz
+  - field: ports.port dp 1_2 supports up to 4096 x 2304 60 hz.kind
+    value: displayport
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2, supports up to 4096 x 2304 @ 60 hz
+  - field: ports.port dp 1_2 supports up to 4096 x 2304 60 hz.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2, supports up to 4096 x 2304 @ 60 hz
+  - field: ports.port dp 1_2 supports up to 4096 x 2304 60 hz.standard
+    value: DisplayPort 1.2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x dp 1.2, supports up to 4096 x 2304 @ 60 hz
+  - field: ports.port intel i210-it 1 gbe tsn support pxe boot rj45
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 3 x intel® i210-it (1 gbe, tsn), support pxe boot, rj45
+  - field: ports.port intel i210-it 1 gbe tsn support pxe boot rj45.kind
+    value: rj45
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 3 x intel® i210-it (1 gbe, tsn), support pxe boot, rj45
+  - field: ports.port intel i210-it 1 gbe tsn support pxe boot rj45.count
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 3 x intel® i210-it (1 gbe, tsn), support pxe boot, rj45
+  - field: ports.port usb 3_2 gen_2
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 3.2 gen.2
+  - field: ports.port usb 3_2 gen_2.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 3.2 gen.2
+  - field: ports.port usb 3_2 gen_2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 3.2 gen.2
+  - field: ports.port usb 3_2 gen_2.standard
+    value: USB 3.2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x usb 3.2 gen.2
+  - field: ports.port usb 3_2 gen_ 1
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen. 1
+  - field: ports.port usb 3_2 gen_ 1.kind
+    value: usb
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen. 1
+  - field: ports.port usb 3_2 gen_ 1.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen. 1
+  - field: ports.port usb 3_2 gen_ 1.standard
+    value: USB 3.2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4 x usb 3.2 gen. 1
+  - field: ports.port mic-in audio jack
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x mic-in, audio jack
+  - field: ports.port mic-in audio jack.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x mic-in, audio jack
+  - field: ports.port mic-in audio jack.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x mic-in, audio jack
+  - field: ports.port line-out audio jack
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, audio jack
+  - field: ports.port line-out audio jack.kind
+    value: audio
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, audio jack
+  - field: ports.port line-out audio jack.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x line-out, audio jack
+  - field: ports.port com rs-232/422/485 db9
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '3 x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.kind
+    value: serial
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '3 x com: rs-232/422/485, db9'
+  - field: ports.port com rs-232/422/485 db9.count
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '3 x com: rs-232/422/485, db9'
+  - field: cpu_options.Xeon W-1290TE
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® xeon® w-1290te
+  - field: cpu_options.Core i9-10900E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® coretm i9-10900e
+  - field: cpu_options.Core i7-10700E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® coretm i7-10700e
+  - field: cpu_options.Core i5-10500E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® coretm i5-10500e
+  - field: cpu_options.Core i3-10100E
+    value: true
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® coretm i3-10100e
+  - field: socket
+    value: LGA1200
+    status: source_supported
+    method: parser
+    source: intel-core10-ds
+    page: 14
+    quote: lga package (lga1200) for s-processor line
+    note: 'derived from the CPU family (Core Gen10): socket stated by the CPU vendor;
+      the board document names no socket'
+  cpu_support:
+  - family: Core Gen10
+    pcie_gen: 3
   memory:
     type: DDR4
     max_mts: 2666
     max_capacity_gib: 64
+    dimm_slots: 2
+    channels_per_cpu: 2
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+  ports:
+  - label: port hdmi 2_0 supports up to 4096 x 2160 60 hz
+    name: hdmi 2.0, supports up to 4096 x 2160 @ 60 hz
+    kind: hdmi
+    count: 1
+    standard: HDMI 2.0
+  - label: port hdmi 1_4 supports up to 4096 x 2160 30 hz
+    name: hdmi 1.4, supports up to 4096 x 2160 @ 30 hz
+    kind: hdmi
+    count: 1
+    standard: HDMI 1.4
+  - label: port dp 1_2 supports up to 4096 x 2304 60 hz
+    name: dp 1.2, supports up to 4096 x 2304 @ 60 hz
+    kind: displayport
+    count: 1
+    standard: DisplayPort 1.2
+  - label: port intel i210-it 1 gbe tsn support pxe boot rj45
+    name: intel i210-it (1 gbe, tsn), support pxe boot, rj45
+    kind: rj45
+    count: 3
+  - label: port usb 3_2 gen_2
+    name: usb 3.2 gen.2
+    kind: usb
+    count: 2
+    standard: USB 3.2
+  - label: port usb 3_2 gen_ 1
+    name: usb 3.2 gen. 1
+    kind: usb
+    count: 4
+    standard: USB 3.2
+  - label: port mic-in audio jack
+    name: mic-in, audio jack
+    kind: audio
+    count: 1
+  - label: port line-out audio jack
+    name: line-out, audio jack
+    kind: audio
+    count: 1
+  - label: port com rs-232/422/485 db9
+    name: 'com: rs-232/422/485, db9'
+    kind: serial
+    count: 3
+  cpu_options:
+  - label: Xeon W-1290TE
+    name: Xeon W-1290TE
+  - label: Core i9-10900E
+    name: Core i9-10900E
+  - label: Core i7-10700E
+    name: Core i7-10700E
+  - label: Core i5-10500E
+    name: Core i5-10500E
+  - label: Core i3-10100E
+    name: Core i3-10100E
+  socket: LGA1200
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: asus-techspec-cpu, asus-techspec-ports. From the CPU vendor''s family
+  specification: memory channels per CPU (2) from the CPU family; socket (LGA1200)
+  from the CPU family'

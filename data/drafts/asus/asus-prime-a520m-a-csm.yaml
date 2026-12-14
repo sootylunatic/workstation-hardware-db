@@ -214,7 +214,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: AMD A520
   socket: AM4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2800
   on p.6 (probable document typo); nonstandard memory speed 3000 on p.6 (probable
   document typo). Slot labels PCIE1..n are DERIVED (document order); the source lists

@@ -203,6 +203,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel C236
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: dell-spec-table, supermicro. From the CPU vendor''s family specification:
   ECC (yes) from the chipset (Intel C236)'

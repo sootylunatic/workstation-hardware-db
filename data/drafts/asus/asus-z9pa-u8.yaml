@@ -136,7 +136,7 @@ variants:
     ecc: true
   form_factor: ATX
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 2000 on p.70 (probable document
   typo); nonstandard memory speed 2000 on p.72 (probable document typo). From the

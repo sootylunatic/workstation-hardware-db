@@ -189,7 +189,7 @@ variants:
   form_factor: CEB
   chipset: Intel X79
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 1373
   on p.85 (probable document typo); nonstandard memory speed 1800 on p.12 (probable
   document typo); nonstandard memory speed 1800 on p.20 (probable document typo);

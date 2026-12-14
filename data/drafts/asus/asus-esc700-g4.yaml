@@ -247,6 +247,6 @@ variants:
     max_psu_w: 1300
   dimensions_mm: 423 x 190 x 435 mm (as stated, axis order not given)
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM)'

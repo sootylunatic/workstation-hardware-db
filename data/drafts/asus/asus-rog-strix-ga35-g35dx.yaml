@@ -89,6 +89,6 @@ variants:
     name: Ryzen 9 3950X
   - label: Ryzen 9 5900X Desktop
     name: Ryzen 9 5900X Desktop
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, dell-spec-table'

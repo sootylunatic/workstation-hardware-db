@@ -101,6 +101,6 @@ variants:
   chipset: Intel B365
   socket: LGA1151
   dimensions_mm: 244 x 218 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-b365m-a-csm/techspec/.'
