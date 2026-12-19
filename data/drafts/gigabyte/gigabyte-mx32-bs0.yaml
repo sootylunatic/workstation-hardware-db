@@ -143,7 +143,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: . From the CPU vendor''s family specification: socket (LGA1151)
   from the CPU family'

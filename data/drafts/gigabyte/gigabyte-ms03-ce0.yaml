@@ -303,6 +303,6 @@ variants:
   form_factor: ATX
   chipset: Intel C741
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. Patterns: dell-spec-table, gigabyte. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

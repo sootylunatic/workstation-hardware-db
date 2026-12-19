@@ -186,5 +186,5 @@ variants:
     type: oem_part_number
   - alias: 9MC12LE0NR-00-1
     type: oem_part_number
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. Patterns: dell-spec-table, gigabyte'

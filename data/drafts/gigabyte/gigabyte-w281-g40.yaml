@@ -194,6 +194,6 @@ variants:
     notes: 'auto-draft; drive bays: the largest stated configuration'
   power:
     max_psu_w: 1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

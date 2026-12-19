@@ -342,6 +342,6 @@ variants:
     notes: auto-draft; label is generic
   form_factor: E-ATX
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: memory
   channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

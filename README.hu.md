@@ -24,7 +24,7 @@ rackes munkaállomás munkaállomás marad; a fizikai alakot a ház és a formá
 aktuális számokat az oldal mutatja. Hiányzik egy gép? Nyiss egy **„Új termék”** issue-t.
 
 <!-- coverage:start -->
-Állapot: 2026-12-14.
+Állapot: 2026-12-19.
 
 | Gyártó | Rekord | Lefedettség | Kitöltöttség | Ellenőrizve |
 |---|--:|---|---|---|
@@ -33,7 +33,7 @@ aktuális számokat az oldal mutatja. Hiányzik egy gép? Nyiss egy **„Új ter
 | Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
 | Supermicro | 635 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
 | ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
-| GIGABYTE | 97 | `░░░░░░░░░░` 0% | `██████░░░░` 60% | `░░░░░░░░░░` 1% |
+| GIGABYTE | 819 | `██████████` 100% | `█████░░░░░` 49% | `░░░░░░░░░░` 0% |
 | ASUS | 690 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
 | MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |

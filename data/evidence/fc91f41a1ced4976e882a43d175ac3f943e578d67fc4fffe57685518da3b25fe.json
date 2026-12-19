@@ -1,7 +1,7 @@
 {
  "sha256": "fc91f41a1ced4976e882a43d175ac3f943e578d67fc4fffe57685518da3b25fe",
  "url": "https://www.intel.com/content/www/us/en/support/articles/000055173/processors/intel-xeon-processors.html",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-19T14:22:28+00:00",
  "original_verified": true,
  "quotes": [
   "1:248b3c05dac9df7935d8c178",
@@ -11,6 +11,7 @@
   "1:3cb2be909f8b9c8eab23aa6a",
   "1:4120ac490f6b81425be3f865",
   "1:44103e17c201f0b8033296bd",
+  "1:44f1b140e06a69af239a178b",
   "1:4a30bd89aeb9fb88959bb6b1",
   "1:4df5e271a210b145d399f3ad",
   "1:4f53d598fa8bda62f1d8fb54",

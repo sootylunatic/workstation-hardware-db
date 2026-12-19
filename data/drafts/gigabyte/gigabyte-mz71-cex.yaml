@@ -396,6 +396,6 @@ variants:
   power:
     max_psu_w: 500
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. Patterns: gigabyte, gigabyte-legend. From the CPU vendor''s family specification:
   memory channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

@@ -23,7 +23,7 @@ rack workstation stays a workstation; the physical shape is the chassis and form
 site shows the current counts. Missing a machine? Open a **"New product"** issue.
 
 <!-- coverage:start -->
-As of 2026-12-14.
+As of 2026-12-19.
 
 | Vendor | Records | Coverage | Filled | Reviewed |
 |---|--:|---|---|---|
@@ -32,7 +32,7 @@ As of 2026-12-14.
 | Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
 | Supermicro | 635 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
 | ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
-| GIGABYTE | 97 | `░░░░░░░░░░` 0% | `██████░░░░` 60% | `░░░░░░░░░░` 1% |
+| GIGABYTE | 819 | `██████████` 100% | `█████░░░░░` 49% | `░░░░░░░░░░` 0% |
 | ASUS | 690 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
 | MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |

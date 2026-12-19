@@ -313,6 +313,6 @@ variants:
   - alias: 9MD72HB2NR-00-1
     type: oem_part_number
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte1). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
   reviewed. Patterns: dell-spec-table, gigabyte. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'
