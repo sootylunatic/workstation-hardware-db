@@ -46,9 +46,27 @@ variants:
     source: doc
     page: 16
     quote: socket sp5
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 12 DIMM slots with 1DPC supporting up to 3 TB registered ECC DDR5/3DS RDIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 12 DIMM slots with 1DPC supporting up to 3 TB registered ECC DDR5/3DS RDIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 6400
     max_module_gib: 256
+    dimm_slots: 12
+    type: DDR5
   socket: SP5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and

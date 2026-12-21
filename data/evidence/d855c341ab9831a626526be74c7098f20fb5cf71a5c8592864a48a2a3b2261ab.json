@@ -1,7 +1,7 @@
 {
  "sha256": "d855c341ab9831a626526be74c7098f20fb5cf71a5c8592864a48a2a3b2261ab",
  "url": "https://download.gigabyte.com/FileList/DataSheet/MB12-CE0_datasheet_v1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:11a54510fdec8ba000ad53a6",
@@ -11,6 +11,7 @@
   "1:8e4c1b9d915d8b8dea7260d9",
   "1:ad37c7970a2ae4f19cc49d5b",
   "1:b2da73701a60ff35d60e6088",
+  "1:d8a4c8a0b4daea370435f96c",
   "1:e173db5de71926b01adf4e6e",
   "1:f5d2b4484f3279094d37da0a"
  ]

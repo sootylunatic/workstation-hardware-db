@@ -116,9 +116,18 @@ variants:
     page: 65
     quote: height 369 mm (14.52 inches) width 110 mm (4.33 inches) depth 437 mm (17.20
       inches)
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 43
+    quote: 4 memory module connector (DIMM1) 5 memory module connector (DIMM2)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
+    dimm_slots: 2
   power:
     max_psu_w: 250
   dimensions_mm: 369 x 110 x 437 mm (H x W x D)

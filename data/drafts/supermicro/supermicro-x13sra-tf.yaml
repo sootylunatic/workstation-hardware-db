@@ -213,6 +213,22 @@ variants:
     value: sha256:3790b996a27cf186
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W790
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: Intel PCH W790
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: eight ECC DDR5 (288-pin) SMD DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-2500
     pcie_gen: 5
@@ -225,6 +241,7 @@ variants:
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
+    dimm_slots: 8
   storage:
   - label: SATA3
     kind: sata
@@ -234,5 +251,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA4677
+  chipset: Intel W790
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

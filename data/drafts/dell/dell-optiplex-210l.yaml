@@ -39,6 +39,16 @@ variants:
     method: parser
     note: 'inferred: singular socket ''4 processor socket'' (p.79) and no sign of
       a second CPU in the document'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 84
+    quote: "Memory connectors \n2"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  memory:
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels MERGED from 2 documents; also: manual

@@ -30,9 +30,29 @@ variants:
     source: doc
     page: 13
     quote: dimm size • up to 32gb
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 28
+    quote: The motherboard supports up to 64GB of DDR4 Non-ECC SO-DIMM with speeds
+      of up to 2666MHz in two slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 28
+    quote: The motherboard supports up to 64GB of DDR4 Non-ECC SO-DIMM with speeds
+      of up to 2666MHz in two slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2666
     max_module_gib: 32
+    dimm_slots: 2
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . Slots dropped as belonging to another model: [''SLOT7'']'

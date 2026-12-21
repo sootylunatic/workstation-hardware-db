@@ -1,7 +1,7 @@
 {
  "sha256": "a4592e700d2a8ce851c0a0a62aeba8ca92e9872ff1e6b21f0c544ec51a0b6d56",
  "url": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2872.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "17:131d1cd8f8d79e45d866c049",
@@ -9,6 +9,7 @@
   "18:3995e3b89c79afaf72e1f18b",
   "18:5eac578cfef340464cccf7f9",
   "18:659b84e8015168d18a1d3968",
+  "18:676d704608d5bb14c213bb8a",
   "18:6c61a8dc7595d78fc173194e",
   "18:87205a6c822713f3b194bd09",
   "18:dc6bb2567872c823e85e0783",
@@ -18,6 +19,7 @@
   "23:6c61a8dc7595d78fc173194e",
   "23:cf5880daf9f6ec0fffcb6a5b",
   "33:5eac578cfef340464cccf7f9",
+  "33:7baf5b8f25d13eb6e7623fc2",
   "5:87946d501451aba9957369b7"
  ]
 }

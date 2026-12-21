@@ -26,8 +26,18 @@ variants:
       250 w or 875 btu/hr maximum inrush current under typical line conditions and
       over the entire system ambient operating range, the inrush current may reach
       55 a per power supply for 10ms or less hold time 20 ms
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: two 72-bit wide 168-pin DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   power:
     max_psu_w: 1048
+  memory:
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

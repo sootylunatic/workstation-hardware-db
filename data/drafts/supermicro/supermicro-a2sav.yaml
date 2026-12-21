@@ -89,11 +89,21 @@ variants:
     value: sha256:930bb6f3ffc67b93
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 21
+    quote: supports up to 8GB of DDR3L Non-ECC SO-DIMM memory at 1867MHz in one horizontal
+      slot.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_capacity_gib: 8
     max_mts: 2133
     supported_module_types: *id001
+    dimm_slots: 1
   storage:
   - label: SATA3
     kind: sata

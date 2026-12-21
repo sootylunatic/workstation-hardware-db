@@ -46,9 +46,38 @@ variants:
     source: doc
     page: 6
     quote: m.2 m-key pcie 4.0 x2
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: "Number of \nMemory \nChannels\n4\n4\n4\n4\n8\n8\n8"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 34
+    quote: The X14SDW-36C/36CE/40C/42C-SP9F motherboards support the HCC SoC processor,
+      with up to 512 GB of ECC DDR5 RDIMM memory in four slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 22
+    quote: Supports up to 512 GB of ECC DDR5 RDIMM memory with speeds of up to 6400
+      MT/s in four slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 6400
     max_module_gib: 128
+    channels_per_cpu: 4
+    dimm_slots: 4
+    type: DDR5
   storage:
   - label: M.2
     kind: m2

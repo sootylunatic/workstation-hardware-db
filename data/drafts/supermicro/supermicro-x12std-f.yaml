@@ -193,6 +193,16 @@ variants:
     value: sha256:914762a3237e6c74
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Chipset
+
+      • Intel C256'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -231,6 +241,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 398.5 x 120.65 mm (board L x W)
   socket: LGA1200
+  chipset: Intel C256
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family'

@@ -231,12 +231,21 @@ variants:
     status: unverified
     method: parser
     note: 'not in the row quote (p.1): read from the table layout'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 2 x SO-DIMM, Max. 32GB, DDR4 2400/2133 MHz Non-ECC, Un-buffered Memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
     max_capacity_gib: 32
     supported_module_types: *id001
     ecc: false
+    dimm_slots: 2
   chipset: Intel H110
   ports:
   - label: rear usb 3_2 gen 1 blue

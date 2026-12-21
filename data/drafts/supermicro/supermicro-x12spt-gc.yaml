@@ -30,9 +30,50 @@ variants:
     source: doc
     page: 15
     quote: dimm size • up to 256 gb
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Built upon the functionality and capability of the 3rd Generation Intel
+      Xeon Scalable Processor and the Intel C621A chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 32
+    quote: 'Number of Channels
+
+      8'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 32
+    quote: The X12SPT-G/-GC supports 4 TB of ECC RDIMM 3DS and LRDIMM 3DS DDR4 memory
+      with speeds of 3200/2933/2666 MHz in 16 memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Supports up to 4 TB of ECC RDIMM 3DS and LRDIMM 3DS DDR4 memory with speeds
+      of up to 3200 MHz in 16 memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 3200
     max_module_gib: 256
+    channels_per_cpu: 8
+    dimm_slots: 16
+    type: DDR4
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . Slots dropped as belonging to another model: [''SLOT1'']'

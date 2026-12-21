@@ -252,6 +252,16 @@ variants:
     value: sha256:43978080fa53f67e
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W480
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: 'Chipset
+
+      • Intel PCH W480'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -276,6 +286,7 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   socket: LGA1200
+  chipset: Intel W480
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT6'']. From the CPU vendor''s family specification:

@@ -45,9 +45,18 @@ variants:
     source: doc
     page: 6
     quote: chipset intel h81
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 7
+    quote: Two internally-accessible DDR3 DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
+    dimm_slots: 2
   dimensions_mm: 368.3 x 177.8 x 431.8 mm (H x W x D)
   chipset: Intel H81
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.

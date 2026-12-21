@@ -118,12 +118,51 @@ variants:
     value: sha256:439cf568d316c0fc
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel PCH C741'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: 1 CPU, 8 DIMM Slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: supports 2 TB of 3DS RDIMM ECC DDR5 memory in eight memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: the X13SEI-TF/-F supports 2 TB of 3DS RDIMM ECC DDR5 memory in eight memory
+      slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen5
     pcie_gen: 5
   memory:
     max_mts: 5600
+    channels_per_cpu: 8
+    dimm_slots: 8
+    type: DDR5
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: dell-slots. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT2'', ''SLOT4'', ''SLOT6'', ''SLOT7'']. From the CPU vendor''s

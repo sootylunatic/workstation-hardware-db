@@ -1,7 +1,7 @@
 {
  "sha256": "3f7961186a0e3867988b6fcf325dd8a6d016d201d4a9b23300014f553c24da47",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket3647/Z11PA-D8C/Datasheet/Datasheet_SMB_Z11PA-D8C_20230322.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:69e76337285d7d173f6f8249",
@@ -10,6 +10,7 @@
   "1:9b50bfd5eae623f0217a2be1",
   "1:9eba2c92785d1511fa87bbe9",
   "1:cef94cf385bd8294e08434a6",
+  "2:45a6e324cc5e4bb66191e3b0",
   "2:66f2a4733ff43f9600537668",
   "2:8a07f476b10a0191f49dc136",
   "2:c8a1ab163968c5187bf9ed97",

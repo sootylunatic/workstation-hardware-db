@@ -134,6 +134,15 @@ variants:
     source: doc
     page: 3
     quote: lga 1700 socket
+  - field: chipset
+    value: Intel C266
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Built with the Intel C266 chipset, this motherboard supports up to 128
+      GB DDR5 ECC UDIMM memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6300
     pcie_gen: 5
@@ -166,6 +175,7 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1700
+  chipset: Intel C266
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

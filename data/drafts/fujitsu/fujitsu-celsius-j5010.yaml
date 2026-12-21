@@ -159,6 +159,26 @@ variants:
     value: sha256:9d996e4decdffef9
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory notes
+
+      Dual channel support'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory slots
+
+      4 DIMM (DDR4) ECC/non-ECC'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-1200
     pcie_gen: null
@@ -170,6 +190,8 @@ variants:
     max_mts: 2933
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 2
+    dimm_slots: 4
   dimensions_mm: 89 x 314 x 296 mm (H x W x D)
   chipset: Intel W480
   socket: LGA1200

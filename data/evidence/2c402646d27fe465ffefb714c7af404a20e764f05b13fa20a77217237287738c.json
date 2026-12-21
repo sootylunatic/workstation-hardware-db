@@ -1,7 +1,7 @@
 {
  "sha256": "2c402646d27fe465ffefb714c7af404a20e764f05b13fa20a77217237287738c",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS700-E10/Datasheet/RS700-E10-RS12U_DataSheet_Server_20210713.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:4b23122b07b7196cbd54fef1",
@@ -12,6 +12,7 @@
   "2:718072954eda095e6b8a6609",
   "2:858c7ad2a490b27a947428bc",
   "2:afcd94ad5e44fe16c7663e89",
+  "2:afeae1680f668082cd2a74dc",
   "2:f1bde53e3e78cf8d79d3a7e6",
   "2:f9419090e566f183c39cd522",
   "3:10bfdc504269d3c21590295d",

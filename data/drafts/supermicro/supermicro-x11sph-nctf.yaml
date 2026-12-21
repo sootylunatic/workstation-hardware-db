@@ -133,9 +133,46 @@ variants:
     value: sha256:11273551cd3cbdd8
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C622
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel PCH C622
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: the X11SPH-NCTPF/-NCTF supports 6-channel, 8-DIMM DDR4 ECC RDIMM/LRDIMM
+      memory with speeds of up to 2933MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: in eight memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: DDR4 (288-pin) ECC memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2933
     max_module_gib: 256
+    channels_per_cpu: 6
+    dimm_slots: 8
+    type: DDR4
+  chipset: Intel C622
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Slots dropped as belonging to another model:
   [''SLOT2'', ''SLOT3'', ''SLOT5'', ''SLOT6'']. Slot labels PCIE1..n are DERIVED (document

@@ -1,7 +1,7 @@
 {
  "sha256": "9fe8da819d7d5807b168445b112bac74a4d6115d88f5772c2b3e59a320ea3bb8",
  "url": "https://www.supermicro.com/manuals/motherboard/Z590/MNL-2335.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:5579c1849b5e57b568051fc9",
@@ -18,9 +18,12 @@
   "15:2bcb45102fd7760add3fd09f",
   "15:346959e92689273d811406d2",
   "15:6d328eecf6f9a2c5e57f3e1d",
+  "15:7b3ba902bf74bbdb77c32b61",
+  "15:92c3bbd4d2ee07bc3aba2d3b",
   "15:e01af1a83ca2faac0604ba3c",
   "15:e5e1e7b15dd6e4d3a8af63dc",
   "17:718072954eda095e6b8a6609",
+  "18:44f596c9b2137ef83ac3bb13",
   "18:e01af1a83ca2faac0604ba3c",
   "3:0d76f7962a782d39e8af0111",
   "3:1e77b2adeb0dec23f3319e5c",

@@ -131,6 +131,22 @@ variants:
     source: doc
     page: 1
     quote: lga 4189 socket
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Intel® C621A Express Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 8-Channel DDR4 memory, 16 x DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -142,6 +158,7 @@ variants:
     max_capacity_gib: 4096
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -167,6 +184,7 @@ variants:
   power:
     max_psu_w: 800
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: . From the CPU vendor''s family specification: ECC from the module

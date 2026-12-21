@@ -1,7 +1,7 @@
 {
  "sha256": "8b331e0eb4c314b1d79a90a4f52097c442e7e718d847fb38d1c220dc6a8dbac9",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1151/P11C-I/DataSheet/DataSheet_Server_P11C-I_20191018.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:08cf67f16b39c31da38c3499",
@@ -12,6 +12,7 @@
   "2:5954c6fecf669a24b7a96e3a",
   "2:6189f496d54ff3fadbe5ab36",
   "2:718072954eda095e6b8a6609",
+  "2:d00c32d65823a2e93a36f504",
   "2:da22822ec359ee528735a5d4",
   "2:f239b01583b79fda24511563"
  ]

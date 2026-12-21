@@ -106,10 +106,19 @@ variants:
     value: sha256:bc778971ce31b70c
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 47
+    quote: 2 internally accessible DDR3 DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
     max_capacity_gib: 16
+    dimm_slots: 2
   power:
     max_psu_w: 255
   form_factor: SFF

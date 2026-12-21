@@ -147,12 +147,21 @@ variants:
     value: sha256:08255003ad8a8205
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 223
+    quote: Support 8 channels, 16 UDIMMs/RDIMMs of DDR3
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1600
     type: DDR3
     dimm_slots: 10
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-groups. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source

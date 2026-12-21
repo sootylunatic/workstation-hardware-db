@@ -138,6 +138,22 @@ variants:
     value: sha256:c0bfc0fdd7157b28
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C612
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: "Chipset \n• Intel® PCH C612"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 34
+    quote: (D=DIMMs, P=per, C=Channel)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
@@ -146,6 +162,7 @@ variants:
     dimm_slots: 48
     max_module_gib: 64
     supported_module_types: *id001
+    channels_per_cpu: 4
   storage:
   - label: SATA3
     kind: sata
@@ -154,5 +171,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2011
+  chipset: Intel C612
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

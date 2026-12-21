@@ -268,6 +268,34 @@ variants:
     value: sha256:c52ecada6a9edab3
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: Intel PCH C621A
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 40
+    quote: '1 CPU & 16 DIMMs
+
+      CPU1: P1-DIMMA1/P1-DIMMA2/P1-DIMMB1/P1-DIMMB2/P1-DIMMC1/P1-DIMMC2/P1-DIMMD1/P1-DIMMD2/
+
+      P1-DIMME1/P1-DIMME2/P1-DIMMF1/P1-DIMMF2/P1-DIMMG1/P1-DIMMG2/P1-DIMMH1/P1-DIMMH2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 16 DDR4 (288-pin) SMD DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -278,6 +306,8 @@ variants:
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 8
+    dimm_slots: 16
   storage:
   - label: SATA3
     kind: sata
@@ -287,5 +317,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

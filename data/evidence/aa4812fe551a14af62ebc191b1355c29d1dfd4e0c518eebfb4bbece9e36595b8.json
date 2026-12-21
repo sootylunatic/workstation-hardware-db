@@ -1,7 +1,7 @@
 {
  "sha256": "aa4812fe551a14af62ebc191b1355c29d1dfd4e0c518eebfb4bbece9e36595b8",
  "url": "https://www.supermicro.com/manuals/motherboard/N3700/MNL-1794.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:93cc10849d6ddfd83ae642b0",
@@ -9,7 +9,9 @@
   "14:0cb18ee1df294f68e7902a4d",
   "14:1f9555dfd5a869b59756ec7e",
   "14:d0559a5d7e7c00b8f00619c5",
+  "14:d3018aa057161cf3d597e202",
   "14:e109899eeb6915897dcb8d43",
+  "17:ffe86d576794936a61df354e",
   "3:9525e074af0c14c3c33e1b77",
   "40:d73d9258de80db83e5db09eb"
  ]

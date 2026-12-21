@@ -172,6 +172,14 @@ variants:
     quote: 4th and 5th generation intel® xeon® scalable processors lga4677
     note: 'derived from the CPU family (Xeon Scalable Gen4, Xeon Scalable Gen5): socket
       stated by the CPU vendor; the board document names no socket'
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel C741 PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen4
     pcie_gen: 5
@@ -208,6 +216,7 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . From the CPU vendor''s family specification: memory

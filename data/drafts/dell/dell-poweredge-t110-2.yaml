@@ -139,11 +139,21 @@ variants:
     source: doc3
     page: 1
     quote: udimms with speeds upto 1066 mhz.
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 86
+    quote: The system contains four memory sockets, each two-socket set is organized
+      into two channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     channels_per_cpu: 2
     supported_module_types: *id001
+    dimm_slots: 4
   power:
     max_psu_w: 305
   form_factor: TOWER

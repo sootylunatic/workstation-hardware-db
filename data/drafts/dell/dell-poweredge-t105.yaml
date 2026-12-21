@@ -58,8 +58,18 @@ variants:
     page: 3
     quote: height 41.3 cm (16.25 inches) width 18.7 cm (7.36 inches) depth 45.8 cm
       (18 inches) weight (maximum configuration) 13 kg (28.6 lb)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 5
+    quote: unbuffered ECC memory modules in the four memory module sockets on the
+      system board
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
+    dimm_slots: 4
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 391.55 x 186.9 x 418.5 mm (H x W x D)

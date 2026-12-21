@@ -188,6 +188,50 @@ variants:
     value: sha256:b0da53824b67042b
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 130
+    quote: 'IMC#
+
+      IMC7
+
+      IMC6
+
+      IMC5
+
+      IMC4
+
+      CPU
+
+      IMC0
+
+      IMC1
+
+      IMC2
+
+      IMC3
+
+      Channel
+
+      DIMMH1
+
+      DIMMG1
+
+      DIMMF1
+
+      DIMME1
+
+      DIMMA1
+
+      DIMMB1
+
+      DIMMC1
+
+      DIMMD1'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6500
     pcie_gen: 5
@@ -200,6 +244,7 @@ variants:
     max_capacity_gib: 2048
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   socket: LGA4710
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Slots dropped as belonging to another model:

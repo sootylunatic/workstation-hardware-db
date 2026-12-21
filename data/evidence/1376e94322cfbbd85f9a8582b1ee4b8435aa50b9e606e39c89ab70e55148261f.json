@@ -1,7 +1,7 @@
 {
  "sha256": "1376e94322cfbbd85f9a8582b1ee4b8435aa50b9e606e39c89ab70e55148261f",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-cx2550m7-en.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:08436c48aa3b4c155c046fc8",
@@ -12,6 +12,7 @@
   "3:447cc1a7505516ffcaa4fa50",
   "3:5a88b1d9854054ee69a2e313",
   "3:7e88411bba4c9e39eeb663e9",
+  "3:8bf876eaa9b9f60ec0808d02",
   "3:96eede5d3da5a9eb8b0dde51",
   "3:bd520eb4c40e229d6824ed30",
   "4:40a451a6ff3714a5f0a44efc",

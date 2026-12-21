@@ -1,12 +1,16 @@
 {
  "sha256": "ad3428720ebc189dd9b991988d954996b320afbc07297cebcc2552a50f05f4cd",
  "url": "https://www.supermicro.com/manuals/motherboard/X12/MNL-2460.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:093df5ad3c534ddf137687f4",
+  "15:d287bcba7f11d22a6017ad2c",
   "15:ddb1cc97ba7c6c53d719ff55",
+  "15:df0139ba2ef6602d0b2179e5",
+  "18:0f7042d3c64a7e4f6c23b310",
   "32:4e3150a23a49d67fcb1a23f0",
+  "32:551f4f47f41392954cbbc709",
   "32:6def21da90b442a2d3e1f4d5",
   "32:aef3480f07c1d010373df097",
   "3:718072954eda095e6b8a6609",

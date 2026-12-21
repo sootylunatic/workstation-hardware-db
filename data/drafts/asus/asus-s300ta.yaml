@@ -111,7 +111,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 2x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
+    quote: 2x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
   - field: memory.channels_per_cpu
     value: 2
     status: unverified

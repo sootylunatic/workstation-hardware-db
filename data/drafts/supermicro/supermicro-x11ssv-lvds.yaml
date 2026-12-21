@@ -117,6 +117,39 @@ variants:
     value: sha256:695cd8fa6ec4d9cc
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Q170
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Chipset
+
+      • Intel Q170'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'DDR4 (CHA)
+
+      DIMMA1
+
+      DDR4 (CHB)
+
+      DIMMB1'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 30
+    quote: 'When installing memory modules, the DIMM slots must be populated in the
+      following order: DIMMA1 and then DIMMB1.'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen6
     pcie_gen: 3
@@ -127,6 +160,9 @@ variants:
     max_capacity_gib: 32
     max_module_gib: 16
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 2
   socket: LGA1151
+  chipset: Intel Q170
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

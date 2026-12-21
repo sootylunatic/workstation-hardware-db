@@ -41,5 +41,25 @@ variants:
     value: sha256:876183ea07f3c780
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 53
+    quote: Dual-channel DDR2 memory modules should be installed in pairs of matched
+      memory size.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 105
+    quote: "Memory connectors \n2"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  memory:
+    channels_per_cpu: 2
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend'

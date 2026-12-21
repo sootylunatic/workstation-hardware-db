@@ -440,10 +440,21 @@ variants:
     value: sha256:a16eaa3cb3a4bfe7
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Memory slots
+
+      Four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3600
     max_capacity_gib: 128
+    dimm_slots: 4
   power:
     max_psu_w: 1000
   chipset: AMD B550

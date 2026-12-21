@@ -1,11 +1,14 @@
 {
  "sha256": "3153fa51fb6b512c5d82b8d6d256929a812aea82787af0332ce51d1d6b268d13",
  "url": "https://download.gigabyte.com/FileList/Manual/server_qrg_mw21-se_e_v10.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:02f23cee7fd1cc6b964ebd5f",
+  "1:2cf4a552bc7c977261680b35",
+  "1:3989a8f385b6dd21ea6db0b8",
   "1:48f79be63ded4577be4eb057",
-  "1:718072954eda095e6b8a6609"
+  "1:718072954eda095e6b8a6609",
+  "1:b9d7a987e720d008c8e9e741"
  ]
 }

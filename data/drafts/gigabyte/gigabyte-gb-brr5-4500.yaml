@@ -87,12 +87,21 @@ variants:
     source: doc
     page: 1
     quote: amd ryzen r5-4500u, 2.3g~4.0g turbo, 6c/6t,15w
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3200
     max_capacity_gib: 64
     dimm_slots: 2
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2-1
     kind: m2

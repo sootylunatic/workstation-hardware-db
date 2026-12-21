@@ -30,8 +30,17 @@ variants:
     method: parser
     note: 'inferred: singular socket ''• processor socket'' (p.34) and no sign of
       a second CPU in the document'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: 'Common memory‑module types are:'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

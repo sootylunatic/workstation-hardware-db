@@ -24,7 +24,19 @@ variants:
     page: 99
     quote: height 31.8 cm (12.5 inches) width 9.4 cm (3.7 inches) depth 36.8 cm (14.5
       inches)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 95
+    quote: 'Memory connectors
+
+      four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   dimensions_mm: 318 x 94 x 368 mm (H x W x D)
+  memory:
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

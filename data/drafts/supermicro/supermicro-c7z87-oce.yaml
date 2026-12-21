@@ -272,6 +272,14 @@ variants:
     value: sha256:dd276e0b9970896b
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Single-channel memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     ecc: true
@@ -280,6 +288,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 8
     supported_module_types: *id001
+    channels_per_cpu: 1
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   chipset: Intel Z87
   socket: LGA1150

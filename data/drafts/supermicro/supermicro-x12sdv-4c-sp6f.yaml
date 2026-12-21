@@ -94,6 +94,24 @@ variants:
     value: sha256:1c319711ad1b7fad
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: Up to 256 GB of ECC and Non-ECC RDIMM/UDIMM DDR4 memory with speeds of
+      up to 2933 MT/s in four memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: Up to 256 GB of ECC and Non-ECC RDIMM/UDIMM DDR4 memory with speeds of
+      up to 2933 MT/s in four memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   storage:
   - label: M.2
     kind: m2
@@ -109,6 +127,9 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  memory:
+    dimm_slots: 4
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT6'', ''SLOT7'']'

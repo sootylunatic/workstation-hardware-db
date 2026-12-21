@@ -45,9 +45,27 @@ variants:
     source: doc
     page: 2
     quote: system chipset intel b75 express chipset
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Unbuffered, Non-ECC, dual-channel DDR3
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: two internally-accessible DDR3 DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
+    channels_per_cpu: 2
+    dimm_slots: 2
   dimensions_mm: 271 x 100 x 376 mm (H x W x D)
   chipset: Intel B75
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.

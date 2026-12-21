@@ -23,6 +23,16 @@ variants:
     source: doc
     page: 174
     quote: dual-processor
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 49
+    quote: "memory module connectors (DIMM_1, \nDIMM_2, DIMM_3, DIMM_4)"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  memory:
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

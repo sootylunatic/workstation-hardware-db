@@ -1,7 +1,7 @@
 {
  "sha256": "175c5579c789cf1b7ae483a5cac1f95c4db77255bdd6861e107fe90371cb39c7",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/EX-H410M-V3/E16912_EX-H410M-V3_UM_WEB.pdf",
- "verified_at": "2026-12-20T17:45:53+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "6:1cd189ad52946ac6aaf27f82",
@@ -11,6 +11,7 @@
   "6:34c67b9530c57af5270a02bf",
   "6:4f86d1c26e51b81ded3c399b",
   "6:718072954eda095e6b8a6609",
+  "6:79fc393b60e764b13d9a81b6",
   "6:db1ca6a71426f2af81f35f92",
   "6:dbd5c58c107307c46750260e",
   "6:f99a9ae669624055177c1e1d"

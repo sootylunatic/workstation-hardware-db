@@ -65,11 +65,20 @@ variants:
     source: doc2
     page: 30
     quote: your mini pc comes with two so-dimm memory slots that allow you to
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 2 x SO-DIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
     max_capacity_gib: 32
     supported_module_types: *id001
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dlcdnets.asus.com/pub/ASUS/Desktop/MiniPC/PN61/E17625_PN61_EM_V3_WEB.pdf.'

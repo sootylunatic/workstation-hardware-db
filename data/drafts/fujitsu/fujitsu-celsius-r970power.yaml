@@ -97,6 +97,24 @@ variants:
       9200 processors) lga3647
     note: 'derived from the CPU family (Xeon Scalable Gen2): socket stated by the
       CPU vendor; the board document names no socket'
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 4
+    quote: 6 memory channels, thereof 2 channels supporting 2 DIMMs per channel.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 4
+    quote: 'Memory slots
+
+      16 (8 per processor) DIMM (DDR4) ECC'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -104,6 +122,8 @@ variants:
     type: DDR4
     max_capacity_gib: 1024
     max_mts: 2933
+    channels_per_cpu: 6
+    dimm_slots: 16
   power:
     max_psu_w: 1300
   dimensions_mm: 430 x 186 x 618 mm (H x W x D)

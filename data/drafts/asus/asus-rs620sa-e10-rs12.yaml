@@ -158,6 +158,15 @@ variants:
     value: sha256:669c37ab15dc03fe
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 36
+    quote: The motherboard comes with 8 Double Data Rate 4 (DDR4) Dual Inline Memory
+      Modules (DIMM) sockets.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 7002
     pcie_gen: 4
@@ -167,6 +176,7 @@ variants:
     type: DDR4
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 8
   storage:
   - label: M.2
     kind: m2

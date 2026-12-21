@@ -52,11 +52,20 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''rdimm'', p.3);
       RDIMM modules carry ECC (module-type source)'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'System Memory: RDIMM and LRDIMM Volatile Up to 8 CPU1: A1~8'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_module_gib: 128
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 8
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

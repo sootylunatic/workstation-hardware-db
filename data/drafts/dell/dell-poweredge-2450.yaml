@@ -40,9 +40,20 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''512-mb registered
       dimms. you can purchase memory upgrade kits from dell as'', p.82); RDIMM modules
       carry ECC (module-type source)'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 81
+    quote: The four dual in-line memory module (DIMM) sockets on the system board
+      can accommodate 64 megabytes (MB) to 2 gigabyte (GB) of registered synchronous
+      dynamic random-access memory (SDRAM).
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

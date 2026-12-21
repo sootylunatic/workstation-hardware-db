@@ -49,9 +49,29 @@ variants:
     source: doc2
     page: 8
     quote: ddr3
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: dual-channel 1066 and 1333 -MHz DDR3 (non-ECC memory only)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Memory connectors
+
+      four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     ecc: false
+    channels_per_cpu: 2
+    dimm_slots: 4
   dimensions_mm: 450.3 x 1870 x 4500 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

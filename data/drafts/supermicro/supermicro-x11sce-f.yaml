@@ -130,6 +130,16 @@ variants:
     source: doc
     page: 3
     quote: lga1151 socket
+  - field: chipset
+    value: Intel C246
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Chipset
+
+      • Intel C246'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -156,6 +166,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel C246
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

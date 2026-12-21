@@ -61,13 +61,32 @@ variants:
     quote: 4th and 5th generation intel® xeon® scalable processors lga4677
     note: 'derived from the CPU family (Xeon Scalable Gen5): socket stated by the
       CPU vendor; the board document names no socket'
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Built with the Intel C741 chipset, the X13SEW-TF/-F supports 2 TB of 3DS
+      RDIMM ECC DDR5 memory in eight memory slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: supports up to 2 TB of 3DS RDIMM ECC DDR5 memory in eight memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen5
     pcie_gen: 5
   memory:
     max_mts: 5600
     type: DDR5
+    dimm_slots: 8
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . From the CPU vendor''s family specification: socket

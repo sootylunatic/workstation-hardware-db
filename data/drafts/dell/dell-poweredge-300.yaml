@@ -23,8 +23,18 @@ variants:
     source: doc
     page: 15
     quote: 400 w redundant psu for hot-plug hard
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 5
+    quote: in six memory module sockets on the system board
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   power:
     max_psu_w: 400
+  memory:
+    dimm_slots: 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

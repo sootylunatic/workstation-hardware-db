@@ -1,7 +1,7 @@
 {
  "sha256": "365b3bc222ff5995b883a63f225b4427e98b0df8a2c0c9e340ecf5edbe9dfb70",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS720Q-E8-RS12/Manual/E13717_RS720Q-E8_RS12_UM_V6_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:3166f28a934d8f7944d0c660",
@@ -15,6 +15,7 @@
   "16:cecde14a145f5f2f6a053088",
   "16:f0289da3efea67cfb42418e0",
   "16:f23ea80dd6b4d6cb345a1a7f",
+  "16:f417ed9a5ca541d75d2cf18c",
   "16:faad70c4a2862ff70062673e",
   "18:1ad0f5e78bb84618c6b4d772",
   "18:c64a87535bca135421c2f32f",

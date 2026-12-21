@@ -469,6 +469,26 @@ variants:
     value: sha256:a76883cf11da5059
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Z370
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Processor
+
+      Intel Z370'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Slots
+
+      Four UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen9
     pcie_gen: 3
@@ -477,6 +497,7 @@ variants:
     max_mts: 3200
     max_capacity_gib: 64
     supported_module_types: *id001
+    dimm_slots: 4
   ports:
   - label: port RJ-45 port
     name: RJ-45 port
@@ -537,6 +558,7 @@ variants:
     kind: audio
     count: 1
   socket: LGA1151
+  chipset: Intel Z370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: socket (LGA1151) from the CPU family. Slot labels PCIE1..n are DERIVED

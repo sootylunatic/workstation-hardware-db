@@ -181,6 +181,14 @@ variants:
     value: sha256:f2cb07599a7d6e97
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel R680E
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel R680E Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen13
     pcie_gen: 5
@@ -214,5 +222,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1700
+  chipset: Intel R680E
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

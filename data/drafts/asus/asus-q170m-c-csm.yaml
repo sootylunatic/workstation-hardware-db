@@ -58,9 +58,33 @@ variants:
     source: doc
     page: 11
     quote: socket lga1151
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Channel A
+
+      DIMM_A1 & DIMM_A2
+
+      Channel B
+
+      DIMM_B1 & DIMM_B2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: 4 x DIMM, max. 64GB, DDR4 2133MHz, non-ECC, un-buffered memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     ecc: true
+    channels_per_cpu: 2
+    dimm_slots: 4
   power:
     max_psu_w: 350
   chipset: Intel Q170

@@ -1,13 +1,14 @@
 {
  "sha256": "9cb1eacdb015578ce943d3cc99ed5203214290e359ca68218dfeebcd3ecbb976",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-730x_service%20manual_en-us.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "3:2141bc4a1270a42ebc0b4e25",
   "3:6c400f27bd361b474ce32b6f",
   "3:c964e6ac9aded956587e905b",
   "3:eef6a4acf204b7ca47febe00",
+  "4:77088a8fb1607c0b563429d5",
   "64:da1609c602a746b4f506f527"
  ]
 }

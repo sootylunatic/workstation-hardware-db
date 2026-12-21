@@ -327,6 +327,14 @@ variants:
     source: doc2
     page: 1
     quote: intel® coretm ultra 9 processor 288v, ctdp 30w
+  - field: memory.type
+    value: LPDDR5X
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Embedded - LPDDR5x- 8533 16G/32G Memory on Chip
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   storage:
   - label: M.2
     kind: m2
@@ -394,6 +402,8 @@ variants:
     name: Core Ultra 7 256V
   - label: Core Ultra 9 288V
     name: Core Ultra 9 288V
+  memory:
+    type: LPDDR5X
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: product_page https://www.asus.com/displays-desktops/nucs/nuc-mini-pcs/asus-nuc-14-pro-ai/techspec/.'

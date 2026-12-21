@@ -38,10 +38,19 @@ variants:
     source: doc
     page: 3
     quote: 2 x ddr4 so-dimm slots for ddr4 3200 mhz, 1 x 8gb - 2 x 32gb (total)
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 2 x DDR4 SO-DIMM slots for DDR4 3200 MHz, 1 x 8GB - 2 x 32GB (total)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 3200
     supported_module_types: *id001
+    dimm_slots: 2
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

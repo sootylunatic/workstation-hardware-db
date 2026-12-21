@@ -294,6 +294,16 @@ variants:
     value: sha256:65b7b7381b60f752
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C422
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Core Logic
+
+      Intel® C422 Chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 4
@@ -319,6 +329,7 @@ variants:
     max_psu_w: 1300
   dimensions_mm: 423 x 190 x 435 mm (as stated, axis order not given)
   socket: LGA2066
+  chipset: Intel C422
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source

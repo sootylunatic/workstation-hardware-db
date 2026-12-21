@@ -344,6 +344,14 @@ variants:
     status: unverified
     method: parser
     note: 'not in the row quote (p.1): read from the table layout'
+  - field: memory.type
+    value: LPDDR5X
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: CPU Memory 496GB LPDDR5X (396 GB/s)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   storage:
   - label: M.2
     kind: m2
@@ -413,6 +421,8 @@ variants:
     kind: audio
     count: 3
     location: rear
+  memory:
+    type: LPDDR5X
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-ports'

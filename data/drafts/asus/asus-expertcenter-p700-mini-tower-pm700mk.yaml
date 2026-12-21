@@ -92,7 +92,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 2x ddr5 so-dimm slot, 16gb ddr5 so-dimm, memory max up to:64gb
+    quote: 2x ddr5 so-dimm slot, 32gb ddr5 so-dimm, memory max up to:64gb
   - field: memory.supported_module_types
     value: &id001
     - SODIMM

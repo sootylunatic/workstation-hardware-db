@@ -254,6 +254,16 @@ variants:
     value: sha256:1a270c090f4bbc1a
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory slots
+
+      24 (12 DIMMs per CPU, 4 channels with 3 slots per channel)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2600
     pcie_gen: 3
@@ -264,6 +274,7 @@ variants:
     max_capacity_gib: 1536
     channels_per_cpu: 4
     supported_module_types: *id001
+    dimm_slots: 24
   power:
     max_psu_w: 1200
   form_factor: 2U RACK

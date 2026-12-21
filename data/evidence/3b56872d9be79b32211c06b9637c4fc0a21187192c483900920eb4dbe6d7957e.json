@@ -1,7 +1,7 @@
 {
  "sha256": "3b56872d9be79b32211c06b9637c4fc0a21187192c483900920eb4dbe6d7957e",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-r970power.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:484c35b845a3b9fa7a653446",
@@ -10,6 +10,8 @@
   "1:a55f0fd640ba7c4541e7be78",
   "2:f93d2ff36e1b33b39af068dd",
   "4:0e206ad0b8e29177a7aaecb7",
+  "4:66b8a4c682497cf1eb42b08d",
+  "4:71e02dec06d1a72fb7379f0d",
   "5:27dce83e9f2b33c212334115",
   "5:4485e58518913b0e2d00f957"
  ]

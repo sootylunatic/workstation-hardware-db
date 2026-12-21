@@ -136,6 +136,14 @@ variants:
     value: sha256:89ebbfdc8edbff16
     status: unverified
     method: parser
+  - field: memory.type
+    value: LPDDR5X
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: LPDDR5X with ECC, Co-Packaged
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: NVIDIA Grace
     pcie_gen: 5
@@ -159,6 +167,8 @@ variants:
     max_psu_w: 3000
   form_factor: 2U
   dimensions_mm: 800 x 444 x 88.15 mm (as stated, axis order not given)
+  memory:
+    type: LPDDR5X
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

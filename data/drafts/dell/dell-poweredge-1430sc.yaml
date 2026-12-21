@@ -43,7 +43,19 @@ variants:
     source: doc2
     page: 121
     quote: secondary processor connector
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: 'Memory module sockets
+
+      four 240-pin'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   dimensions_mm: 446.8 x 169.9 x 468.4 mm (H x W x D)
+  memory:
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1430sc_owner%27s%20manual_en-us.pdf.'

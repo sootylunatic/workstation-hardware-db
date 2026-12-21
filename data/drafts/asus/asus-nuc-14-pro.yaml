@@ -330,10 +330,28 @@ variants:
     source: doc
     page: 1
     quote: intel® coretm 3 processor 100u, ctdp 25w
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: '*Intel® Arc™ GPU requires using 2 x SO-DIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Max Capacity: 48GB DDR5-5600 SO-DIMM x 2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 5600
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 2
   dimensions_mm: 37 x 117 x 112 mm (H x W x D)
   ports:
   - label: front usb 3_2 gen2x2 type-c

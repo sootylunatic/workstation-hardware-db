@@ -1,12 +1,13 @@
 {
  "sha256": "c9c9ad079ee4d1d3f6d5eeea647587c35593fce228299b608dcc8d4c037e4466",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-2970_owner%27s%20manual_en-us.pdf",
- "verified_at": "2026-12-06T08:42:08+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "145:bb638f6434f0470db3546c64",
   "145:bca2068fa3f3baa6e5df4f4d",
   "60:385f9c885c32c75bde9dd207",
+  "91:8e86f644ccde1b9495356ab5",
   "92:0d53995e5974ab98dbfdf430"
  ]
 }

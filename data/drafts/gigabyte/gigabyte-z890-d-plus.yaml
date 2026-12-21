@@ -551,12 +551,21 @@ variants:
     value: sha256:7853a18707c36df7
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 7
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 7200
     max_capacity_gib: 256
     dimm_slots: 4
     max_module_gib: 64
+    channels_per_cpu: 2
   storage:
   - label: M2A_CPU
     kind: m2

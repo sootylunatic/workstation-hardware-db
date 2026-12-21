@@ -128,6 +128,14 @@ variants:
     value: sha256:9a5cedb982d9d4df
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 24 (12-channel per CPU)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen6
     pcie_gen: null
@@ -136,6 +144,7 @@ variants:
     channels_per_cpu: 12
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 24
   storage:
   - label: M.2
     kind: m2

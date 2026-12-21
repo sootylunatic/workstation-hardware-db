@@ -169,6 +169,14 @@ variants:
     value: sha256:952debb99fd7fbda
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Q370
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'X11SCZ-Q: Intel PCH Q370'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -180,6 +188,7 @@ variants:
     max_module_gib: 16
     supported_module_types: *id001
   socket: LGA1151
+  chipset: Intel Q370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT4'', ''SLOT6'', ''SLOT7'']'

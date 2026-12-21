@@ -176,12 +176,30 @@ variants:
     value: sha256:47c5274d6c7663ee
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel H110
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel® Q170 Express Chipset for X11SSQ/-V, Intel H110 Express Chipset for
+      X11SSQ-L
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: "DDR4 (CHA) \n2133/1866MT/s \nDDR4 (CHB) \n2133/1866MT/s"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2133
     max_capacity_gib: 64
     type: DDR4
     ecc: true
     dimm_slots: 2
+    channels_per_cpu: 2
   storage:
   - label: SATA3
     kind: sata
@@ -190,6 +208,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel H110
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT4'', ''SLOT5'', ''SLOT6'', ''SLOT7'']. Not recorded: largest module: ''dimm

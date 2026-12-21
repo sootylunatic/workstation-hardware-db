@@ -1,7 +1,7 @@
 {
  "sha256": "df93376ceeae8aa2a5472fd4a322ccff1b70a37aa13e2a9cfcc7e50f50945961",
  "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2466.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:5bfab9f355684dc933bad1fd",
@@ -10,6 +10,7 @@
   "12:97a164d465359f389dc23598",
   "14:25d50794002820c2d3de0216",
   "14:2bcb45102fd7760add3fd09f",
+  "14:7a445de1f170ecf2de432adb",
   "14:9f9b370e7fb09d0cde7276d9",
   "14:f924d25d9c7d290e8895ebfd",
   "36:330e5f8ad64c70a3f89cdd78",

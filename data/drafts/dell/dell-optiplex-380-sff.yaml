@@ -133,10 +133,19 @@ variants:
     source: doc2
     page: 42
     quote: pci express x16 connector (slot1)
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 40
+    quote: "Memory \ntwo 240-pin connectors"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     ecc: false
     max_capacity_gib: 4
+    dimm_slots: 2
   form_factor: SFF
   chassis_type: sff
   dimensions_mm: 93 x 314 x 340 mm (H x W x D)

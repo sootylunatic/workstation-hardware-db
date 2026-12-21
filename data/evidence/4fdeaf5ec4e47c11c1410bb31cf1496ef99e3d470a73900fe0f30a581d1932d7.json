@@ -1,7 +1,7 @@
 {
  "sha256": "4fdeaf5ec4e47c11c1410bb31cf1496ef99e3d470a73900fe0f30a581d1932d7",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS500-E9-RS4/Datasheet/RS500-E9_DataSheet_20201105.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:08e14c7e0bdda09f2333f792",
@@ -17,7 +17,9 @@
   "2:af91f1f75930da3dacb2232d",
   "2:b2968000b268f0f64c52538d",
   "2:cc49caf19a43ea584c55217f",
+  "2:d02b9598981f3a1b277d7519",
   "2:dcd6f5db73714cb4624b8e96",
-  "2:de007c4a2ff7c84a8ba4144b"
+  "2:de007c4a2ff7c84a8ba4144b",
+  "2:f05bfdfe5586a8f96aecf50c"
  ]
 }

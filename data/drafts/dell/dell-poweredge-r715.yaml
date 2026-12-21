@@ -175,6 +175,14 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''rdimm'', p.1);
       RDIMM modules carry ECC (module-type source)'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 92
+    quote: Each processor has four DDR3 channels that support speeds up to 1333 MHz.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
@@ -182,6 +190,7 @@ variants:
     ecc: true
     dimm_slots: 8
     supported_module_types: *id001
+    channels_per_cpu: 4
   form_factor: RACK
   chassis_type: rack
   cpu_support:

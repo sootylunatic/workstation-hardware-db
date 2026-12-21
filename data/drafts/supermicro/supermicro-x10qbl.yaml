@@ -189,6 +189,24 @@ variants:
     value: sha256:da1b2acd45e625de
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C602J
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: "Chipset \n• Intel® PCH C602J"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Up to 2 TB of Load Reduced (LRDIMM) or up to 1 TB of Registered (RDIMM)
+      DDR3 (240-pin) ECC 1600/1333/1066 MHz memory modules in 32 slots (2 DIMMs per
+      channel).
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1600
     type: DDR3
@@ -196,6 +214,8 @@ variants:
     ecc: true
     dimm_slots: 32
     supported_module_types: *id001
+    channels_per_cpu: 8
+  chipset: Intel C602J
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT2'']. Notes: socket count 2 (''cpu2 slot2 pci-e 3.0 x8'', p.39)

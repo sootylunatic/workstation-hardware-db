@@ -173,6 +173,14 @@ variants:
     value: sha256:67dd7f1997778c1e
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Dual-channel memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
@@ -181,6 +189,7 @@ variants:
     dimm_slots: 2
     max_module_gib: 16
     supported_module_types: *id001
+    channels_per_cpu: 2
   dimensions_mm: 243.84 x 243.84 mm (board L x W)
   chipset: Intel B250
   socket: LGA1151

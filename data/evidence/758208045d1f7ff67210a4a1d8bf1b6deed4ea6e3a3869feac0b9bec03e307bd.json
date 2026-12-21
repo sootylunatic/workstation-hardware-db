@@ -1,13 +1,14 @@
 {
  "sha256": "758208045d1f7ff67210a4a1d8bf1b6deed4ea6e3a3869feac0b9bec03e307bd",
  "url": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2627.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:511c70cc1855739e0ea272b2",
   "10:521dd220c12fd13ddedf962e",
   "10:e44dd91ed71951e1e29b4460",
   "13:3995e3b89c79afaf72e1f18b",
+  "13:59150ef9469ea4402f3be6a4",
   "13:8275cb6f08ee32508b177d48",
   "13:8ec45a2517b93ac295bee4ad",
   "13:94cfa1b33c8b835d334a794a",
@@ -15,6 +16,7 @@
   "13:a5be1159bb624e77a63536c7",
   "13:f0df8ae4222278359899b850",
   "16:6c61a8dc7595d78fc173194e",
+  "33:133244977f00e5f86c4220c5",
   "33:3dc1598af3c4f95c9bd33b6b",
   "3:ac14c8c4c42af820a09b80a9"
  ]

@@ -330,12 +330,21 @@ variants:
     value: sha256:3a2ece5c5b40a89b
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 12-Channel DDR5 RDIMM per CPU with 24 x DIMMs
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 4800
     dimm_slots: 24
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 12
   storage:
   - label: M.2
     kind: m2

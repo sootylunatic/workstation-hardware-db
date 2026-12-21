@@ -161,6 +161,15 @@ variants:
     source: doc3
     page: 2
     quote: ddr3l
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 104
+    quote: The system contains eight memory sockets split into two sets of four sockets,
+      one set per processor.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 2
     type: DDR3
@@ -168,6 +177,7 @@ variants:
     max_capacity_gib: 128
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 8
   power:
     max_psu_w: 750
   form_factor: RACK

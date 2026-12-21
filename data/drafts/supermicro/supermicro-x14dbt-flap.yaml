@@ -37,9 +37,38 @@ variants:
     source: doc
     page: 18
     quote: dual intel
+  - field: memory.channels_per_cpu
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: 'Memory: up to 12 channels of DDR/MCR with 1 DIMM per channel support'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: This motherboard supports up to 6144 GB of DDR5 memory with speeds of up
+      to 6400 MT/s (1DPC) in 24 DIMM slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: This motherboard supports up to 6144 GB of DDR5 memory with speeds of up
+      to 6400 MT/s (1DPC) in 24 DIMM slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 8800
     max_module_gib: 256
+    channels_per_cpu: 12
+    dimm_slots: 24
+    type: DDR5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

@@ -1,11 +1,13 @@
 {
  "sha256": "4db7aef81f19b0c2c6440607cbc215595542dfb5029ac2aaf343047d79330228",
  "url": "https://download.gigabyte.com/FileList/DataSheet/S251-3O0_datasheet_v1.0.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0b084cdb35416be40b3b12a4",
   "1:22f8ddc2bd855c0f562a07a5",
+  "1:3f32f452fd9cc72fe5c39646",
+  "1:52de782a8741fa3a9e977c5e",
   "1:5d97cfb1abdf98a577bad73a",
   "1:5f276b5c13412ede87719c60",
   "1:718072954eda095e6b8a6609",

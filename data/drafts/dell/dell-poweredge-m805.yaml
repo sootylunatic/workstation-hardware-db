@@ -44,8 +44,19 @@ variants:
       the modular enclosure
     note: 'derived from the model name (Dell PowerEdge M805): the vendor''s naming
       convention gives the form factor; the documents state none'
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 110
+    quote: 'Sixteen 1 GB
+
+      A1, A2, A3, A4, A5, A6, A7, A8, B1, B2, B3, B4, B5, B6, B7, B8'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 4
+    dimm_slots: 16
   form_factor: BLADE
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

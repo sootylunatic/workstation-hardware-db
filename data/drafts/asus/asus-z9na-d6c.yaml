@@ -140,11 +140,38 @@ variants:
     value: sha256:15611cfe46dd7ce1
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C602
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Intel® C602-A PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 3
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 6 (每顆 CPU 支持 3 通道，3 DIMM)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 6 (每顆 CPU 支持 3 通道，3 DIMM)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 3
+    dimm_slots: 6
+  chipset: Intel C602
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Not recorded: nonstandard memory speed 2300 on
   p.68 (probable document typo); nonstandard memory speed 2600 on p.70 (probable document

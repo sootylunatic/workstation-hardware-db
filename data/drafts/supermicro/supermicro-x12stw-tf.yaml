@@ -58,10 +58,30 @@ variants:
     note: 'inferred: singular socket ''• check that the plastic protective cover is
       on the cpu socket and none of the socket pins'' (p.23) and no sign of a second
       CPU in the document'
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel PCH C256'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Supports up to 128GB of DDR4 ECC UDIMM memory with speeds of up to 3200MHz
+      in four memory slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 3200
     type: DDR4
     max_module_gib: 32
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2
@@ -74,6 +94,7 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  chipset: Intel C256
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

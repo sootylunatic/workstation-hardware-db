@@ -211,6 +211,22 @@ variants:
     value: sha256:001015dec5202b08
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Supported capacity RAM (max.)
+
+      128 GB
+
+      128 GB
+
+      Memory slots
+
+      DIMM (DDR4) ECC/non-ECC'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-1300
     pcie_gen: 4
@@ -220,6 +236,7 @@ variants:
     max_mts: 3200
     channels_per_cpu: 2
     ecc: true
+    dimm_slots: 4
   power:
     max_psu_w: 680
   dimensions_mm: 375 x 180 x 304 mm (H x W x D)

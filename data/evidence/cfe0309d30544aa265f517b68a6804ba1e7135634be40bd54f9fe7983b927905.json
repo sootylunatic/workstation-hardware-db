@@ -1,14 +1,16 @@
 {
  "sha256": "cfe0309d30544aa265f517b68a6804ba1e7135634be40bd54f9fe7983b927905",
  "url": "https://download.gigabyte.com/FileList/DataSheet/R182-NC0_datasheet_v1.1.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:173e76856a248df53db1b059",
   "1:307abdceb2e876690353173f",
   "1:3331655b258c848d60986fae",
+  "1:48d5f483ff0861201d24530a",
   "1:718072954eda095e6b8a6609",
   "1:a55f0fd640ba7c4541e7be78",
+  "1:afeae1680f668082cd2a74dc",
   "1:b5734c78509386477c12a7e5",
   "1:dd333eab8c392fe24e593bbf",
   "1:ec3baa178e5a3e5774ddc674"

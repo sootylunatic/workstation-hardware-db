@@ -146,6 +146,15 @@ variants:
     page: 13
     quote: height 4.3 cm (1.69 in) width 43.4 cm (17.09 in) depth 62.7 cm (24.69 in)
       weight (maximum configuration) 15.9 kg (35.02 lb)
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 119
+    quote: The system contains 8 memory sockets split into two sets of four sockets,
+      one set per each processor.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 3
     type: DDR3
@@ -153,6 +162,7 @@ variants:
     max_mts: 1333
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 8
   power:
     max_psu_w: 500
   form_factor: RACK

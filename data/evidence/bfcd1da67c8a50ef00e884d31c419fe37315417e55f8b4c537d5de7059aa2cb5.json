@@ -1,7 +1,7 @@
 {
  "sha256": "bfcd1da67c8a50ef00e884d31c419fe37315417e55f8b4c537d5de7059aa2cb5",
  "url": "https://www.asus.com/displays-desktops/mini-pcs/pn-series/asus-expertcenter-pn52/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:008ba9b81841a0d426fa195c",
@@ -12,6 +12,7 @@
   "1:718072954eda095e6b8a6609",
   "1:a3144393b40f58450c4c5121",
   "1:b757373a7eb4cd442720bd19",
+  "1:e12854ea4550067fa300527e",
   "1:edfdd954261e0f6203089dd4"
  ]
 }

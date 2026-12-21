@@ -1,11 +1,13 @@
 {
  "sha256": "dfac9d81f7a1aab251b2defb3080f0c0179afc8bac35bcbedf0c856db84fa861",
  "url": "https://www.supermicro.com/manuals/motherboard/X12/MNL-2364.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "15:1aa3598c6ada63c6eb23d3c2",
+  "15:95e0242d8a02c10691e5aab7",
   "15:c38c10ffbafa2c5751b08055",
+  "15:cff07901ef8292e5b5b00cfe",
   "15:da910922872ad88664335fb1",
   "15:dcfc5006b968d4dd78fa9964",
   "3:229f6276b0bf3f82c110ee04",
@@ -13,6 +15,7 @@
   "3:9177d89159c842501ddcfcef",
   "3:d52b8b882ec18c6cc032cb11",
   "3:ec3baa178e5a3e5774ddc674",
+  "42:b49148904cdbf66c0d12986a",
   "56:65a32b2cc56ab70964f89381"
  ]
 }

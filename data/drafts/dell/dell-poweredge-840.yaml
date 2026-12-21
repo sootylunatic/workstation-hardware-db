@@ -51,10 +51,20 @@ variants:
     source: doc2
     page: 13
     quote: height 43.9 cm (17.3 in) width 19.8 cm (7.8 in) depth 50.0 cm (19.7 in)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 42
+    quote: The system board can accommodate a single processor, five expansion cards,
+      and four memory modules.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 2
     supported_module_types:
     - UDIMM
+    dimm_slots: 4
   dimensions_mm: 439 x 198 x 500 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

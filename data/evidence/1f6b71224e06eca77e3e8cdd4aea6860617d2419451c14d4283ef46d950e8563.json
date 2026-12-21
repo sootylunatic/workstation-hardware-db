@@ -1,7 +1,7 @@
 {
  "sha256": "1f6b71224e06eca77e3e8cdd4aea6860617d2419451c14d4283ef46d950e8563",
  "url": "https://www.supermicro.com/manuals/motherboard/Q170/MNL-1793.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:0b063787bea6f5494376564c",
@@ -12,7 +12,9 @@
   "15:21581ff4d4291a315553bdb8",
   "15:48225211e1d62eba5df56f4a",
   "15:e5810ff7c92f93f5af5ab341",
+  "15:f91fb06cdbbb8debc5dc4dd6",
   "15:fdc39b643e7955c5b877ba32",
+  "18:44aca94d603071e563567ba4",
   "19:718072954eda095e6b8a6609",
   "20:e17aa1547a0f7154b2439b1b",
   "31:2bcb45102fd7760add3fd09f",

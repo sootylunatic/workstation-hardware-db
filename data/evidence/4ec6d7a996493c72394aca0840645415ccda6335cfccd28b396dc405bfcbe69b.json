@@ -1,7 +1,7 @@
 {
  "sha256": "4ec6d7a996493c72394aca0840645415ccda6335cfccd28b396dc405bfcbe69b",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/ESC500_G4/Manual/E13701_ESC500_G4_UM_V3_WEB.pdf",
- "verified_at": "2026-12-20T17:45:53+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "13:05fa7352a48470e538a54ac6",
@@ -20,5 +20,8 @@
   "14:f5516a0d6556bcafe7f826ee",
   "22:a8b9953002cdfb345d90a663",
   "26:2e3f62bd86b3181607173da4"
+ ],
+ "rejected": [
+  "13:bd9658e42c13cfadc717a1b5"
  ]
 }

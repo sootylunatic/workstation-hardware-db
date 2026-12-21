@@ -101,6 +101,33 @@ variants:
     value: sha256:d4f2f7cc94c2f882
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: '# of Memory Channels
+
+      2
+
+      2
+
+      2
+
+      2
+
+      1'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: "A1SAi-2550F/2750F + A1SRi-2558F/2758F \nFour (4) DIMMs memory slots support\
+      \ up to 64 GB of"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Atom C2000
     pcie_gen: 2
@@ -109,6 +136,8 @@ variants:
     type: DDR3
     max_mts: 1600
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

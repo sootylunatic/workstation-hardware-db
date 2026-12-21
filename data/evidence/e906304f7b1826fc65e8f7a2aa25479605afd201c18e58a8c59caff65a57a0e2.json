@@ -1,7 +1,7 @@
 {
  "sha256": "e906304f7b1826fc65e8f7a2aa25479605afd201c18e58a8c59caff65a57a0e2",
  "url": "https://www.supermicro.com/manuals/motherboard/R14/MNL-2921.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "16:3995e3b89c79afaf72e1f18b",
@@ -12,6 +12,7 @@
   "16:be91d13c4db2a0ecd61b19d4",
   "16:cc6accb18a1efb953f1bfb27",
   "38:ab903d89396a54475d58b7e9",
+  "38:dfb0b8d5c49155d4b03f586b",
   "6:da70869ba8e5700db9701168",
   "71:c603d3e5adff1d5aec3f0831"
  ]

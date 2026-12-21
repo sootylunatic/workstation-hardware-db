@@ -30,9 +30,48 @@ variants:
     source: doc
     page: 15
     quote: dimm size • up to 256 gb
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel PCH C621A
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: supports 8-channel, 8-DIMM DDR4 ECC 3DS RDIMM/LRDIMM memory with speeds
+      of up to 3200 MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Supports up to 2048 GB of ECC 3DS RDIMM/LRDIMM with speeds up to 3200 MHz
+      in eight slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: supports 8-channel, 8-DIMM DDR4 ECC 3DS RDIMM/LRDIMM memory with speeds
+      of up to 3200 MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 3200
     max_module_gib: 256
+    channels_per_cpu: 8
+    dimm_slots: 8
+    type: DDR4
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

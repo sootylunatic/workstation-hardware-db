@@ -1,7 +1,7 @@
 {
  "sha256": "b9b8cb7dec1052f478fadf37aa96bd52a822c849a8698ecb6200596d7cd37dbd",
  "url": "https://www.supermicro.com/manuals/motherboard/C236/MNL-1831.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:c757960543c181092f86ce0a",
@@ -9,6 +9,7 @@
   "13:046da4431147e432e26d45ec",
   "13:1e7d4d59034cb3806cde1ed5",
   "13:890a3c0cb7b180bf17e64c2d",
+  "13:b38ee95aad4db00012e282de",
   "13:ce41c8903fcb0c5e2e4c66b5",
   "13:e55140863b5bd5b48470e8ae",
   "13:f2ab5a816463c79b86611388",

@@ -1,7 +1,7 @@
 {
  "sha256": "523851beb2c013c66fdbe2b8cb32127733e7d90bef86b88a69d3a26e2f441a88",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-780_service%20manual4_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:c13fe3f26955e1f20e8e355b",
@@ -9,7 +9,9 @@
   "5:21cd3cdd0747be4ade8a6440",
   "5:7a4b9cfaf8161ec65e10f77d",
   "5:9f9b9dfa63bf660be02c0268",
+  "5:b6b53a89bfe8c0539b8f45a2",
   "5:da1609c602a746b4f506f527",
-  "6:05c7d5a9e88dcebe81092b16"
+  "6:05c7d5a9e88dcebe81092b16",
+  "6:fa537b8c92f05c85225df62b"
  ]
 }

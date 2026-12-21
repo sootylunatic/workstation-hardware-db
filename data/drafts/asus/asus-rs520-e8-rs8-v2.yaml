@@ -127,6 +127,16 @@ variants:
     source: doc
     page: 16
     quote: socket r3 lga 2011-3
+  - field: chipset
+    value: Intel C612
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'Core Logic
+
+      Intel ® C612 PCH Chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2600 v3
     pcie_gen: 3
@@ -148,6 +158,7 @@ variants:
   power:
     max_psu_w: 770
   socket: LGA2011-3
+  chipset: Intel C612
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

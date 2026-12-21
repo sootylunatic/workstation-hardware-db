@@ -218,6 +218,16 @@ variants:
     value: sha256:e7ad0349dd268b77
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Supports maximum total memory capacity of 1 TB ECC RDIMM/3DS RDIMM memory
+      with speeds of up to 5200 MT/s (1DPC) or higher with overclocking support in
+      four ECC DDR5 (288-pin) DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Threadripper PRO 7000
     pcie_gen: 5
@@ -228,6 +238,7 @@ variants:
     max_mts: 5200
     ecc: true
     supported_module_types: *id001
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2

@@ -180,6 +180,14 @@ variants:
     value: sha256:fbf99e753b80766a
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C252
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Intel® C252 PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 2
@@ -197,6 +205,7 @@ variants:
   form_factor: 1U
   dimensions_mm: 497 x 439.5 x 44 mm (as stated, axis order not given)
   socket: LGA1200
+  chipset: Intel C252
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

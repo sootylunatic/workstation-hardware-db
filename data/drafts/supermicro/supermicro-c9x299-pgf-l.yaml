@@ -236,6 +236,23 @@ variants:
     value: sha256:d4987c16d44797de
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel X299
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: Intel PCH X299
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 32
+    quote: 'the DIMM slots should be populated in the following order: DIMMA1, DIMMB1,
+      DIMMC1, DIMMD1, then DIMMA2, DIMMB2, DIMMC2, DIMMD2.'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core X-series
     pcie_gen: 3
@@ -244,6 +261,7 @@ variants:
     max_capacity_gib: 256
     max_module_gib: 256
     supported_module_types: *id001
+    dimm_slots: 8
   storage:
   - label: M.2
     kind: m2
@@ -260,6 +278,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2066
+  chipset: Intel X299
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT5'', ''SLOT7'']'

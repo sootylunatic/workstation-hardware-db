@@ -1,7 +1,7 @@
 {
  "sha256": "15d5fc0843a16b84465164b3857c47e81fa40d0ab787e3cc3151ad2ebf79f7fd",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-rx1330-m4.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:718072954eda095e6b8a6609",
@@ -15,6 +15,7 @@
   "3:7b761673d0d0f6f38f792701",
   "3:95d9c6ec2034280bb8cd9354",
   "3:c5b076ae212b22c3d769fd27",
+  "3:dea0a1cf361f53d77488bc3c",
   "4:40a451a6ff3714a5f0a44efc",
   "4:b5e8014324bb81bcc5c56494"
  ]

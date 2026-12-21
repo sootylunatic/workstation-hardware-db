@@ -46,10 +46,49 @@ variants:
     quote: 'socket
 
       lga 1151'
+  - field: chipset
+    value: Intel C236
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel PCH C236'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: starting with DIMMB2 (Channel B, Slot 2, blue slot)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Four (4) 288-pin DIMM slots support up to 64 GB of SDRAM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Four (4) 288-pin DIMM slots support up to 64 GB of SDRAM 72-bit DDR4 unbuffered
+      ECC 2400/2133/1866/1600MHz memory.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2400
     max_module_gib: 16
+    channels_per_cpu: 2
+    dimm_slots: 4
+    type: DDR4
   socket: LGA1151
+  chipset: Intel C236
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

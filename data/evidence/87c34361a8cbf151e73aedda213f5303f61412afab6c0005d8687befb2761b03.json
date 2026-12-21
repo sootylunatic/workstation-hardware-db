@@ -1,10 +1,12 @@
 {
  "sha256": "87c34361a8cbf151e73aedda213f5303f61412afab6c0005d8687befb2761b03",
  "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2510.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "103:f44050d337a2d1cc852ccd69",
+  "13:81cd5f3046b39e4acc934093",
+  "13:ab23716335c050c28fe00f40",
   "13:ddb1cc97ba7c6c53d719ff55",
   "15:f055edcca5d911d8be283036",
   "3:09c8d7f756e28211fce8a50c",

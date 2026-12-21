@@ -39,8 +39,27 @@ variants:
     source: doc
     page: 3
     quote: height 43.9 cm (17.3 in.) width 19.8 cm (7.8 in.) depth 50.0 cm (19.7 in.)
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 72-bit ECC unbuffered DDR2 SDRAM DIMMs, rated for 533-MHz operation, single-
+      or dual-channel
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: "Memory module sockets \nFour 240-pin"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 4
   dimensions_mm: 439 x 198 x 500 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

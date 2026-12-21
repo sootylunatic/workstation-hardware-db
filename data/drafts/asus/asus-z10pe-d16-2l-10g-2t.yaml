@@ -224,6 +224,18 @@ variants:
     value: sha256:3d48e41d1c6797a1
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C612
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Core Logic
+
+      Intel
+
+      ® C612 PCH'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 4
@@ -238,6 +250,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: SSI-EEB
+  chipset: Intel C612
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

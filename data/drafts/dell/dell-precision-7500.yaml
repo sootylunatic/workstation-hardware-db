@@ -84,11 +84,21 @@ variants:
     page: 7
     quote: height 56.50 cm (22.25 inches) width 21.60 cm (8.50 inches) depth 55.30
       cm (21.80 inches)
+  - field: memory.channels_per_cpu
+    value: 3
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: The memory subsystem consists of three DDR3 memory channels attached to
+      each processor.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     ecc: true
     dimm_slots: 6
+    channels_per_cpu: 3
   dimensions_mm: 565 x 216 x 553 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

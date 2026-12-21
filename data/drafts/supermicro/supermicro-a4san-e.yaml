@@ -30,8 +30,38 @@ variants:
     note: 'inferred: singular socket ''5. check the processor socket for bent pins
       and make sure the processor is fully seated.'' (p.61) and no sign of a second
       CPU in the document'
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: "Supports up to 16 GB of Non-ECC DDR5 SO-DIMM with speeds of up to 4800\
+      \ MT/s in a \nsingle slot"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 37
+    quote: "The A4SAN-H/-E/-L/-WOHS motherboard supports up to 16 GB of Non-ECC DDR5\
+      \ SO-DIMM \nmemory with speeds of up to 4800 MT/s in a single slot."
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: "Supports up to 16 GB of Non-ECC DDR5 SO-DIMM with speeds of up to 4800\
+      \ MT/s in a \nsingle slot"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 4800
+    channels_per_cpu: 1
+    dimm_slots: 1
+    type: DDR5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

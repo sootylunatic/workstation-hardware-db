@@ -276,6 +276,14 @@ variants:
     value: sha256:633232f70e0efee2
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: Quad channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-1600
     pcie_gen: 3
@@ -287,6 +295,7 @@ variants:
     max_capacity_gib: 64
     ecc: true
     dimm_slots: 8
+    channels_per_cpu: 4
   storage:
   - label: SATA2
     kind: sata

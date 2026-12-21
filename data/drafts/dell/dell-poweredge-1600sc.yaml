@@ -69,9 +69,18 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''the four memory
       module connectors on the system board can accommodate from 128 mb to 4 gb of
       registered memory modules.'', p.70); RDIMM modules carry ECC (module-type source)'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: in the four memory module sockets on the system board
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     ecc: true
     supported_module_types: *id001
+    dimm_slots: 4
   dimensions_mm: 447 x 218 x 574.1 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

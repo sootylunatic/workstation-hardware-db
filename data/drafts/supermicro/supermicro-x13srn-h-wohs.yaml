@@ -30,9 +30,29 @@ variants:
     source: doc
     page: 18
     quote: dimm size • up to 32 gb
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 29
+    quote: The X13SRN-H/-E supports up to 64 GB of Non-ECC DDR5 SO-DIMM memory with
+      speeds of up to 4800 MT/s in two memory slots on the bottom side of the motherboard.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Supports up to 64 GB of Non-ECC DDR5 SO-DIMM with speeds of up to 4800
+      MT/s in two slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 4800
     max_module_gib: 32
+    dimm_slots: 2
+    type: DDR5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

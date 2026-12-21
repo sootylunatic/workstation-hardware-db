@@ -113,10 +113,28 @@ variants:
     page: 4
     quote: height 271.00 mm (10.67 inches) width 100.00 mm (3.94 inches) depth 376.20
       mm (14.81 inches)
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 37
+    quote: unbuffered, Non-ECC, dual‑channel DDR3
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 37
+    quote: two internally-accessible DDR3 DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
     max_capacity_gib: 16
+    channels_per_cpu: 2
+    dimm_slots: 2
   dimensions_mm: 271.00 x 100.00 x 376.20 mm (H x W x D)
   chipset: Intel B75
   power:

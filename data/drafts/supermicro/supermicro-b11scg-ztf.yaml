@@ -174,6 +174,23 @@ variants:
     value: sha256:ed377c2ffa92c7ee
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Q370
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'B11SCG-ZTF: Intel Q370'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 27
+    quote: Insert the desired number of DIMM modules into the memory slots, starting
+      with DIMMA2, DIMMB2, then DIMMA1, and then DIMMB1.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -188,6 +205,7 @@ variants:
     ecc: true
     max_module_gib: 16
     supported_module_types: *id001
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2
@@ -202,6 +220,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 231.14 x 160.02 mm (board L x W)
   socket: LGA1151
+  chipset: Intel Q370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

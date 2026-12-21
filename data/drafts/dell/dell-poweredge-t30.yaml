@@ -48,8 +48,17 @@ variants:
     source: doc2
     page: 2
     quote: 100 - 240 v ca (psu de 290 w)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: "System Memory \nVolatile \nUp to 4 \nDIMM1~DIMM4 \nUp to 16GB per DIMM"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_module_gib: 16
+    dimm_slots: 4
   form_factor: TOWER
   chassis_type: tower
   power:

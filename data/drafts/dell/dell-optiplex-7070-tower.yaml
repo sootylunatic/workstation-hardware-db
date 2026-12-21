@@ -460,6 +460,26 @@ variants:
     value: sha256:90097a01a0f83f73
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Q370
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 'Type
+
+      Intel Q370'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 'Number of slots
+
+      4 UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -470,6 +490,7 @@ variants:
     max_mts: 2666
     max_capacity_gib: 64
     supported_module_types: *id001
+    dimm_slots: 4
   power:
     max_psu_w: 260
   form_factor: TOWER
@@ -525,6 +546,7 @@ variants:
     kind: rj45
     count: 1
   socket: LGA1151
+  chipset: Intel Q370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-connector-counts, dell-spec-table, ports. From the CPU vendor''s
   family specification: socket (LGA1151) from the CPU family. Slot labels PCIE1..n

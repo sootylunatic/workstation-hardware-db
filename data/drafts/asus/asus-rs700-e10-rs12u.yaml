@@ -195,6 +195,14 @@ variants:
     value: sha256:4742f4e7fd5698dc
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Intel® C621A Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -217,6 +225,7 @@ variants:
   form_factor: 1U
   dimensions_mm: 842.5 x 439.5 x 44 mm (as stated, axis order not given)
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);

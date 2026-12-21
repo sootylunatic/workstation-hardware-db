@@ -1,7 +1,7 @@
 {
  "sha256": "f29b602d49edbd04200a260573091c5fae8d84eb9ba111d8cca03f81b640d72e",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1151/WS-C246M-PRO/Manual/E15306_WS_C246M_PRO_UM_V4_WEB.pdf",
- "verified_at": "2026-12-20T17:45:53+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "18:2e3f62bd86b3181607173da4",
@@ -14,6 +14,7 @@
   "9:9289e9227d98d8aa280e6668",
   "9:c85d7fbc1b64c5bfafc85df0",
   "9:d8910815f9463a4e920da16f",
+  "9:dbcd8db7a04d727737667baf",
   "9:f29d39c701348cc2ff2a2cef"
  ]
 }

@@ -338,6 +338,22 @@ variants:
     value: sha256:a4563e7a2c7ce70f
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C622
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Intel® C622 Express Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 8-Channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -349,6 +365,7 @@ variants:
     max_capacity_gib: 1536
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -370,6 +387,7 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
+  chipset: Intel C622
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM); socket (LGA3647) from the CPU family'

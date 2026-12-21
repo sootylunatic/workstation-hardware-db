@@ -1,10 +1,12 @@
 {
  "sha256": "41ddd909fa83eef7c3b477745d85fbc662610cad92fff3040882c5c5a8e22824",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-690_user%27s%20guide_en-us.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "106:666fe08ac1554bc939af3284",
   "106:c66434315f205a32478f6a05",
-  "6:f81ffdbc4058989122d64b56"
+  "6:f81ffdbc4058989122d64b56",
+  "80:ea59249d60a262288a3de3b6"
  ]
 }

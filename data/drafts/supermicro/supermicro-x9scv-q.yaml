@@ -76,6 +76,15 @@ variants:
     source: doc
     page: 20
     quote: chipset intel® qm67 (3.9w)
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 30
+    quote: The X9SCV-Q Motherboard Series supports up to 16GB of unbuffered Non-ECC
+      DDR3 SODIMMs (1066/1333 MHz in 2 SODIMM slots).
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
@@ -83,6 +92,7 @@ variants:
     ecc: true
     channels_per_cpu: 2
     supported_module_types: *id001
+    dimm_slots: 2
   chipset: Intel QM67
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and

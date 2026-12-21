@@ -228,6 +228,22 @@ variants:
     value: sha256:1f91385e603bf37a
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Intel® C621 Express Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 6-channel memory per processor architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -239,7 +255,9 @@ variants:
     max_capacity_gib: 2048
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 6
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-legend. Not recorded: memory channels: CPU family has
   6, but 16 DIMM slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer

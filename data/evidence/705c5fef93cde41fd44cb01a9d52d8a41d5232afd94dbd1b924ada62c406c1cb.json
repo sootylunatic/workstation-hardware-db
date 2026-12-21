@@ -1,7 +1,7 @@
 {
  "sha256": "705c5fef93cde41fd44cb01a9d52d8a41d5232afd94dbd1b924ada62c406c1cb",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m610_owner%27s%20manual_en-us.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "141:1624f4485f978acb79c8e847",
@@ -11,6 +11,7 @@
   "177:da1609c602a746b4f506f527",
   "181:e14ec7e9e7724b653446e22f",
   "190:0d53995e5974ab98dbfdf430",
+  "199:76c9dcbf523ee5f97af3ec51",
   "36:27a56003afa2a33aa9cfbdc1"
  ]
 }

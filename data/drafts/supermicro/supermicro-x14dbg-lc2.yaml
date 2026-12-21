@@ -110,6 +110,16 @@ variants:
     source: doc
     page: 14
     quote: socket e2 lga 4710
+  - field: memory.dimm_slots
+    value: 32
+    status: unverified
+    method: llm
+    source: doc
+    page: 26
+    quote: The X14DBG-LC2 motherboard supports up to 8 TB ECC DDR5 memory with speeds
+      up to 6400 MT/s in 1DPC configurations with a maximum of 16 DIMMs, and up to
+      5200 MT/s in 2DPC configurations with a maximum of 32 DIMMs.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6500
     pcie_gen: 5
@@ -122,6 +132,7 @@ variants:
     max_capacity_gib: 8192
     max_module_gib: 256
     supported_module_types: *id001
+    dimm_slots: 32
   socket: LGA4710
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and

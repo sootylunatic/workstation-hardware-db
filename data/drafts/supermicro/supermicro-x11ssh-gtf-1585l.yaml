@@ -169,6 +169,22 @@ variants:
     value: sha256:97ac81b7ad81bcf7
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C236
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Intel® PCH C236
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Up to a total of 64GB at 1.2V in four (4) DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E3-1500 v5
     pcie_gen: 3
@@ -177,6 +193,7 @@ variants:
     max_mts: 2400
     max_capacity_gib: 64
     supported_module_types: *id001
+    dimm_slots: 4
   storage:
   - label: SATA3
     kind: sata
@@ -184,5 +201,6 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  chipset: Intel C236
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

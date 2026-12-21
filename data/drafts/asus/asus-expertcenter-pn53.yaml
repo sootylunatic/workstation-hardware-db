@@ -276,10 +276,28 @@ variants:
     source: doc
     page: 1
     quote: amd ryzentm 5 6600h processor
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: '*System requires dual-channel memory configuration for optimal performance'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Max Capacity: 32GB DDR5-4800 SO-DIMM x 2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 4800
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 2
   dimensions_mm: 58 x 120 x 130 mm (H x W x D)
   ports:
   - label: front usb 4 type-c w/ dp output

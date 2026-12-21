@@ -366,6 +366,30 @@ variants:
     value: sha256:5d2d382fa9cf735d
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Intel® C621 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Total Slots : 12 (6-channel per CPU, 12 DIMM per CPU)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: DDR42933/2666RDIMM,DDR42933/2666LRDIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-3200
     pcie_gen: null
@@ -374,6 +398,8 @@ variants:
     max_capacity_gib: 1536
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 12
+    type: DDR4
   storage:
   - label: M.2
     kind: m2
@@ -413,6 +439,7 @@ variants:
     count: 1
     location: rear
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-ports, slot-locations. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

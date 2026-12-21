@@ -471,10 +471,27 @@ variants:
     value: sha256:6443756f5b1d5a70
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel H670
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: H670, Intel® H670 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual Channel Memory Architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_capacity_gib: 128
     dimm_slots: 4
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2
@@ -531,6 +548,7 @@ variants:
     count: 3
     location: rear
   socket: LGA1700
+  chipset: Intel H670
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

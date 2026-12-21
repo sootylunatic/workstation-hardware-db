@@ -1,13 +1,14 @@
 {
  "sha256": "c6dc1705f66e2a2a62f471640dc120432b43ae70b28a8c343f4d9c4cd74828a3",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Intel_CPU_Onboard/J1800I_C/E9068_J1800I-C.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:da1609c602a746b4f506f527",
   "13:c77fa95868085ecad21e02e5",
   "13:e81d9defcc4050301a156229",
   "6:3b538b1e8a3dca68f272e73e",
+  "6:4a5d19b86a125ac46e574151",
   "6:a67021dec3562eaf54e270f3"
  ]
 }

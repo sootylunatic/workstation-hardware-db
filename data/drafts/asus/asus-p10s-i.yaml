@@ -91,6 +91,18 @@ variants:
     source: doc
     page: 11
     quote: socket lga1151
+  - field: chipset
+    value: Intel C232
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 'Core Logic
+
+      Intel
+
+      ® C232 Chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 2
@@ -112,6 +124,7 @@ variants:
   form_factor: MINI-ITX
   chassis_type: mini
   socket: LGA1151
+  chipset: Intel C232
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

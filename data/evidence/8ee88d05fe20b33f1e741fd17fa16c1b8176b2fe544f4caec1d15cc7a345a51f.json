@@ -1,17 +1,19 @@
 {
  "sha256": "8ee88d05fe20b33f1e741fd17fa16c1b8176b2fe544f4caec1d15cc7a345a51f",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1151/Z270-WS/Manual/E13682b_Z270_WS_UM_V3_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "12:07f725081d2ba193426bd786",
   "13:90f2035c446c74b42fdfdf03",
+  "21:b185aaf94e0772094b2e4022",
   "22:2e3f62bd86b3181607173da4",
   "43:a0a2ee6ea2ff1da7efa946df",
   "50:f8aba11b05e0698e1e6f4cfb",
   "9:4b2ca3f22d9021fb0864faea",
   "9:4f86d1c26e51b81ded3c399b",
   "9:718072954eda095e6b8a6609",
+  "9:79fc393b60e764b13d9a81b6",
   "9:8e3116e2b8c0f1d34f8129af"
  ]
 }

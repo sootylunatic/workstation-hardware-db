@@ -1,7 +1,7 @@
 {
  "sha256": "aff93be607f6416950e01e65f87ee7889e508f1bbe5ce738efb2e59d967a8268",
  "url": "https://www.supermicro.com/manuals/motherboard/Z390/MNL-2098.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "102:502c98abb56558ab8e6e2ea5",
@@ -11,6 +11,7 @@
   "13:580f31738b320114a3e0fe69",
   "14:02f23cee7fd1cc6b964ebd5f",
   "14:0ed590bd36827969b54686ef",
+  "14:376173bc310b505df064f906",
   "14:38ba550a0fa6cafb63fbd849",
   "16:2e9cf8870a7b0f72881dfbca",
   "21:3330c6b3521630288031784e",
@@ -25,6 +26,7 @@
   "24:3330c6b3521630288031784e",
   "24:502c98abb56558ab8e6e2ea5",
   "24:7bd130dab73793c09e40873a",
+  "35:0a77be599a42a985367ed734",
   "35:0d76f7962a782d39e8af0111",
   "35:2e3f62bd86b3181607173da4",
   "54:8e2130df4b4e0a830bdc36da"

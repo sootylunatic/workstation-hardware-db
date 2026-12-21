@@ -212,6 +212,14 @@ variants:
     value: sha256:1ef5a90cd6f401f4
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C224
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: C224 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     channels_per_cpu: 2
@@ -234,5 +242,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: ATX
   socket: LGA1150
+  chipset: Intel C224
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations'

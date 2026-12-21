@@ -121,12 +121,31 @@ variants:
     page: 11
     quote: height 44 cm (17.3 inch) width 21.8 cm (8.6 inch) depth 52.1 cm (20.5 inch)
       weight (maximum configuration) 23.5 kg (51.8 lb)
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 109
+    quote: There are two memory channels with each channel supporting a maximum of
+      three RDIMMs and two UDIMMs.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 108
+    quote: The system contains a total of six memory sockets.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_capacity_gib: 24
     max_mts: 1333
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 2
+    dimm_slots: 6
   power:
     max_psu_w: 400
   form_factor: TOWER

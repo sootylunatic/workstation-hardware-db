@@ -89,6 +89,18 @@ variants:
     source: doc
     page: 14
     quote: socket lga1150
+  - field: chipset
+    value: Intel C224
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Core Logic
+
+      Intel
+
+      ® C224 Chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     channels_per_cpu: 2
@@ -111,6 +123,7 @@ variants:
   power:
     max_psu_w: 450
   socket: LGA1150
+  chipset: Intel C224
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

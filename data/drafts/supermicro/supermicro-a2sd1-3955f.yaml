@@ -30,9 +30,28 @@ variants:
     source: doc
     page: 13
     quote: dimm size • 4gb, 8gb, 16gb, 32gb, and 64gb
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: 'Populate DIMM slots in the following order: DIMMA2, DIMMB2, then DIMMA1,
+      DIMMB1.'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: DDR4 (CHA)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2400
     max_module_gib: 64
+    dimm_slots: 4
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

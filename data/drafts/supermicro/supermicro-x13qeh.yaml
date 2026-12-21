@@ -180,6 +180,14 @@ variants:
     value: sha256:5f465a67608f0aa0
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Built with the Intel C741 chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen4
     pcie_gen: 5
@@ -203,6 +211,7 @@ variants:
     notes: auto-draft; label is generic, count not stated
   form_factor: E-ATX
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: dell-slots. From the CPU vendor''s family specification:
   memory channels per CPU (8) from the CPU family'

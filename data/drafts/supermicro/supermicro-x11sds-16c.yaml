@@ -84,6 +84,15 @@ variants:
     method: parser
     note: 'inferred: singular socket ''• processor socket'' (p.55) and no sign of
       a second CPU in the document'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 24
+    quote: The X11SDS Series motherboard supports up to 256GB of ECC RDIMM or 512GB
+      of ECC LRDIMM DDR4 memory in four memory slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon D-2100
     pcie_gen: 3
@@ -92,6 +101,7 @@ variants:
     type: DDR4
     max_module_gib: 128
     supported_module_types: *id001
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2

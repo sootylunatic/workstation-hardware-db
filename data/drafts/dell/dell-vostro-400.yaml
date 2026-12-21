@@ -50,12 +50,34 @@ variants:
     source: doc
     page: 173
     quote: height 36.2 cm (14.2 in) width 17.0 cm (6.7 in) depth 43.5 cm (17.1 in)
+  - field: chipset
+    value: Intel G33
+    status: unverified
+    method: llm
+    source: doc
+    page: 169
+    quote: 'Chipset
+
+      ICH9 and Intel G33'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 169
+    quote: 'Memory connectors
+
+      four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1333
     max_capacity_gib: 4
+    dimm_slots: 4
   power:
     max_psu_w: 350
   dimensions_mm: 362 x 170 x 435 mm (H x W x D)
+  chipset: Intel G33
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

@@ -328,11 +328,20 @@ variants:
     source: doc
     page: 1
     quote: intel® coretm ultra 9 processor 275hx
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Max Capacity: 96GB (48GB DDR5-5600 SODIMM x 2)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
     max_capacity_gib: 96
     supported_module_types: *id001
+    dimm_slots: 2
   ports:
   - label: front usb 3_2 gen2 type-a
     name: usb 3.2 gen2 type-a

@@ -291,6 +291,14 @@ variants:
     value: sha256:da33546559a612c3
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C602
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel® C602 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1866
@@ -306,6 +314,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2011
+  chipset: Intel C602
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Notes: socket count 2 (''cpu2 slot7 pci-e 3.0
   x16'', p.11) replaced: the document states 4'

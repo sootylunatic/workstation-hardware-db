@@ -52,9 +52,20 @@ variants:
     source: doc
     page: 6
     quote: chipset intel x99 express
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 7
+    quote: 'Connector
+
+      Four internally-accessible DDR4 DIMM sockets'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2667
+    dimm_slots: 4
   storage:
   - label: SATA
     kind: sata

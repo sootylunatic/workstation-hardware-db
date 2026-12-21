@@ -174,6 +174,14 @@ variants:
     value: sha256:99715f195d1ce37b
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: Supports dual-channel memory bus
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
@@ -182,6 +190,7 @@ variants:
     ecc: true
     max_module_gib: 64
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: SATA
     kind: sata

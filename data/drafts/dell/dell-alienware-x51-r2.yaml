@@ -37,9 +37,20 @@ variants:
     source: doc
     page: 2
     quote: system chipset intel h87 express chipset
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 'Connectors
+
+      two internally-accessible DDR3 DIMM sockets'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
+    dimm_slots: 2
   chipset: Intel H87
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

@@ -58,8 +58,18 @@ variants:
     page: 12
     quote: height 17.3 cm (6.8 in) width 44.7 cm (17.6 in) depth 70.1 cm (27.6 in)
       weight (maximum configuration) 37 kg (82 lb)
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 57
+    quote: The sixteen memory sockets are located on the system board under the cooling
+      shrouds.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 4
+    dimm_slots: 16
   power:
     max_psu_w: 1570
   dimensions_mm: 173 x 447 x 701 mm (H x W x D)

@@ -25,8 +25,28 @@ variants:
     quote: '8000
 
       mt/s'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Supports up to 2 TB of 3DS RDIMM/MRDIMM DDR5 ECC memory with speeds of
+      up to 8000 MT/s in eight DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Supports up to 2 TB of 3DS RDIMM/MRDIMM DDR5 ECC memory with speeds of
+      up to 8000 MT/s in eight DIMM slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 8000
+    dimm_slots: 8
+    type: DDR5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

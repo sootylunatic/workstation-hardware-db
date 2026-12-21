@@ -160,6 +160,16 @@ variants:
     value: sha256:7d4583195f67ae36
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C232
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 'Core Logic
+
+      Intel® C232 Chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E3-1200 v5
     pcie_gen: 3
@@ -182,5 +192,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel C232
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations'

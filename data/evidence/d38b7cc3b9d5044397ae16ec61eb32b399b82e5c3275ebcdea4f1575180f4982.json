@@ -1,13 +1,16 @@
 {
  "sha256": "d38b7cc3b9d5044397ae16ec61eb32b399b82e5c3275ebcdea4f1575180f4982",
  "url": "https://www.supermicro.com/manuals/motherboard/C606_602/MNL-1680.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:03adc00605a5030d3a251a84",
   "11:37758be0f522ac67f1d56712",
+  "15:3df2a435d0b5877349017c14",
+  "15:451c0034ed223644a888d4b5",
   "15:4ee056d7e52dd95742f93da2",
   "15:6a6b5ace5a458d26a2a1a2be",
+  "15:9b091d419ff6026582a86bc8",
   "15:ce41c8903fcb0c5e2e4c66b5",
   "15:d6ac3b73ee14a472cff5039f",
   "15:da1609c602a746b4f506f527",

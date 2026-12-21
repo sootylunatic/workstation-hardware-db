@@ -1,10 +1,11 @@
 {
  "sha256": "167118f45f2d134bbcbbead13ba99b9e40f68e91b239c5eb0d118eca5180c042",
  "url": "https://www.supermicro.com/manuals/motherboard/X11/MNL-2084.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:5732eb6160aeb26e6befc970",
+  "12:514ad9f5b45de3952f63c07b",
   "12:f14a2014e39d64f17d6f14db",
   "12:f7027e252bd972fc9dc9b787",
   "15:330e5f8ad64c70a3f89cdd78",

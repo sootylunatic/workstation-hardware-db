@@ -1,7 +1,7 @@
 {
  "sha256": "dbadc2b4bcccf677d621c1fc944065964cbb4e5212791b4d6e5a16f8128b65ac",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/ESC8000_G4/Datasheet/Datasheet_ESC_ESC8000_G4_Series_20190506.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:da3d7bba47dac405fdb51935",
@@ -18,6 +18,7 @@
   "2:ce5d9d2f94926c3f9d375a97",
   "2:d9209e8051128e7ac32af060",
   "2:e50064636dd8ea2be9aefd1a",
+  "2:f05bfdfe5586a8f96aecf50c",
   "2:fd8023ccedf04f67346bbb92",
   "2:ff9f754331adb4038ea2cc3c"
  ]

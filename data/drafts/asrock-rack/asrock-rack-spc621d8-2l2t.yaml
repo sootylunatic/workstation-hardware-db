@@ -117,12 +117,23 @@ variants:
     source: doc
     page: 10
     quote: socket p+ (lga 4189
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: 'Type
+
+      - Eight Channel DDR4 memory technology (1DPC)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3200
     dimm_slots: 8
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2

@@ -60,9 +60,18 @@ variants:
     page: 3
     quote: height 4.3 cm (1.68 inches) width 43.7 cm (17.2 inches) depth 61.0 cm (24.0
       inches) weight (maximum configuration) 12.7 kg (28 lb)
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 48
+    quote: The six memory module sockets can accommodate from 256 MB to 12GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 6
   dimensions_mm: 43 x 437 x 610 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

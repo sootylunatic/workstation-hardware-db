@@ -252,6 +252,15 @@ variants:
     source: doc
     page: 5
     quote: socket p+ lga-4189
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: Increased memory capacity with up to eight channels and up to 256 GB DDR4
+      DIMM support
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -261,6 +270,7 @@ variants:
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: BAY-2.5
     kind: drive_bay

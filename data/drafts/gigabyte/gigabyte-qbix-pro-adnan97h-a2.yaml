@@ -408,12 +408,21 @@ variants:
     source: doc
     page: 1
     quote: rear l/o
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Single Channel DDR5, 1 x SO-DIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 4800
     dimm_slots: 1
     max_capacity_gib: 16
     supported_module_types: *id001
+    channels_per_cpu: 1
   storage:
   - label: M.2-M1
     kind: m2

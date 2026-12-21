@@ -103,6 +103,14 @@ variants:
     source: doc
     page: 6
     quote: lga2011 socket
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Supports dual-channel memory bus
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
@@ -111,6 +119,7 @@ variants:
     ecc: true
     max_module_gib: 64
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: SATA-SCU
     kind: sata

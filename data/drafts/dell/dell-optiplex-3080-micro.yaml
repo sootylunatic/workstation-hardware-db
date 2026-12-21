@@ -414,6 +414,26 @@ variants:
     quote: lga package (lga1200) for s-processor line
     note: 'derived from the CPU family (Core Gen10): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'DRAM bus width
+
+      64-bit (for single channel)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Slots
+
+      Two SODIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -423,6 +443,8 @@ variants:
     max_capacity_gib: 64
     supported_module_types: *id001
     ecc: false
+    channels_per_cpu: 1
+    dimm_slots: 2
   storage:
   - label: M.2
     kind: m2

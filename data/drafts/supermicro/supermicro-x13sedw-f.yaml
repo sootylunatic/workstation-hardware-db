@@ -139,6 +139,24 @@ variants:
     quote: 4th and 5th generation intel® xeon® scalable processors lga4677
     note: 'derived from the CPU family (Xeon Scalable Gen4, Xeon Scalable Gen5): socket
       stated by the CPU vendor; the board document names no socket'
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Chipset
+
+      • Intel C741'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 32
+    quote: 1 CPU, 16 DIMM Slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen4
     pcie_gen: 5
@@ -152,6 +170,7 @@ variants:
     dimm_slots: 16
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 16
   storage:
   - label: M.2
     kind: m2
@@ -162,6 +181,7 @@ variants:
     pcie_lanes: 2
     notes: auto-draft; label is generic
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . From the CPU vendor''s family specification: socket

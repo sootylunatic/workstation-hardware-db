@@ -49,6 +49,26 @@ variants:
     source: doc2
     page: 11
     quote: one or two dual-core intel xeon processors
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 83
+    quote: "The memory module sockets are arranged on the system board in two equal\
+      \ branches (0 and 1). See Figure 3-20. Each branch consists of two channels:\
+      \ \n•\nChannel 0 and channel 1 are in branch 0.\n•\nChannel 2 and channel 3\
+      \ are in branch 1."
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 134
+    quote: "DIMMn\nMemory module connector (8), numbered by \npopulation order (see\
+      \ \"Memory\" on page 83)"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   storage:
   - label: SATA
     kind: sata
@@ -58,6 +78,9 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 800
+  memory:
+    channels_per_cpu: 4
+    dimm_slots: 8
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1900_setup%20guide_en-us.pdf.'

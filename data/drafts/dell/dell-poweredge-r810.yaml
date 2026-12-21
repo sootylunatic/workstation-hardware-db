@@ -308,11 +308,31 @@ variants:
     quote: intel® xeon® processor e7 family lga1567
     note: 'derived from the CPU family (Xeon E7-2800, Xeon E7-4800, Xeon E7-8800):
       socket stated by the CPU vendor; the board document names no socket'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 100
+    quote: Each eight-memory socket set is further organized into four DDR3 memory
+      channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 32
+    status: unverified
+    method: llm
+    source: doc
+    page: 100
+    quote: The system consists of 32 memory sockets split into four sets of eight
+      sockets; one set for each processor.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     ecc: true
     supported_module_types: *id001
+    channels_per_cpu: 4
+    dimm_slots: 32
   power:
     max_psu_w: 1100
   form_factor: RACK

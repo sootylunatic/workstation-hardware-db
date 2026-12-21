@@ -114,6 +114,15 @@ variants:
       inches) 22.0 mm (0.87 inches) 677.3 mm (26.66 inches) 715.63 mm
     note: 'read from the axis letters of Dell''s chassis figure: height = Y, width
       = Xb (chassis without the rack ears), depth = Zb (rack ear to rear wall)'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 102
+    quote: Your system contains 32 memory sockets split into two sets of 16 sockets,
+      one set per processor. Each 16-socket set is organized into eight channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 7000
     pcie_gen: null
@@ -124,6 +133,7 @@ variants:
     max_capacity_gib: 2048
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: BAY-2.5
     kind: drive_bay

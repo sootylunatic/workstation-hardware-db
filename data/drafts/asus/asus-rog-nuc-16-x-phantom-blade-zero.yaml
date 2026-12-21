@@ -316,10 +316,19 @@ variants:
     source: doc
     page: 1
     quote: intel® coretm ultra 9 processor 290hx plus ,ctdp 45-160w
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 64GB DDR5-5600 SO-DIMM x 2
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
     supported_module_types: *id001
+    dimm_slots: 2
   storage:
   - label: M.2
     kind: m2

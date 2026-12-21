@@ -1,7 +1,7 @@
 {
  "sha256": "5bc705f1fbcbd38473274890f67471137ab0fab940d0bf238edec8f5158371a9",
  "url": "https://www.supermicro.com/manuals/motherboard/X12/MNL-2357.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:f9ee03c4007aeb7fd2dc4969",
@@ -12,6 +12,7 @@
   "14:f93d2ff36e1b33b39af068dd",
   "16:718072954eda095e6b8a6609",
   "3:26280e0a77b3fdb0225cba07",
+  "3:2d2377d4f9b59dfca33f5654",
   "3:a67242d86db799e88ec06a53",
   "44:25d50794002820c2d3de0216",
   "44:f2314ec79a09ffd709c2ef84",

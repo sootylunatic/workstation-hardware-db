@@ -1,7 +1,7 @@
 {
  "sha256": "278c6c50a4392705bcf9bca72f85c0d220a45119d20ea929505a980a9c305a34",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS720Q-E10/Datasheet/Datasheet_SF_RS720Q-E10-RS24_20210712_1.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:45f7675dcc4ec5431498c245",
@@ -17,6 +17,7 @@
   "2:cecde14a145f5f2f6a053088",
   "2:d9209e8051128e7ac32af060",
   "2:da22822ec359ee528735a5d4",
+  "2:f04a273062e00929156b2439",
   "2:f1bde53e3e78cf8d79d3a7e6",
   "2:f493e8da232224fec6db9155",
   "2:f9419090e566f183c39cd522",

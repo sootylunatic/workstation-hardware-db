@@ -1,7 +1,7 @@
 {
  "sha256": "c67f12b64acc8e99097f83cf003fabc57b79c06a8e4a07819c51ce5afdb3dfa4",
  "url": "https://www.supermicro.com/manuals/motherboard/Z890/MNL-2707.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "138:f60c61e4182ee1641ad21c02",
@@ -11,9 +11,12 @@
   "21:0b8f1d5f6431152f57cd39c2",
   "21:0d76f7962a782d39e8af0111",
   "21:147407dbae0262edfb131349",
+  "21:1b562da6276df0e0b7b0587f",
   "21:3995e3b89c79afaf72e1f18b",
   "21:3de0a98f9f56b846c48c30a0",
+  "21:48c1bafbdab0f68b4adfd131",
   "21:4bc3b63b91a51825046c2471",
+  "21:5bd199100e9df21ebefe5fba",
   "21:6c61a8dc7595d78fc173194e",
   "21:77316d66e92ffca791f93109",
   "21:78bf6a7d9f8c5f37d63904df",

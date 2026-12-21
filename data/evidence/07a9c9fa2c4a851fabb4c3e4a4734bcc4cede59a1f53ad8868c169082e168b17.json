@@ -1,7 +1,7 @@
 {
  "sha256": "07a9c9fa2c4a851fabb4c3e4a4734bcc4cede59a1f53ad8868c169082e168b17",
  "url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/en/dell-emc-poweredge-t440-technical-guide.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "17:29f47b775b2058b34bd48fe9",
@@ -23,6 +23,7 @@
   "7:55c1d06a2941f182cd4e9832",
   "7:718072954eda095e6b8a6609",
   "8:4d8d3480771f1bfe33231ded",
+  "8:666269494015a61dff990fbe",
   "8:9f5fbd63723a110cb2887d22"
  ]
 }

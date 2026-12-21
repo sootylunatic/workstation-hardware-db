@@ -1,15 +1,17 @@
 {
  "sha256": "2e69b4eec35bde92d2e5691b23108a9131377fb3374522a3701cf0498db9a3c8",
  "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2468.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:346959e92689273d811406d2",
   "15:346959e92689273d811406d2",
   "15:844cf340e35cb4a9966fbf31",
   "15:a46c8703029d8bb5d78e7630",
+  "15:aac024ad671147af9c083988",
   "15:c3759427f385c7e14dd740f4",
   "17:fe8b9909dee2e14421221e5d",
+  "32:09dc82a5bf531c17a238aa9c",
   "32:e288ff0c3782ecf708f8aec5",
   "35:3995e3b89c79afaf72e1f18b",
   "3:08436c48aa3b4c155c046fc8",

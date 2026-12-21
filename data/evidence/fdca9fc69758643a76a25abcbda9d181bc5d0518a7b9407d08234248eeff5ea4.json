@@ -1,12 +1,13 @@
 {
  "sha256": "fdca9fc69758643a76a25abcbda9d181bc5d0518a7b9407d08234248eeff5ea4",
  "url": "https://www.asus.com/us/site/assets/commercial/datasheet/ASUS-PB60-Mini-PC-Datasheet.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:04f34c1d8ae8c59877840e81",
   "1:718072954eda095e6b8a6609",
   "1:ce03b19e86009fda887e81bb",
+  "1:ce76b56bb30392cf77766104",
   "1:d11f70003844b53acb368f67"
  ]
 }

@@ -46,10 +46,21 @@ variants:
     page: 4
     quote: dimensions and weight height 293.10 mm (11.54 in) width 92.60 mm (3.65
       in) depth 314.50 mm
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: 'Slot
+
+      One SODIMM slot'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1600
     type: DDR3
     supported_module_types: *id001
+    dimm_slots: 1
   dimensions_mm: 293.10 x 92.60 x 314.50 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

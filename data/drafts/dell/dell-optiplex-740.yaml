@@ -36,9 +36,19 @@ variants:
     method: parser
     note: 'inferred: singular socket ''processor socket'' (p.28) and no sign of a
       second CPU in the document'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 89
+    quote: A pair of matched memory modules installed in connectors DIMM1 and DIMM2
+      and another matched pair installed in connectors DIMM3 and DIMM4
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     ecc: true
     max_capacity_gib: 8
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

@@ -55,9 +55,20 @@ variants:
     source: doc2
     page: 40
     quote: 1600 mhz
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'memory-module connector (DIMM6)
+
+      (Aurora and Aurora ALX only)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
+    dimm_slots: 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_alienware_dsk/alienware-aurora_owner%27s%20manual_en-us.pdf.'

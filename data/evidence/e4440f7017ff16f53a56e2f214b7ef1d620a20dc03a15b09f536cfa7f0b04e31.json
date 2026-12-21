@@ -1,10 +1,12 @@
 {
  "sha256": "e4440f7017ff16f53a56e2f214b7ef1d620a20dc03a15b09f536cfa7f0b04e31",
  "url": "https://www.supermicro.com/manuals/motherboard/B4/MNL-2535.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "13:2754674e7a0a932a04af0136",
   "13:6d328eecf6f9a2c5e57f3e1d",
+  "15:251ae0b253714348db7d909e",
   "30:5732eb6160aeb26e6befc970",
   "31:25217ef579783cbf59736d6b",
   "3:38ba550a0fa6cafb63fbd849",

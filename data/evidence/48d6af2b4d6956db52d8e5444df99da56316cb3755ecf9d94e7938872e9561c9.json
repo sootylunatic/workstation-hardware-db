@@ -1,7 +1,7 @@
 {
  "sha256": "48d6af2b4d6956db52d8e5444df99da56316cb3755ecf9d94e7938872e9561c9",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS700-E11-RS4U/Datasheet/Datasheet_RS700-E11-RS4U_INTEL_Eagle_Stream_V1.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:084b7b9b67b79ff478510009",
@@ -16,6 +16,7 @@
   "2:10bfdc504269d3c21590295d",
   "2:27d310c7e8cde0200e729362",
   "2:4aab34c830b840391f29552b",
+  "2:6348ca420e0c1434ae22e1f3",
   "2:923af4b1f8852d1d03a5d2cb",
   "2:b2968000b268f0f64c52538d",
   "2:f1bde53e3e78cf8d79d3a7e6"

@@ -1,7 +1,7 @@
 {
  "sha256": "e9ee5603768fae43948dec427cb187857f5c05e2967d14875dc78660072768dc",
  "url": "https://www.supermicro.com/manuals/motherboard/C420/MNL-1967.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:4733f81a005bda07660c214c",
@@ -9,6 +9,8 @@
   "11:d51727ee39d357cd8dad0e3b",
   "15:1582aff1dd4f477e630defdb",
   "15:2bcb45102fd7760add3fd09f",
+  "15:2e90c340c04963967c796e9d",
+  "15:689695c4a99d917618d0b33f",
   "15:6d328eecf6f9a2c5e57f3e1d",
   "15:6f157cee9774d84b294a0ebc",
   "15:c4338e8accfbc91f44f1be3f",
@@ -22,5 +24,8 @@
   "3:718072954eda095e6b8a6609",
   "3:7f8d185c34633815bd1f8867",
   "3:9233bbc7384ea486f9a6400f"
+ ],
+ "rejected": [
+  "3:8b2cdc72e71bc2addeb11240"
  ]
 }

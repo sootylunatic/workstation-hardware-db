@@ -172,6 +172,14 @@ variants:
     value: sha256:078863b8bb4e40dd
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C252
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Intel C252
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E-2300
     pcie_gen: 4
@@ -200,6 +208,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
+  chipset: Intel C252
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family'

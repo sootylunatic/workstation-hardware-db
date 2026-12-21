@@ -519,11 +519,20 @@ variants:
     value: sha256:54b2a86610ff2c08
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual Channel DDR4, 4 x DIMMs
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2666
     dimm_slots: 4
     max_capacity_gib: 64
+    channels_per_cpu: 2
   storage:
   - label: SATA
     kind: sata

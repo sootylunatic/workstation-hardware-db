@@ -200,6 +200,14 @@ variants:
     value: sha256:3d75052e825d7d0d
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Intel® C256 PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 2
@@ -215,6 +223,7 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic
   socket: LGA1200
+  chipset: Intel C256
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

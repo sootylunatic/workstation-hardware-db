@@ -257,6 +257,15 @@ variants:
     value: sha256:529026b151af18e1
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Q470E
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Built with the Intel PCH Q470E chipset, the X12SCQ supports 128GB DDR4
+      Non-ECC UDIMM memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -285,6 +294,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
+  chipset: Intel Q470E
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family'

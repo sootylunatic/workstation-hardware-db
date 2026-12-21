@@ -231,12 +231,29 @@ variants:
     value: sha256:1bee87a79ef7c4ef
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W790
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: Intel® W790
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: Quad Channel DDR5 Memory Technology
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 4800
     dimm_slots: 8
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 4
   storage:
   - label: M.2
     kind: m2
@@ -258,6 +275,7 @@ variants:
     protocols:
     - pcie
     notes: auto-draft; label is generic (connector group from the specification table)
+  chipset: Intel W790
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
   Not reviewed. Patterns: asrock-used. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

@@ -1,7 +1,7 @@
 {
  "sha256": "68af54f24eb8c4de5f0c5fcd9e6adf0d570182c8ed986eb0c0de3de129a06063",
  "url": "https://www.supermicro.com/manuals/motherboard/C600/MNL-1320.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "15:544f609a090d69b95ab68458",
@@ -9,6 +9,7 @@
   "19:7bc161d3844e1ecbc4f45441",
   "19:9233bbc7384ea486f9a6400f",
   "19:9525e074af0c14c3c33e1b77",
+  "19:db5b20081d462f9f5f0c1100",
   "19:dc8bb668c99f265f41ac8591",
   "19:edb7da4bcf7454316ded6500",
   "21:4463bf602804f79b525e9b33",

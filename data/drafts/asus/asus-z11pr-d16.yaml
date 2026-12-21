@@ -288,6 +288,16 @@ variants:
     value: sha256:99f3b0ea18c7f4a6
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Core Logic
+
+      Intel® Lewisburg C621 PCH'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 6
@@ -312,6 +322,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: SSI-EEB
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

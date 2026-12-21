@@ -296,11 +296,20 @@ variants:
     source: doc
     page: 1
     quote: intel® coretm 3 304, ctdp 25w
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Max Capacity: 64GB DDR5-6400 CSO-DIMM x 1'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
     max_capacity_gib: 64
     supported_module_types: *id001
+    dimm_slots: 1
   dimensions_mm: 42 x 144 x 117 mm (H x W x D)
   ports:
   - label: front usb 3_2 gen2x1 type-c

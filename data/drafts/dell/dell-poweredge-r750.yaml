@@ -311,6 +311,15 @@ variants:
     value: sha256:bae08dda15cba4a2
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: Increased Memory Capacity with up to 8 channels and up to 256GB DDR4 DIMM
+      support
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -320,6 +329,7 @@ variants:
     dimm_slots: 32
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   power:
     max_psu_w: 2800
   form_factor: RACK

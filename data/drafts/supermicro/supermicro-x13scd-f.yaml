@@ -160,6 +160,15 @@ variants:
     value: sha256:f4e23604e928078e
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C266
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Built with the Intel C266 chipset, the X13SCD-F supports up to 128 GB of
+      DDR5 ECC UDIMM memory in four slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6300
     pcie_gen: 5
@@ -183,5 +192,6 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic
   socket: LGA1700
+  chipset: Intel C266
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

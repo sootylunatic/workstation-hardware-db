@@ -1,7 +1,7 @@
 {
  "sha256": "0d5591e268139e854fcc87f79a3df93159c3cf9dd152f1bcb0cbad7deda005a2",
  "url": "https://www.supermicro.com/manuals/motherboard/EPYC7000/MNL-2220.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:1badde9b54a88df934cd0ff6",
@@ -12,6 +12,7 @@
   "14:a3082b04d9b587f1b076f1be",
   "14:acb2e4e0e1176c4b36dd6532",
   "14:ba3e201eb123a827b40836b8",
+  "14:d20a184644d72c8453f87f4a",
   "14:e0c75e3a201b5eeb6b426658",
   "14:f4a9dfdc7f3330c59bd6ae36",
   "31:4bea5795ebffd007cfafe38f",

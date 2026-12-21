@@ -136,6 +136,16 @@ variants:
     source: doc
     page: 3
     quote: lga1200 socket
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel PCH C256'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E-2300
     pcie_gen: 4
@@ -164,6 +174,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
+  chipset: Intel C256
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . From the CPU vendor''s family specification: memory

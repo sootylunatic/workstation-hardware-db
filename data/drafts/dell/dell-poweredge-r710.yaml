@@ -265,6 +265,15 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''or 8 gb rdimms'',
       p.10); RDIMM modules carry ECC (module-type source)'
+  - field: memory.dimm_slots
+    value: 18
+    status: unverified
+    method: llm
+    source: doc
+    page: 129
+    quote: "The system contains 18 memory sockets split into two sets of nine sockets,\
+      \ \none set for each processor."
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 3
     type: DDR3
@@ -274,6 +283,7 @@ variants:
     - RDIMM
     - UDIMM
     ecc: true
+    dimm_slots: 18
   form_factor: RACK
   chassis_type: rack
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.

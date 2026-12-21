@@ -1,11 +1,12 @@
 {
  "sha256": "7c99abc8357287b450d6f9e0ccd09ab3fac80bbd7c0568eedbc543400055943e",
  "url": "https://www.supermicro.com/manuals/motherboard/X11/MNL-2185.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:6e368bbc0e0dbae10eefa688",
   "13:38ba550a0fa6cafb63fbd849",
+  "13:514ad9f5b45de3952f63c07b",
   "13:ae78b937d500eefb9bdfb64e",
   "13:be897af493fcfbf312fd7d89",
   "13:f7027e252bd972fc9dc9b787",

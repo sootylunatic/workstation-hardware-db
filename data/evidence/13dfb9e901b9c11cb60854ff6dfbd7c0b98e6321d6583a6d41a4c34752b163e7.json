@@ -1,11 +1,12 @@
 {
  "sha256": "13dfb9e901b9c11cb60854ff6dfbd7c0b98e6321d6583a6d41a4c34752b163e7",
  "url": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2676.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:e0b01c8d80794f8cdeccc9f0",
   "12:21efca3dc260708cffdf9db2",
+  "12:2dff828239584be119b41e28",
   "12:3995e3b89c79afaf72e1f18b",
   "12:9233bbc7384ea486f9a6400f",
   "12:b9901f02471f3a9e7f2b3840",

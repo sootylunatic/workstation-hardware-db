@@ -246,8 +246,17 @@ variants:
     source: doc
     page: 1
     quote: rear l/o
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 16GB 128-bit LPDDR5 DRAM (Module)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: LPDDR5
+    dimm_slots: 1
   storage:
   - label: M.2-M1
     kind: m2

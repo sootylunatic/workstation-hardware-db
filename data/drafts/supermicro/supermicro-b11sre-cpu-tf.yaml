@@ -90,6 +90,23 @@ variants:
     source: doc
     page: 3
     quote: lga2066 socket
+  - field: chipset
+    value: Intel C422
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Intel C422
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: IMC0 Channel A 1DPC/2666 MHz IMC1 DIMMA2 DIMMA1 DIMMB1 DIMMB2 Channel B
+      Channel C Channel D
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2666
@@ -98,6 +115,7 @@ variants:
     ecc: true
     max_module_gib: 64
     supported_module_types: *id001
+    channels_per_cpu: 4
   storage:
   - label: SATA3
     kind: sata
@@ -106,6 +124,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2066
+  chipset: Intel C422
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

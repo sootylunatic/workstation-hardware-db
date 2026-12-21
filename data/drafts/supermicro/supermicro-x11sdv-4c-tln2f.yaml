@@ -146,6 +146,14 @@ variants:
     value: sha256:82b2b63abf5b8ef8
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: "Number of Memory Channels \n4"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon D-2100
     pcie_gen: 3
@@ -157,6 +165,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 128
     supported_module_types: *id001
+    channels_per_cpu: 4
   storage:
   - label: SATA3
     kind: sata

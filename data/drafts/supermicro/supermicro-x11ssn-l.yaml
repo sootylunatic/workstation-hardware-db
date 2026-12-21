@@ -53,11 +53,30 @@ variants:
     source: doc
     page: 17
     quote: one sata 3.0 port
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: Dual channel non-ECC SO-DIMM, DDR4 2133MHz up to 32GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 26
+    quote: The X11SSN-H/-E/-L supports up to 32GB of DDR4 2133MHz SO-DIMM in two memory
+      slots on the bottom side of the motherboard.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2133
     type: DDR4
     max_capacity_gib: 32
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 2
   storage:
   - label: SATA3
     kind: sata

@@ -178,18 +178,36 @@ variants:
     value: sha256:766c78134a1282e5
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C624
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Intel® C624, 1 x SATA channel for ODD
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 24 (12 DIMMs per CPU, 6 channels with 2 slots per channel)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
   memory:
     type: DDR4
     channels_per_cpu: 6
+    dimm_slots: 24
   power:
     max_psu_w: 1300
   form_factor: 1U RACK
   chassis_type: rack
   dimensions_mm: 43 x 483 x 770.7 mm (H x W x D)
   socket: LGA3647
+  chipset: Intel C624
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
   reviewed. Patterns: count-table. From the CPU vendor''s family specification: socket
   (LGA3647) from the CPU family. Slot labels PCIE1..n are DERIVED (document order);

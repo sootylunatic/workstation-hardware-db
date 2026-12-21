@@ -48,6 +48,16 @@ variants:
     value: sha256:a553eb277520f2df
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 78
+    quote: "Memory connectors \n4"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   chipset: Intel Q35
+  memory:
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table'

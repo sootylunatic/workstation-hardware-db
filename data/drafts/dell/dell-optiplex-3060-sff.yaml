@@ -223,11 +223,30 @@ variants:
     value: sha256:7c6f504dd4845015
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel H370
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Intel H370
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 'Number of slots
+
+      2 UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2666
     max_capacity_gib: 32
     supported_module_types: *id001
+    dimm_slots: 2
   power:
     max_psu_w: 200
   form_factor: SFF
@@ -255,6 +274,7 @@ variants:
     name: RJ-45 connector
     kind: rj45
     count: 1
+  chipset: Intel H370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-connector-counts, dell-spec-table, ports. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

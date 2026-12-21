@@ -1,9 +1,11 @@
 {
  "sha256": "90f7610ae58b6d1ffb7cb62cbea67d19eaffc31c0a3981767d2f8188f4ff275a",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-700_User%27s-Guide_en-us.pdf",
- "verified_at": "2026-12-06T08:42:08+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
-  "60:c7dea72e8e2cb3c79cab59ed"
+  "44:aaf3d2a7d7147538aea243ab",
+  "60:c7dea72e8e2cb3c79cab59ed",
+  "61:e727fa71b45f9eb53cc3447d"
  ]
 }

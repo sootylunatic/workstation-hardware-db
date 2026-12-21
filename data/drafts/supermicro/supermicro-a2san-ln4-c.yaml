@@ -53,11 +53,30 @@ variants:
     source: doc
     page: 18
     quote: one sata 3.0 port
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Single channel DDR3L Up to 8GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 28
+    quote: The A2SAN-LN4-E/-C supports supports 8GB DDR3L 1866MHz Non-ECC SO-DIMM
+      in one memory slot on the bottom side of the motherboard.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1866
     max_capacity_gib: 8
     type: DDR3
     supported_module_types: *id001
+    channels_per_cpu: 1
+    dimm_slots: 1
   storage:
   - label: SATA3
     kind: sata

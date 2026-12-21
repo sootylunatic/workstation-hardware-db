@@ -225,6 +225,22 @@ variants:
     value: sha256:b01f318ee27e974f
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C602J
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel® PCH C602J
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 36
+    quote: 1866/1600/1333 MHz modules in 32 slots (2 DIMMs per channel)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1866
     type: DDR4
@@ -232,6 +248,8 @@ variants:
     ecc: true
     dimm_slots: 32
     supported_module_types: *id001
+    channels_per_cpu: 8
+  chipset: Intel C602J
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT1'']. Notes: socket count 2 (''cpu2 slot2 pci-e 3.0 x8'', p.11) replaced:

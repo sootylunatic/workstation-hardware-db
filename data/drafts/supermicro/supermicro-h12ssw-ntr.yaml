@@ -65,11 +65,21 @@ variants:
     source: doc
     page: 14
     quote: socket sp3
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Up to 4TB of ECC DDR4 3200 MHz speed, RDIMM/LRDIMM/3DS/NVDIMM memory in
+      sixteen slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 3200
     type: DDR4
     channels_per_cpu: 8
     max_module_gib: 256
+    dimm_slots: 16
   storage:
   - label: SATA
     kind: sata

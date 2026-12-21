@@ -164,9 +164,39 @@ variants:
     value: sha256:553f9a114e91b05b
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C246
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: 'Chipset
+
+      • Intel C246'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Four 288-pin DIMM slots support up to 128GB of DDR4 unbuffered ECC/non-ECC
+      memory with speeds of up to 2666 MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Four 288-pin DIMM slots support up to 128GB of DDR4 unbuffered ECC/non-ECC
+      memory with speeds of up to 2666 MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2666
     max_module_gib: 32
+    dimm_slots: 4
+    type: DDR4
   storage:
   - label: U.2
     kind: u2
@@ -175,6 +205,7 @@ variants:
     - pcie
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel C246
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT2'', ''SLOT4'', ''SLOT6'', ''SLOT7'']'

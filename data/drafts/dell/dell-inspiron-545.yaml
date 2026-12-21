@@ -26,8 +26,23 @@ variants:
       memory only 800-mhz ddr2 dimm; non-ecc memory only capacities 1 gb and 2 gb
       1 gb and 2 gb 1 gb and 2 gb note: for instructions on upgrading your memory,
       see the service manual on the dell support website at support.dell.com.'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 55
+    quote: 'Connectors
+
+      two
+
+      four
+
+      four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     ecc: false
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

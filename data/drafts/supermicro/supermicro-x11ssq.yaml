@@ -213,6 +213,15 @@ variants:
     value: sha256:47c5274d6c7663ee
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Q170
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel® Q170 Express Chipset for X11SSQ/-V, Intel H110 Express Chipset for
+      X11SSQ-L
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen6
     pcie_gen: 3
@@ -232,6 +241,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel Q170
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT5'']. From the CPU vendor''s family specification: memory channels per CPU

@@ -41,11 +41,21 @@ variants:
     source: doc
     page: 15
     quote: 2400mhz
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Each of the two nodes supports up to 128GB of VLP RDIMM DDR4 memory with
+      speeds of up to 2400MHz (sku dependent)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon D-2100
     pcie_gen: 3
   memory:
     max_mts: 2400
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

@@ -72,11 +72,20 @@ variants:
     source: doc
     page: 4
     quote: chipset intel® c621 (lewisburg)
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 4
+    quote: Six channel memory up to 1.5TB 2666MHz DDR4 ECC memory with dual CPUs
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2933
     max_capacity_gib: 3072
     type: DDR4
     dimm_slots: 24
+    channels_per_cpu: 6
   storage:
   - label: SATA
     kind: sata

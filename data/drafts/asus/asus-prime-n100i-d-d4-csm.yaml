@@ -329,10 +329,20 @@ variants:
     value: sha256:1099cbd72b90e09b
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 1 x SO-DIMM, Max. 16GB, DDR4 3200/2933/2800/2666/2400/2133 Non-ECC, Un-buffered
+      Memory*
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_capacity_gib: 16
     supported_module_types: *id001
+    dimm_slots: 1
   form_factor: MINI-ITX
   chassis_type: mini
   ports:

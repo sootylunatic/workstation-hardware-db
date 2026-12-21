@@ -498,6 +498,14 @@ variants:
     source: doc
     page: 1
     quote: intel pentium gold g7400 processor, ctdp 58w
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Max Capacity: 32GB DDR5-5600 SO-DIMM x 2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -511,6 +519,7 @@ variants:
     channels_per_cpu: 2
     supported_module_types: *id001
     ecc: false
+    dimm_slots: 2
   dimensions_mm: 44.2 x 175 x 175 mm (H x W x D)
   chipset: Intel B760
   ports:

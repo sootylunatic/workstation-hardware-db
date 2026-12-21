@@ -1,7 +1,7 @@
 {
  "sha256": "2a1814f58b310550518ddf23190cb26313f5678d3c4b2a2e043949cd8ca2ea2f",
  "url": "https://www.supermicro.com/manuals/motherboard/C600/MNL-1957.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:37758be0f522ac67f1d56712",
@@ -11,6 +11,7 @@
   "10:d8535416d2d8cc99f78bbd58",
   "10:eac4f4f5fd570071daee4aac",
   "13:31ffca9f3a009f24c0cd4e97",
+  "13:3fc6727564107a51f73f41be",
   "13:df5e2353e498790b679983b2",
   "35:1e2ded1957c9bf0f803747a3",
   "36:e288ff0c3782ecf708f8aec5",

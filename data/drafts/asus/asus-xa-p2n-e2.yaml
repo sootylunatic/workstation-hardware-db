@@ -54,10 +54,28 @@ variants:
     source: doc
     page: 1
     quote: dual-processors
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 16 x SOCAMM2 modules (LPDDR5X 9600MT/s, up to 1.5TB)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: LPDDR5X
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 16 x SOCAMM2 modules (LPDDR5X 9600MT/s, up to 1.5TB)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_capacity_gib: 1536
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 16
+    type: LPDDR5X
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 9600 on p.1 (probable document

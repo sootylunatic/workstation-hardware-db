@@ -428,6 +428,16 @@ variants:
     value: sha256:658ad0a6a985f66c
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Memory slots
+
+      Four UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -438,6 +448,7 @@ variants:
     max_mts: 2933
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
   storage:
   - label: SATA
     kind: sata

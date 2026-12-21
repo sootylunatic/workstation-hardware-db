@@ -45,10 +45,21 @@ variants:
     source: doc
     page: 5
     quote: height 10.50 in (266.70 mm) width 4 in (101.60 mm) depth 15 in (381 mm)
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 7
+    quote: 'Connector
+
+      One internally-accessible DDR3 SODIMM socket'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     supported_module_types: *id001
+    dimm_slots: 1
   dimensions_mm: 266.70 x 101.60 x 381 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

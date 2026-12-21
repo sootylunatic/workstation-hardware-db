@@ -1,11 +1,13 @@
 {
  "sha256": "9ef8ea4bd80ac29ba3aa56a0e4a2acb88d870d003310cf22a6250398007eef65",
  "url": "https://download.gigabyte.com/FileList/Manual/server_manual_mx11-pc0_e_1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:02f23cee7fd1cc6b964ebd5f",
   "1:48f79be63ded4577be4eb057",
+  "1:52e23ac95437b64d79f7e5ba",
+  "1:5671f950361499401d562f88",
   "1:718072954eda095e6b8a6609"
  ]
 }

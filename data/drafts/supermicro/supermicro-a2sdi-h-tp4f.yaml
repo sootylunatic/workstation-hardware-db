@@ -106,6 +106,15 @@ variants:
     value: sha256:286e0b207743ee5b
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 26
+    quote: 'Populate DIMM slots in the following order: DIMMA1, DIMMB1, then DIMMA2,
+      DIMMB2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
@@ -113,6 +122,7 @@ variants:
     max_module_gib: 32
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
   storage:
   - label: SATA3
     kind: sata

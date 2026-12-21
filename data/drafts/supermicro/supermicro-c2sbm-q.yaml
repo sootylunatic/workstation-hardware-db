@@ -51,11 +51,22 @@ variants:
     source: doc
     page: 12
     quote: single intel
+  - field: chipset
+    value: Intel Q35
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Intel Q35 GMCH
+
+      • ICH9DO with support for RAID 0,1,5,10 in Windows and 0,1,10 in Linux'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_capacity_gib: 8
     ecc: true
     max_mts: 1333
     channels_per_cpu: 2
+  chipset: Intel Q35
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

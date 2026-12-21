@@ -207,6 +207,22 @@ variants:
     value: sha256:74c38aa3db3d3c53
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W790
+    status: unverified
+    method: llm
+    source: doc
+    page: 8
+    quote: Intel® PCH W790
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: 2TB, 8 x 256GB, DDR5 SPR, 2 DPC, 4400MT/s
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-2400
     pcie_gen: 5
@@ -215,6 +231,7 @@ variants:
   memory:
     type: DDR5
     max_mts: 4800
+    dimm_slots: 8
   storage:
   - label: M.2
     kind: m2
@@ -228,6 +245,7 @@ variants:
     max_psu_w: 1350
   form_factor: TOWER
   chassis_type: tower
+  chipset: Intel W790
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

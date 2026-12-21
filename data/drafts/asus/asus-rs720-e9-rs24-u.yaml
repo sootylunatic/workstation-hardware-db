@@ -378,6 +378,14 @@ variants:
     value: sha256:237965eea269da6c
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Intel® C621 PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -415,6 +423,7 @@ variants:
     max_psu_w: 1600
   dimensions_mm: 750 x 444 x 88 mm (as stated, axis order not given)
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);

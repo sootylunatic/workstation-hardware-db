@@ -63,8 +63,19 @@ variants:
     source: doc2
     page: 31
     quote: chipset intel g45 plus ich10r
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 31
+    quote: 'Memory connectors
+
+      Vostro 420: four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1333
+    dimm_slots: 4
   power:
     max_psu_w: 350
   chipset: Intel G45

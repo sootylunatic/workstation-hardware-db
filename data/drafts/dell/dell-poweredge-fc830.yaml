@@ -23,8 +23,18 @@ variants:
     source: doc
     page: 1
     quote: up to 32gb per dimm
+  - field: memory.dimm_slots
+    value: 48
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'System Memory Volatile Up to 12 per CPU CPU1: DIMMA1~DIMMA12, CPU2: DIMMB1~DIMMB12,
+      CPU3: DIMMC1~DIMMC12, CPU4: DIMMD1~DIMMD12,'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_module_gib: 32
+    dimm_slots: 48
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

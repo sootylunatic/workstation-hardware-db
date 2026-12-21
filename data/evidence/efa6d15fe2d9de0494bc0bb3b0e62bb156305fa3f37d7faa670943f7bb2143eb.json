@@ -1,7 +1,7 @@
 {
  "sha256": "efa6d15fe2d9de0494bc0bb3b0e62bb156305fa3f37d7faa670943f7bb2143eb",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS720-E9-RS12-E/Datasheet/Datasheet_SF_RS720-E9-RS12-E_20190603.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:4e82e514d71686b399484d45",
@@ -19,6 +19,7 @@
   "2:8acfc3c9031f8ce75117d92b",
   "2:c6c05a8e065d92e9c0325d4e",
   "2:c8a1ab163968c5187bf9ed97",
+  "2:f05bfdfe5586a8f96aecf50c",
   "2:fb3d900bb1cd9088c12e9438",
   "2:ff9f754331adb4038ea2cc3c"
  ]

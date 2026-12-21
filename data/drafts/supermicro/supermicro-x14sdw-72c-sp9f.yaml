@@ -46,9 +46,40 @@ variants:
     source: doc
     page: 6
     quote: m.2 m-key pcie 4.0 x2
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: "Number of \nMemory \nChannels\n4\n4\n4\n4\n8\n8\n8"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 22
+    quote: 'XCC SoC processor (X14SDW-64C/64CM/72C-SP9F motherboards only): Supports
+      up to 1 TB of ECC DDR5 RDIMM memory with speeds of up to 6400 MT/s in eight
+      slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 22
+    quote: 'XCC SoC processor (X14SDW-64C/64CM/72C-SP9F motherboards only): Supports
+      up to 1 TB of ECC DDR5 RDIMM memory with speeds of up to 6400 MT/s in eight
+      slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 6400
     max_module_gib: 128
+    channels_per_cpu: 8
+    dimm_slots: 8
+    type: DDR5
   storage:
   - label: M.2
     kind: m2

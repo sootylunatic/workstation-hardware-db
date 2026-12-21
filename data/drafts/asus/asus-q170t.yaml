@@ -85,12 +85,30 @@ variants:
     source: doc
     page: 6
     quote: lga1151 socket
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: "2 x SO-DIMM, max. 32GB, DDR4 2133MHz, non-ECC, un-buffered \nmemory"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2133
     max_capacity_gib: 32
     supported_module_types: *id001
     ecc: false
+    channels_per_cpu: 2
+    dimm_slots: 2
   dimensions_mm: 170 x 170 mm (board L x W)
   chipset: Intel Q170
   socket: LGA1151

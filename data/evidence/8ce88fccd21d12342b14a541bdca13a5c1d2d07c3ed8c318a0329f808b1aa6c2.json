@@ -1,7 +1,7 @@
 {
  "sha256": "8ce88fccd21d12342b14a541bdca13a5c1d2d07c3ed8c318a0329f808b1aa6c2",
  "url": "https://www.supermicro.com/manuals/motherboard/C224/MNL-1485.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:c574ab785bcc77d5b7235228",
@@ -14,9 +14,14 @@
   "16:6969acda857dbeb8b4945b29",
   "31:2b46ccf9584bc8eaf8aff8a2",
   "3:1df31811b3031a304386f004",
+  "3:45dab28e6ee51941e231e950",
   "3:78bf6a7d9f8c5f37d63904df",
   "3:a5f0f577b0aba98035000b18",
+  "3:fef88078c59375db2c45fc26",
   "50:c77fa95868085ecad21e02e5",
   "6:da1609c602a746b4f506f527"
+ ],
+ "rejected": [
+  "14:29d0df7eb156a8de46135a41"
  ]
 }

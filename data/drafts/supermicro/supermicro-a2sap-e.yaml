@@ -37,9 +37,28 @@ variants:
     source: doc
     page: 35
     quote: one sata 3.0 port
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: Single channel Non-ECC SO-DIMM, DDR3L 1333/1600/1866MHz up to 8GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 25
+    quote: The A2SAP-H/-E/-L supports up to 8GB of DDR3L Non-ECC SO-DIMM with speeds
+      of 1333/1600/1866MHz in one memory slot on the bottom side of the motherboard.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1866
     type: DDR3
+    channels_per_cpu: 1
+    dimm_slots: 1
   storage:
   - label: SATA3
     kind: sata

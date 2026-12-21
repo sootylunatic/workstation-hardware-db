@@ -333,6 +333,14 @@ variants:
     value: sha256:92f099cf92cf2117
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel C741
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen4
     pcie_gen: 5
@@ -363,6 +371,7 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
   memory channels per CPU (8) from the CPU family'

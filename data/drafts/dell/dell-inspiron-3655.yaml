@@ -38,9 +38,20 @@ variants:
     page: 4
     quote: dimensions and weight height 352.90 mm (13.90 in) width 154 mm (6.06 in)
       depth 294.40 mm
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: 'Slot
+
+      Two U-DIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1600
     type: DDR3
+    dimm_slots: 2
   dimensions_mm: 352.90 x 154 x 294.40 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

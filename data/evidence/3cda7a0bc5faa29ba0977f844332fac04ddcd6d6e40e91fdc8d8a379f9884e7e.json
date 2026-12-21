@@ -1,7 +1,7 @@
 {
  "sha256": "3cda7a0bc5faa29ba0977f844332fac04ddcd6d6e40e91fdc8d8a379f9884e7e",
  "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h670-plus-d4-csm/techspec/",
- "verified_at": "2026-12-20T17:45:53+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:07966eda6da89c6174b33a1d",
@@ -11,6 +11,7 @@
   "1:5ba3c90837c58cd283777252",
   "1:718072954eda095e6b8a6609",
   "1:77821ec9b239a0683e08582b",
+  "1:79fc393b60e764b13d9a81b6",
   "1:7bf56abeb7713515e470d7ac",
   "1:8b55b073a9e1fd08e26e53d2",
   "1:8df26e2a56b04837ba55afec",
@@ -22,6 +23,7 @@
   "1:b5366efb7cce10abcec08188",
   "1:b6be90c681fc0d1059eb6134",
   "1:c52214fb3f434cdb70ba893b",
-  "1:d826f4d90a79877dda380069"
+  "1:d826f4d90a79877dda380069",
+  "1:ec2fbe6e5dfcb89cf2def0d3"
  ]
 }

@@ -1,13 +1,14 @@
 {
  "sha256": "739bc3c08ec6f20b619f19911b521f73c8c15b0f4c0df19f56a1b76ca75e70ac",
  "url": "https://www.supermicro.com/manuals/motherboard/Z87/MNL-1507.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:c77fa95868085ecad21e02e5",
   "14:02f23cee7fd1cc6b964ebd5f",
   "14:3fe2307c95aa38b91e999d1b",
   "14:c05f224e3ff8bcb01a2066b8",
+  "14:c92f95573c2fc849d32645b0",
   "14:d6ac3b73ee14a472cff5039f",
   "14:ebf9ef886559c36d4052a3b3",
   "15:d993f2d20504647e82b89a2d",

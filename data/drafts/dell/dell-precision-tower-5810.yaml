@@ -250,6 +250,14 @@ variants:
     value: sha256:d257a81989bf341e
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Quad channel memory up to 256GB 2133MHz DDR4 RDIMM ECC memory, 8 DIMM Slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-1600 v3
     pcie_gen: 3
@@ -264,6 +272,7 @@ variants:
     dimm_slots: 8
     max_capacity_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 4
   power:
     max_psu_w: 825
   chipset: Intel C612

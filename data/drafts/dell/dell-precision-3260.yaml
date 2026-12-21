@@ -444,6 +444,16 @@ variants:
     value: sha256:4d171acb891c8b3e
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Memory slots
+
+      Two-SoDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen12
     pcie_gen: 5
@@ -455,6 +465,7 @@ variants:
     channels_per_cpu: 2
     max_capacity_gib: 64
     ecc: true
+    dimm_slots: 2
   storage:
   - label: SATA3
     kind: sata

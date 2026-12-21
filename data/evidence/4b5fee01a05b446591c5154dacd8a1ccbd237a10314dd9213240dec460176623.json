@@ -1,7 +1,7 @@
 {
  "sha256": "4b5fee01a05b446591c5154dacd8a1ccbd237a10314dd9213240dec460176623",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-w550.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:43927ee9bed993f373737c69",
@@ -9,6 +9,7 @@
   "2:4c15ad9e48bef8d01655e722",
   "2:718072954eda095e6b8a6609",
   "2:e617cf035b0c5e34af1400db",
+  "4:349db6afa5abdd41c775e52d",
   "4:37d2404b2c1b04a12e229a29",
   "4:7b761673d0d0f6f38f792701",
   "4:e17aa1547a0f7154b2439b1b",

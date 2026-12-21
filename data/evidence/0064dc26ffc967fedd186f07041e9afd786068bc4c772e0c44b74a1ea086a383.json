@@ -1,7 +1,7 @@
 {
  "sha256": "0064dc26ffc967fedd186f07041e9afd786068bc4c772e0c44b74a1ea086a383",
  "url": "https://www.supermicro.com/manuals/motherboard/X11/MNL-2139.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "13:1a484c9237e4de98a42241c9",
@@ -19,6 +19,7 @@
   "22:82f0921cb674bc8fddf7ff56",
   "22:dbc28269b235440e5a52d8e0",
   "23:718072954eda095e6b8a6609",
+  "23:9fe5000a0707be8ce9900798",
   "32:4c9a2963ab7db44a3663e5e9",
   "3:853eb4816191e6b99eae0304",
   "3:d567affcec76aeff029faf20"

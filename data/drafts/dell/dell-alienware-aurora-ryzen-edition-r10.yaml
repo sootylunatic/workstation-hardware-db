@@ -418,11 +418,22 @@ variants:
     value: sha256:61466079c49740e7
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Slots
+
+      Four UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3200
     max_capacity_gib: 128
     supported_module_types: *id001
+    dimm_slots: 4
   ports:
   - label: port RJ-45 port
     name: RJ-45 port

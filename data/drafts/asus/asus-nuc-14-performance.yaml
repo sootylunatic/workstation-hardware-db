@@ -342,11 +342,20 @@ variants:
     source: doc
     page: 1
     quote: intel® coretm ultra 7 processor 155h, ctdp 40w
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Max Capacity: 32GB DDR5-5600 SO-DIMM x 2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_capacity_gib: 64
     max_mts: 5600
     supported_module_types: *id001
+    dimm_slots: 2
   dimensions_mm: 60 x 270 x 180 mm (H x W x D)
   ports:
   - label: front usb 3_2 gen2 type-a

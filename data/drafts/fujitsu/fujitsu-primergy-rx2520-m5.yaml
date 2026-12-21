@@ -252,12 +252,23 @@ variants:
     value: sha256:5e486555d44578e3
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory slots
+
+      12 (6 DIMMs per CPU, 6 channels with 1 DIMM per channel)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
   memory:
     type: DDR4
     channels_per_cpu: 6
+    dimm_slots: 12
   power:
     max_psu_w: 800
   form_factor: 2U RACK

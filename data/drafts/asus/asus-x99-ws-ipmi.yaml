@@ -112,6 +112,14 @@ variants:
       processors) lga2011-3
     note: 'derived from the CPU family (Xeon E5-1600 v3, Xeon E5-2600 v3): socket
       stated by the CPU vendor; the board document names no socket'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 9
+    quote: Quad channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-1600 v3
     pcie_gen: 3
@@ -123,6 +131,7 @@ variants:
     ecc: true
     dimm_slots: 8
     supported_module_types: *id001
+    channels_per_cpu: 4
   storage:
   - label: SATA
     kind: sata

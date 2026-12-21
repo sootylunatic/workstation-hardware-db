@@ -1,15 +1,17 @@
 {
  "sha256": "d6137602dcbc3cadf4b62dfd3dc3490e8f626a3ed18811bba4b7654b50125baa",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/Q170T/E16128_Q170T_UM_V2_Update2_112919.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "6:1e7d4d59034cb3806cde1ed5",
   "6:56eb2b5e5e20a4ceaf098b8a",
   "6:580f31738b320114a3e0fe69",
   "6:718072954eda095e6b8a6609",
+  "6:79fc393b60e764b13d9a81b6",
   "6:7c182b0fbb07dad27a318fa9",
   "6:e7b8b51f058ea3c8040a3407",
+  "6:ee1af2177728bec7c4ad4d47",
   "9:8dd03c29dc8802513a72cc4f"
  ]
 }

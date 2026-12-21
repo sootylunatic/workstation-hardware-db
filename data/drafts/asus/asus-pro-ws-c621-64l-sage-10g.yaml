@@ -125,6 +125,14 @@ variants:
     source: doc
     page: 18
     quote: lga 3647 socket
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: 12 x DIMM (6-channel), Max. 1,536GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-3200
     pcie_gen: null
@@ -134,6 +142,7 @@ variants:
     dimm_slots: 12
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 6
   storage:
   - label: M.2
     kind: m2

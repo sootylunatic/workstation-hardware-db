@@ -150,6 +150,14 @@ variants:
     value: sha256:42d40edaeb224067
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 20
+    quote: Dual-channel memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_capacity_gib: 32
@@ -157,6 +165,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 8
     supported_module_types: *id001
+    channels_per_cpu: 2
   dimensions_mm: 243.84 x 243.84 mm (board L x W)
   chipset: Intel Z97
   socket: LGA1150

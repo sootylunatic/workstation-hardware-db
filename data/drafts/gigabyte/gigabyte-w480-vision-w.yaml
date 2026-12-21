@@ -655,6 +655,14 @@ variants:
     value: sha256:8c73a11b3c48b734
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 7
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -671,6 +679,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 32
     ecc: true
+    channels_per_cpu: 2
   storage:
   - label: M2A_CPU
     kind: m2

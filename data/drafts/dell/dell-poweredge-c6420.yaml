@@ -74,12 +74,21 @@ variants:
     source: doc
     page: 11
     quote: chipset intel c621 chipset
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 16 x DDR4 RDIMM (2677 MT/s)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3200
     ecc: true
     max_capacity_gib: 512
     supported_module_types: *id001
+    dimm_slots: 16
   power:
     max_psu_w: 2600
   chipset: Intel C621

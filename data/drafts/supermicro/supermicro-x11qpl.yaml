@@ -341,6 +341,16 @@ variants:
     value: sha256:043d31dc9c4ddb84
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel C621 PCH'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -368,6 +378,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
   up to 128 gb'' (p.15) contradicts 12288 GiB in 48 DIMM slots; nonstandard memory

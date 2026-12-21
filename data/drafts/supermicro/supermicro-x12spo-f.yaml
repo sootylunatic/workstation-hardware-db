@@ -30,9 +30,39 @@ variants:
     source: doc
     page: 15
     quote: dimm size • up to 256 gb
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel C621A'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 34
+    quote: The X12SPO-NTF/F motherboard supports up to 2048 GB of ECC 3DS RDIMM/LRDIMM
+      with speeds of up to 3200 MHz in eight slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 69
+    quote: The motherboard supports DDR4 ECC 3DS RDIMM/LRDIMM modules.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 3200
     max_module_gib: 256
+    dimm_slots: 8
+    type: DDR4
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . Slots dropped as belonging to another model: [''SLOT6'']'

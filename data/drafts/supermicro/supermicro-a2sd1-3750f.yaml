@@ -97,6 +97,15 @@ variants:
     source: doc
     page: 30
     quote: two sata 3.0 ports
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: 'Populate DIMM slots in the following order: DIMMA2, DIMMB2, then DIMMA1,
+      DIMMB1.'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2400
     max_capacity_gib: 128
@@ -104,6 +113,7 @@ variants:
     max_module_gib: 64
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2

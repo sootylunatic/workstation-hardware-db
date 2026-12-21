@@ -1,7 +1,7 @@
 {
  "sha256": "4f3859e575e4e2afce1c7854b90bb57de4eb319d0666f10ebc65960fc58c84c5",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS300-E10-PS4/DataSheet/DataSheet_Server_RS300_20201106.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:08cf67f16b39c31da38c3499",
@@ -19,11 +19,14 @@
   "2:4c22f823e590f2b13bb1dfd2",
   "2:52d0f1e2377df2e941ce42da",
   "2:5954c6fecf669a24b7a96e3a",
+  "2:5dfcb0b0b78556a2c7d53c26",
   "2:718072954eda095e6b8a6609",
   "2:8607de7dc7eb1804636b251c",
   "2:896dc3a569411f217c8f3b55",
   "2:a45634d3714c74a46f35ed00",
+  "2:d00c32d65823a2e93a36f504",
   "2:da22822ec359ee528735a5d4",
-  "2:f239b01583b79fda24511563"
+  "2:f239b01583b79fda24511563",
+  "2:fbab31a1829157d7647f2591"
  ]
 }

@@ -52,9 +52,32 @@ variants:
     source: doc
     page: 1
     quote: m.2 slot (pcie gen3 x4
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'DIMM_P0_D0
+
+      DIMM_P0_D1
+
+      DIMM_P0_C0
+
+      DIMM_P0_C1
+
+      DIMM_P0_A1
+
+      DIMM_P0_A0
+
+      DIMM_P0_B1
+
+      DIMM_P0_b0'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 8
   storage:
   - label: M.2
     kind: m2

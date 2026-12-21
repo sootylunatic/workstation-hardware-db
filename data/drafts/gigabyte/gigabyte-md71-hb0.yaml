@@ -164,6 +164,14 @@ variants:
       9200 processors) lga3647
     note: 'derived from the CPU family (Xeon Scalable Gen2): socket stated by the
       CPU vendor; the board document names no socket'
+  - field: chipset
+    value: Intel C622
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Intel® C622 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -203,6 +211,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA3647
+  chipset: Intel C622
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: . Not recorded: memory channels: CPU family has 6, but 16 DIMM

@@ -1,7 +1,7 @@
 {
  "sha256": "9c12f4fd0375fddb7124a3ec48a36e5a8f6f693674ccc462b899bb85ab3fe94d",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS720Q-E11-RS8U/Datasheet/Datasheet_SF_RS720Q-E11-RS8U_20250822.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:3995e3b89c79afaf72e1f18b",
@@ -15,6 +15,7 @@
   "2:82a51639cc434415e9959944",
   "2:847113535d9bbbc3851e058a",
   "2:92308248f2fedeba0be58f26",
+  "2:bda2628bc76795e5e9e30c3b",
   "2:be75678a96353e3ecda552c7",
   "2:cecde14a145f5f2f6a053088",
   "2:d963680dd958fcd2c9b302e9",

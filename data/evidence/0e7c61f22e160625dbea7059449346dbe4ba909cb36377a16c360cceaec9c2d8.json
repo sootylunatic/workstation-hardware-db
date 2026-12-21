@@ -1,7 +1,7 @@
 {
  "sha256": "0e7c61f22e160625dbea7059449346dbe4ba909cb36377a16c360cceaec9c2d8",
  "url": "https://download.gigabyte.com/FileList/DataSheet/R281-2O0_datasheet_v1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:402867c0ca22eb49a70aa542",
@@ -10,6 +10,8 @@
   "1:dddfb0560451b0a509f03272",
   "1:f7b019334a0deee227ba2df8",
   "2:0b084cdb35416be40b3b12a4",
+  "2:0bac27fb09df360a8cae6239",
+  "2:3f32f452fd9cc72fe5c39646",
   "2:da024480da6d64dd74222535",
   "2:e45a8f913dbe8f424a81c316",
   "2:ff676dd9eb9591063374dcc8"

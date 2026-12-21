@@ -134,6 +134,20 @@ variants:
     value: sha256:a67423bf3b7de355
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Number of Memory Channels
+
+      2
+
+      2
+
+      2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon D-1700
     pcie_gen: 4
@@ -144,6 +158,7 @@ variants:
     max_capacity_gib: 128
     dimm_slots: 2
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

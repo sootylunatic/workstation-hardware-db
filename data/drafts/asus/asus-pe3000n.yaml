@@ -234,6 +234,14 @@ variants:
     source: doc
     page: 1
     quote: 1 x 3.5 audio out
+  - field: memory.type
+    value: LPDDR5X
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 128 GB 256-bit LPDDR5X
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   power:
     builtin: false
     psu_type: DC input 12-60 V
@@ -276,6 +284,8 @@ variants:
     name: 3.5 audio out
     kind: audio
     count: 1
+  memory:
+    type: LPDDR5X
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-ports'

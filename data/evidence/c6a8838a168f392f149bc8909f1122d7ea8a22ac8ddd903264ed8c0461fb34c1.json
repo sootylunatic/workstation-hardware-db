@@ -1,7 +1,7 @@
 {
  "sha256": "c6a8838a168f392f149bc8909f1122d7ea8a22ac8ddd903264ed8c0461fb34c1",
  "url": "https://www.supermicro.com/manuals/motherboard/C202_C204/MNL-1285.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "19:fcecfe7d0e31d1f85881cebb",
@@ -11,6 +11,8 @@
   "20:9edb599f41df184e1e3f5180",
   "20:da1609c602a746b4f506f527",
   "20:db5b20081d462f9f5f0c1100",
+  "20:e867875c87123e834496a448",
+  "30:818a065ae28e1c75f39da830",
   "30:c77fa95868085ecad21e02e5",
   "3:08062032cfdcbe1bcd1247cb"
  ]

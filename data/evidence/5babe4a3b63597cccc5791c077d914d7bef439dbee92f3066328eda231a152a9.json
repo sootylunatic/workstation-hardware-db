@@ -1,7 +1,7 @@
 {
  "sha256": "5babe4a3b63597cccc5791c077d914d7bef439dbee92f3066328eda231a152a9",
  "url": "https://download.gigabyte.com/FileList/DataSheet/R281-3C2_datasheet_v1.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:402867c0ca22eb49a70aa542",
@@ -10,6 +10,8 @@
   "1:dbef03382d1cac526b93034f",
   "1:dddfb0560451b0a509f03272",
   "2:0b084cdb35416be40b3b12a4",
+  "2:0bac27fb09df360a8cae6239",
+  "2:3f32f452fd9cc72fe5c39646",
   "2:4e2de02b1d19871e38888a9e",
   "2:6f9a7cee40db2a7662435aa6",
   "2:e45a8f913dbe8f424a81c316",

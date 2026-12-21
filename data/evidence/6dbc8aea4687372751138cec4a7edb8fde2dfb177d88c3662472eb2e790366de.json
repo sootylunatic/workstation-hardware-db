@@ -1,7 +1,7 @@
 {
  "sha256": "6dbc8aea4687372751138cec4a7edb8fde2dfb177d88c3662472eb2e790366de",
  "url": "https://www.supermicro.com/manuals/motherboard/D/MNL-2340.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:42dfe4295e41a2f82048a0be",
@@ -15,6 +15,7 @@
   "18:d73d9258de80db83e5db09eb",
   "18:f726b0eed36211f676f730a1",
   "26:2bcb45102fd7760add3fd09f",
+  "26:986763ccf4cfc4a6cfcfa63e",
   "27:718072954eda095e6b8a6609",
   "3:ccc79fad65d152488718f444",
   "47:25d50794002820c2d3de0216",

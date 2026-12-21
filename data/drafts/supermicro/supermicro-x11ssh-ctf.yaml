@@ -244,6 +244,16 @@ variants:
     value: sha256:de5e2ee9a973580d
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C236
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel PCH C236'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen6
     pcie_gen: 3
@@ -276,6 +286,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel C236
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT4'', ''SLOT6'']. From the CPU vendor''s family specification: memory channels

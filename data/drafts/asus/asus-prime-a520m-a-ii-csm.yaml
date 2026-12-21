@@ -362,6 +362,14 @@ variants:
     value: sha256:97baf60d3b06c0dd
     status: unverified
     method: parser
+  - field: chipset
+    value: AMD A520
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: AMD A520 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Ryzen 5000
     pcie_gen: null
@@ -415,6 +423,7 @@ variants:
     kind: ps2
     count: 1
     location: rear
+  chipset: AMD A520
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports. Not recorded: nonstandard memory speed
   2800 on p.1 (probable document typo); nonstandard memory speed 3000 on p.1 (probable

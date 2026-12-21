@@ -227,6 +227,28 @@ variants:
     value: sha256:d46528265e38b95e
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Chipset
+
+      • Intel PCH C621A'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 40
+    quote: '2 CPUs & 8 DIMMs*
+
+      CPU1: P1-DIMMA1/P1-DIMMC1/P1-DIMME1/P1-DIMMG1
+
+      CPU2: P2-DIMMA1/P2-DIMMC1/P2-DIMME1/P2-DIMMG1'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -238,6 +260,7 @@ variants:
     dimm_slots: 8
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 4
   storage:
   - label: M.2
     kind: m2
@@ -256,6 +279,7 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT4'']'

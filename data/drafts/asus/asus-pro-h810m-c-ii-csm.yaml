@@ -210,6 +210,14 @@ variants:
     value: sha256:cf6db1aa58c01702
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 9
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
@@ -217,6 +225,7 @@ variants:
     ecc: true
     dimm_slots: 2
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

@@ -1,15 +1,17 @@
 {
  "sha256": "b0d86c954b778fc11dc0dfd9075fc3423a51e517841a4acdf26971a2acce75b7",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-j5010.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:5801ea40d12e6a81411ef617",
   "1:5eac578cfef340464cccf7f9",
   "1:718072954eda095e6b8a6609",
   "2:f3d2b2def725667f999229ee",
+  "3:349db6afa5abdd41c775e52d",
   "3:6ca2e8f6c496ef9b0ba525e3",
   "3:a2923fc252fe9dc28c89269e",
+  "3:a4a1bf87aaac4be3400725af",
   "3:f93d2ff36e1b33b39af068dd",
   "4:089681cec6753daf6642f955",
   "4:3688cee97b8d5500cc6d444e",

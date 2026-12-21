@@ -444,6 +444,14 @@ variants:
     value: sha256:cbe7a4a61eb0e88f
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 8-Channel DDR4 RDIMM/LRDIMM, 32 x DIMMs
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -453,6 +461,7 @@ variants:
     dimm_slots: 32
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: BAY-2.5
     kind: drive_bay

@@ -552,6 +552,14 @@ variants:
     value: sha256:9a5bf1ec4b7a11c7
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 4005
     pcie_gen: 5
@@ -566,6 +574,7 @@ variants:
     max_mts: 5600
     max_capacity_gib: 256
     dimm_slots: 4
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

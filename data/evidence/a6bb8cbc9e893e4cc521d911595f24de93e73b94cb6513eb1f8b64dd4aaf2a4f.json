@@ -1,7 +1,7 @@
 {
  "sha256": "a6bb8cbc9e893e4cc521d911595f24de93e73b94cb6513eb1f8b64dd4aaf2a4f",
  "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-1900.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:24f4200546da944d72dded66",
@@ -12,10 +12,12 @@
   "12:346959e92689273d811406d2",
   "14:002e73cab5ed24226a92489b",
   "14:6d328eecf6f9a2c5e57f3e1d",
+  "14:de6a003cd67485068a3265b9",
   "14:e75c756966c23c13fa9ddf1d",
   "15:a566c2fb7ca5d858f17e6e03",
   "33:9b50bfd5eae623f0217a2be1",
   "3:2332613d0037ff961088542e",
+  "3:64e4a51deb73d69ade8c9f5a",
   "3:718072954eda095e6b8a6609",
   "3:7f8d185c34633815bd1f8867",
   "3:9233bbc7384ea486f9a6400f",

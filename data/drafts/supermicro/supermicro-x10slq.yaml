@@ -168,6 +168,14 @@ variants:
     value: sha256:2315343624721231
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Dual-channel memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen4
     pcie_gen: 3
@@ -178,6 +186,7 @@ variants:
     max_capacity_gib: 32
     dimm_slots: 4
     supported_module_types: *id001
+    channels_per_cpu: 2
   dimensions_mm: 243.84 x 243.84 mm (board L x W)
   chipset: Intel Q87
   socket: LGA1150

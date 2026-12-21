@@ -587,6 +587,16 @@ variants:
     value: sha256:87bb338e7efb7314
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Memory slots
+
+      Two SODIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen12
     pcie_gen: 5
@@ -601,6 +611,7 @@ variants:
     max_capacity_gib: 64
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 2
   storage:
   - label: M.2
     kind: m2

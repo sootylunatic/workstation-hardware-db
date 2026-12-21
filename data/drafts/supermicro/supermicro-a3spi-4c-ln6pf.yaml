@@ -120,6 +120,14 @@ variants:
     value: sha256:fae55dcd36c5772d
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: "Up to 2x RDIMM/UDIMM \nDDR4 2933(1DPC)\nCH A\nCH B"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2933
@@ -128,6 +136,7 @@ variants:
     ecc: true
     max_module_gib: 64
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

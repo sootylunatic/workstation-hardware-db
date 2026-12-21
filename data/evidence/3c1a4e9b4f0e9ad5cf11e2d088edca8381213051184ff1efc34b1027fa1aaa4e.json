@@ -1,14 +1,16 @@
 {
  "sha256": "3c1a4e9b4f0e9ad5cf11e2d088edca8381213051184ff1efc34b1027fa1aaa4e",
  "url": "https://www.supermicro.com/manuals/motherboard/X58/MNL-1068.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "15:23c262af92b4682df9aba263",
   "15:405556bac8f91df9e75a6614",
   "15:78bf6a7d9f8c5f37d63904df",
   "15:da1609c602a746b4f506f527",
   "15:e64a9becd20445d22c61da27",
   "16:47f2ddd481a13bf808cb2629",
+  "19:80086df048d78bfd1a9a6d1c",
   "32:08dd9bdda1ee5e7002d1479f",
   "32:9844bdf26fc86e2e24d91bd7",
   "32:c77fa95868085ecad21e02e5",

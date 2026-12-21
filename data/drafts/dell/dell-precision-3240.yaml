@@ -119,6 +119,26 @@ variants:
     value: sha256:afe77e7ba3f81888
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Memory type
+
+      Single-channel DDR4'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Memory slots
+
+      Two-SODIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -129,6 +149,8 @@ variants:
     type: DDR4
     max_capacity_gib: 64
     ecc: true
+    channels_per_cpu: 1
+    dimm_slots: 2
   dimensions_mm: 188.10 x 70.20 x 178.65 mm (H x W x D)
   chipset: Intel W480
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.

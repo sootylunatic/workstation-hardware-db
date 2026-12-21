@@ -224,12 +224,21 @@ variants:
     value: sha256:3874f993e30732a0
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Quad channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 2133
     max_capacity_gib: 64
     ecc: true
     dimm_slots: 8
+    channels_per_cpu: 4
   storage:
   - label: SATA2
     kind: sata

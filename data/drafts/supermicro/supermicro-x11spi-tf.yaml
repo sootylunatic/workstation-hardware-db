@@ -266,6 +266,23 @@ variants:
     value: sha256:eaa9ca798d976a3a
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C622
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Intel PCH C622
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: the X11SPi-TF supports 6-channel, 8-DIMM DDR4 ECC RDIMM/LRDIMM memory with
+      speeds of up to 2933MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen1
     pcie_gen: 3
@@ -279,6 +296,7 @@ variants:
     dimm_slots: 8
     max_module_gib: 128
     supported_module_types: *id001
+    channels_per_cpu: 6
   storage:
   - label: M.2
     kind: m2
@@ -295,6 +313,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
+  chipset: Intel C622
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Not recorded: memory channels: CPU family has
   6, but 8 DIMM slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer

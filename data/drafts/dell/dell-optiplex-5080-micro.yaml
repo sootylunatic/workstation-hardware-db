@@ -374,6 +374,16 @@ variants:
     quote: lga package (lga1200) for s-processor line
     note: 'derived from the CPU family (Core Gen10): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'Slots
+
+      Two SODIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -383,6 +393,7 @@ variants:
     max_capacity_gib: 64
     supported_module_types: *id001
     ecc: false
+    dimm_slots: 2
   form_factor: MICRO
   chassis_type: mini
   dimensions_mm: 182.00 x 36.00 x 178.56 mm (H x W x D)

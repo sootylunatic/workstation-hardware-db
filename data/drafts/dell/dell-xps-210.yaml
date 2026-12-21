@@ -89,8 +89,18 @@ variants:
     source: doc2
     page: 97
     quote: chipset intel g965 express
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 34
+    quote: "Memory connectors \nfour"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   dimensions_mm: 318 x 94 x 368 mm (H x W x D)
   chipset: Intel G965
+  memory:
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:

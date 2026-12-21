@@ -150,12 +150,21 @@ variants:
     value: sha256:67b8305a462d9f26
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: Dual-channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
     max_capacity_gib: 64
     dimm_slots: 4
     ecc: false
+    channels_per_cpu: 2
   dimensions_mm: 244 x 244 mm (board L x W)
   chipset: Intel Q270
   socket: LGA1151

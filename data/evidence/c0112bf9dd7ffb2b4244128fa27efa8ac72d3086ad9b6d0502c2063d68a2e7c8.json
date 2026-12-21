@@ -1,11 +1,12 @@
 {
  "sha256": "c0112bf9dd7ffb2b4244128fa27efa8ac72d3086ad9b6d0502c2063d68a2e7c8",
  "url": "https://download.gigabyte.com/FileList/DataSheet/MU71-SU0_datasheet_v1.0.pdf",
- "verified_at": "2026-12-20T17:45:53+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0b084cdb35416be40b3b12a4",
   "1:22f8ddc2bd855c0f562a07a5",
+  "1:3f32f452fd9cc72fe5c39646",
   "1:4e47c682c76661dcfc21259c",
   "1:52d7ed5a821974e28f4a36bf",
   "1:5d97cfb1abdf98a577bad73a",
@@ -20,6 +21,7 @@
   "1:e173db5de71926b01adf4e6e",
   "1:e45a8f913dbe8f424a81c316",
   "1:edfeb0c7ff131bf9cc95f612",
+  "1:f406090265a3b5c792f6a373",
   "1:fa120f21dc451552551af025"
  ]
 }

@@ -155,6 +155,14 @@ variants:
     value: sha256:0d32ed1c461ad112
     status: unverified
     method: parser
+  - field: chipset
+    value: AMD B850
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: AMD B850 chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Ryzen 7000
     pcie_gen: 5
@@ -168,6 +176,7 @@ variants:
     max_module_gib: 48
     supported_module_types: *id001
   socket: AM5
+  chipset: AMD B850
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

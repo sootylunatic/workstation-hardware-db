@@ -1,10 +1,11 @@
 {
  "sha256": "85bfba46bd87022592658cab80e2b87af09496f75f682e446fb7305e45f139a7",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m805_owner%27s%20manual_en-us.pdf",
- "verified_at": "2026-12-06T08:42:08+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "105:e14ec7e9e7724b653446e22f",
+  "110:ecadb65ea089c1aa754bec44",
   "114:fa3acf42bf1276cac5e82143"
  ]
 }

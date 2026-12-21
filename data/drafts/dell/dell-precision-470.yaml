@@ -95,10 +95,21 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''note: your computer
       supports ecc and registered memory.'', p.36); RDIMM modules carry ECC (module-type
       source)'
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 4
+    quote: 'Memory connectors
+
+      Dell Precision 470 computer: 6'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_capacity_gib: 16
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);

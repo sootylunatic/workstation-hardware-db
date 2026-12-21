@@ -139,6 +139,14 @@ variants:
     value: sha256:dfd1670c48c7aa92
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C246
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Intel
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 2
@@ -148,6 +156,7 @@ variants:
   power:
     max_psu_w: 550
   socket: LGA1151
+  chipset: Intel C246
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

@@ -362,6 +362,22 @@ variants:
     value: sha256:3bb335419710b3fd
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C620
+    status: unverified
+    method: llm
+    source: doc
+    page: 8
+    quote: Intel C620 series chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: 6 Channels DDR4 per CU RDIMM, LRDIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -372,6 +388,7 @@ variants:
     ecc: true
     dimm_slots: 16
     supported_module_types: *id001
+    channels_per_cpu: 6
   power:
     max_psu_w: 1100
   form_factor: TOWER
@@ -407,6 +424,7 @@ variants:
     count: 1
     location: rear
   socket: LGA3647
+  chipset: Intel C620
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: tables-ports, tables-slots. From the CPU vendor''s family specification:
   form factor (TOWER) from the model name; socket (LGA3647) from the CPU family'

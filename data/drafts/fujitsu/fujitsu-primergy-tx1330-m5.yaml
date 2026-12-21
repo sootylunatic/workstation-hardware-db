@@ -211,6 +211,16 @@ variants:
     value: sha256:bc9885778c2ff022
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory slots
+
+      4'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E-2300
     pcie_gen: 4
@@ -220,6 +230,7 @@ variants:
     max_mts: 3200
     ecc: true
     supported_module_types: *id001
+    dimm_slots: 4
   power:
     max_psu_w: 900
   form_factor: TOWER

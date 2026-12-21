@@ -1,7 +1,7 @@
 {
  "sha256": "a8a5454f77ef8e12cd681207f08bc03d836d1c1e1002d1cf245a4a966efbb2ad",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-rx2520-m5.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "2:7ede6b991404381a5ac0567f",
@@ -9,6 +9,7 @@
   "3:2ce0db5a32d9d6c41843e185",
   "3:53212f539ca2a739124e40c8",
   "3:718072954eda095e6b8a6609",
+  "3:90ea6e9be1f42d1041319895",
   "3:96eede5d3da5a9eb8b0dde51",
   "3:cdd8b68c09352532deeab63b",
   "3:dbea30c580cd939a76689d0e",

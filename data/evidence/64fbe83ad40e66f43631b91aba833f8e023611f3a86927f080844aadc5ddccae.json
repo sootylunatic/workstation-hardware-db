@@ -1,7 +1,7 @@
 {
  "sha256": "64fbe83ad40e66f43631b91aba833f8e023611f3a86927f080844aadc5ddccae",
  "url": "https://www.supermicro.com/manuals/motherboard/B360/MNL-2026.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:718072954eda095e6b8a6609",
@@ -19,6 +19,7 @@
   "32:718072954eda095e6b8a6609",
   "33:0d76f7962a782d39e8af0111",
   "33:2e3f62bd86b3181607173da4",
+  "33:7acc02df8d64c952ccfa5d16",
   "33:981d8d52e894cd7dae17c455",
   "39:245e607783f6328fee09119d",
   "39:5597df14295e0ad676de0e6a",

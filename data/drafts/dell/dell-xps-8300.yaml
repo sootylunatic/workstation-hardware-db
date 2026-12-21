@@ -107,9 +107,19 @@ variants:
     page: 69
     quote: height 407.75 mm (16.05 inches) width 185.81 mm (7.31 inches) depth 454.67
       mm (17.90 inches)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 22
+    quote: matched memory module(s) installed in DIMM connectors 1 and 2 and another
+      matched memory module(s) installed in DIMM connectors 3 and 4.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
+    dimm_slots: 4
   dimensions_mm: 407.75 x 185.81 x 454.67 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);

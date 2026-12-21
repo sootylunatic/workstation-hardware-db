@@ -514,12 +514,29 @@ variants:
     value: sha256:53b3885f393008ef
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Intel® C621 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Total Slots : 12 (6-channel per CPU, 6 DIMM per CPU)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 6
     max_capacity_gib: 1536
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 12
   storage:
   - label: M.2
     kind: m2
@@ -588,6 +605,7 @@ variants:
     count: 5
     location: rear
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);

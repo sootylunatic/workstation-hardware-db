@@ -150,6 +150,16 @@ variants:
     source: doc3
     page: 6
     quote: 100-240 v ca (with 495 w, 550 w, 750 w, and 1100 w ac power supply unit)
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 106
+    quote: 'Memory module sockets
+
+      Twelve 240-pin'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2400
     pcie_gen: null
@@ -162,6 +172,7 @@ variants:
     supported_module_types: *id001
     ecc: true
     max_module_gib: 32
+    dimm_slots: 12
   power:
     max_psu_w: 1100
   form_factor: RACK

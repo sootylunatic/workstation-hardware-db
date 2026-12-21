@@ -65,8 +65,31 @@ variants:
     quote: height 44.0 cm (17.3 in) width 44.7 cm (17.6 in) depth 75.5 cm (29.7 in)
       weight (maximum configuration) 178.3 kg (392.2 lb) weight (empty) 44.6 kg (98.1
       lb)
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 115
+    quote: 'B1
+
+      B2
+
+      B3
+
+      B4
+
+      A4
+
+      A3
+
+      A1
+
+      A2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     channels_per_cpu: 4
+    dimm_slots: 8
   form_factor: BLADE
   dimensions_mm: 440 x 447 x 755 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.

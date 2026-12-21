@@ -67,11 +67,31 @@ variants:
     source: doc
     page: 16
     quote: socket sp6
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: All six memory channels should be populated with each channel having equal
+      capacity, which should provide the best performance in most cases.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Up to 1.5 TB of Registered ECC DDR5 SDRAM memory, up to 6400 MT/s (for
+      8005 series), in six slots
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 6
+    dimm_slots: 6
   socket: SP6
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and

@@ -136,14 +136,14 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 2x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
+    quote: 2x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
   - field: memory.max_capacity_gib
     value: 64
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 2x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
+    quote: 2x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
   - field: memory.ecc
     value: false
     status: source_supported

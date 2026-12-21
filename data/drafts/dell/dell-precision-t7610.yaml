@@ -258,6 +258,15 @@ variants:
     value: sha256:3141a3a898960940
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Quad channel; up to 512GB 1866MHz ECC RDIMM memory; 16 DIMM slots (8 per
+      processor)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2600 v2
     pcie_gen: null
@@ -267,6 +276,7 @@ variants:
     max_capacity_gib: 512
     ecc: true
     supported_module_types: *id001
+    channels_per_cpu: 4
   power:
     max_psu_w: 1300
   dimensions_mm: 438 x 216 x 545 mm (H x W x D)

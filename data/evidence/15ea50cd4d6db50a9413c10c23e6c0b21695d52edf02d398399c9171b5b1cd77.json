@@ -1,7 +1,7 @@
 {
  "sha256": "15ea50cd4d6db50a9413c10c23e6c0b21695d52edf02d398399c9171b5b1cd77",
  "url": "https://www.supermicro.com/manuals/motherboard/C420/MNL-2176.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:3330c6b3521630288031784e",
@@ -10,6 +10,7 @@
   "10:4c8cd467c7e7a0c5fa587250",
   "10:ddb3d651c7d19714d11ad838",
   "10:ef23bd7e69068f8edb4ebd12",
+  "14:2e90c340c04963967c796e9d",
   "14:5b78e30f80b2dd25b4bd11ad",
   "14:6d328eecf6f9a2c5e57f3e1d",
   "14:84c423b7532d5e42b6717a9f",

@@ -1,7 +1,7 @@
 {
  "sha256": "9285efeaeedc7fc63432e6e65063f8fd46804b7ba08eff41265090508a982b69",
  "url": "https://www.supermicro.com/manuals/motherboard/D/MNL-2174.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:150851e96b4246997a8bcd4e",
@@ -13,6 +13,7 @@
   "15:135d7ffc7ce90f2551239468",
   "17:718072954eda095e6b8a6609",
   "24:2bcb45102fd7760add3fd09f",
+  "24:445f92de5903fa5d7075aff0",
   "29:10e62790f927278a816392fa",
   "29:446be4909b83c2e0414499b2",
   "3:ccc79fad65d152488718f444",

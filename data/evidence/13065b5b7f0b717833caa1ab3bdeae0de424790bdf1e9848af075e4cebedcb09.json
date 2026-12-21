@@ -1,7 +1,7 @@
 {
  "sha256": "13065b5b7f0b717833caa1ab3bdeae0de424790bdf1e9848af075e4cebedcb09",
  "url": "https://www.asus.com/displays-desktops/mini-pcs/pl-series/mini-pc-pl64/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0c8507e7d41279d3d317ee9d",
@@ -22,6 +22,7 @@
   "1:af4a0127956b9425ce7e09cd",
   "1:b1d9690e70b29e95948a3293",
   "1:b6542a14c7096e03ee53896f",
+  "1:e12854ea4550067fa300527e",
   "1:f06d3d0a9b1d55a75a37718a"
  ]
 }

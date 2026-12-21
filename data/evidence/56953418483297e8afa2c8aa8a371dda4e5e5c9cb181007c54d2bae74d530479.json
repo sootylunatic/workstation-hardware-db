@@ -1,7 +1,7 @@
 {
  "sha256": "56953418483297e8afa2c8aa8a371dda4e5e5c9cb181007c54d2bae74d530479",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS100-E10-PI2/DataSheet/DataSheet_Server_RS100_20191018.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:08cf67f16b39c31da38c3499",
@@ -16,6 +16,7 @@
   "2:5954c6fecf669a24b7a96e3a",
   "2:6189f496d54ff3fadbe5ab36",
   "2:8607de7dc7eb1804636b251c",
-  "2:da22822ec359ee528735a5d4"
+  "2:da22822ec359ee528735a5d4",
+  "2:fbab31a1829157d7647f2591"
  ]
 }

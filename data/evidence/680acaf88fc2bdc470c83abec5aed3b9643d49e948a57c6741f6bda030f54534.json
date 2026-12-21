@@ -1,13 +1,14 @@
 {
  "sha256": "680acaf88fc2bdc470c83abec5aed3b9643d49e948a57c6741f6bda030f54534",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-w570.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:718072954eda095e6b8a6609",
   "1:9d58693cdac7dd7dde008f38",
   "2:064fbeeabf997e331e0e05d0",
   "3:a6b57fa6bf8aa17d7c076c68",
+  "4:349db6afa5abdd41c775e52d",
   "4:37d2404b2c1b04a12e229a29",
   "4:7b761673d0d0f6f38f792701",
   "4:e17aa1547a0f7154b2439b1b",

@@ -176,6 +176,14 @@ variants:
     value: sha256:c653313e76379f60
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: "Number of \nMemory \nChannels\n4"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6 SoC
     pcie_gen: 5
@@ -191,6 +199,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 128
     supported_module_types: *id001
+    channels_per_cpu: 4
   storage:
   - label: M.2
     kind: m2

@@ -1,7 +1,7 @@
 {
  "sha256": "a006d0d58efaaa5b6406ccd3ef5199c62e94b982d6e92c6468b2927507418200",
  "url": "https://i.dell.com/sites/csdocuments/shared-content_data-sheets_documents/en/us/poweredge-r540-technical-guide.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:2a7386f38b631f900bbbbd33",
@@ -14,6 +14,7 @@
   "7:125670bef5f41512cdba5c80",
   "7:718072954eda095e6b8a6609",
   "7:fa3acf42bf1276cac5e82143",
+  "8:8eb72248a35e9e82de03f61c",
   "8:9f5fbd63723a110cb2887d22",
   "8:bd98ef11bee419b8a8c627e8"
  ]

@@ -1,12 +1,13 @@
 {
  "sha256": "a73402b94a0074d0bdc4e3e2dd0835142834bd8af3698c2b360a94e0def4221b",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/ESC4000_G4X/Datasheet/Datasheet_ESC_ESC4000_G4X_20230324.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:25d50794002820c2d3de0216",
   "1:96cef9be8dfbb4b60a08845d",
   "1:e288ff0c3782ecf708f8aec5",
+  "2:45a6e324cc5e4bb66191e3b0",
   "2:718072954eda095e6b8a6609",
   "2:8acfc3c9031f8ce75117d92b",
   "2:b39b7f60a4183995d151d746",

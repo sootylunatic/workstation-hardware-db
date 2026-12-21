@@ -151,6 +151,14 @@ variants:
     note: 'derived from the CPU family (Xeon E5-1600 v3, Xeon E5-1600 v4, Xeon E5-2600
       v3, Xeon E5-2600 v4): socket stated by the CPU vendor; the board document names
       no socket'
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: Quad channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-1600 v3
     pcie_gen: 3
@@ -166,6 +174,7 @@ variants:
     max_capacity_gib: 128
     ecc: true
     dimm_slots: 8
+    channels_per_cpu: 4
   storage:
   - label: SATA
     kind: sata

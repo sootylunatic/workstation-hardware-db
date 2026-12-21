@@ -932,6 +932,15 @@ variants:
     page: 6
     quote: 100-240 v ca (with 750 w, and 1100 w ac power supply unit) or -(48-60)
       v de cc
+  - field: memory.dimm_slots
+    value: 48
+    status: unverified
+    method: llm
+    source: doc
+    page: 41
+    quote: The system contains 48 memory sockets split into four sets of 12 sockets,
+      one set per processor.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-4600
     pcie_gen: null
@@ -943,6 +952,7 @@ variants:
     supported_module_types: *id001
     ecc: true
     max_module_gib: 32
+    dimm_slots: 48
   power:
     max_psu_w: 1100
   form_factor: RACK

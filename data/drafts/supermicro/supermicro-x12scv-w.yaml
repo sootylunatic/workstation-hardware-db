@@ -146,6 +146,15 @@ variants:
     value: sha256:669cda316e2fcad5
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W480E
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: Built with the Intel W480E chipset, the X12SCV-W supports 64 GB of Non-ECC/ECC
+      SODIMM with speeds of up to 2933 MHz
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2933
     max_capacity_gib: 64
@@ -170,6 +179,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
+  chipset: Intel W480E
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Not recorded: nonstandard memory speed 2999
   on p.16 (probable document typo)'

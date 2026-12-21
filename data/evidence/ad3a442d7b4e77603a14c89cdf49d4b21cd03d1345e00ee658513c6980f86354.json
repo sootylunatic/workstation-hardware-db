@@ -1,7 +1,7 @@
 {
  "sha256": "ad3a442d7b4e77603a14c89cdf49d4b21cd03d1345e00ee658513c6980f86354",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS520-E9_V2/Datasheet/DataSheet_RS520-E9-RS8_V2_20201116.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:5d3117269ffdb9c09a4efe80",
@@ -19,6 +19,7 @@
   "2:867b5081a07ec9e835461021",
   "2:8acfc3c9031f8ce75117d92b",
   "2:b81774777897960a6fd713b7",
+  "2:f05bfdfe5586a8f96aecf50c",
   "2:ff9f754331adb4038ea2cc3c"
  ]
 }

@@ -645,6 +645,16 @@ variants:
     source: doc2
     page: 1
     quote: precision 7960 tower
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'Memory slots
+
+      16 DIMMS'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-3400
     pcie_gen: 5
@@ -656,6 +666,7 @@ variants:
     max_capacity_gib: 4096
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 16
   power:
     max_psu_w: 2200
   form_factor: TOWER

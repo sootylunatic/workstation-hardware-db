@@ -169,8 +169,28 @@ variants:
     value: sha256:43852179dcee212f
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Supports DDR5-6400 rated ECC RDIMMs (up to 2 TB) and DDR5-8000 MRDIMMs
+      (up to 512 GB) in eight memory slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR5
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: Supports DDR5-6400 rated ECC RDIMMs (up to 2 TB) and DDR5-8000 MRDIMMs
+      (up to 512 GB) in eight memory slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 8000
+    dimm_slots: 8
+    type: DDR5
   storage:
   - label: M.2
     kind: m2

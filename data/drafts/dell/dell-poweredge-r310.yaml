@@ -115,11 +115,29 @@ variants:
     quote: height 4.29 cm (1.69 in) width 43.4 cm (17.09 in) depth 61.26 cm (24.12
       in) weight (maximum configuration) 15 kg (33.02 lbs) weight (empty configuration)
       5.96 kg (13.12 lbs)
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 106
+    quote: The system contains six memory sockets organized into two DDR3 channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 106
+    quote: The system contains six memory sockets organized into two DDR3 channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     ecc: true
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 6
   power:
     max_psu_w: 400
   form_factor: RACK

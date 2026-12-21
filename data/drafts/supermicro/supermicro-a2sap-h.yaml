@@ -45,11 +45,30 @@ variants:
     source: doc
     page: 5
     quote: so-dimm installation.........................................................................................................26
+  - field: memory.channels_per_cpu
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: Single channel Non-ECC SO-DIMM, DDR3L 1333/1600/1866MHz up to 8GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 25
+    quote: supports up to 8GB of DDR3L Non-ECC SO-DIMM with speeds of 1333/1600/1866MHz
+      in one memory slot on the bottom side of the motherboard
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1866
     max_capacity_gib: 8
     supported_module_types: *id001
+    channels_per_cpu: 1
+    dimm_slots: 1
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . Not recorded: nonstandard memory speed 1867 on p.52

@@ -130,6 +130,14 @@ variants:
     source: doc
     page: 2
     quote: socket p (lga 3647
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Intel® C621 PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     dimm_slots: 16
     type: DDR4
@@ -159,6 +167,7 @@ variants:
   form_factor: 2U
   dimensions_mm: 800 x 440 x 88 mm (as stated, axis order not given)
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

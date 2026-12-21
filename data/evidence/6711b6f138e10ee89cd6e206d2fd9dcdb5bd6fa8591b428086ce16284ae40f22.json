@@ -1,9 +1,11 @@
 {
  "sha256": "6711b6f138e10ee89cd6e206d2fd9dcdb5bd6fa8591b428086ce16284ae40f22",
  "url": "https://download.gigabyte.com/FileList/DataSheet/MD72-HB1_datasheet_v1.0.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "1:2b272fc60147b2fca9895da9",
+  "1:4b398cfc4d8cfefec9c2933b",
   "1:4ef93933b0a1b13024ad4478",
   "1:54c3687f0fb3db87ba20e479",
   "1:718072954eda095e6b8a6609",

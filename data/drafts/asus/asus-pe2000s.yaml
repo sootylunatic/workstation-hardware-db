@@ -213,10 +213,19 @@ variants:
     source: doc
     page: 1
     quote: intel atom® x7425e
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 1 x SO DIMM, DDR5 4800 MHz, supports up to 16GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 4800
     max_capacity_gib: 16
+    dimm_slots: 1
   storage:
   - label: SATA
     kind: sata

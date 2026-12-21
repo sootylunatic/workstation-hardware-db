@@ -127,11 +127,28 @@ variants:
     value: sha256:73031baaf5a16f06
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W680
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: Intel® W680 Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3200
     dimm_slots: 4
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2
@@ -150,5 +167,6 @@ variants:
   power:
     max_psu_w: 500
   socket: LGA1700
+  chipset: Intel W680
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte'

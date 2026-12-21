@@ -33,8 +33,17 @@ variants:
     page: 53
     quote: height 48.8 cm (19.2 inches) width 19.5 cm (7.7 inches) depth 56 cm (22
       inches)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 49
+    quote: four internally-accessible DDR2 DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     ecc: false
+    dimm_slots: 4
   dimensions_mm: 488 x 195 x 560 mm (H x W x D)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

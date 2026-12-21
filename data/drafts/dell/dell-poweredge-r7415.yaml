@@ -108,6 +108,15 @@ variants:
       inches) 647.07 mm (25.47 inches) 681.755 mm
     note: 'read from the axis letters of Dell''s chassis figure: height = Y, width
       = Xb (chassis without the rack ears), depth = Zb (rack ear to rear wall)'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 85
+    quote: Populate eight identical memory modules per processor (one DIMM per channel)
+      at a time to maximize performance.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 7000
     pcie_gen: null
@@ -117,6 +126,7 @@ variants:
     max_mts: 2666
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   power:
     max_psu_w: 1600
   form_factor: RACK

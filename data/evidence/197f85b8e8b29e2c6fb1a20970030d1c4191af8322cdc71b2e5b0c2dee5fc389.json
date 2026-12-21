@@ -1,11 +1,13 @@
 {
  "sha256": "197f85b8e8b29e2c6fb1a20970030d1c4191af8322cdc71b2e5b0c2dee5fc389",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_alienware_dsk/alienware-aurora-r3_user%27s%20guide_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "34:da1609c602a746b4f506f527",
   "40:6a25592f93daee33420198c8",
-  "62:8178caf33e11a881127fa724"
+  "62:8178caf33e11a881127fa724",
+  "63:86f6307dfb7a35bff8878a23",
+  "63:ecd7bd2ba76f39639067ad6f"
  ]
 }

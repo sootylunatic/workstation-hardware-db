@@ -35,6 +35,17 @@ variants:
     source: doc2
     page: 14
     quote: dual processor
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Dell Precision 420 systems support a maximum of four RIMMs for up to 2
+      gigabytes (GB) of total memory.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  memory:
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-420_user%27s%20guide_en-us.pdf.'

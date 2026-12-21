@@ -1,7 +1,7 @@
 {
  "sha256": "ec10fc6d368c658d58d58c3ddd84742cfafa7c90fc52ea1f32c2533028776743",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS300-E9-RS4/Manual/Datasheet_SV_RS300-E9_Series_200214.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "2:05fa7352a48470e538a54ac6",
@@ -17,6 +17,7 @@
   "2:77b6a6adca9dc7291f67f035",
   "2:85c1ce4511a86087710e76f3",
   "2:8607de7dc7eb1804636b251c",
+  "2:a1b6fef67df120f5de38e48e",
   "2:c757960543c181092f86ce0a",
   "2:e1a660694879b5945c76325e"
  ]

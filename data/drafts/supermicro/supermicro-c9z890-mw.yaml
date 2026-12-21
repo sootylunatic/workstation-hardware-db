@@ -197,6 +197,14 @@ variants:
     value: sha256:9cefeba3865bee15
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Z890
+    status: unverified
+    method: llm
+    source: doc
+    page: 21
+    quote: Intel PCH Z890 (C9Z890-MW)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Ultra 200S
     pcie_gen: 5
@@ -217,5 +225,6 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   socket: LGA1851
+  chipset: Intel Z890
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

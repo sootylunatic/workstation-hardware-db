@@ -125,6 +125,15 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''rdimms'', p.4);
       RDIMM modules carry ECC (module-type source)'
+  - field: memory.dimm_slots
+    value: 32
+    status: unverified
+    method: llm
+    source: doc
+    page: 177
+    quote: 32 memory sockets are located on the system board, organized in eight channels
+      with four DIMMs per channel.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 5600
     pcie_gen: null
@@ -135,6 +144,7 @@ variants:
     type: DDR3
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 32
   power:
     max_psu_w: 2700
   form_factor: BLADE

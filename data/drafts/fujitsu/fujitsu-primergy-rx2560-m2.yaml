@@ -371,6 +371,16 @@ variants:
     value: sha256:9b229fd1743fd13a
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory slots
+
+      24 (12 DIMMs per CPU, 4 channels with 3 slots per channel)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2600
     pcie_gen: 3
@@ -380,6 +390,7 @@ variants:
     type: DDR4
     max_capacity_gib: 3072
     channels_per_cpu: 4
+    dimm_slots: 24
   storage:
   - label: SATA
     kind: sata

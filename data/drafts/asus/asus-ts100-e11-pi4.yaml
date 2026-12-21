@@ -156,6 +156,16 @@ variants:
     value: sha256:de31e6bafb88ed1e
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 'Core Logic
+
+      Intel® C256 PCH'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 2
@@ -178,6 +188,7 @@ variants:
     max_psu_w: 750
   dimensions_mm: 423 x 190 x 435 mm (as stated, axis order not given)
   socket: LGA1200
+  chipset: Intel C256
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

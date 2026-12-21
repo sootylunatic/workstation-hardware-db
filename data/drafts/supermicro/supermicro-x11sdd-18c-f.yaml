@@ -155,6 +155,15 @@ variants:
     value: sha256:d9155d969b2703e8
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: "the DIMM slots should be populated in the following order: \nDIMMA1, DIMMB1,\
+      \ DIMMD1, DIMME1."
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon D-2100
     pcie_gen: 3
@@ -165,6 +174,7 @@ variants:
     max_mts: 2666
     max_module_gib: 128
     supported_module_types: *id001
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2

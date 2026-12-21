@@ -377,6 +377,24 @@ variants:
     quote: lga package (lga1151) for s-processor line
     note: 'derived from the CPU family (Core Gen8): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: chipset
+    value: Intel Q370
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: "Table 2. Chipset specifications \nType\nIntel Q370"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 'Number of slots
+
+      4 UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -385,6 +403,7 @@ variants:
     max_mts: 2666
     max_capacity_gib: 64
     supported_module_types: *id001
+    dimm_slots: 4
   power:
     max_psu_w: 360
   form_factor: TOWER
@@ -440,6 +459,7 @@ variants:
     kind: rj45
     count: 1
   socket: LGA1151
+  chipset: Intel Q370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, ports. From the CPU vendor''s family specification: socket

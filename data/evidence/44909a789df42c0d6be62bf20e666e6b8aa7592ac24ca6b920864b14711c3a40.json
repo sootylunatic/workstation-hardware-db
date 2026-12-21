@@ -1,10 +1,11 @@
 {
  "sha256": "44909a789df42c0d6be62bf20e666e6b8aa7592ac24ca6b920864b14711c3a40",
  "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2620.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "18:3995e3b89c79afaf72e1f18b",
+  "18:5b8bdf950e6167fc7795d8a5",
   "18:60cb637e738a54770a33be06",
   "18:6c61a8dc7595d78fc173194e",
   "18:7acbada73e94bc58edab8128",
@@ -15,6 +16,8 @@
   "23:3995e3b89c79afaf72e1f18b",
   "23:6c61a8dc7595d78fc173194e",
   "23:e0992c280f3f6ffaa423c968",
+  "29:57eac1695df8da97533f2d53",
+  "29:a0282393f0a4a3b4267d89f7",
   "29:e55140863b5bd5b48470e8ae",
   "3:870056fc77f237c9ecb11656",
   "41:3de1a97134ff4e19647774ff",

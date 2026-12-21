@@ -81,9 +81,20 @@ variants:
     source: doc3
     page: 65
     quote: system chipset intel x58 express
+  - field: memory.dimm_slots
+    value: 3
+    status: unverified
+    method: llm
+    source: doc
+    page: 4
+    quote: 'Connectors
+
+      three internally-accessible DIMM sockets'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
+    dimm_slots: 3
   power:
     max_psu_w: 1100
   chipset: Intel X58

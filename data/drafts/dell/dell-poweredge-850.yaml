@@ -53,8 +53,17 @@ variants:
     page: 123
     quote: you can upgrade the system memory by installing combinations of 256-mb,
       512-mb, 1-gb, and 2-gb unbuffered memory modules. if you receive an error
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: "Memory module sockets \nFour 184-pin"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-850_user%27s%20guide_en-us.pdf.'

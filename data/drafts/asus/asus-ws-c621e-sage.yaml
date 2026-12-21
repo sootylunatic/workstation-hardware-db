@@ -316,12 +316,22 @@ variants:
     value: sha256:aa717b9655fe2bdb
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 21
+    quote: The motherboard comes with twelve (12) DDR 4 (Double Data Rate 4) Dual
+      Inline Memory Modules (DIMM) slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     channels_per_cpu: 6
     max_capacity_gib: 1536
     supported_module_types: *id006
     ecc: true
+    dimm_slots: 12
   storage:
   - label: SATA3
     kind: sata

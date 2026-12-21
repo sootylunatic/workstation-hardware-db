@@ -314,6 +314,22 @@ variants:
     value: sha256:943b7606b3087fd4
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel W890
+    status: unverified
+    method: llm
+    source: doc
+    page: 20
+    quote: Intel PCH W890
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 60
+    quote: Intel Xeon 690/670/650 Series processors support all eight DIMM slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 600
     pcie_gen: 5
@@ -325,6 +341,7 @@ variants:
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -345,5 +362,6 @@ variants:
     notes: 'vendor statement: ''supports up to four double-width fhfl graphics cards
       (slot3/5/7/9)'''
   socket: LGA4710
+  chipset: Intel W890
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

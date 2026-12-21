@@ -1,11 +1,12 @@
 {
  "sha256": "1b4c4d85a8ca5c9720f9274ceb89b881ad438405caf3e877bc3b8158df9c19a8",
  "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-2262.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:4e887b03008e370861fe90dd",
   "10:d212f68d3820ff4ead689a0e",
+  "14:c160800cac8f2368ffaf5b90",
   "14:ddb1cc97ba7c6c53d719ff55",
   "36:1e2ded1957c9bf0f803747a3",
   "3:3e3b927ebc733fdecf553479",

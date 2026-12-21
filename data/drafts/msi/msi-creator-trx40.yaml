@@ -43,8 +43,26 @@ variants:
     source: doc
     page: 1
     quote: socket strx4
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 8 DIMMs, Quad Channel, DDR4-4666MHz (OC)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 8 DIMMs, Quad Channel, DDR4-4666MHz (OC)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
+    channels_per_cpu: 4
+    dimm_slots: 8
   chipset: AMD TRX40
   socket: STRX4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.msi1). Not reviewed.

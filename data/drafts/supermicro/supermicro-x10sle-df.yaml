@@ -118,6 +118,14 @@ variants:
     quote: intel® xeon® processor e3 v3 family lga1150
     note: 'derived from the CPU family (Xeon E3-1200 v3): socket stated by the CPU
       vendor; the board document names no socket'
+  - field: chipset
+    value: Intel C224
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Single Intel® C224 Express PCH for each node;
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E3-1200 v3
     pcie_gen: 3
@@ -132,6 +140,7 @@ variants:
     supported_module_types: *id001
   dimensions_mm: 469.9 x 116.84 mm (board L x W)
   socket: LGA1150
+  chipset: Intel C224
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . From the CPU vendor''s family specification: socket

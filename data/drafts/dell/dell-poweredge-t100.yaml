@@ -46,8 +46,19 @@ variants:
     quote: height 414.1 mm (16.3 inches) width 186.9 mm (7.40 inches) depth 460.14
       mm (18.11 inches) weight (maximum configuration) 13 kg (28.70 lb) connectors
       (continued)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: 'Memory module sockets
+
+      four 240-pin'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
+    dimm_slots: 4
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 414.1 x 186.9 x 460.14 mm (H x W x D)

@@ -235,12 +235,21 @@ variants:
     value: sha256:6b77d2708fffe717
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: Quad Channel DDR5 Memory Technology
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 5200
     dimm_slots: 4
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 4
   storage:
   - label: M.2
     kind: m2

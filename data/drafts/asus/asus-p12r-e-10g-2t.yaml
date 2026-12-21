@@ -141,12 +141,51 @@ variants:
     value: sha256:43f9acdf5dc46c03
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: Intel® C256 PCH
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 4 (2-channel per CPU)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: 'Total Slots
+
+      4 (2-channel per CPU)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: DDR4 3200/2933/2666 ECC UDIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   storage:
   - label: M.2
     kind: m2
     count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
+  chipset: Intel C256
+  memory:
+    channels_per_cpu: 2
+    dimm_slots: 4
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

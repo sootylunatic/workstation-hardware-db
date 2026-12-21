@@ -126,6 +126,30 @@ variants:
     source: doc
     page: 14
     quote: sp3 sockets
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 32
+    quote: 'CPU#
+
+      Channel 1
+
+      Channel 2
+
+      Channel 3
+
+      Channel 4
+
+      Channel 5
+
+      Channel 6
+
+      Channel 7
+
+      Channel 8'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 7002
     pcie_gen: 4
@@ -139,6 +163,7 @@ variants:
     dimm_slots: 32
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 8
   storage:
   - label: NVMe
     kind: other

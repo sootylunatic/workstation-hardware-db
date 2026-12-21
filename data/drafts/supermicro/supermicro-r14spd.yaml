@@ -112,6 +112,14 @@ variants:
     source: doc
     page: 16
     quote: lga7228 socket
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 38
+    quote: DIMMA / DIMMB / DIMMC / DIMMD / DIMME / DIMMF / DIMMG / DIMMH /
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: AmpereOne
     pcie_gen: 5
@@ -123,6 +131,7 @@ variants:
     dimm_slots: 12
     max_module_gib: 128
     supported_module_types: *id001
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2

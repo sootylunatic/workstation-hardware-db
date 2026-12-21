@@ -191,6 +191,44 @@ variants:
     value: sha256:ff1ccce1f1eba8d9
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'DIMM_P0_A0
+
+      DIMM_P0_A1
+
+      DIMM_P0_B0
+
+      DIMM_P0_C0
+
+      DIMM_P0_D0
+
+      DIMM_P0_D1
+
+      DIMM_P0_E0
+
+      DIMM_P0_F0
+
+      DIMM_P1_G0
+
+      DIMM_P1_G1
+
+      DIMM_P1_H0
+
+      DIMM_P1_I0
+
+      DIMM_P1_J0
+
+      DIMM_P1_J1
+
+      DIMM_P1_K0
+
+      DIMM_P1_L0'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -198,6 +236,7 @@ variants:
     type: DDR4
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 16
   socket: LGA3647
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-legend. From the CPU vendor''s family specification:

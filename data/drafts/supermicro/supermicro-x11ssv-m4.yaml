@@ -131,6 +131,20 @@ variants:
     value: sha256:3bf9f0f0d7481d4d
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'DDR4 (CHA)
+
+      DIMMA1
+
+      DDR4 (CHB)
+
+      DIMMB1'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E3-1500 v5
     pcie_gen: 3
@@ -141,6 +155,7 @@ variants:
     dimm_slots: 2
     max_module_gib: 16
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

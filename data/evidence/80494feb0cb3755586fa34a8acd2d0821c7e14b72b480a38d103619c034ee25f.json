@@ -1,11 +1,16 @@
 {
  "sha256": "80494feb0cb3755586fa34a8acd2d0821c7e14b72b480a38d103619c034ee25f",
  "url": "https://www.supermicro.com/manuals/motherboard/Atom_on-chip/MNL-1555.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "12:471f9b7aa0515c569e137d99",
+  "14:471f9b7aa0515c569e137d99",
+  "15:0ff5c301870f981177926226",
   "15:376173bc310b505df064f906",
   "15:78bf6a7d9f8c5f37d63904df",
+  "15:9ff3006204260ad64a3e485b",
+  "15:b33f316c796f3bba8ce23975",
   "15:be4613c3dd4e4db08072f9cd",
   "15:da1609c602a746b4f506f527",
   "15:f7b3612b04b42c7d9224e3cf",

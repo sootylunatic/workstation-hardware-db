@@ -59,10 +59,28 @@ variants:
     quote: r = rack-mountable servers
     note: 'derived from the model name (PowerEdge R220): the vendor''s naming convention
       gives the form factor; the documents state none'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 47
+    quote: Your system has four memory sockets organized into two channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 47
+    quote: Your system has four memory sockets organized into two channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
     supported_module_types: *id001
+    channels_per_cpu: 2
+    dimm_slots: 4
   power:
     max_psu_w: 250
   form_factor: RACK

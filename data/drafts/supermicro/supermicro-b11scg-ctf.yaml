@@ -132,6 +132,32 @@ variants:
     value: sha256:ed377c2ffa92c7ee
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C246
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'B11SCG-CTF: Intel C246'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 27
+    quote: Insert the desired number of DIMM modules into the memory slots, starting
+      with DIMMA2, DIMMB2, then DIMMA1, and then DIMMB1.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: B11SCG-CTF supports up to 128GB of ECC UDIMM memory with speeds of up to
+      2666MHz.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -143,7 +169,10 @@ variants:
     max_mts: 2666
     max_capacity_gib: 128
     supported_module_types: *id001
+    dimm_slots: 4
+    type: DDR4
   socket: LGA1151
+  chipset: Intel C246
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

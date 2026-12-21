@@ -57,9 +57,18 @@ variants:
     source: doc
     page: 1
     quote: chipset intel® b760 chipset
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 4x DDR5 U-DIMM slot
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     ecc: false
+    dimm_slots: 4
   storage:
   - label: M.2
     kind: m2

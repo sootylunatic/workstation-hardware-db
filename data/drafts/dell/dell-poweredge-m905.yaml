@@ -65,10 +65,20 @@ variants:
     source: doc2
     page: 105
     quote: each processor has four memory channels
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc2
+    page: 105
+    quote: You can upgrade your system memory to a maximum of 192 GB by installing
+      up to twenty-four 667-MHz registered DDR2 memory modules
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   form_factor: BLADE
   dimensions_mm: 440 x 447 x 755 mm (H x W x D)
   memory:
     channels_per_cpu: 4
+    dimm_slots: 24
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: form factor

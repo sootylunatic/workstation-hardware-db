@@ -1,7 +1,7 @@
 {
  "sha256": "e756479876bafea04577b236d30d36e2690d7624b394af4ba63fc79731e37887",
  "url": "https://www.supermicro.com/manuals/motherboard/C232/MNL-1906.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:245e607783f6328fee09119d",
@@ -11,7 +11,10 @@
   "13:1e7d4d59034cb3806cde1ed5",
   "13:41019daf9f284c46cb37ab21",
   "13:48225211e1d62eba5df56f4a",
+  "13:7eaf7a920fbf7e36c7c490f0",
+  "13:a6a5f317199e00b5e7c38f2d",
   "17:e17aa1547a0f7154b2439b1b",
+  "30:c21f36546c2b4c2e10d0e6d0",
   "3:2d529bf4bcf1ed6df2eaaf7a",
   "3:718072954eda095e6b8a6609",
   "3:b76781eccd72c7611fe6f5b9"

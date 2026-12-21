@@ -213,6 +213,16 @@ variants:
     value: sha256:9346bb9f150a64d9
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory slots
+
+      4'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E-2300
     pcie_gen: 4
@@ -222,6 +232,7 @@ variants:
     type: DDR4
     ecc: true
     supported_module_types: *id001
+    dimm_slots: 4
   power:
     max_psu_w: 450
   dimensions_mm: 379 x 180 x 313 mm (H x W x D)

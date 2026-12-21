@@ -219,6 +219,24 @@ variants:
     value: sha256:b7de931dcc771c9a
     status: unverified
     method: parser
+  - field: chipset
+    value: AMD B650
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Chipset
+
+      • AMD B650 chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: "Type\nChannel \nA1\nA2\nB1\nB2"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 4004
     pcie_gen: 5
@@ -233,6 +251,7 @@ variants:
     max_capacity_gib: 192
     ecc: true
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2
@@ -243,6 +262,7 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   socket: AM5
+  chipset: AMD B650
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
   8 gb, 16 gb, and 32 gb'' (p.13) contradicts 192 GiB in 4 DIMM slots'

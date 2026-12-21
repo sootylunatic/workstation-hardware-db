@@ -1,13 +1,14 @@
 {
  "sha256": "6fd0ef215ae408515c93aa136b59c2a183a27b30fffffe37d485490fec93e725",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-m730.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:5eac578cfef340464cccf7f9",
   "1:692ee31c5423927e3aa9a679",
   "1:d4b86dcff7a60a7ab523ff86",
   "3:6a346943fe4cc3e7dd193afd",
+  "3:a59ffa05fc3685d9f46e541d",
   "3:da1609c602a746b4f506f527",
   "4:1c4f3973b8f15fcbeba45540",
   "4:393218076bf238624091d5ec",

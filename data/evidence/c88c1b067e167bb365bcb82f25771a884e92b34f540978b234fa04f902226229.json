@@ -1,12 +1,13 @@
 {
  "sha256": "c88c1b067e167bb365bcb82f25771a884e92b34f540978b234fa04f902226229",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-610_user%27s%20guide_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:dc6524e9e04e56f24d720a75",
   "5:cef94cf385bd8294e08434a6",
   "84:329af0438543e061e07f74f7",
+  "84:b016183c56bb2416159e3699",
   "86:7fd79e6b6b0b27afa235804a"
  ]
 }

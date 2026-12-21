@@ -1,7 +1,7 @@
 {
  "sha256": "9946d9ba3bd59b779b94278d96eaf3f43e88050cce887cb876982c11ec47e1e6",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-gx2580-m8s-en.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0f32ccae00939ca2b9297e3c",
@@ -10,6 +10,7 @@
   "1:cef94cf385bd8294e08434a6",
   "3:447cc1a7505516ffcaa4fa50",
   "3:4f178eb86c973405f9591d58",
+  "3:55abdffa4621df1f6817c27a",
   "3:5bed88831bf51e53e4b7a3c6",
   "4:87fe787f10f5bf6139d3cabd"
  ]

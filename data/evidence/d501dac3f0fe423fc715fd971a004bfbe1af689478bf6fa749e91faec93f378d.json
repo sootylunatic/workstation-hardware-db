@@ -1,12 +1,13 @@
 {
  "sha256": "d501dac3f0fe423fc715fd971a004bfbe1af689478bf6fa749e91faec93f378d",
  "url": "https://www.supermicro.com/manuals/motherboard/X11/MNL-2070.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "13:4cc069db4f555b66043047c1",
   "14:2bcb45102fd7760add3fd09f",
   "14:38ba550a0fa6cafb63fbd849",
+  "14:514ad9f5b45de3952f63c07b",
   "14:6f157cee9774d84b294a0ebc",
   "14:f7027e252bd972fc9dc9b787",
   "14:fdc39b643e7955c5b877ba32",

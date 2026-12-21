@@ -340,6 +340,22 @@ variants:
     value: sha256:611b47bfa5ca0467
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Intel® C621A Express Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 8-Channel RDIMM/LRDIMM DDR4 per processor, 16 x DIMMs
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -351,6 +367,7 @@ variants:
     max_capacity_gib: 4096
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -373,6 +390,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

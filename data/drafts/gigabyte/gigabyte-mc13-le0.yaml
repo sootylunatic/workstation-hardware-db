@@ -216,6 +216,14 @@ variants:
     value: sha256:fbd7796d73b94ef5
     status: unverified
     method: parser
+  - field: chipset
+    value: AMD B650E
+    status: unverified
+    method: llm
+    source: doc
+    page: 9
+    quote: AMD B650E
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 4004
     pcie_gen: 5
@@ -234,6 +242,7 @@ variants:
   power:
     max_psu_w: 500
   socket: AM5
+  chipset: AMD B650E
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: unlabelled-legend. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT3'']. From the CPU vendor''s family specification: socket (AM5)

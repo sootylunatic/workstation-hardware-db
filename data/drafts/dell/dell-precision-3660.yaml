@@ -541,6 +541,16 @@ variants:
     value: sha256:3571e1246eb6e995
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Memory slots
+
+      Four-DIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen12
     pcie_gen: 5
@@ -552,6 +562,7 @@ variants:
     max_capacity_gib: 128
     ecc: true
     channels_per_cpu: 2
+    dimm_slots: 4
   power:
     max_psu_w: 1000
   form_factor: TOWER

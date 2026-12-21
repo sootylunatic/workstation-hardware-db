@@ -47,9 +47,19 @@ variants:
     note: 'inferred: singular socket ''if the release lever on the processor socket
       is not positioned all the way up, move it to that position.'' (p.53) and no
       sign of a second CPU in the document'
+  - field: memory.dimm_slots
+    value: 3
+    status: unverified
+    method: llm
+    source: doc
+    page: 50
+    quote: The three memory module sockets are located on the system board adjacent
+      to the power supply.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 3
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

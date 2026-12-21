@@ -1,11 +1,13 @@
 {
  "sha256": "caae58c9fafc32a21f279ff67bbb3506730e475fc09a1bd8fe43dd02938e6855",
  "url": "https://servers.asus.com/products/servers/gpu-servers/ESC8000A-E12P",
- "verified_at": "2026-12-14T11:34:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0d53995e5974ab98dbfdf430",
+  "1:1b799da0e8fbf96d87e23ad9",
   "1:3995e3b89c79afaf72e1f18b",
-  "1:7c2fcc0911060065dabedddd"
+  "1:7c2fcc0911060065dabedddd",
+  "1:82ad6b3c5cd0c5a69d6e30ca"
  ]
 }

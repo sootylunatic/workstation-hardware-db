@@ -1,9 +1,10 @@
 {
  "sha256": "26bd0d184dbfe86e34551c3a92c73d9887a2c146f2273b841f94e7e5a4e1dc0b",
  "url": "https://www.supermicro.com/manuals/motherboard/B12/MNL-2272.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "13:a8a2cd3e046737979e4ed850",
   "13:ddb1cc97ba7c6c53d719ff55",
   "30:e288ff0c3782ecf708f8aec5",
   "3:1ca416eb431a7ba25619d94c",

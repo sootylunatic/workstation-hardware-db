@@ -132,6 +132,15 @@ variants:
     value: sha256:c04af3393729525f
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: MCR DIMM DDR5 memory with speeds up to 8000 MT/s (1DPC or 1 slot per channel)
+      in 24 DIMMs.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6900
     pcie_gen: 5
@@ -141,6 +150,7 @@ variants:
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
+    dimm_slots: 24
   storage:
   - label: MCIO
     kind: mcio

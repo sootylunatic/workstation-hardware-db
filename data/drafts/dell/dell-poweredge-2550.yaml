@@ -47,9 +47,20 @@ variants:
     source: doc
     page: 69
     quote: secondary processor connector
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 67
+    quote: The four dual in-line memory module (DIMM) sockets on the system board
+      (see Figure 8-1) can accommodate from 128 megabytes (MB) to 4 gigabytes (GB)
+      of
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type

@@ -279,6 +279,14 @@ variants:
     source: doc
     page: 1
     quote: rear l/o
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual Channel DDR4, 2 x SO-DIMMs
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Atom X6000
     pcie_gen: 3
@@ -288,6 +296,7 @@ variants:
     dimm_slots: 2
     max_capacity_gib: 32
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: SATA
     kind: sata

@@ -51,9 +51,31 @@ variants:
     quote: wattage 350 w/460 w voltage (see the safety information that shipped with
       your computer for important voltage-setting information) 100 v-127 v/200 v-240
       v, 50 hz/60 hz, 8 a/4 a coin-cell battery 3 v cr2032 lithium coin cell
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 59
+    quote: 'Type
+
+      unbuffered, Non-ECC, quad‑channel DDR3'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 59
+    quote: 'Connectors
+
+      four internally-accessible DDR3 DIMM sockets'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1600
+    channels_per_cpu: 4
+    dimm_slots: 4
   chipset: Intel H77
   power:
     max_psu_w: 460

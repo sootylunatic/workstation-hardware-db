@@ -24,7 +24,17 @@ variants:
     page: 3
     quote: height 31.12 cm (12.25 inches [7 u]) width 44.45 cm (17.5 inches) depth
       71.12 cm (28.0 inches)
+  - field: memory.dimm_slots
+    value: 64
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: in the 32 sockets on each of the two memory boards
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   dimensions_mm: 311.2 x 444.5 x 711.2 mm (H x W x D)
+  memory:
+    dimm_slots: 64
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

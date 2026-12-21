@@ -99,6 +99,16 @@ variants:
     quote: intel® xeon® 6 - 6500/6700p-series lga4710-2
     note: 'derived from the CPU family (Xeon 6700): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: memory.dimm_slots
+    value: 32
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: 'Memory Slots
+
+      32'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 6700
     pcie_gen: 5
@@ -108,6 +118,7 @@ variants:
     max_mts: 6400
     ecc: true
     supported_module_types: *id001
+    dimm_slots: 32
   form_factor: 8U RACK
   chassis_type: rack
   socket: LGA4710

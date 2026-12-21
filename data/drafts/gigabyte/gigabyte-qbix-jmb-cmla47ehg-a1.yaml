@@ -434,12 +434,21 @@ variants:
     source: doc
     page: 1
     quote: front i/o
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Support Dual channel DDR4 2933/2666 MHz memory modules
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2933
     dimm_slots: 2
     max_capacity_gib: 64
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2-M1
     kind: m2

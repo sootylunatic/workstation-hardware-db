@@ -125,6 +125,32 @@ variants:
       lga4189-5
     note: 'derived from the CPU family (Xeon Scalable Gen3): socket stated by the
       CPU vendor; the board document names no socket'
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Chipset
+
+      • Intel C621A'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'ChanB
+
+      ChanA
+
+      ChanD
+
+      ChanC
+
+      DDR4_3200'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -136,6 +162,7 @@ variants:
     dimm_slots: 8
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -155,6 +182,7 @@ variants:
     max_gpu_count: 3
     notes: 'vendor statement: ''support up to three dw/fl/fh x16 gpu aocs'''
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . From the CPU vendor''s family specification: socket

@@ -440,10 +440,19 @@ variants:
     value: sha256:102af50c825d3da4
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual Channel Memory Architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_capacity_gib: 128
     dimm_slots: 4
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

@@ -1,7 +1,7 @@
 {
  "sha256": "15d15e815aef82baff9ddeb40d1be385c115aed0b9c5e3f5c134e11da956a7d4",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS720QN-E11-RS24U/Datasheet/DataSheet_RS720QN-E11_20240514.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0358a9df08d0784dc598ef43",
@@ -10,6 +10,7 @@
   "2:339802a0ce3f6ab7dc5acb31",
   "2:4b8abf60d782bc442f9492bc",
   "2:6caf3ea52c5da487b33f2de4",
-  "2:b77dc4d1ab4391b2df84fef9"
+  "2:b77dc4d1ab4391b2df84fef9",
+  "2:fbb7ba874c2c5f07dfca17f8"
  ]
 }

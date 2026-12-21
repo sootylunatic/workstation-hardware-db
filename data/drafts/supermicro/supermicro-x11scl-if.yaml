@@ -183,6 +183,16 @@ variants:
     value: sha256:695cd8fa6ec4d9cc
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C242
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Chipset
+
+      • Intel C242'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen8
     pcie_gen: 3
@@ -212,6 +222,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel C242
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family; socket (LGA1151) from the CPU family'

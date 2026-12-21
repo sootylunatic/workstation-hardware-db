@@ -1,7 +1,7 @@
 {
  "sha256": "50a0d5094f31f8cb60ddcb759e6da5eada96cbba6feb2bded20346a7df09b431",
  "url": "https://www.asus.com/displays-desktops/nucs/nuc-mini-pcs/asus-nuc-13-pro/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0186cadaf8deacb6f56dbd05",
@@ -26,6 +26,7 @@
   "1:c667f482669d421e9777abd2",
   "1:cf745d07dc8662ab42731146",
   "1:e013c8849e8f69c3da8034a5",
+  "1:e12854ea4550067fa300527e",
   "1:f4f4470e44439873e3a130ab"
  ]
 }

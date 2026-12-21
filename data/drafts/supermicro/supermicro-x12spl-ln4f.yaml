@@ -274,6 +274,23 @@ variants:
     value: sha256:d4a74d49a49376a4
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621A
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel PCH C621A
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: supports 8-channel, 8-DIMM DDR4 ECC 3DS RDIMM/LRDIMM memory with speeds
+      of up to 3200 MT/s
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen3
     pcie_gen: null
@@ -285,6 +302,7 @@ variants:
     dimm_slots: 8
     max_module_gib: 256
     supported_module_types: *id001
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -301,5 +319,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
+  chipset: Intel C621A
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

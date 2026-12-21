@@ -316,11 +316,20 @@ variants:
     source: doc
     page: 1
     quote: intel® celeron® n4500 processor, 10w tdp
+  - field: memory.dimm_slots
+    value: 1
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: SO-DIMM x 1
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 3200
     max_capacity_gib: 16
     supported_module_types: *id001
+    dimm_slots: 1
   dimensions_mm: 57.6 x 127.5 x 132 mm (H x W x D)
   ports:
   - label: front usb 3_2 gen2 type-a

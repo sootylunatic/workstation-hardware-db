@@ -281,6 +281,14 @@ variants:
     value: sha256:3c9e3bed03159708
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: Supports dual-channel memory bus
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E3-1200
     pcie_gen: null
@@ -294,6 +302,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 8
     supported_module_types: *id001
+    channels_per_cpu: 2
   chipset: Intel C216
   socket: LGA1155
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).

@@ -150,11 +150,28 @@ variants:
     source: doc
     page: 14
     quote: one rj-45 connector
+  - field: chipset
+    value: Intel H370
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Intel H370
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 11
+    quote: 2 SODIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2666
     max_capacity_gib: 32
     supported_module_types: *id001
+    dimm_slots: 2
   form_factor: MICRO
   chassis_type: mini
   ports:
@@ -176,6 +193,7 @@ variants:
     name: RJ-45 connector
     kind: rj45
     count: 1
+  chipset: Intel H370
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, ports'

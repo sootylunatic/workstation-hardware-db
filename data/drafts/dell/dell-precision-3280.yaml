@@ -355,10 +355,21 @@ variants:
     source: doc
     page: 24
     quote: one power-adapter port
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 22
+    quote: 'Memory slots
+
+      Two-DIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 5600
     max_capacity_gib: 64
+    dimm_slots: 2
   dimensions_mm: 206.00 x 79.30 x 178.00 mm (H x W x D)
   ports:
   - label: port RJ-45 1 GbE Ethernet port

@@ -89,6 +89,14 @@ variants:
     page: 14
     quote: height 8.67 cm (3.41 in) width 44.4 cm (17.5 in) depth 71.26 cm (28.05
       in)
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: memory modules (up to 16)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   storage:
   - label: SATA
     kind: sata
@@ -101,6 +109,8 @@ variants:
   form_factor: RACK
   chassis_type: rack
   dimensions_mm: 86.7 x 444 x 712.6 mm (H x W x D)
+  memory:
+    dimm_slots: 16
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-slots. From the CPU vendor''s family specification: form factor (RACK)
   from the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r805_setup%20guide_en-us.pdf.'

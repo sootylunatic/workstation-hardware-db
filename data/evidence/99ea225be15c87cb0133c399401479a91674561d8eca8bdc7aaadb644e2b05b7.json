@@ -1,7 +1,7 @@
 {
  "sha256": "99ea225be15c87cb0133c399401479a91674561d8eca8bdc7aaadb644e2b05b7",
  "url": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2890.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:511c70cc1855739e0ea272b2",
@@ -20,6 +20,7 @@
   "16:f9fa24e5b3615342d13da1ab",
   "17:3e73205cb303711d8c22b9d0",
   "18:31b370c979a003e10343fb81",
+  "18:428febbd5648cd4ac552ce54",
   "20:125670bef5f41512cdba5c80",
   "20:3995e3b89c79afaf72e1f18b",
   "20:7ba4ea53bba0bf290347d465",

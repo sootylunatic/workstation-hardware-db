@@ -23,8 +23,37 @@ variants:
     source: doc
     page: 3
     quote: 2133mhz
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: Dual channel non-ECC SO-DIMM, DDR4 2133MHz up to 32GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 26
+    quote: The X11SSN-H/-E/-L supports up to 32GB of DDR4 2133MHz SO-DIMM in two memory
+      slots on the bottom side of the motherboard.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 17
+    quote: Integrated memory controller supports up to 32GB of DDR4 Non-ECC 240-pin
+      2133MHz SO-DIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2133
+    channels_per_cpu: 2
+    dimm_slots: 2
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

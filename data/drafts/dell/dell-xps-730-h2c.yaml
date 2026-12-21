@@ -100,8 +100,23 @@ variants:
     value: sha256:44a7e4e6b9719978
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 9
+    quote: '3
+
+      DIMMs 0 and 1 (DIMM 0-1)
+
+      4
+
+      DIMMs 2 and 3 (DIMM 2-3)'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

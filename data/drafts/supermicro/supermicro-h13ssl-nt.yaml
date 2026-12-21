@@ -176,11 +176,20 @@ variants:
     value: sha256:135cf0bcf63b4766
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: '12 DIMM slots with 1DPC, supporting up to:'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 6400
     type: DDR5
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 12
   socket: SP5
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:

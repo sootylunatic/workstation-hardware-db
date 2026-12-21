@@ -1,11 +1,12 @@
 {
  "sha256": "9b0cf3ea8e6ccaaf9b09341815b697b82882c1ab00c61a1aa547f701cf86068e",
  "url": "https://download.gigabyte.com/FileList/DataSheet/E251-U70_datasheet_v1.0.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0b084cdb35416be40b3b12a4",
   "1:12c008fa44e23d385ad5b99d",
+  "1:3f32f452fd9cc72fe5c39646",
   "1:5d97cfb1abdf98a577bad73a",
   "1:690bed64573deab731369895",
   "1:718072954eda095e6b8a6609",
@@ -13,6 +14,7 @@
   "1:b56576685a718cae4b87d80b",
   "1:bdd80c8f7862c2b210d26e4a",
   "1:e173db5de71926b01adf4e6e",
-  "1:e45a8f913dbe8f424a81c316"
+  "1:e45a8f913dbe8f424a81c316",
+  "1:f406090265a3b5c792f6a373"
  ]
 }

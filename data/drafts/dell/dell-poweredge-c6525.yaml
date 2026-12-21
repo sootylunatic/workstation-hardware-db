@@ -92,6 +92,14 @@ variants:
     quote: platform sp3 socket count 1p / 2p
     note: 'derived from the CPU family (EPYC 7003): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 10
+    quote: Eight channel DDR4 with ECC up to 3200 MT/s
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: EPYC 7003
     pcie_gen: 4
@@ -100,6 +108,7 @@ variants:
     max_mts: 3200
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   socket: SP3
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.

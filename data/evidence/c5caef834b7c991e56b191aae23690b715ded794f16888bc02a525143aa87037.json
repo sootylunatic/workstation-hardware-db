@@ -1,7 +1,7 @@
 {
  "sha256": "c5caef834b7c991e56b191aae23690b715ded794f16888bc02a525143aa87037",
  "url": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2740.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:845fcd4854335aac9e653b6f",
@@ -12,6 +12,8 @@
   "128:96b96b0fb97384aad0669d6c",
   "128:a332e3a9fa3f27146155eb0e",
   "128:ad42bb419feecc793b8cd82a",
+  "13:09d31eb548acdced04d08fb1",
+  "13:57308712bb8d5f4c3b407e6a",
   "13:ddb1cc97ba7c6c53d719ff55",
   "3:10a95d4ce03f771fd13603f5",
   "3:3995e3b89c79afaf72e1f18b",

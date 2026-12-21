@@ -351,6 +351,16 @@ variants:
     value: sha256:3c856cf24ce70894
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C612
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'Core Logic
+
+      Intel ® C612 PCH Chipset'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2600 v3
     pcie_gen: 3
@@ -370,6 +380,7 @@ variants:
     max_psu_w: 500
   dimensions_mm: 455 x 217.5 x 545 mm (as stated, axis order not given)
   socket: LGA2011-3
+  chipset: Intel C612
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);

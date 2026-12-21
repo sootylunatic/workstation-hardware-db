@@ -1,14 +1,19 @@
 {
  "sha256": "dc16c005f40880964027c5a584e7fbab02d38cf6232bccf39ed9a784fb3397a3",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/E500G5_SFF/Manual/T15987_E500_G5_SFF_V5_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
+  "13:6ccdc4706476244ba4c0519c",
   "13:6d5b82db7849e91e6e720dd7",
   "13:718072954eda095e6b8a6609",
+  "13:82a57cf3d67b9aee5858eb76",
   "13:84adee819bafbe166b7eb27a",
   "13:c812f325f6e1471cf079edbc",
   "1:0a3933764b304b4095df807d",
   "26:2e3f62bd86b3181607173da4"
+ ],
+ "rejected": [
+  "13:fd796831e91ba7d07eaf85c8"
  ]
 }

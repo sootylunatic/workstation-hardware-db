@@ -282,6 +282,14 @@ variants:
     value: sha256:674b3f257d9ffcd7
     status: unverified
     method: parser
+  - field: memory.type
+    value: LPDDR5X
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 480 GB of LPDDR5X memory with ECC
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: NVIDIA Grace
     pcie_gen: 5
@@ -320,6 +328,8 @@ variants:
     kind: rj45
     count: 1
     location: front
+  memory:
+    type: LPDDR5X
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: ports, server-slot-list. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

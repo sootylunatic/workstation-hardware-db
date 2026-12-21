@@ -101,12 +101,23 @@ variants:
     quote: r = rack-mountable servers
     note: 'derived from the model name (Dell PowerEdge R230): the vendor''s naming
       convention gives the form factor; the documents state none'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 57
+    quote: 'channel 0: memory sockets A1 and A3
+
+      channel 1: memory sockets A2 and A4'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
     dimm_slots: 4
     supported_module_types: *id001
     max_module_gib: 16
+    channels_per_cpu: 2
   power:
     max_psu_w: 250
   form_factor: RACK

@@ -1,7 +1,7 @@
 {
  "sha256": "6e3fbc2609da1b705830ad64210145c6038fd50a063f0ada044dd51cf4220f98",
  "url": "https://www.supermicro.com/manuals/motherboard/Q87/MNL-1478.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:3ffb7a22c57e1fb8d1dcd0f1",
@@ -10,6 +10,7 @@
   "11:f9ee03c4007aeb7fd2dc4969",
   "15:02f23cee7fd1cc6b964ebd5f",
   "15:2414a88050d53356e756a976",
+  "15:376173bc310b505df064f906",
   "15:3fe2307c95aa38b91e999d1b",
   "15:6877e8b698f6c0bbdcbfc0c1",
   "15:be4613c3dd4e4db08072f9cd",

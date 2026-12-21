@@ -102,6 +102,15 @@ variants:
       the modular enclosure
     note: 'derived from the model name (Dell PowerEdge M915): the vendor''s naming
       convention gives the form factor; the documents state none'
+  - field: memory.dimm_slots
+    value: 32
+    status: unverified
+    method: llm
+    source: doc
+    page: 171
+    quote: The system board has 32 memory sockets organized in four channels per processor
+      with two LV DIMMs per channel.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 5600
     pcie_gen: null
@@ -112,6 +121,7 @@ variants:
     type: DDR3
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 32
   power:
     max_psu_w: 2700
   form_factor: BLADE

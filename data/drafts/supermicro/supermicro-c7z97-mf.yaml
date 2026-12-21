@@ -100,8 +100,26 @@ variants:
     value: sha256:42d40edaeb224067
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 20
+    quote: Dual-channel memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 20
+    quote: Four (4) Memory slots support up to 32 GB of
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
+    channels_per_cpu: 2
+    dimm_slots: 4
   chipset: Intel Z97
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: dell-spec-table, expansion-block. Not recorded: memory speed

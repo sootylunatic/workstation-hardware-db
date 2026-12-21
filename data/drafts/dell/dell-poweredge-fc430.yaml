@@ -23,8 +23,17 @@ variants:
     source: doc
     page: 1
     quote: up to 32 gb per dimm
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 'Up to 6 per CPU CPU1: DIMM1~DIMMA4, CPU2: DIMM7~DIMMB4'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_module_gib: 32
+    dimm_slots: 12
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

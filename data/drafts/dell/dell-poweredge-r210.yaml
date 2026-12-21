@@ -114,11 +114,20 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''不支持 256 mb/512
       mb rdimm 技术和 x4/x16 dram 设备宽度。'', p.2); RDIMM modules carry ECC (module-type
       source)'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 27
+    quote: The system contains four memory sockets.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
   power:
     max_psu_w: 250
   form_factor: RACK

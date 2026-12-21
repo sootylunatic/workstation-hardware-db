@@ -454,12 +454,22 @@ variants:
     quote: t = tower servers
     note: 'derived from the model name (Dell PowerEdge T130): the vendor''s naming
       convention gives the form factor; the documents state none'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 68
+    quote: The system contains four memory sockets — two sets of 2–sockets each. Each
+      2–socket set is organized into one channel.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
     dimm_slots: 4
     supported_module_types: *id001
     max_module_gib: 16
+    channels_per_cpu: 2
   power:
     max_psu_w: 290
   form_factor: TOWER

@@ -135,6 +135,24 @@ variants:
     value: sha256:13140b8ef2e0adf8
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C226
+    status: unverified
+    method: llm
+    source: doc
+    page: 3
+    quote: The Intel® C224 PCH is for the X10SLD-F; while the C226 is for the X10SLD-HF
+      only.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: Four (4) SDRAM slots support up to 32 GB of DDR3 Unbuf­fered ECC 1600/1333/1066
+      MHz memory
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E3-1200 v3
     pcie_gen: 3
@@ -146,6 +164,7 @@ variants:
     channels_per_cpu: 2
     max_module_gib: 8
     supported_module_types: *id001
+    dimm_slots: 4
   storage:
   - label: SATA
     kind: sata
@@ -154,6 +173,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1150
+  chipset: Intel C226
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT1'']'

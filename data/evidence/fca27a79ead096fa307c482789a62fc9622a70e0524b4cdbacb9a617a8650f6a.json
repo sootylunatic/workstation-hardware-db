@@ -1,7 +1,7 @@
 {
  "sha256": "fca27a79ead096fa307c482789a62fc9622a70e0524b4cdbacb9a617a8650f6a",
  "url": "https://www.supermicro.com/manuals/motherboard/Atom_on-chip/MNL-2113.pdf",
- "verified_at": "2026-12-20T23:24:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "12:a59db3b24f1fe572f25e091c",
@@ -10,10 +10,12 @@
   "17:5577e6fa722a5f39882387ac",
   "17:718072954eda095e6b8a6609",
   "17:71d8ce8d11a58637c7728c41",
+  "17:9b35ce870eda9ca844aa6812",
   "17:a41ae056c13aba809ae3b132",
   "17:f14a2014e39d64f17d6f14db",
   "18:daa614471a072eb81412319c",
   "19:04f34c1d8ae8c59877840e81",
+  "26:8931c6dbfa1b3aad34bedb9c",
   "26:9233bbc7384ea486f9a6400f",
   "27:718072954eda095e6b8a6609",
   "3:e277e4aff2f6e7272053d15f",

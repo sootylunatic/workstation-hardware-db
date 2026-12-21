@@ -124,11 +124,23 @@ variants:
     source: doc4
     page: 75
     quote: non-redundant power supply rated at 650 w.
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: 'Memory module sockets
+
+      Eight 240-pin'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   power:
     max_psu_w: 675
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 456 x 210 x 635 mm (H x W x D)
+  memory:
+    dimm_slots: 8
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: form factor

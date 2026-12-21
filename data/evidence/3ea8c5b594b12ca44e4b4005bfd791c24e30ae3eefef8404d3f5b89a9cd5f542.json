@@ -1,7 +1,7 @@
 {
  "sha256": "3ea8c5b594b12ca44e4b4005bfd791c24e30ae3eefef8404d3f5b89a9cd5f542",
  "url": "https://www.supermicro.com/manuals/motherboard/Z87/MNL-1493.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:3330c6b3521630288031784e",
@@ -14,6 +14,7 @@
   "15:3fe2307c95aa38b91e999d1b",
   "15:a5f0f577b0aba98035000b18",
   "15:c05f224e3ff8bcb01a2066b8",
+  "15:c92f95573c2fc849d32645b0",
   "15:ebf9ef886559c36d4052a3b3",
   "17:d993f2d20504647e82b89a2d",
   "18:eb9e3a8d72872d3bbc39687b",

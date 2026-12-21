@@ -1,7 +1,7 @@
 {
  "sha256": "d8c0174f5b9acae9e2d4377cfd1a791ead96a07e6e45087d226031cbee6d83ee",
  "url": "https://download.gigabyte.com/FileList/DataSheet/MX32-BS0_datasheet_v1.0.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:099da7994d0fa3efdbe5869f",
@@ -13,6 +13,7 @@
   "1:8a68180c8fc57618ee639844",
   "1:e173db5de71926b01adf4e6e",
   "1:ec0b768637b011606629c96c",
-  "1:f5d2b4484f3279094d37da0a"
+  "1:f5d2b4484f3279094d37da0a",
+  "1:f6e671cc002480054495b417"
  ]
 }

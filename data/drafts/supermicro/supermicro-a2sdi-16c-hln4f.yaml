@@ -82,11 +82,20 @@ variants:
     value: sha256:cd6f7f9144ee46cc
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 28
+    quote: in four memory slots, two DIMM Per Channel (DPC) at up to 2400MT/s.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2400
     max_capacity_gib: 256
     max_module_gib: 64
+    dimm_slots: 4
   storage:
   - label: SATA3
     kind: sata

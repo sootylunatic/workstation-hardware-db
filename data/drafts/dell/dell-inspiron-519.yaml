@@ -86,8 +86,18 @@ variants:
     source: doc2
     page: 17
     quote: system chipset intel g33 and ich9
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 36
+    quote: 3 memory module connector (DIMM_1) 4 memory module connector (DIMM_3) 5
+      memory module connector (DIMM_2) 6 memory module connector (DIMM_4)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     ecc: true
+    dimm_slots: 4
   chipset: Intel G33
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);

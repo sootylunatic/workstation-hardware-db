@@ -529,6 +529,16 @@ variants:
     value: sha256:dfd65c0e2a062ca1
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 14
+    quote: 'Memory slots
+
+      Four UDIMM'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -540,6 +550,7 @@ variants:
     max_capacity_gib: 128
     supported_module_types: *id001
     ecc: false
+    dimm_slots: 4
   chipset: Intel Z490
   ports:
   - label: port RJ-45 port

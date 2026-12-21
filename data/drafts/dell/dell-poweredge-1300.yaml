@@ -94,10 +94,19 @@ variants:
     source: doc3
     page: 77
     quote: secondary processor connector
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 6
+    quote: The system board has four, 168-pin DIMM sockets.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_capacity_gib: 1
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 4
   power:
     max_psu_w: 330
   dimensions_mm: 459 x 216 x 436 mm (H x W x D)

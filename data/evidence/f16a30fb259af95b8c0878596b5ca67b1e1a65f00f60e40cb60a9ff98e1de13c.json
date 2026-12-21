@@ -1,7 +1,7 @@
 {
  "sha256": "f16a30fb259af95b8c0878596b5ca67b1e1a65f00f60e40cb60a9ff98e1de13c",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1150/P9D-X/Manual%26AVL/E7959_P9D-X_for_web.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "12:05ac5c1575b63424b7d6c543",
@@ -16,5 +16,8 @@
   "12:f11216cbac28a4fcfab3de32",
   "18:be4613c3dd4e4db08072f9cd",
   "34:c77fa95868085ecad21e02e5"
+ ],
+ "rejected": [
+  "12:2464f8fe36eb5f7233294c6c"
  ]
 }

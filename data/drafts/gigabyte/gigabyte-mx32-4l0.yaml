@@ -106,6 +106,22 @@ variants:
     source: doc
     page: 1
     quote: socket lga1151
+  - field: chipset
+    value: Intel C246
+    status: unverified
+    method: llm
+    source: doc
+    page: 9
+    quote: Intel® C246 Express Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 9
+    quote: Dual channel memory architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E-2100
     pcie_gen: 3
@@ -114,6 +130,7 @@ variants:
     max_mts: 2666
     dimm_slots: 4
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2
@@ -132,6 +149,7 @@ variants:
   power:
     max_psu_w: 500
   socket: LGA1151
+  chipset: Intel C246
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: '

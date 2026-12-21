@@ -125,6 +125,14 @@ variants:
     source: doc
     page: 3
     quote: socket e lga 4677
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: Intel PCH C741
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen4
     pcie_gen: 5
@@ -147,6 +155,7 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: . Not recorded: largest module: ''dimm size • up to

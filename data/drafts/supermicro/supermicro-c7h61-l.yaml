@@ -101,11 +101,30 @@ variants:
     value: sha256:59032e4f6369e77f
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: Supports dual-channel memory bus
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 35
+    quote: The C7H61 motherboard series supports up to 16GB of Unbuffered (UDIMM)
+      non-ECC DDR3 1600/1333/1066 MHz in 2 memory slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 1600
     type: DDR3
     ecc: true
     max_module_gib: 8
+    channels_per_cpu: 2
+    dimm_slots: 2
   chipset: Intel H61
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: dell-spec-table, supermicro. Slots dropped as belonging

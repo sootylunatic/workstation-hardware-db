@@ -1,7 +1,7 @@
 {
  "sha256": "e0d24eaba34a2fdbbb420022ce2b19814e355cee02c444f993f272f7adb677c8",
  "url": "https://www.supermicro.com/manuals/motherboard/C606_602/MNL-1284.pdf",
- "verified_at": "2026-12-20T14:58:16+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:5f09d35850c0237c5b4f8553",
@@ -13,6 +13,7 @@
   "21:9233bbc7384ea486f9a6400f",
   "21:9525e074af0c14c3c33e1b77",
   "21:af9453d91a7c17192529982a",
+  "21:db5b20081d462f9f5f0c1100",
   "21:dc8bb668c99f265f41ac8591",
   "25:13f1dfcf5e42ec2137e737d2",
   "25:8cdcf297969755902492c832",

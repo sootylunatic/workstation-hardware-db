@@ -453,11 +453,20 @@ variants:
     value: sha256:7250cdc8538e2235
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: 2 x DDR5 SO-DIMM/CSO-DIMM sockets, Max. Capacity 128 GB
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
     channels_per_cpu: 2
     supported_module_types: *id001
+    dimm_slots: 2
   storage:
   - label: SATA
     kind: sata

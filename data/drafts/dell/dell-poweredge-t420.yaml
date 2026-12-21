@@ -110,6 +110,16 @@ variants:
       lga1356'
     note: 'derived from the CPU family (Xeon E5-2400): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 134
+    quote: 'Memory module sockets
+
+      Twelve 240-pin'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E5-2400
     pcie_gen: null
@@ -119,6 +129,7 @@ variants:
     max_mts: 1600
     supported_module_types: *id001
     ecc: true
+    dimm_slots: 12
   power:
     max_psu_w: 550
   form_factor: TOWER

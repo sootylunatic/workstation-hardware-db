@@ -80,12 +80,21 @@ variants:
     source: doc2
     page: 2
     quote: up to 16gb per dimm
+  - field: memory.dimm_slots
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: "Memory module sockets \nTwelve 288-pin"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2133
     supported_module_types: *id001
     ecc: true
     max_module_gib: 16
+    dimm_slots: 12
   power:
     max_psu_w: 1600
   dimensions_mm: 86.8 x 448 x 790 mm (H x W x D)

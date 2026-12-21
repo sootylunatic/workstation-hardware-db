@@ -123,6 +123,18 @@ variants:
     value: sha256:4ce083b3be33d375
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: 'Number of Memory Channels
+
+      4
+
+      8'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 6400
     type: DDR5
@@ -130,6 +142,7 @@ variants:
     ecc: true
     dimm_slots: 4
     supported_module_types: *id001
+    channels_per_cpu: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: dell-slots. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT6'']'

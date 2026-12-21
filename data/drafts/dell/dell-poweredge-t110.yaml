@@ -92,11 +92,21 @@ variants:
     page: 12
     quote: height 42.03 cm (16.55 in) width 18.9 cm (7.44 in) depth 46.38 cm (18.26
       in) weight (maximum configuration) 15.49 kg (34.14 lb)
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 80
+    quote: The system contains four memory sockets, each two-socket set is organized
+      into two channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     channels_per_cpu: 2
     supported_module_types: *id001
     max_mts: 1333
+    dimm_slots: 4
   power:
     max_psu_w: 305
   form_factor: TOWER

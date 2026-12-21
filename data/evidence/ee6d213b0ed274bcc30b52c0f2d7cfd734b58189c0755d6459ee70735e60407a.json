@@ -1,13 +1,14 @@
 {
  "sha256": "ee6d213b0ed274bcc30b52c0f2d7cfd734b58189c0755d6459ee70735e60407a",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-tx1330-m5.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:38ba550a0fa6cafb63fbd849",
   "1:718072954eda095e6b8a6609",
   "1:a43ef401a33ffcd843a22bc8",
   "3:156a3aeec557d98522b349ac",
+  "3:381c26803b88d4283ea23958",
   "3:447cc1a7505516ffcaa4fa50",
   "3:79a8814dcb6727a7ea8eb90a",
   "3:95d9c6ec2034280bb8cd9354",

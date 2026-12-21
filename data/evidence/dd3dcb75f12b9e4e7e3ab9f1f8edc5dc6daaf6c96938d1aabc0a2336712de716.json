@@ -1,7 +1,7 @@
 {
  "sha256": "dd3dcb75f12b9e4e7e3ab9f1f8edc5dc6daaf6c96938d1aabc0a2336712de716",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-py-tx1310-m5.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:38ba550a0fa6cafb63fbd849",
@@ -9,6 +9,7 @@
   "1:a43ef401a33ffcd843a22bc8",
   "2:718072954eda095e6b8a6609",
   "3:2ce0db5a32d9d6c41843e185",
+  "3:381c26803b88d4283ea23958",
   "3:3fa0e9fd6fca02a56f992f1a",
   "3:447cc1a7505516ffcaa4fa50",
   "3:79a8814dcb6727a7ea8eb90a",

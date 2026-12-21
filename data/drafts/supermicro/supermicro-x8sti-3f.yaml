@@ -119,6 +119,14 @@ variants:
     source: doc
     page: 3
     quote: lga 1366 socket
+  - field: chipset
+    value: Intel X58
+    status: unverified
+    method: llm
+    source: doc
+    page: 19
+    quote: the Intel X58 Express chipset, and the ICH10R
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon 3500
     pcie_gen: null
@@ -147,6 +155,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1366
+  chipset: Intel X58
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
   topology unknown. Patterns: '

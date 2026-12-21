@@ -1,11 +1,13 @@
 {
  "sha256": "36d3357018f20289e32456dfdccc678e83902d7a542d9250649f484462abdcad",
  "url": "https://www.supermicro.com/manuals/motherboard/Atom_on-chip/MNL-1856.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "11:efee7fda295be1010b6af7d7",
   "15:046da4431147e432e26d45ec",
+  "18:959212ea1b4c3b3905e667ad",
+  "26:4ef91285e2691498cf89d8d5",
   "3:04f34c1d8ae8c59877840e81",
   "3:2b23f6ecaffdd8efa7fa0340",
   "3:48225211e1d62eba5df56f4a",

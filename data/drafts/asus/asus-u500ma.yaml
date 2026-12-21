@@ -119,7 +119,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 4x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
+    quote: 4x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
   - field: storage.M.2.count
     value: 2
     status: source_supported

@@ -62,11 +62,20 @@ variants:
     source: doc
     page: 7
     quote: 'form factor: 16.5-in x 13.81-in, 42.0 cm x 35.1 cm'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 8
+    quote: 8 Channels memory technology (2DPC)
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     dimm_slots: 32
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 8
   dimensions_mm: 420 x 351 mm (board L x W)
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
   Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and

@@ -106,6 +106,16 @@ variants:
     quote: the processor is available in the lga package (lga1151)
     note: 'derived from the CPU family (Core Gen6): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 7
+    quote: 'Slot
+
+      Two UDIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen6
     pcie_gen: 3
@@ -115,6 +125,7 @@ variants:
     type: DDR3
     supported_module_types: *id001
     ecc: false
+    dimm_slots: 2
   dimensions_mm: 293.10 x 92.60 x 314.50 mm (H x W x D)
   chipset: Intel H110
   socket: LGA1151

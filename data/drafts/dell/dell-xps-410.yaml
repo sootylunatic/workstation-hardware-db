@@ -57,8 +57,29 @@ variants:
     source: doc2
     page: 123
     quote: chipset intel p965 express chipset
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc2
+    page: 123
+    quote: dual-channel 533-, 667-, and 800-MHz DDR2
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc2
+    page: 123
+    quote: 'Memory connectors
+
+      four'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   dimensions_mm: 460.5 x 187.5 x 454.2 mm (H x W x D)
   chipset: Intel P965
+  memory:
+    channels_per_cpu: 2
+    dimm_slots: 4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-410_owner%27s%20manual_en-us.pdf.'

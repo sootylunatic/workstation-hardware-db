@@ -270,6 +270,14 @@ variants:
     value: sha256:31fb7325df317b31
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C621
+    status: unverified
+    method: llm
+    source: doc
+    page: 12
+    quote: Intel® C621 Express Chipset
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -303,6 +311,7 @@ variants:
   power:
     max_psu_w: 800
   socket: LGA3647
+  chipset: Intel C621
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: unlabelled-legend. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA3647) from the CPU family. Slot labels

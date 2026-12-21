@@ -281,6 +281,15 @@ variants:
     value: sha256:ee6f7359df40c615
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 23
+    quote: The motherboard comes with eight (8) DDR 4 (Double Data Rate 4) Dual Inline
+      Memory Modules (DIMM) slots.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core X-series
     pcie_gen: 3
@@ -290,6 +299,7 @@ variants:
     max_capacity_gib: 256
     channels_per_cpu: 8
     ecc: true
+    dimm_slots: 8
   storage:
   - label: M.2
     kind: m2

@@ -330,11 +330,20 @@ variants:
     value: sha256:32db26482633d785
     status: unverified
     method: parser
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Dual Channel Memory Architecture
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_capacity_gib: 192
     dimm_slots: 4
     ecc: true
+    channels_per_cpu: 2
   storage:
   - label: M.2
     kind: m2

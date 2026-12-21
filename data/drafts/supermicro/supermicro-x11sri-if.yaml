@@ -143,6 +143,14 @@ variants:
     value: sha256:811f0ac76f59b869
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C422
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: Intel PCH C422
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon W-2200
     pcie_gen: 3
@@ -158,6 +166,7 @@ variants:
   power:
     max_psu_w: 500
   socket: LGA2066
+  chipset: Intel C422
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
   memory channels per CPU (4) from the CPU family'

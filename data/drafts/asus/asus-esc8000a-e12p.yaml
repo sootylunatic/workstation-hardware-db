@@ -37,9 +37,28 @@ variants:
     source: doc
     page: 1
     quote: dual-processor
+  - field: memory.channels_per_cpu
+    value: 12
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: Powered by AMD EPYC 9004 processors with 128 Zen 4c cores, 12-channel,
+      up to 4800 MHz DDR5
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: up to 24 DIMM
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 4800
+    channels_per_cpu: 12
+    dimm_slots: 24
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

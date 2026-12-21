@@ -1,15 +1,17 @@
 {
  "sha256": "6fae2e537fcf453f28a0c53ec78165ce653a3c7608e63b847d47124fbf8ccdb0",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_vostro_desktop/vostro-270s_owner%27s%20manual_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "21:72c3a3cd5f17ab56770655c6",
   "21:84ac418397bec1e5cc8a9d3e",
+  "37:1c7b47fe58ef89e9388c9165",
   "37:4db4d65d6b72fdba022e8e42",
   "37:ba6dbcab5e40a0707231e450",
   "37:c5b155f047f46c964585da53",
   "37:da1609c602a746b4f506f527",
-  "37:e81d9defcc4050301a156229"
+  "37:e81d9defcc4050301a156229",
+  "37:f176eb77c147e083116feca2"
  ]
 }

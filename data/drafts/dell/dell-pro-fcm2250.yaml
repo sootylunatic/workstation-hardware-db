@@ -467,10 +467,21 @@ variants:
     value: sha256:cb4600e878b48fd1
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 16
+    quote: 'Memory slots
+
+      Two-SODIMM slots'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR5
     max_mts: 6400
     max_capacity_gib: 64
+    dimm_slots: 2
   dimensions_mm: 206.00 x 79.30 x 178 mm (H x W x D)
   ports:
   - label: port RJ-45 Ethernet port 1 Gbps

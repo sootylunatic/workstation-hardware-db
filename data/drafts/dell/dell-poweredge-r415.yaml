@@ -173,12 +173,31 @@ variants:
     source: doc4
     page: 2
     quote: ddr3l
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 121
+    quote: Each four-socket set is organized into two channels.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.dimm_slots
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 121
+    quote: The system contains 8 memory sockets split into two sets of four sockets,
+      one set per each processor.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR3
     max_mts: 1333
     max_capacity_gib: 64
     supported_module_types: *id001
     ecc: true
+    channels_per_cpu: 2
+    dimm_slots: 8
   power:
     max_psu_w: 500
   form_factor: RACK

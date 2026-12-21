@@ -30,8 +30,18 @@ variants:
     source: doc
     page: 2
     quote: up to four intel® xeontm processors
+  - field: memory.dimm_slots
+    value: 16
+    status: unverified
+    method: llm
+    source: doc
+    page: 2
+    quote: up to four interleaved memory risers, each with four 240-pin memory module
+      DIMM sockets
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     ecc: true
+    dimm_slots: 16
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

@@ -60,8 +60,28 @@ variants:
     value: sha256:286e0b207743ee5b
     status: unverified
     method: parser
+  - field: memory.dimm_slots
+    value: 4
+    status: unverified
+    method: llm
+    source: doc
+    page: 26
+    quote: 'Populate DIMM slots in the following order: DIMMA1, DIMMB1, then DIMMA2,
+      DIMMB2'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 26
+    quote: The A2SDi-H-TP4F/TF supports up to 256GB RDIMM or 64GB UDIMM DDR4 ECC/Non
+      ECC with speeds of up to 2400MHz.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2400
     max_module_gib: 32
+    dimm_slots: 4
+    type: DDR4
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro'

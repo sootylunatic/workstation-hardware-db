@@ -1,7 +1,7 @@
 {
  "sha256": "2d952adaff00cd4b4688efbc3c72e782cb25882f45d972f8dba5ee9c2a5b0eab",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS700-E9-RS12/Datasheet/Datasheet_SF_RS700-E9-RS12_20200428.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:4c9a2963ab7db44a3663e5e9",
@@ -19,6 +19,7 @@
   "2:a96478795767de5f25051e8c",
   "2:c8a1ab163968c5187bf9ed97",
   "2:d9209e8051128e7ac32af060",
+  "2:f05bfdfe5586a8f96aecf50c",
   "2:ff9f754331adb4038ea2cc3c"
  ]
 }

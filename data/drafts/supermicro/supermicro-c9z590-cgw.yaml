@@ -239,6 +239,22 @@ variants:
     value: sha256:44535df61deb1dc0
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel Z590
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel PCH Z590
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.type
+    value: DDR4
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: DDR4 288-pin memory support
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -250,6 +266,7 @@ variants:
     max_module_gib: 128
     channels_per_cpu: 2
     supported_module_types: *id001
+    type: DDR4
   storage:
   - label: M.2
     kind: m2
@@ -266,6 +283,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
+  chipset: Intel Z590
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT4'', ''SLOT5'', ''SLOT7'']. From the CPU vendor''s family specification:

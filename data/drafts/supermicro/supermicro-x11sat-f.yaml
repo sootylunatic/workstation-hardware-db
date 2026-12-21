@@ -207,6 +207,30 @@ variants:
     value: sha256:d50f0a50c0f0bce2
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C236
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: 'Chipset
+
+      • Intel PCH C236'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: unverified
+    method: llm
+    source: doc
+    page: 18
+    quote: 'DDR4 (CHA)
+
+      DIMMA0
+
+      DDR4 (CHB)
+
+      DIMMB0'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     type: DDR4
     max_mts: 2133
@@ -214,6 +238,7 @@ variants:
     dimm_slots: 4
     max_module_gib: 16
     supported_module_types: *id001
+    channels_per_cpu: 2
   storage:
   - label: SATA3
     kind: sata
@@ -222,6 +247,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
+  chipset: Intel C236
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT6'']'

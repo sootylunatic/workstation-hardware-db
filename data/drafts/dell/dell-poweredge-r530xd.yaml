@@ -48,8 +48,18 @@ variants:
     source: doc2
     page: 1
     quote: 1100 w (platinum) (100-240 v ac, 50/60 hz, 12 a-6.5 a)
+  - field: memory.dimm_slots
+    value: 24
+    status: unverified
+    method: llm
+    source: doc
+    page: 1
+    quote: "System Memory \nVolatile \nUp to 12 \nper CPU \nCPU<2:1>_CH<3:0>_D<2:0>\
+      \ \nUp to 32GB per DIMM"
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_module_gib: 32
+    dimm_slots: 24
   form_factor: RACK
   chassis_type: rack
   power:

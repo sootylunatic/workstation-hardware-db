@@ -1,7 +1,7 @@
 {
  "sha256": "f7cb0dbbb4d983f99d13b15806638f176c95e401efccc9b9a8e9467424a09dab",
  "url": "https://www.supermicro.com/manuals/motherboard/X11/MNL-2096.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:2e3f62bd86b3181607173da4",
@@ -13,6 +13,7 @@
   "13:de9b94fa884682ad097867cd",
   "13:f7027e252bd972fc9dc9b787",
   "13:f86e0d267d99d15edbc348d2",
+  "28:861a724700275b53a25a884c",
   "3:580f31738b320114a3e0fe69",
   "3:718072954eda095e6b8a6609"
  ]

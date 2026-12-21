@@ -277,6 +277,15 @@ variants:
     source: doc2
     page: 93
     quote: chipset intel c620 series chipset
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: llm
+    source: doc
+    page: 4
+    quote: Six channel memory up to 768GB 2933MHz DDR4 DDR4 ECC memory with dual CPUs,
+      12 DIMM Slots (6 DIMMs per CPU).
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   memory:
     max_mts: 2933
     max_capacity_gib: 768
@@ -285,6 +294,7 @@ variants:
     supported_module_types:
     - RDIMM
     ecc: true
+    channels_per_cpu: 6
   storage:
   - label: SATA
     kind: sata

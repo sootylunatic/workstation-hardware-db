@@ -181,6 +181,23 @@ variants:
     value: sha256:316e7874148fa577
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C741
+    status: unverified
+    method: llm
+    source: doc
+    page: 15
+    quote: Intel C741
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: llm
+    source: doc
+    page: 33
+    quote: The motherboard also has eight channels and eight memory slots that each
+      contain 64 GB of memory.
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon Scalable Gen5
     pcie_gen: 5
@@ -191,6 +208,7 @@ variants:
     ecc: true
     dimm_slots: 8
     supported_module_types: *id001
+    channels_per_cpu: 8
   storage:
   - label: M.2
     kind: m2
@@ -207,6 +225,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4677
+  chipset: Intel C741
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
   [''SLOT4'', ''SLOT6'', ''SLOT7'']. From the CPU vendor''s family specification:

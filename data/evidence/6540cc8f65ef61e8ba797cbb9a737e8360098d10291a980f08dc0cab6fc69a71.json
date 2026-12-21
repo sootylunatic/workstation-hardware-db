@@ -1,7 +1,7 @@
 {
  "sha256": "6540cc8f65ef61e8ba797cbb9a737e8360098d10291a980f08dc0cab6fc69a71",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/PRIME_H370M-PLUS/E13887_PRIME_H370M-PLUS_UM_WEB.PDF",
- "verified_at": "2026-12-20T17:45:53+00:00",
+ "verified_at": "2026-12-21T15:03:53+00:00",
  "original_verified": true,
  "quotes": [
   "12:7099ce6a5691f266c5c879ed",
@@ -13,6 +13,7 @@
   "6:5e598a8752319073d7dbdd0f",
   "6:6318eafc7e08ec7c523010e9",
   "6:718072954eda095e6b8a6609",
+  "6:79fc393b60e764b13d9a81b6",
   "6:84adee819bafbe166b7eb27a"
  ]
 }

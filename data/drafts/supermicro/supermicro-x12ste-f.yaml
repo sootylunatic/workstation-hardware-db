@@ -162,6 +162,16 @@ variants:
     value: sha256:4d171acb891c8b3e
     status: unverified
     method: parser
+  - field: chipset
+    value: Intel C256
+    status: unverified
+    method: llm
+    source: doc
+    page: 13
+    quote: 'Chipset
+
+      • Intel C256'
+    note: 'machine-found (qwen4, check of 2026-12-20): fills an empty field; not reviewed'
   cpu_support:
   - family: Xeon E-2300
     pcie_gen: 4
@@ -190,6 +200,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 332.3 x 116.99 mm (board L x W)
   socket: LGA1200
+  chipset: Intel C256
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
   Not reviewed. Patterns: expansion-block. Not recorded: largest module: ''dimm size
   • 4 gb, 8 gb, 16 gb'' (p.13) contradicts 128 GiB in 4 DIMM slots. From the CPU vendor''s
