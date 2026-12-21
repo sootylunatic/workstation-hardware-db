@@ -21,7 +21,7 @@ sources:
   fetched_at: '2026-12-06T02:05:35+00:00'
 variants:
 - id: dell-poweredge-500
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -61,6 +61,13 @@ variants:
     page: 12
     quote: height 43.7 cm (17.2 inches) width 20.3 cm (8 inches) depth 44.5 cm (17.5
       inches)
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''the correct holes in the socket. because the
+      system uses a zif micro-processor socket, there is no need to use force (which
+      could bend the pins if the'' (p.44) and no sign of a second CPU in the document'
   - field: memory.max_capacity_gib
     value: 2
     status: source_supported
@@ -96,7 +103,7 @@ variants:
   power:
     max_psu_w: 330
   dimensions_mm: 437 x 203 x 445 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM) MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-500_user%27s%20guide4_en-us.pdf.'

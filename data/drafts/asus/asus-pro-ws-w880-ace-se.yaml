@@ -127,21 +127,27 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x4 mode)**
+    quote: 'intel® w880 chipset**
+
+      1 x pcie 4.0 x16 slot (supports x4 mode)**'
   - field: slots.PCIE3.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x4 mode)**
+    quote: 'intel® w880 chipset**
+
+      1 x pcie 4.0 x16 slot (supports x4 mode)**'
   - field: slots.PCIE3.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x4 mode)**
+    quote: 'intel® w880 chipset**
+
+      1 x pcie 4.0 x16 slot (supports x4 mode)**'
   - field: slots.PCIE3.upstream_type
     value: chipset
     status: source_supported
@@ -560,7 +566,7 @@ variants:
     count: 2
     location: rear
   socket: LGA1851
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports, dell-spec-table. From the CPU vendor''s
   family specification: ECC (yes) from the chipset (Intel W880); socket (LGA1851)
   from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source

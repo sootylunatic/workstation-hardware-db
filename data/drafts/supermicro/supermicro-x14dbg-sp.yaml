@@ -200,7 +200,7 @@ variants:
     pcie_lanes: 2
     notes: auto-draft; label is generic, count not stated
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. From the CPU vendor''s family specification: memory channels
-  per CPU (8) from the CPU family. Slot labels PCIE1..n are DERIVED (document order);
-  the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. From the CPU vendor''s family specification:
+  memory channels per CPU (8) from the CPU family. Slot labels PCIE1..n are DERIVED
+  (document order); the source lists slot groups without labels'

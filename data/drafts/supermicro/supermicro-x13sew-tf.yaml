@@ -124,12 +124,13 @@ variants:
     page: 50
     quote: one m.2 slot
   - field: storage.SATA3.count
-    value: 8
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 15
-    quote: eight sata 3.0 ports
+    quote: • eight sata 3.0 ports (with raid 0, 1, 5, and 10) in slimline sas x8 •
+      two sata 3.0 ports
   - field: socket
     value: LGA4677
     status: source_supported
@@ -162,12 +163,12 @@ variants:
     notes: auto-draft; label is generic
   - label: SATA3
     kind: sata
-    count: 8
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: socket (LGA4677) from the
-  CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: socket
+  (LGA4677) from the CPU family'

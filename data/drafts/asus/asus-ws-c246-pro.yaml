@@ -13,9 +13,217 @@ sources:
 variants:
 - id: ws-c246-pro
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIEX1_1
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: 1
+    upstream_type: chipset
+  - label: PCIEX1_2
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: 1
+    upstream_type: chipset
+  - label: PCIEX16_1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIEX16_2
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIEX16_3
+    generation: 3
+    electrical_lanes_max: 4
+    physical_width: 16
+    upstream_type: chipset
+  - label: PCIEX16_4
+    generation: 3
+    electrical_lanes_max: 4
+    physical_width: 16
+    upstream_type: chipset
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIEX1_1
+    - slot: PCIEX1_2
+    - slot: PCIEX16_1
+    - slot: PCIEX16_2
+    - slot: PCIEX16_3
+    - slot: PCIEX16_4
+    notes: "p.9: pciex16_1: pci-e x16 slot, x16 / x8 gen3 link, from cpu | p.65: configuration\
+      \ options: [disabled] [enabled]\n•\nsata6g_5 and sata6g_6 is only available\
+      \ when pciex16_4 & sata5/6/7/8\nconfiguration is set to [pciex16_4 x2 mode &\
+      \ sata5/6]. | p.66: configuration options: [disabled] [enabled]\npciex16_4 &\
+      \ sata5/6/7/8 configuration\n[pciex16_4 x2 mode & sata5/6]\n\aenable sata port\
+      \ 5 and port 6."
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.PCIEX1_1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_1.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_1.physical_width
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_1.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_2: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_2.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_2: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_2.physical_width
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_2: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_2.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_2: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX16_1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 / x8 gen3 link, from cpu'
+  - field: slots.PCIEX16_1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 / x8 gen3 link, from cpu'
+  - field: slots.PCIEX16_1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 / x8 gen3 link, from cpu'
+  - field: slots.PCIEX16_1.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 / x8 gen3 link, from cpu'
+  - field: slots.PCIEX16_2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_2: \apci-e x16 slot, x8 gen3 link"
+  - field: slots.PCIEX16_2.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_2: \apci-e x16 slot, x8 gen3 link"
+  - field: slots.PCIEX16_2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_2: \apci-e x16 slot, x8 gen3 link"
+  - field: slots.PCIEX16_3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_3.electrical_lanes_max
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_3.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_4.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_4: \apci-e x16 slot, x4 gen3 link, from pch"
+  - field: slots.PCIEX16_4.electrical_lanes_max
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_4: \apci-e x16 slot, x4 gen3 link, from pch"
+  - field: slots.PCIEX16_4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_4: \apci-e x16 slot, x4 gen3 link, from pch"
+  - field: slots.PCIEX16_4.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: "pciex16_4: \apci-e x16 slot, x4 gen3 link, from pch"
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -95,6 +303,10 @@ variants:
     source: doc
     page: 9
     quote: lga1151 socket
+  - field: topologies.all-slots
+    value: sha256:aacbc68c17c28683
+    status: unverified
+    method: parser
   memory:
     type: DDR4
     max_mts: 2666
@@ -113,7 +325,5 @@ variants:
   form_factor: ATX
   chipset: Intel C246
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. Not recorded: nonstandard memory speed 8533 on p.63 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-link, dell-spec-table'

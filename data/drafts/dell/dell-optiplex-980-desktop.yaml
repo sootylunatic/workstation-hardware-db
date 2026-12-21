@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:24:31+00:00'
 variants:
 - id: dell-optiplex-980-desktop
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -44,6 +44,12 @@ variants:
     source: doc
     page: 4
     quote: maximum memory 16 gb
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''boot, inspect the cpu socket for damage.''
+      (p.23) and no sign of a second CPU in the document'
   - field: power.max_psu_w
     value: 255
     status: source_supported
@@ -86,6 +92,6 @@ variants:
   chassis_type: desktop
   dimensions_mm: 397 x 109 x 348 mm (H x W x D)
   chipset: Intel Q57
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-cases, dell-spec-table'

@@ -1,7 +1,7 @@
 {
  "sha256": "6f467096dc7443c5c6e032bb5884ffa28662b4aa509840d1a4bfed5ec40d48cf",
  "url": "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE%20MS34-CP0%20(Rev.%201.x)_datasheet.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:1c2cc04b8cc71bc6b742c8f7",
@@ -10,12 +10,14 @@
   "1:45177fa16ca63d7962626ee8",
   "1:54c3687f0fb3db87ba20e479",
   "1:78bf6a7d9f8c5f37d63904df",
-  "1:89ace3c4ee1a19669a197ec9",
   "1:94be22abd27a8faaa97f0163",
+  "1:94d63b0afaa9689327570d13",
   "1:96d46107309d377a98b17732",
   "1:aa8d76d7751b42dc75845c46",
   "1:b55223e5b25146576ca2ed5c",
+  "1:c4753891bb36932903926c6f",
   "1:d8b82838da80f5d0c5f5b7ed",
+  "1:f238dc3b50a5ae92d93f9a76",
   "1:f27f46320067aa8f92d7daa7"
  ]
 }

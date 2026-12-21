@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-15T17:50:38+00:00'
 variants:
 - id: g383-r80-aap1
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -31,12 +31,12 @@ variants:
     page: 32
     quote: 1 mcio connector
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 73
-    quote: dual processor
+    page: 11
+    quote: 4 x socket sh5
   - field: power.max_psu_w
     value: 3000
     status: source_supported
@@ -57,6 +57,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 3000
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: '
+  unknown. Patterns: . Notes: socket count 2 (''dual processor'', p.73) replaced:
+  the document states 4'

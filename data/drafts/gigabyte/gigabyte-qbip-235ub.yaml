@@ -94,6 +94,14 @@ variants:
     source: doc
     page: 1
     quote: onboard tpm 2.0 security chip
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2280 m.2 m-key (pcie gen4x4, sata 6gb/s)
+    note: 'officially none: the document''s own list'
   - field: cpu_options.Core Ultra 5 235U
     value: true
     status: source_supported
@@ -293,6 +301,8 @@ variants:
     notes: auto-draft
   dimensions_mm: 146 x 101.7 mm (board L x W)
   tpm: TPM 2.0
+  field_states:
+    slots: none
   cpu_options:
   - label: Core Ultra 5 235U
     name: Core Ultra 5 235U
@@ -327,6 +337,5 @@ variants:
     count: 4
     standard: USB 3.2 Gen 2x1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

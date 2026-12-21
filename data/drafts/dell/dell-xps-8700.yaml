@@ -41,6 +41,6 @@ variants:
     type: DDR3
     max_mts: 1600
   chipset: Intel Z87
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

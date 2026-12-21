@@ -387,6 +387,8 @@
       [t("lifecycle"), joinNz([p.release_year, p.lifecycle_status && p.lifecycle_status !== "unknown" ? t("lc_" + p.lifecycle_status) : null])],
       ...(v.notes ? [[t("spec_notes"), v.notes]] : []),
       [t("missing"), miss.length ? miss.map((g) => t("grp_" + g)).join(", ") : t("complete")],
+      // fields this product cannot have (export: derived.not_applicable = {field: reason}); never counted as missing
+      [t("not_applicable"), Object.values((r.entry.derived[r.variant] || {}).not_applicable || {}).map((w) => t("na_" + w)).join(", ") || null],
     ];
   }
   function panel(key) {

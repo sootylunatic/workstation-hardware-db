@@ -62,11 +62,13 @@ variants:
     quote: memory module (sodimm, ddr4-2400)
   - field: storage.SATA.count
     value: 10
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 111
     quote: 10 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -91,10 +93,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 10
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

@@ -37,6 +37,13 @@ variants:
     source: doc
     page: 1
     quote: 1 x so-dimm, ddr3l 1866 mhz, supports up to 8gb
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: ddr3l
   - field: memory.supported_module_types
     value: &id001
     - SODIMM
@@ -45,6 +52,28 @@ variants:
     source: doc
     page: 1
     quote: 1 x so-dimm, ddr3l 1866 mhz, supports up to 8gb
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 12 to 24 v dc, 2-pin terminal block
+  - field: power.psu_type
+    value: DC input 12-24 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 12 to 24 v dc, 2-pin terminal block
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 12 to 24 v dc, 2-pin terminal block
+    note: 'officially none: the document''s own list'
   - field: ports.port hdmi 1_4 supports up to 3840 x 2160 30 hz
     value: true
     status: source_supported
@@ -217,7 +246,13 @@ variants:
     max_mts: 1866
     max_capacity_gib: 8
     dimm_slots: 1
+    type: DDR3
     supported_module_types: *id001
+  power:
+    builtin: false
+    psu_type: DC input 12-24 V
+  field_states:
+    power.max_psu_w: none
   ports:
   - label: port hdmi 1_4 supports up to 3840 x 2160 30 hz
     name: hdmi 1.4, supports up to 3840 x 2160 @ 30 hz
@@ -253,6 +288,6 @@ variants:
     name: Atom X5-E3940
   - label: Atom X7-E3950
     name: Atom X7-E3950
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, asus-techspec-ports'

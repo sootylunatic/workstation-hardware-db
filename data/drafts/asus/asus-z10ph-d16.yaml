@@ -137,7 +137,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type
   (RDIMM)'

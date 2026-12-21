@@ -1,7 +1,7 @@
 {
  "sha256": "65a6827a6af84017308270a18c9fa9aab944f65d4396769a838bfda0e0312a4d",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/EG500-E11-RS4-R/Datasheet/DataSheet_EG500-E11-RS4-R_NVIDIA_L4_V1.pdf",
- "verified_at": "2026-12-14T12:52:53+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "1:10a95d4ce03f771fd13603f5",
@@ -12,6 +12,7 @@
   "2:0e4eee80a606a265aff15aae",
   "2:130f6e013d87cc9ac2f124da",
   "2:2360d28aaf9e451cb6f91c69",
+  "2:2802c3cfb2c7f084d9ce1f9d",
   "2:3fcf2d4315081480845b64b9",
   "2:7bff48bd6c6ca9315a49c374",
   "2:bb705af245f160754577a06e",

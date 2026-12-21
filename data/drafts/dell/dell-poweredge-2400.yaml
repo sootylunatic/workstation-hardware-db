@@ -101,7 +101,7 @@ variants:
     dimm_slots: 4
     supported_module_types: *id001
     ecc: true
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type
   (RDIMM) MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-2400_User%27s%20Guide_en-us.pdf;

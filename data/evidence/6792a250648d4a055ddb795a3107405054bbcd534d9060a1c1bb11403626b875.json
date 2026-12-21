@@ -1,10 +1,9 @@
 {
  "sha256": "6792a250648d4a055ddb795a3107405054bbcd534d9060a1c1bb11403626b875",
  "url": "https://www.supermicro.com/manuals/motherboard/Z170/MNL-1828.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
-  "101:04f34c1d8ae8c59877840e81",
   "10:718072954eda095e6b8a6609",
   "16:02f23cee7fd1cc6b964ebd5f",
   "16:2707f3b6f547ed4681994fda",
@@ -22,6 +21,7 @@
   "22:c29034fef4b7cb646010f180",
   "22:c757960543c181092f86ce0a",
   "22:fe85af72dd88a27491a1bdf6",
+  "23:28955f690a96cfab8f452531",
   "36:0d76f7962a782d39e8af0111",
   "52:1628938c40244269b35648cc"
  ]

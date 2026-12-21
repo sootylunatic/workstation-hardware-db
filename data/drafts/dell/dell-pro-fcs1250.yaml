@@ -144,12 +144,12 @@ variants:
     note: 'derived from the chipset: the document names Intel W880 (''chipset intel
       w880'', p.18); the chipset vendor states ECC memory support'
   - field: storage.SATA3.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 21
-    quote: one sata 3.0 slot
+    quote: one sata 3.0 slot for a 3.5-inch hard drive ● one sata 3.0 slot for
   - field: power.max_psu_w
     value: 360
     status: source_supported
@@ -466,7 +466,7 @@ variants:
   storage:
   - label: SATA3
     kind: sata
-    count: 1
+    count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -524,7 +524,7 @@ variants:
     kind: displayport
     count: 3
     standard: DisplayPort 1.4a
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: ECC (yes) from the chipset (Intel W880). Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

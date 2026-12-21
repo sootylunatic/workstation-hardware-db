@@ -202,20 +202,20 @@ variants:
     source: doc
     page: 3
     quote: two m.2 slots
-  - field: storage.SATA.count
+  - field: storage.S-SATA.count
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 63
-    quote: four s-sata ports
+    quote: eight i-sata 3.0 ports (i-sata0 - i-sata7) and four s-sata ports
   - field: storage.SATA3.count
-    value: 12
+    value: 8
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: 12 sata 3.0 ports
+    page: 63
+    quote: eight i-sata 3.0 ports (i-sata0 - i-sata7) and four s-sata ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -251,7 +251,7 @@ variants:
     count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
+  - label: S-SATA
     kind: sata
     count: 4
     protocols:
@@ -259,10 +259,11 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 12
+    count: 8
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT4'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT4'']'

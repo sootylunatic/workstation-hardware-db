@@ -131,7 +131,7 @@ variants:
   chassis_type: rack
   power:
     max_psu_w: 750
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 1067 on p.115 (probable document
   typo); nonstandard memory speed 1067 on p.116 (probable document typo). From the

@@ -246,6 +246,7 @@ variants:
     status: unverified
     method: parser
   chipset: Intel C602
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Slots dropped as belonging to another model:
-  [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'', ''SLOT7'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Slots dropped as belonging
+  to another model: [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'',
+  ''SLOT7'']'

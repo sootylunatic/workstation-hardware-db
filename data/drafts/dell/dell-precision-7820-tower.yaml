@@ -298,7 +298,7 @@ variants:
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 417.9 x 176.5 x 518.3 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-spec-table, precision-slot-list. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels MERGED from 2 documents;
   also: manual https://www.dell.com/support/product-details/en-us/product/precision-7820-workstation/resources/manuals?document=precision-7820-tower-owner-s-manual.

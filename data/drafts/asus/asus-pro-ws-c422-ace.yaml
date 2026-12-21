@@ -26,9 +26,78 @@ sources:
 variants:
 - id: pro-ws-c422-ace
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE3
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
+    - slot: PCIE2
+    - slot: PCIE3
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x16 slots (dual at x16/x16 mode)
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x16 slots (dual at x16/x16 mode)
+  - field: slots.PCIE2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x16 slots (dual at x16/x16 mode)
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x16 slots (dual at x16/x16 mode)
+  - field: slots.PCIE3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slots (max. at x8 mode)*
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slots (max. at x8 mode)*
+  - field: slots.PCIE3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slots (max. at x8 mode)*
   - field: cpu_support.Core X-series
     value: true
     status: source_supported
@@ -126,6 +195,10 @@ variants:
     source: doc
     page: 13
     quote: lga2066 socket
+  - field: topologies.all-slots
+    value: sha256:b5933863a5322052
+    status: unverified
+    method: parser
   - field: memory.max_capacity_gib
     value: 512
     status: source_supported
@@ -157,7 +230,8 @@ variants:
   form_factor: ATX
   chipset: Intel C422
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM) MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c422-ace/techspec/.'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
+  the source lists slot groups without labels MERGED from 2 documents; also: product_page
+  https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c422-ace/techspec/.'

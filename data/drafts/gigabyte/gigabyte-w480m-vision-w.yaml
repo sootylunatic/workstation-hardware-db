@@ -696,7 +696,7 @@ variants:
     kind: audio
     count: 5
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-manual. From the CPU vendor''s family specification:
   ECC (yes) from the chipset (Intel W480). Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

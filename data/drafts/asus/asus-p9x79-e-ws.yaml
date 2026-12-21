@@ -198,12 +198,12 @@ variants:
     page: 11
     quote: ddr3
   - field: memory.max_mts
-    value: 2666
+    value: 2133
     status: source_supported
     method: parser
     source: doc
-    page: 87
-    quote: 2666mhz
+    page: 18
+    quote: 2133/1866/1600 mhz
   - field: memory.max_capacity_gib
     value: 64
     status: source_supported
@@ -225,13 +225,24 @@ variants:
     source: doc
     page: 11
     quote: 8 x dimm
-  - field: storage.SATA.count
-    value: 2
+  - field: storage.SATA2.count
+    value: 4
     status: source_supported
     method: parser
     source: doc
     page: 11
-    quote: 2 x sata 6gb/s ports
+    quote: '2 x sata 6gb/s ports with raid 0 and 1 support - 4 x sata 3gb/s ports
+      with raid 0,1,5 and 10 support marvell® 9230 sata controllers: - 4 x sata 6gb/s
+      ports'
+  - field: storage.SATA3.count
+    value: 6
+    status: source_supported
+    method: parser
+    source: doc
+    page: 11
+    quote: '2 x sata 6gb/s ports with raid 0 and 1 support - 4 x sata 3gb/s ports
+      with raid 0,1,5 and 10 support marvell® 9230 sata controllers: - 4 x sata 6gb/s
+      ports'
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -272,21 +283,27 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR3
-    max_mts: 2666
+    max_mts: 2133
     max_capacity_gib: 64
     ecc: true
     dimm_slots: 8
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
-    count: 2
+    count: 4
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
+  - label: SATA3
+    kind: sata
+    count: 6
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: CEB
   chipset: Intel X79
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 1800
   on p.18 (probable document typo); nonstandard memory speed 2000 on p.18 (probable
   document typo); nonstandard memory speed 2200 on p.18 (probable document typo).

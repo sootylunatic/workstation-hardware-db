@@ -119,13 +119,6 @@ variants:
     source: doc
     page: 1
     quote: 2 x m.2 slots
-  - field: storage.SATA.count
-    value: 12
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 12 x sata 6gb/s ports
   - field: storage.SATA3.count
     value: 12
     status: source_supported
@@ -191,12 +184,6 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 12
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 12
@@ -216,7 +203,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: . Not recorded: memory channels: CPU family has 6, but 16 DIMM
   slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).

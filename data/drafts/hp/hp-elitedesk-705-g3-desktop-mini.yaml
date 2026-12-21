@@ -30,7 +30,8 @@ variants:
     method: llm
     source: doc
     page: 45
-    quote: memory module slots on the system board can be populated with up to two industry-standard memory modules
+    quote: memory module slots on the system board can be populated with up to two
+      industry-standard memory modules
     section: System memory sockets
   - field: ports.Rear RJ-45
     value: true
@@ -127,11 +128,13 @@ variants:
     quote: memory modules (sodimm, ddr4, pc4-17000, 2133-mhz)
   - field: storage.SATA.count
     value: 12
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 131
     quote: 12 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: form_factor
     value: MINI (DESKTOP MINI)
     status: source_supported
@@ -149,10 +152,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 12
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
   ports:

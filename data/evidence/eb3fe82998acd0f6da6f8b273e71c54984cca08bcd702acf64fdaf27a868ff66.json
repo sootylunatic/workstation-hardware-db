@@ -1,7 +1,7 @@
 {
  "sha256": "eb3fe82998acd0f6da6f8b273e71c54984cca08bcd702acf64fdaf27a868ff66",
  "url": "https://download.gigabyte.com/FileList/DataSheet/MD71-HB1_datasheet_v1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "1:05b1814ad853ac15eacd94a7",
@@ -20,7 +20,6 @@
   "1:beb39aae6e56f27390cfce3c",
   "1:ccf42fdd54a103b1b23be5f8",
   "1:e45a8f913dbe8f424a81c316",
-  "1:e65dc81f4540c3a3c3f1d097",
-  "1:eaed543a2ddb352b71eab62a"
+  "1:e65dc81f4540c3a3c3f1d097"
  ]
 }

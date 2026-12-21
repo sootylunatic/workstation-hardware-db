@@ -145,7 +145,7 @@ variants:
   dimensions_mm: 40.5 x 174.3 x 580 mm (H x W x D)
   chipset: Intel C621
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA3647)
-  from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
+  unknown. Patterns: dell-spec-table. From the CPU vendor''s family specification:
+  socket (LGA3647) from the CPU family'

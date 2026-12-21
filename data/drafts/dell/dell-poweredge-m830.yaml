@@ -40,7 +40,7 @@ variants:
   memory:
     max_module_gib: 32
   form_factor: BLADE
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (BLADE) from
   the model name'

@@ -226,13 +226,26 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''registered memory;
       max. 64gb, ddr3 2133(o.c.)/'', p.13); RDIMM modules carry ECC (module-type source)'
-  - field: storage.SATA.count
-    value: 2
+  - field: storage.SATA2.count
+    value: 8
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: 2 x sata 6gb/s ports
+    quote: '2 x sata 6gb/s ports with raid 0,1,5 and 10 support (for windows only)
+      (ahci) - 4 x sata 3gb/s ports with raid 0,1,5 and 10 support (for windows only)
+      (ahci) - 4 x sata 3gb/s ports with raid 0,1,5 and 10 support (for windows only)
+      (scu) marvell® 9230 sata controller: - 4 x sata 6gb/s ports'
+  - field: storage.SATA3.count
+    value: 6
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: '2 x sata 6gb/s ports with raid 0,1,5 and 10 support (for windows only)
+      (ahci) - 4 x sata 3gb/s ports with raid 0,1,5 and 10 support (for windows only)
+      (ahci) - 4 x sata 3gb/s ports with raid 0,1,5 and 10 support (for windows only)
+      (scu) marvell® 9230 sata controller: - 4 x sata 6gb/s ports'
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -269,15 +282,21 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
-    count: 2
+    count: 8
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
+  - label: SATA3
+    kind: sata
+    count: 6
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel C602
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2000
   on p.78 (probable document typo); nonstandard memory speed 2000 on p.80 (probable
   document typo). From the CPU vendor''s family specification: ECC from the module

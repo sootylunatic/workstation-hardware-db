@@ -402,7 +402,7 @@ variants:
     count: 1
     location: rear
   socket: LGA7529
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: ports, server-slot-list. From the CPU vendor''s family specification:
   memory channels per CPU (12) from the CPU family; ECC from the module type (RDIMM);
   socket (LGA7529) from the CPU family. Slot labels PCIE1..n are DERIVED (document

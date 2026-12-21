@@ -170,6 +170,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: nonstandard memory speed 2999 on p.16 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: nonstandard memory speed 2999
+  on p.16 (probable document typo)'

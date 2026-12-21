@@ -170,12 +170,12 @@ variants:
 
       rdimm'
   - field: memory.max_capacity_gib
-    value: 384
+    value: 1536
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: up to 384gb
+    quote: up to 384gb of rdimm, 768gb of lrdimm, or 1.5tb
   - field: memory.dimm_slots
     value: 6
     status: source_supported
@@ -230,7 +230,7 @@ variants:
     type: DDR4
     max_mts: 2933
     ecc: true
-    max_capacity_gib: 384
+    max_capacity_gib: 1536
     dimm_slots: 6
     max_module_gib: 256
     supported_module_types: *id001
@@ -242,6 +242,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: socket (LGA3647)
-  from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  socket (LGA3647) from the CPU family'

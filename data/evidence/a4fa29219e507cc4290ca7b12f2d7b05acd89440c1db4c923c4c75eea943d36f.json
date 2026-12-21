@@ -1,7 +1,7 @@
 {
  "sha256": "a4fa29219e507cc4290ca7b12f2d7b05acd89440c1db4c923c4c75eea943d36f",
  "url": "https://www.supermicro.com/manuals/motherboard/Z270/MNL-1917.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "10:718072954eda095e6b8a6609",
@@ -9,7 +9,6 @@
   "20:21efd051804941a27ba7d359",
   "20:376173bc310b505df064f906",
   "20:48225211e1d62eba5df56f4a",
-  "20:5c9ffe051469d8039c3ef4e4",
   "20:78bf6a7d9f8c5f37d63904df",
   "20:79ac08867af3b1991e3b93cc",
   "20:7efde5d12b55388f9d34cb10",
@@ -23,6 +22,7 @@
   "26:f9ee03c4007aeb7fd2dc4969",
   "40:089f7c0bb76fd6363c545fa3",
   "40:0d76f7962a782d39e8af0111",
-  "40:2e3f62bd86b3181607173da4"
+  "40:2e3f62bd86b3181607173da4",
+  "68:77cff9fd9bcfc440ae4c7b4c"
  ]
 }

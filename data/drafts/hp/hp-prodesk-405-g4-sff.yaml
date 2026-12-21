@@ -133,12 +133,22 @@ variants:
     page: 14
     quote: memory modules (udimm, pc4-2666, necc)
   - field: storage.SATA.count
-    value: 12
+    value: 3
     status: source_supported
+    method: llm
+    source: doc
+    page: 41
+    quote: labeled sata0. ● connect an optical drive to one of the light-blue sata
+      connectors on the system board (labeled sata1 and sata2)
+  - field: storage.SATA.count
+    value: 12
+    status: rejected
     method: parser
     source: doc
     page: 142
     quote: 12 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -178,7 +188,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 12
+    count: 3
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

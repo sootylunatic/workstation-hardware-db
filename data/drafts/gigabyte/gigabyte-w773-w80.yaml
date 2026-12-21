@@ -449,7 +449,7 @@ variants:
     count: 1
     location: rear
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: dell-spec-table, ports. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

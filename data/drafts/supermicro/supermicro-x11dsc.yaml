@@ -145,12 +145,12 @@ variants:
     page: 3
     quote: 2933mhz
   - field: memory.max_capacity_gib
-    value: 5120
+    value: 4096
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: up to 5 tb
+    page: 13
+    quote: up to 4tb
   - field: memory.channels_per_cpu
     value: 6
     status: source_supported
@@ -316,7 +316,7 @@ variants:
   memory:
     type: DDR4
     max_mts: 2933
-    max_capacity_gib: 5120
+    max_capacity_gib: 4096
     channels_per_cpu: 6
     dimm_slots: 16
     max_module_gib: 512
@@ -343,13 +343,13 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
-  module type (RDIMM); socket (LGA3647) from the CPU family MERGED from 2 documents;
-  also: manual https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf. CONFLICTS
-  (first document kept, all claims on record): memory.max_capacity_gib: 5120 here,
-  6144 in https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf | memory.dimm_slots:
-  16 here, 24 in https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family MERGED from
+  2 documents; also: manual https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf.
+  CONFLICTS (first document kept, all claims on record): memory.max_capacity_gib:
+  4096 here, 6144 in https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf
+  | memory.dimm_slots: 16 here, 24 in https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf
   | memory.max_module_gib: 512 here, 256 in https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf
   | TOPOLOGY: https://www.supermicro.com/manuals/motherboard/C620/MNL-2073.pdf lists
   a different slot table - topology withheld until reviewed.'

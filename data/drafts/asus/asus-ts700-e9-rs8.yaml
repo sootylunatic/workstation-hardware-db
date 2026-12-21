@@ -201,12 +201,12 @@ variants:
     page: 2
     quote: 6-channel per cpu
   - field: memory.max_capacity_gib
-    value: 768
+    value: 1536
     status: source_supported
     method: parser
     source: doc
     page: 2
-    quote: up to 768gb
+    quote: up to 768gb rdimm/maximum up to 768gb lrdimm/maximum up to 1536gb
   - field: memory.dimm_slots
     value: 12
     status: source_supported
@@ -288,7 +288,7 @@ variants:
   memory:
     type: DDR4
     channels_per_cpu: 6
-    max_capacity_gib: 768
+    max_capacity_gib: 1536
     dimm_slots: 12
     supported_module_types: *id001
     ecc: true
@@ -304,7 +304,7 @@ variants:
   form_factor: 5U
   dimensions_mm: 455 x 217.5 x 545 mm (as stated, axis order not given)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'

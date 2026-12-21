@@ -32,6 +32,6 @@ variants:
     quote: height 42.7 cm (16.8 inches) width 19.1 cm (7.5 inches) depth 45.0 cm (17.7
       inches) weight (maximum configuration) 12.7 kg (28 lb)
   dimensions_mm: 427 x 191 x 450 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

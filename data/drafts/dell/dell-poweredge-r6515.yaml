@@ -37,7 +37,7 @@ sources:
   fetched_at: '2026-12-06T04:21:48+00:00'
 variants:
 - id: dell-poweredge-r6515
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -126,12 +126,12 @@ variants:
     page: 10
     quote: front view of 10 x 2.5-inch drive system
   - field: cpu_socket_count
-    value: 2
+    value: 1
     status: source_supported
     method: parser
     source: doc
-    page: 49
-    quote: dual processor
+    page: 8
+    quote: 'server that supports: ● one amd epyc 7002 and 7003 series processor'
   - field: power.max_psu_w
     value: 700
     status: source_supported
@@ -211,8 +211,9 @@ variants:
   form_factor: RACK
   chassis_type: rack
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: ECC from the module type
+  Patterns: . Notes: socket count 2 (''dual processor'', p.49) replaced: the document
+  states 1. From the CPU vendor''s family specification: ECC from the module type
   (RDIMM); form factor (RACK) from the model name; socket (SP3) from the CPU family
   MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_server_int/esuprt_server_int_poweredge/poweredge-r6515_Reference-Guide_en-us.pdf.'

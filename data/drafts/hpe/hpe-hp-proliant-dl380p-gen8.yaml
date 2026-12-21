@@ -118,12 +118,21 @@ variants:
     page: 4
     quote: 4 channels per processor
   - field: memory.max_capacity_gib
-    value: 32
+    value: 768
     status: source_supported
+    method: llm
+    source: doc
+    page: 4
+    quote: maximum capacity (lrdimm) 768gb
+  - field: memory.max_capacity_gib
+    value: 32
+    status: rejected
     method: parser
     source: doc
     page: 58
     quote: up to 32gb
+    note: The earlier quote is not the maximum of the server (one module, one processor
+      or a smaller configuration).
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -187,7 +196,7 @@ variants:
     dimm_slots: 24
     max_mts: 1866
     channels_per_cpu: 4
-    max_capacity_gib: 32
+    max_capacity_gib: 768
     supported_module_types: *id001
     ecc: true
     max_module_gib: 32

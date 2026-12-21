@@ -98,6 +98,6 @@ variants:
   socket: AM4
   form_factor: MINI-ITX
   chassis_type: mini
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/csm/prime-a320i-k-csm/techspec/.'

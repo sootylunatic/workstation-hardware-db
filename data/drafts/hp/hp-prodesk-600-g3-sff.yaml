@@ -158,12 +158,22 @@ variants:
     page: 34
     quote: up to 64 gb
   - field: storage.SATA.count
-    value: 15
+    value: 2
     status: source_supported
+    method: llm
+    source: doc
+    page: 43
+    quote: labeled sata0. ● connect an optical drive to the light blue sata connector
+      on the system board labeled sata1
+  - field: storage.SATA.count
+    value: 15
+    status: rejected
     method: parser
     source: doc
     page: 149
     quote: 15 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -202,7 +212,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 15
+    count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

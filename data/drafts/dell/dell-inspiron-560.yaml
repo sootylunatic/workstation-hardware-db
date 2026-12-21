@@ -15,14 +15,9 @@ sources:
   source_type: manual
   sha256: bcbedc68726ea495c75fec48b727127f1967575deda9cb7891479bd0037a2362
   fetched_at: '2026-12-05T20:04:12+00:00'
-- id: doc3
-  url: https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-560_reference%20guide_en-us.pdf
-  source_type: manual
-  sha256: 8ef69605ab9c2cff4aece7e0ab73ae155e88efbe6d85096e70da5f79767b1809
-  fetched_at: '2026-12-05T20:03:45+00:00'
 variants:
 - id: dell-inspiron-560
-  cpu_socket_count: 1
+  cpu_socket_count: null
   slots: []
   topologies: []
   claims:
@@ -96,13 +91,6 @@ variants:
     quote: 'height 375.92 mm (14.80 inches) width 176.02 mm (6.93 inches) depth 442.98
       mm (17.44 inches) weight (starting at) 7.9 kg (17.4 lb) computer environment
       temperature range: operating 10°c to 35°c (50°f to 95°f)'
-  - field: cpu_socket_count
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc3
-    page: 342
-    quote: single processor
   memory:
     type: DDR3
     dimm_slots: 4
@@ -111,7 +99,6 @@ variants:
     max_psu_w: 300
   dimensions_mm: 375.92 x 176.02 x 442.98 mm (H x W x D)
   chipset: Intel G43
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-560_user%27s%20guide_en-us.pdf;
-  manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-560_reference%20guide_en-us.pdf.'
+  Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-560_user%27s%20guide_en-us.pdf.'

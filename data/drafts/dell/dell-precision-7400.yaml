@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-06T07:11:34+00:00'
 variants:
 - id: dell-precision-7400
-  cpu_socket_count: 1
+  cpu_socket_count: 2
   slots:
   - label: PCIE1
     generation: 2
@@ -85,27 +85,19 @@ variants:
     source: doc
     page: 172
     quote: ecc ddr2
-  - field: memory.channels_per_cpu
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: quad-channel
   - field: cpu_socket_count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 39
-    quote: single cpu
+    page: 28
+    quote: secondary processor connector
   - field: topologies.all-slots
-    value: sha256:c1122edea09a4070
+    value: sha256:7adabe40887ea921
     status: unverified
     method: parser
   memory:
     ecc: true
-    channels_per_cpu: 4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

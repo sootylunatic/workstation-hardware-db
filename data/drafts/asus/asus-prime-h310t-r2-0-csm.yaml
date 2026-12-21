@@ -84,7 +84,7 @@ variants:
     supported_module_types: *id001
   chipset: Intel H310
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: nonstandard memory speed 3700 on p.18 (probable
   document typo) MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-h310t-r2-0-csm/techspec/.'

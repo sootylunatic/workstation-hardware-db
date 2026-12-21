@@ -34,6 +34,6 @@ variants:
     max_psu_w: 600
   form_factor: 2U RACK
   chassis_type: rack
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
+  unknown. Patterns: '

@@ -45,13 +45,6 @@ variants:
     source: doc
     page: 23
     quote: 3200 mt/s
-  - field: memory.max_capacity_gib
-    value: 256
-    status: source_supported
-    method: parser
-    source: doc
-    page: 23
-    quote: up to 256 gb
   - field: memory.dimm_slots
     value: 16
     status: source_supported
@@ -265,7 +258,6 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
-    max_capacity_gib: 256
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
@@ -308,7 +300,7 @@ variants:
     standard: USB 2.0
     location: rear
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: tables-ports. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM); form factor (TOWER) from the model name'

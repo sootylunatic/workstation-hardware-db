@@ -1,11 +1,12 @@
 {
  "sha256": "4437476c1121e4d05d8c7f2915c52bf46af704fd3979fd83870f2b621fe905ac",
  "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-2144.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "10:474fce768ca81da5b7df7d90",
   "10:d3612d4ad33256f6af3c2722",
+  "12:5222ca46350649603e6b3fec",
   "14:b91356b3abf171cc5128e2bf",
   "35:1e2ded1957c9bf0f803747a3",
   "35:aef3480f07c1d010373df097",

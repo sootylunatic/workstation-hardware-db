@@ -105,6 +105,6 @@ variants:
   power:
     max_psu_w: 1023
   chipset: Intel C600
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-r7610_reference%20guide_en-us.pdf.'

@@ -286,6 +286,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 244 x 244 mm (board L x W)
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: asrock-long, asrock-table. From the CPU vendor''s family specification:
-  memory channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. Patterns: asrock-long, asrock-table. From the CPU vendor''s family
+  specification: memory channels per CPU (8) from the CPU family; ECC from the module
+  type (RDIMM)'

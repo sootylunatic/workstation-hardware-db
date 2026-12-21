@@ -155,7 +155,7 @@ variants:
     max_gpu_count: 3
     notes: 'vendor statement: ''support up to three dw/fl/fh x16 gpu aocs'''
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: socket (LGA4189) from the
-  CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: socket
+  (LGA4189) from the CPU family'

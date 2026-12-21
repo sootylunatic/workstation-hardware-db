@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T16:09:00+00:00'
 variants:
 - id: x10qbl-ct
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -154,7 +154,7 @@ variants:
     method: parser
     source: doc
     page: 15
-    quote: up to 2 tb
+    quote: up to 2 tb of load reduced (lrdimm) or up to 1 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -186,14 +186,14 @@ variants:
     page: 15
     quote: two (2) sata 3.0 ports
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 11
-    quote: cpu2 slot2 pci-e 3.0 x8
+    page: 3
+    quote: motherboard supports four intel e7-4800 v4 (socket r1) series processors
   - field: topologies.all-slots
-    value: sha256:76941946c2a351e0
+    value: sha256:da1b2acd45e625de
     status: unverified
     method: parser
   memory:
@@ -210,5 +210,7 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'']. Notes: socket count 2 (''cpu2 slot2 pci-e 3.0 x8'', p.11) replaced:
+  the document states 4'

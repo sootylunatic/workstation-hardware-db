@@ -289,12 +289,22 @@ variants:
     page: 4
     quote: four ddr5 udimm / cudimm slots, dual-channel capable
   - field: storage.M.2.count
-    value: 1
+    value: 3
     status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: 2 onboard M.2 PCIe® 4.0 slots, supports M.2 PCIe® 4.0 SSD • 1 onboard M.2
+      PCIe® 5.0 slot
+    section: M.2 Slots
+  - field: storage.M.2.count
+    value: 1
+    status: rejected
     method: parser
     source: doc
     page: 6
     quote: one m.2 slot
+    note: The earlier quote counts the separate WLAN slot.
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -2083,7 +2093,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 3
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   gpu:

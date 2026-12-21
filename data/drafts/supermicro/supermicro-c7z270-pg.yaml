@@ -173,13 +173,6 @@ variants:
     source: doc
     page: 10
     quote: ddr4
-  - field: memory.max_mts
-    value: 3600
-    status: source_supported
-    method: parser
-    source: doc
-    page: 20
-    quote: 3600mhz
   - field: memory.max_capacity_gib
     value: 64
     status: source_supported
@@ -187,6 +180,13 @@ variants:
     source: doc
     page: 20
     quote: up to 64gb
+  - field: memory.max_mts
+    value: 3600
+    status: source_supported
+    method: parser
+    source: doc
+    page: 68
+    quote: 3600 mhz
   - field: memory.ecc
     value: true
     status: source_supported
@@ -276,8 +276,8 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    max_mts: 3600
     max_capacity_gib: 64
+    max_mts: 3600
     ecc: true
     channels_per_cpu: 2
     dimm_slots: 4
@@ -298,7 +298,7 @@ variants:
   dimensions_mm: 243.84 x 304.8 mm (board L x W)
   chipset: Intel Z270
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 1867
-  on p.91 (probable document typo); nonstandard memory speed 2200 on p.91 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory
+  speed 1867 on p.91 (probable document typo); nonstandard memory speed 2200 on p.91
+  (probable document typo)'

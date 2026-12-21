@@ -22,9 +22,10 @@ variants:
     method: llm
     source: doc
     page: 35
-    quote: (ProDesk 400 and 480 models) The memory sockets on the system board can be populated with up to two industry-standard
-      DIMMs. These memory sockets are populated with at least one preinstalled DIMM. To achieve the maximum memory support,
-      you can populate the system board with up to 32-GB of memory
+    quote: (ProDesk 400 and 480 models) The memory sockets on the system board can
+      be populated with up to two industry-standard DIMMs. These memory sockets are
+      populated with at least one preinstalled DIMM. To achieve the maximum memory
+      support, you can populate the system board with up to 32-GB of memory
     section: Manual – model-specific memory
   - field: memory.ecc
     value: false
@@ -65,12 +66,22 @@ variants:
     page: 36
     quote: two dimm sockets
   - field: storage.SATA.count
-    value: 18
+    value: 3
     status: source_supported
+    method: llm
+    source: doc
+    page: 43
+    quote: labeled sata0. ● connect secondary hard drives and optical drives to one
+      of the light blue sata connectors on the system board (labeled sata1 and sata2)
+  - field: storage.SATA.count
+    value: 18
+    status: rejected
     method: parser
     source: doc
     page: 147
     quote: 18 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: form_factor
     value: TOWER (MICROTOWER)
     status: source_supported
@@ -97,7 +108,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 18
+    count: 3
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

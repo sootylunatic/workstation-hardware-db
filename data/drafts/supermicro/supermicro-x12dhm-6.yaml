@@ -128,7 +128,7 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 3
+    page: 13
     quote: up to 8tb
   - field: memory.ecc
     value: true
@@ -197,13 +197,6 @@ variants:
     source: doc
     page: 64
     quote: four nvme connectors
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 65
-    quote: eight i-sata ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -253,12 +246,6 @@ variants:
     protocols:
     - pcie
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
@@ -266,7 +253,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. From the CPU vendor''s family specification: socket (LGA4189)
-  from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. From the CPU vendor''s family specification:
+  socket (LGA4189) from the CPU family. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

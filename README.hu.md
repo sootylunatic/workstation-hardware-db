@@ -24,23 +24,23 @@ rackes munkaállomás munkaállomás marad; a fizikai alakot a ház és a formá
 aktuális számokat az oldal mutatja. Hiányzik egy gép? Nyiss egy **„Új termék”** issue-t.
 
 <!-- coverage:start -->
-Állapot: 2026-12-19.
+Állapot: 2026-12-21.
 
 | Gyártó | Rekord | Lefedettség | Kitöltöttség | Ellenőrizve |
 |---|--:|---|---|---|
-| Dell | 506 | `██░░░░░░░░` 16% | `███░░░░░░░` 26% | `░░░░░░░░░░` 0% |
-| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 23% | `░░░░░░░░░░` 0% |
-| Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
-| Supermicro | 635 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
-| ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
-| GIGABYTE | 819 | `██████████` 100% | `█████░░░░░` 49% | `░░░░░░░░░░` 0% |
-| ASUS | 690 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
-| MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
+| Dell | 502 | `██░░░░░░░░` 20% | `██░░░░░░░░` 25% | `░░░░░░░░░░` 0% |
+| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 21% | `░░░░░░░░░░` 0% |
+| Lenovo | 269 | `██████████` 100% | `████████░░` 82% | `░░░░░░░░░░` 4% |
+| Supermicro | 635 | `██████░░░░` 56% | `█████░░░░░` 50% | `░░░░░░░░░░` 0% |
+| ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 49% | `█░░░░░░░░░` 12% |
+| GIGABYTE | 819 | `██████████` 100% | `██████░░░░` 59% | `░░░░░░░░░░` 0% |
+| ASUS | 691 | `███████░░░` 66% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
+| MSI | 16 | `░░░░░░░░░░` 0% | `█████░░░░░` 53% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |
-| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
-| TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 80% | `░░░░░░░░░░` 0% |
+| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 53% | `░░░░░░░░░░` 0% |
+| TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 75% | `░░░░░░░░░░` 0% |
 
-*Lefedettség*: részletes rekordok a gyártónkénti 50 darabos célhoz mérve. *Kitöltöttség*: a mezőcsoportok (PCIe, memória, CPU, chipset, tárolók; rendszereknél a ház és a tápellátás is) hányadát igazolja a dokumentumban megtalált idézet vagy emberi ellenőrzés. *Ellenőrizve*: a karbantartó által mezőnként ellenőrzött rekordok; a többi automatikus vázlat.
+*Lefedettség*: részletes rekordok a gyártónkénti 50 darabos célhoz mérve. *Kitöltöttség*: a mezőcsoportok (PCIe, memória, CPU, chipset, tárolók; rendszereknél a ház és a tápellátás is) hányadát igazolja a dokumentumban megtalált idézet vagy emberi ellenőrzés; ami egy terméknél eleve nem létezhet (pl. foglalat forrasztott CPU-nál), az nem számít bele. *Ellenőrizve*: a karbantartó által mezőnként ellenőrzött rekordok; a többi automatikus vázlat.
 <!-- coverage:end -->
 
 ## Miért

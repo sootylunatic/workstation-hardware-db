@@ -145,13 +145,6 @@ variants:
     source: doc
     page: 1
     quote: ddr4
-  - field: memory.max_capacity_gib
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 6
-    quote: up to 1 gb
   - field: memory.channels_per_cpu
     value: 2
     status: source_supported
@@ -217,14 +210,13 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    max_capacity_gib: 1
     channels_per_cpu: 2
     supported_module_types: *id001
     ecc: true
   dimensions_mm: 375 x 180 x 304 mm (H x W x D)
   chipset: Intel C236
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: count-table, dell-spec-table. From the CPU vendor''s family specification:
-  ECC (yes) from the chipset (Intel C236). Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. Patterns: count-table, dell-spec-table. From the CPU vendor''s family
+  specification: ECC (yes) from the chipset (Intel C236). Slot labels PCIE1..n are
+  DERIVED (document order); the source lists slot groups without labels'

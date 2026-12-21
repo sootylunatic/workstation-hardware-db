@@ -275,13 +275,6 @@ variants:
     source: doc
     page: 3
     quote: 16 dimms of 256 gb 3ds rdimm/rdimm ddr5 ecc memory. this motherboard features
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 3
-    quote: two sata ports
   - field: storage.SATA3.count
     value: 2
     status: source_supported
@@ -334,12 +327,6 @@ variants:
     max_module_gib: 256
     supported_module_types: *id001
   storage:
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 2
@@ -353,5 +340,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

@@ -22,7 +22,8 @@ variants:
     method: llm
     source: doc
     page: 43
-    quote: The memory sockets on the system board can be populated with up to two industry-standard SODIMMs
+    quote: The memory sockets on the system board can be populated with up to two
+      industry-standard SODIMMs
     section: Manual – Desktop Mini memory
   - field: memory.max_capacity_gib
     value: 16
@@ -30,7 +31,8 @@ variants:
     method: llm
     source: doc
     page: 43
-    quote: maximum memory support, you can populate the system board with up to 16-GB of memory
+    quote: maximum memory support, you can populate the system board with up to 16-GB
+      of memory
     section: Manual – Desktop Mini memory
   - field: memory.type
     value: DDR3
@@ -57,11 +59,13 @@ variants:
       35
   - field: storage.SATA.count
     value: 13
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 165
     quote: 13 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: form_factor
     value: MINI (DESKTOP MINI)
     status: source_supported
@@ -78,10 +82,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 13
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   form_factor: MINI (DESKTOP MINI)
   chassis_type: mini
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

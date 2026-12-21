@@ -178,13 +178,6 @@ variants:
     source: doc
     page: 9
     quote: 8-channel
-  - field: memory.max_mts
-    value: 2400
-    status: source_supported
-    method: parser
-    source: doc
-    page: 74
-    quote: 2400mhz
   - field: memory.dimm_slots
     value: 16
     status: source_supported
@@ -247,12 +240,11 @@ variants:
   memory:
     type: DDR4
     channels_per_cpu: 8
-    max_mts: 2400
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
   form_factor: EEB
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

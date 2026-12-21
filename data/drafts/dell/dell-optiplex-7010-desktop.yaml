@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:08:03+00:00'
 variants:
 - id: dell-optiplex-7010-desktop
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -92,6 +92,13 @@ variants:
     source: doc
     page: 58
     quote: 'maximum memory: optiplex 7010 16 gb'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''insert the processor into the processor socket.
+      ensure the processor is properly seated. the golden triangle mark'' (p.27) and
+      no sign of a second CPU in the document'
   - field: power.max_psu_w
     value: 250
     status: source_supported
@@ -115,7 +122,7 @@ variants:
     quote: desktop 36.00 cm (14.17 inches) 10.20 cm (4.01 inches) 41.00 cm (16.14
       inches)
   - field: topologies.all-slots
-    value: sha256:0dfb57445af6c5fc
+    value: sha256:8444bc0579de5956
     status: unverified
     method: parser
   memory:
@@ -128,6 +135,6 @@ variants:
   form_factor: DESKTOP
   chassis_type: desktop
   dimensions_mm: 360 x 102 x 410 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

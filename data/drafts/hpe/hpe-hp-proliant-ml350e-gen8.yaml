@@ -200,12 +200,21 @@ variants:
     page: 1
     quote: ddr3
   - field: memory.dimm_slots
-    value: 6
+    value: 12
     status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: dimm slots available 12
+  - field: memory.dimm_slots
+    value: 6
+    status: rejected
     method: parser
     source: doc
     page: 1
     quote: 6 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.max_mts
     value: 1600
     status: source_supported
@@ -288,7 +297,7 @@ variants:
     pcie_gen: null
   memory:
     type: DDR3
-    dimm_slots: 6
+    dimm_slots: 12
     max_mts: 1600
     supported_module_types: *id001
     ecc: true

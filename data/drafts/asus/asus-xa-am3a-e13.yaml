@@ -120,7 +120,7 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   dimensions_mm: 447 x 887.4 x 435.95 mm (as stated, axis order not given)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type
   (RDIMM)'

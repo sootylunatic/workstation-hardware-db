@@ -1,7 +1,7 @@
 {
  "sha256": "6ef2c8d662d70a2f82f5e3f8cd73046daac909d010885419846308e884d6486e",
  "url": "https://www.supermicro.com/manuals/motherboard/X299/MNL-2424.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "11:502c98abb56558ab8e6e2ea5",
@@ -24,6 +24,7 @@
   "25:f177318677f1198605db1fa9",
   "3:5dd7da8cc18638371b63d788",
   "3:78bf6a7d9f8c5f37d63904df",
-  "50:8b44608e203fa07c1872e5bc"
+  "50:8b44608e203fa07c1872e5bc",
+  "61:41ab215d76ea783f86e54284"
  ]
 }

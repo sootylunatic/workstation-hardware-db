@@ -178,13 +178,6 @@ variants:
     source: doc
     page: 13
     quote: 1 x m.2 connector
-  - field: storage.SATA.count
-    value: 10
-    status: source_supported
-    method: parser
-    source: doc
-    page: 13
-    quote: 10 x sata 6 gb/s ports
   - field: storage.SATA3.count
     value: 10
     status: source_supported
@@ -243,12 +236,6 @@ variants:
     count: 1
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 10
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 10
@@ -259,6 +246,6 @@ variants:
     max_psu_w: 500
   form_factor: CEB
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

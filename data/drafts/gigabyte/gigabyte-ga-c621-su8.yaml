@@ -642,7 +642,7 @@ variants:
     count: 5
     location: rear
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-manual. Not recorded: memory channels: CPU family has
   6, but 8 DIMM slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer
   channels)'

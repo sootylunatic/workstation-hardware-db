@@ -59,6 +59,13 @@ variants:
     note: 'inferred, derived from the CPU family (Core Gen11): 2 channels per CPU
       (CPU vendor), 4 DIMM slots per CPU = 2 per channel; the board''s channel wiring
       is not stated'
+  - field: storage.M.2.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x m.2 connector for storage
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -127,6 +134,12 @@ variants:
     type: DDR4
     dimm_slots: 4
     channels_per_cpu: 2
+  storage:
+  - label: M.2
+    kind: m2
+    count: 4
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 900
   chipset: Intel Z590
@@ -138,7 +151,7 @@ variants:
     name: Core i9-11900KF
     cores: 8
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, dell-spec-table. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family; socket (LGA1200) from the CPU family'

@@ -20,7 +20,7 @@ sources:
   sha256: 1090cc8e4b65d07a063641f25dd371449e8a0328d753e1de2376e5594c1cdc03
 variants:
 - id: dell-poweredge-m710
-  cpu_socket_count: 1
+  cpu_socket_count: 2
   slots: []
   topologies: []
   claims:
@@ -79,12 +79,12 @@ variants:
       up to 512 gb. single-rank, dual rank, and quad-rank rdimms'', p.171); RDIMM
       modules carry ECC (module-type source)'
   - field: cpu_socket_count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 141
-    quote: single-processor
+    page: 190
+    quote: dual-processor
   - field: power.max_psu_w
     value: 2700
     status: source_supported
@@ -115,7 +115,7 @@ variants:
   power:
     max_psu_w: 2700
   form_factor: BLADE
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type
   (RDIMM); form factor (BLADE) from the model name'

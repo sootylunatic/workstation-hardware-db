@@ -380,6 +380,6 @@ variants:
     name: RJ-45 (10/100/1000) connector system board connectors
     kind: rj45
     count: 1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-connector-counts, dell-spec-table, ports. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

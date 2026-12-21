@@ -135,7 +135,7 @@ variants:
     source: doc
     page: 17
     quote: port for up to 16gb of udimm memory (non-ecc/ddr3
-  - field: storage.SATA.count
+  - field: storage.SATA2.count
     value: 6
     status: source_supported
     method: parser
@@ -176,7 +176,7 @@ variants:
     max_module_gib: 4
     supported_module_types: *id001
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
     count: 6
     protocols:
@@ -184,6 +184,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel Q57
   socket: LGA1156
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, expansion-block. Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, expansion-block. Slot labels PCIE1..n are
+  DERIVED (document order); the source lists slot groups without labels'

@@ -152,6 +152,13 @@ variants:
     source: doc3
     page: 2
     quote: 1600 mhz
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc3
+    page: 2
+    quote: ddr3l
   - field: memory.max_mts
     value: 1600
     status: source_supported
@@ -159,6 +166,13 @@ variants:
     source: doc4
     page: 2
     quote: 1600 mhz
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc4
+    page: 2
+    quote: ddr3l
   memory:
     type: DDR3
     max_mts: 1333
@@ -175,7 +189,7 @@ variants:
     pcie_gen: null
   - family: Opteron 4200
     pcie_gen: null
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type
   (RDIMM); form factor (RACK) from the model name MERGED from 4 documents; also: manual

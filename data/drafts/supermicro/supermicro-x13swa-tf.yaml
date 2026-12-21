@@ -178,12 +178,12 @@ variants:
     page: 3
     quote: eight dimm slots
   - field: memory.max_capacity_gib
-    value: 1024
+    value: 4096
     status: source_supported
     method: parser
     source: doc
     page: 3
-    quote: up to 1 tb
+    quote: up to 1 tb of ecc rdimm and 4 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -191,13 +191,6 @@ variants:
     source: doc
     page: 3
     quote: ecc rdimm
-  - field: memory.max_module_gib
-    value: 256
-    status: source_supported
-    method: parser
-    source: doc
-    page: 14
-    quote: dimm size • up to 256 gb
   - field: memory.supported_module_types
     value: &id001
     - 3DS-RDIMM
@@ -249,9 +242,8 @@ variants:
     type: DDR5
     max_mts: 4800
     dimm_slots: 8
-    max_capacity_gib: 1024
+    max_capacity_gib: 4096
     ecc: true
-    max_module_gib: 256
     supported_module_types: *id001
   storage:
   - label: SATA3
@@ -267,5 +259,6 @@ variants:
     - pcie
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  up to 256 gb'' (p.14) contradicts 4096 GiB in 8 DIMM slots'

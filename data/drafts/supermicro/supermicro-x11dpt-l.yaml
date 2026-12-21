@@ -139,12 +139,13 @@ variants:
       dimm (3ds rdimm), or up to 1tb of load registered dimm (lrdimm), with speeds
       of 2933*/2666/24'', p.12); RDIMM modules carry ECC (module-type source)'
   - field: storage.SATA3.count
-    value: 6
+    value: 8
     status: source_supported
     method: parser
     source: doc
     page: 12
-    quote: six (6) sata 3.0 ports
+    quote: • six (6) sata 3.0 ports supported by intel® pch (i-sata0~5) • two (2)
+      sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -181,11 +182,11 @@ variants:
   storage:
   - label: SATA3
     kind: sata
-    count: 6
+    count: 8
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
-  module type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

@@ -99,12 +99,12 @@ variants:
     page: 4
     quote: 5th Gen Intel Xeon processors have 80 lanes of PCIe 5.0
   - field: memory.type
-    value: DDR4
+    value: DDR5
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: ddr4
+    quote: ddr5
   - field: memory.max_mts
     value: 5600
     status: source_supported
@@ -206,7 +206,7 @@ variants:
   - family: Xeon Scalable Gen5
     pcie_gen: 5
   memory:
-    type: DDR4
+    type: DDR5
     max_mts: 5600
     channels_per_cpu: 8
     dimm_slots: 16
@@ -238,7 +238,8 @@ variants:
   form_factor: 2U
   dimensions_mm: 890 x 444 x 88 mm (as stated, axis order not given)
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
-  from the module type (RDIMM); socket (LGA4677) from the CPU family. Slot labels
-  PCIE1..n are DERIVED (document order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-server-datasheet. Not recorded: memory type DDR4 on p.1 contradicts
+  5600 MT/s: DDR5 taken. From the CPU vendor''s family specification: ECC from the
+  module type (RDIMM); socket (LGA4677) from the CPU family. Slot labels PCIE1..n
+  are DERIVED (document order); the source lists slot groups without labels'

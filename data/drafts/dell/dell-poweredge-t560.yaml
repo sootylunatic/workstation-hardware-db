@@ -301,7 +301,7 @@ variants:
     count: 1
     standard: USB 3.0
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: tables-memory, tables-ports. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); form factor (TOWER) from the model name'

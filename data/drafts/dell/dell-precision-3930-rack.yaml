@@ -150,7 +150,7 @@ variants:
     max_psu_w: 550
   chipset: Intel C246
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC (yes)
   from the chipset (Intel C246); socket (LGA1151) from the CPU family'

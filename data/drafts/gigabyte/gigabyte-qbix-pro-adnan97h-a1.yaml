@@ -73,6 +73,20 @@ variants:
     source: doc
     page: 1
     quote: 178w x 125d x 52.7h(mm)
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~36vdc (full range)
+  - field: power.psu_type
+    value: DC input 12-36 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~36vdc (full range)
   - field: tpm
     value: TPM 2.0
     status: source_supported
@@ -80,6 +94,22 @@ variants:
     source: doc
     page: 1
     quote: onboard tpm 2.0 security chip
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~36vdc (full range)
+    note: 'officially none: the document''s own list'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2280 m.2 m-key (pcie x2)
+    note: 'officially none: the document''s own list'
   - field: network.2 x 2_5GbE LAN Ports Intel I225V
     value: true
     status: source_supported
@@ -403,7 +433,13 @@ variants:
     pcie_lanes: 2
     notes: auto-draft
   dimensions_mm: 52.7 x 178 x 125 mm (H x W x D)
+  power:
+    builtin: false
+    psu_type: DC input 12-36 V
   tpm: TPM 2.0
+  field_states:
+    power.max_psu_w: none
+    slots: none
   network:
   - label: 2 x 2_5GbE LAN Ports Intel I225V
     name: 2 x 2.5GbE LAN Ports (Intel I225V)
@@ -460,6 +496,5 @@ variants:
     kind: serial
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

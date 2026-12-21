@@ -163,20 +163,14 @@ variants:
     source: doc
     page: 56
     quote: one m.2 slot
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 56
-    quote: two s-sata ports
   - field: storage.SATA3.count
-    value: 8
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: eight sata 3.0 ports
+    quote: • eight sata 3.0 ports at 6 gb/s with two slimsas (i-sata0-7 with raid
+      0, 1, 5, 10) • two sata 3.0 ports
   - field: storage.SlimSAS.count
     value: 2
     status: source_supported
@@ -221,15 +215,9 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 8
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -239,7 +227,7 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Slots dropped as belonging to another model: [''SLOT4'',
-  ''SLOT6'', ''SLOT7'']. Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Slots dropped as belonging to another model:
+  [''SLOT4'', ''SLOT6'', ''SLOT7'']. Slot labels PCIE1..n are DERIVED (document order);
+  the source lists slot groups without labels'

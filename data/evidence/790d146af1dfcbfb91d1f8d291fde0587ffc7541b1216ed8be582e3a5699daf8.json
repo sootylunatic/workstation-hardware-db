@@ -1,7 +1,7 @@
 {
  "sha256": "790d146af1dfcbfb91d1f8d291fde0587ffc7541b1216ed8be582e3a5699daf8",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS100-E8-PI2/Manual&QVL/E8682-RS100-E8-PI2.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "12:d53cfc73dcc1cd7bc765737e",
@@ -12,7 +12,6 @@
   "13:e7bea09512b494402a423a69",
   "13:f4d92b171aaf1b1fbfebbd65",
   "23:554e62cd928012633e9cff00",
-  "28:c77fa95868085ecad21e02e5",
-  "88:7a635a94723b522cfde5bbda"
+  "28:c77fa95868085ecad21e02e5"
  ]
 }

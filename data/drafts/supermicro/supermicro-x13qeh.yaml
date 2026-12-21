@@ -16,7 +16,7 @@ sources:
   sha256: abd15765859757b40abd4eda1e2868759ddec711b22f59704438700cda92bf22
 variants:
 - id: x13qeh
-  cpu_socket_count: null
+  cpu_socket_count: 4
   slots:
   - label: SLOT3
     generation: null
@@ -121,6 +121,16 @@ variants:
     source: doc
     page: 14
     quote: dimm size • up to 512gb
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: parser
+    source: intel-xeon-sp-gen4-brief
+    page: 4
+    quote: 8 memory channels per processor at up to 4,800
+    note: 'inferred, derived from the CPU family (Xeon Scalable Gen4): 8 channels
+      per CPU (CPU vendor), 16 DIMM slots per CPU = 2 per channel; the board''s channel
+      wiring is not stated'
   - field: memory.supported_module_types
     value: &id001
     - 3DS-RDIMM
@@ -145,6 +155,13 @@ variants:
     source: doc
     page: 11
     quote: m.2-h sata2:0/pcie 3.0 x4
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 3
+    quote: up to four 4th gen intel® xeon® scalable processors
   - field: form_factor
     value: E-ATX
     status: source_supported
@@ -160,7 +177,7 @@ variants:
     page: 14
     quote: socket e lga 4677
   - field: topologies.all-slots
-    value: sha256:095754cfbef9e841
+    value: sha256:5f465a67608f0aa0
     status: unverified
     method: parser
   cpu_support:
@@ -173,6 +190,7 @@ variants:
     max_capacity_gib: 16384
     ecc: true
     max_module_gib: 512
+    channels_per_cpu: 8
     supported_module_types: *id001
   storage:
   - label: M.2
@@ -185,5 +203,6 @@ variants:
     notes: auto-draft; label is generic, count not stated
   form_factor: E-ATX
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-slots'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-slots. From the CPU vendor''s family specification:
+  memory channels per CPU (8) from the CPU family'

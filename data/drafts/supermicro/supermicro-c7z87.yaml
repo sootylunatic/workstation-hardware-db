@@ -183,12 +183,12 @@ variants:
     page: 15
     quote: up to 32 gb
   - field: memory.max_mts
-    value: 2400
+    value: 1600
     status: source_supported
     method: parser
     source: doc
-    page: 33
-    quote: 2400mhz
+    page: 18
+    quote: 1600/1333/1066mhz
   - field: memory.dimm_slots
     value: 4
     status: source_supported
@@ -245,18 +245,13 @@ variants:
     type: DDR3
     ecc: true
     max_capacity_gib: 32
-    max_mts: 2400
+    max_mts: 1600
     dimm_slots: 4
     max_module_gib: 8
     supported_module_types: *id001
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   chipset: Intel Z87
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 2200
-  on p.33 (probable document typo); nonstandard memory speed 2200 on p.64 (probable
-  document typo); nonstandard memory speed 2600 on p.33 (probable document typo);
-  nonstandard memory speed 2600 on p.64 (probable document typo); nonstandard memory
-  speed 2800 on p.33 (probable document typo); nonstandard memory speed 2800 on p.64
-  (probable document typo); nonstandard memory speed 3000 on p.33 (probable document
-  typo); nonstandard memory speed 3000 on p.64 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory
+  speed 2600 on p.33 (probable document typo)'

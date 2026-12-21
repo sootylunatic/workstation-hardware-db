@@ -176,6 +176,6 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: socket (LGA4189)
-  from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  socket (LGA4189) from the CPU family'

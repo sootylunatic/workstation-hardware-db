@@ -1,7 +1,7 @@
 {
  "sha256": "2024fcdc99d1f5764a7e1a426ffe7ae4152e6c8920891cbe95f418403e929a22",
  "url": "https://www.asus.com/displays-desktops/tower-pcs/expertcenter/expertcenter-d5-sff-d500ser/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "1:02fe7493fbc3f9642ec4253d",
@@ -20,7 +20,6 @@
   "1:8583e5438e7e1c4c675d6cd2",
   "1:92b13d09371927a13e6d355b",
   "1:a016c87447905560dac99fe7",
-  "1:a1447b9a117038813c0a0247",
   "1:a25773f4284988f1fac0281d",
   "1:a55274c2750fe9529ba61d55",
   "1:a706bd7219925d286a4d8187",
@@ -28,6 +27,7 @@
   "1:b3144c93d718a970fd1c87ab",
   "1:b61b7e0f6db20ccd96944249",
   "1:ce3e157441a2b261e785cdf3",
-  "1:d6d61551abc6a35822afe42a"
+  "1:d6d61551abc6a35822afe42a",
+  "1:f2b1109b8b50aba11a58b1db"
  ]
 }

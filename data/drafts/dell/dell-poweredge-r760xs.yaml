@@ -478,7 +478,7 @@ variants:
     kind: onboard
     speed_gbps: 1.0
     ports: 2
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: ports. From the CPU vendor''s family specification: memory channels per
   CPU (8) from the CPU family; socket (LGA4677) from the CPU family MERGED from 2

@@ -152,11 +152,13 @@ variants:
     quote: ddr4-2400
   - field: storage.SATA.count
     value: 18
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 132
     quote: 18 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: form_factor
     value: SFF
     status: source_supported
@@ -178,10 +180,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 18
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   form_factor: SFF
   chassis_type: sff
   dimensions_mm: 95 x 270 x 300 mm (H x W x D)

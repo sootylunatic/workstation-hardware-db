@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-06T02:09:02+00:00'
 variants:
 - id: dell-poweredge-6800
-  cpu_socket_count: 1
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -24,14 +24,14 @@ variants:
     page: 2
     quote: ecc registered
   - field: cpu_socket_count
-    value: 1
-    status: unverified
+    value: 4
+    status: source_supported
     method: parser
-    note: 'inferred: singular socket ''pga - pin grid array. a type of processor socket
-      that allows you to remove the processor chip.'' (p.28) and no sign of a second
-      CPU in the document'
+    source: doc
+    page: 2
+    quote: up to four intel® xeontm processors
   memory:
     ecc: true
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

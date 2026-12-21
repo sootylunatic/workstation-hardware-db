@@ -14,6 +14,11 @@ variants:
 - id: c7h61-l
   cpu_socket_count: null
   slots:
+  - label: SLOT6
+    generation: 2
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
   - label: SLOT7
     generation: 2
     electrical_lanes_max: 1
@@ -22,12 +27,27 @@ variants:
   topologies:
   - name: all-slots
     slots:
+    - slot: SLOT6
     - slot: SLOT7
     requirements:
       other:
       - 'manual covers 2 models (C7H61, C7H61-L): slot set not verified for this model
         (auto-draft)'
   claims:
+  - field: slots.SLOT6.generation
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 51
+    quote: slot6 pci-e 2.0/3.0 x16
+  - field: slots.SLOT6.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 51
+    quote: slot6 pci-e 2.0/3.0 x16
   - field: slots.SLOT7.generation
     value: 2
     status: source_supported
@@ -78,7 +98,7 @@ variants:
     page: 19
     quote: chipset intel® h61 express
   - field: topologies.all-slots
-    value: sha256:62164d432fe6f831
+    value: sha256:59032e4f6369e77f
     status: unverified
     method: parser
   memory:
@@ -87,6 +107,6 @@ variants:
     ecc: true
     max_module_gib: 8
   chipset: Intel H61
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Slots dropped as belonging to another model:
-  [''SLOT7'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Slots dropped as belonging
+  to another model: [''SLOT6'', ''SLOT7'']'

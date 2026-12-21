@@ -122,13 +122,6 @@ variants:
     page: 14
     quote: • supports up to 256gb of ecc rdimm or 512gb of ecc lrdimm ddr4 memory
       with speeds of up to 2400mhz
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 37
-    quote: four sata ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -165,12 +158,6 @@ variants:
     max_module_gib: 128
     supported_module_types: *id001
   storage:
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
@@ -178,5 +165,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 170.18 x 170.18 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

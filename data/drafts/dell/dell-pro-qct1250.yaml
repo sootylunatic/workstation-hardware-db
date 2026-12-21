@@ -107,12 +107,12 @@ variants:
     note: 'derived from the chipset: the document names Intel Q670 (''chipset intel
       q670'', p.19); the chipset vendor states no ECC memory support'
   - field: storage.SATA3.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 21
-    quote: one sata 3.0 slot
+    quote: one sata 3.0 slot for 3.5-inch hard drive ● one sata 3.0 slot for
   - field: power.max_psu_w
     value: 360
     status: source_supported
@@ -359,7 +359,7 @@ variants:
   storage:
   - label: SATA3
     kind: sata
-    count: 1
+    count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -405,7 +405,7 @@ variants:
     kind: hdmi
     count: 1
     standard: HDMI 2.1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: ECC (no) from the chipset (Intel Q670). Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

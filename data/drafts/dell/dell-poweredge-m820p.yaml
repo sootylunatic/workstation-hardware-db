@@ -24,7 +24,7 @@ sources:
   sha256: fc91f41a1ced4976e882a43d175ac3f943e578d67fc4fffe57685518da3b25fe
 variants:
 - id: dell-poweredge-m820p
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -87,12 +87,12 @@ variants:
       ddr3 registered dimms (rdimms) and load reduced dimms (lrdimms). it supports'',
       p.52); RDIMM modules carry ECC (module-type source)'
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
     page: 45
-    quote: dual-processor
+    quote: system supports up to four intel xeon processor
   - field: form_factor
     value: BLADE
     status: source_supported
@@ -126,8 +126,9 @@ variants:
     ecc: true
   form_factor: BLADE
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: ECC from the module type
+  Patterns: . Notes: socket count 2 (''dual-processor'', p.45) replaced: the document
+  states 4. From the CPU vendor''s family specification: ECC from the module type
   (RDIMM); form factor (BLADE) from the model name; socket (LGA2011) from the CPU
   family'

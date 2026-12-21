@@ -456,7 +456,7 @@ variants:
     count: 1
     location: rear
   socket: SWRX8
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports, dell-spec-table. Not recorded: nonstandard
   memory speed 2800 on p.1 (probable document typo); nonstandard memory speed 3000
   on p.1 (probable document typo). Slot labels PCIE1..n are DERIVED (document order);

@@ -296,6 +296,6 @@ variants:
     supported_module_types: *id001
   chipset: Intel C216
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Slots dropped as belonging to another model:
-  [''SLOT6'', ''SLOT7'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Slots dropped as belonging
+  to another model: [''SLOT6'', ''SLOT7'']'

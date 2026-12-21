@@ -48,13 +48,6 @@ variants:
     source: doc
     page: 15
     quote: 8800 mt/s
-  - field: memory.dimm_slots
-    value: 12
-    status: source_supported
-    method: parser
-    source: doc
-    page: 15
-    quote: 12 dimm slots
   - field: memory.ecc
     value: true
     status: source_supported
@@ -62,6 +55,13 @@ variants:
     source: doc
     page: 15
     quote: ecc ddr5
+  - field: memory.dimm_slots
+    value: 12
+    status: source_supported
+    method: parser
+    source: doc
+    page: 15
+    quote: in 12 dimm slots
   - field: memory.max_module_gib
     value: 256
     status: source_supported
@@ -76,7 +76,7 @@ variants:
     source: doc
     page: 16
     quote: dimm size l 16 gb, 32 gb, 64 gb, 128 gb, 256 gb
-    note: 'inferred: 12 DIMM slots (''12 dimm slots'', p.15) x 256 GB largest module;
+    note: 'inferred: 12 DIMM slots (''in 12 dimm slots'', p.15) x 256 GB largest module;
       the document states no total capacity'
   - field: memory.supported_module_types
     value: &id001
@@ -121,8 +121,8 @@ variants:
   memory:
     type: DDR5
     max_mts: 8800
-    dimm_slots: 12
     ecc: true
+    dimm_slots: 12
     max_module_gib: 256
     max_capacity_gib: 3072
     supported_module_types: *id001
@@ -136,7 +136,8 @@ variants:
     pcie_lanes: 8
     notes: auto-draft; label is generic, count not stated
   socket: LGA7529
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: memory channels: CPU family has 12, but 12 DIMM slots
-  / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: memory channels: CPU family has 12,
+  but 12 DIMM slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer
+  channels)'

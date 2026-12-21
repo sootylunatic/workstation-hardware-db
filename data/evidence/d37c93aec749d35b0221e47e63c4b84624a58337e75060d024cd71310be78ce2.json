@@ -1,12 +1,10 @@
 {
  "sha256": "d37c93aec749d35b0221e47e63c4b84624a58337e75060d024cd71310be78ce2",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_B550M-C/E17301_Pro_B550M-C_UM_web.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "6:0080bb4bd0f4847937fd3d36",
-  "6:1e073252babada2a776f6e27",
-  "6:31951c4daea9ee9089c07c98",
   "6:4a0512705469875728bc6e41",
   "6:4d893accbe9bed960d66c87f",
   "6:4fa952cf2f6b3d90c0164a32",
@@ -16,7 +14,6 @@
   "6:81ac6d0ad4ede6983851a761",
   "6:82efe1c8dcd52d0f11448aaf",
   "6:a943ebe0d66ec3cc75739a77",
-  "6:be8621180a993f49e15471f7",
   "6:c52214fb3f434cdb70ba893b",
   "6:c56e72cacc1744ae3d6251c3",
   "7:54c3687f0fb3db87ba20e479",

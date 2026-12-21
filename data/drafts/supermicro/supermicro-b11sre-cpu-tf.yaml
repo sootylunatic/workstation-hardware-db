@@ -36,7 +36,7 @@ variants:
     method: parser
     source: doc
     page: 3
-    quote: up to 512gb
+    quote: up to 512gb ddr4 lrdimm and 256gb
   - field: memory.dimm_slots
     value: 8
     status: source_supported
@@ -106,6 +106,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: '

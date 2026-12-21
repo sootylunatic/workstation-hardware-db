@@ -1,7 +1,7 @@
 {
  "sha256": "b3100724864ddec1c5e9edc20b12246482d0ebac7d1c0a7b850e736a1ab6cc87",
  "url": "https://www.supermicro.com/manuals/motherboard/Z97/MNL-1632.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "10:da1609c602a746b4f506f527",
@@ -16,8 +16,6 @@
   "21:8aa999f334f554cdab2b8a48",
   "29:da1609c602a746b4f506f527",
   "40:2b46ccf9584bc8eaf8aff8a2",
-  "70:c77fa95868085ecad21e02e5",
-  "98:04f34c1d8ae8c59877840e81",
-  "99:04f34c1d8ae8c59877840e81"
+  "70:c77fa95868085ecad21e02e5"
  ]
 }

@@ -353,19 +353,37 @@ variants:
     page: 9
     quote: 12 channels per processor
   - field: memory.max_capacity_gib
-    value: 3072
+    value: 6144
     status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: maximum capacity (rdimm) 6 tb
+  - field: memory.max_capacity_gib
+    value: 3072
+    status: rejected
     method: parser
     source: doc
     page: 9
     quote: up to 3 tb
+    note: The earlier quote is not the maximum of the server (one module, one processor
+      or a smaller configuration).
+  - field: memory.dimm_slots
+    value: 24
+    status: source_supported
+    method: llm
+    source: doc
+    page: 10
+    quote: dimm slots available 24
   - field: memory.dimm_slots
     value: 12
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 10
     quote: 12 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -440,8 +458,8 @@ variants:
     max_mts: 6400
     type: DDR5
     channels_per_cpu: 12
-    max_capacity_gib: 3072
-    dimm_slots: 12
+    max_capacity_gib: 6144
+    dimm_slots: 24
     supported_module_types: *id001
     ecc: true
   gpu:

@@ -12,17 +12,17 @@ sources:
   fetched_at: '2026-12-06T07:06:28+00:00'
 variants:
 - id: dell-precision-620
-  cpu_socket_count: 1
+  cpu_socket_count: 2
   slots: []
   topologies: []
   claims:
   - field: cpu_socket_count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 25
-    quote: single-processor
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+    quote: secondary processor connector
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

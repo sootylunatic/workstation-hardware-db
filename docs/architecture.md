@@ -24,6 +24,7 @@ as options inside a variant, never as separate hardware).
 - `export.py` – public `catalog.json` (records, `derived` engine inputs, presets, parity grid).
 - `stamps.py` – verification stamps written by the collector machine from its document archive.
 - `coverage.py` – per-vendor record count and field coverage against the per-vendor target.
+- `applicability.py` – which fields a product provably cannot have (not counted as missing).
 - `gpurows.py` – keeps GPU option lists free of rows that are not GPUs.
 - The collector (vendor adapters, fetcher, extractor, job queue) and the review editor run on a
   private server and are not part of this repository. Their output is `data/drafts/`,

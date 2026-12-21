@@ -87,6 +87,36 @@ variants:
     source: doc
     page: 1
     quote: intel® q670e express chipset
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~48vdc (full range)
+  - field: power.psu_type
+    value: DC input 12-48 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~48vdc (full range)
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~48vdc (full range)
+    note: 'officially none: the document''s own list'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2280 m.2 m-key (pcie gen4x4)
+    note: 'officially none: the document''s own list'
   - field: network.1 x 2_5GbE LAN Port Intel I226V
     value: true
     status: source_supported
@@ -506,6 +536,12 @@ variants:
     notes: auto-draft
   dimensions_mm: 77.7 x 224 x 256.3 mm (H x W x D)
   chipset: Intel Q670E
+  power:
+    builtin: false
+    psu_type: DC input 12-48 V
+  field_states:
+    power.max_psu_w: none
+    slots: none
   network:
   - label: 1 x 2_5GbE LAN Port Intel I226V
     name: 1 x 2.5GbE LAN Port (Intel I226V)
@@ -579,6 +615,5 @@ variants:
     count: 6
     standard: USB 2.0
     location: front
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: dell-spec-table, gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: dell-spec-table, gigaipc-page'

@@ -83,7 +83,7 @@ variants:
     method: parser
     source: doc
     page: 15
-    quote: up to 128gb
+    quote: up to 128gb ecc rdimm or 64gb
   - field: memory.dimm_slots
     value: 4
     status: source_supported
@@ -108,6 +108,13 @@ variants:
     page: 12
     quote: • 32gb, 16gb, 8gb, and 4gb, up to 128gb for rdimm memory or up to 64gb
       for udimm memory at 1.2v
+  - field: storage.M.2.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: m.2 connector 4
   - field: storage.SATA3.count
     value: 2
     status: source_supported
@@ -131,11 +138,16 @@ variants:
     max_module_gib: 32
     supported_module_types: *id001
   storage:
+  - label: M.2
+    kind: m2
+    count: 4
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

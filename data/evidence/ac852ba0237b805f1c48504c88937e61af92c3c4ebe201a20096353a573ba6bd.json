@@ -1,7 +1,7 @@
 {
  "sha256": "ac852ba0237b805f1c48504c88937e61af92c3c4ebe201a20096353a573ba6bd",
  "url": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2802.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "129:4ccf09ea1b9758b36323ddbf",
@@ -14,20 +14,20 @@
   "20:52a821a7ead5045143214025",
   "21:279c15504e394b4c05c1004c",
   "21:38ca83aebe0e17719c951974",
-  "21:4d8d3480771f1bfe33231ded",
   "21:620ef2109f6483d5e5fe099b",
   "21:78bf6a7d9f8c5f37d63904df",
   "21:9233bbc7384ea486f9a6400f",
   "21:96d46107309d377a98b17732",
   "21:c03cc261e49045de2863dbf7",
+  "21:fcac064252ffca4214a0c452",
   "22:d3e99fb1276d3dad675a6689",
   "26:8db8d5683f472552cfcbd2ae",
   "5:ead9f7c1a0075c5020ea954b",
   "60:0529f0a970e7841e2f7293e3",
-  "60:4d8d3480771f1bfe33231ded",
   "60:620ef2109f6483d5e5fe099b",
   "60:9233bbc7384ea486f9a6400f",
   "60:96d46107309d377a98b17732",
+  "60:fcac064252ffca4214a0c452",
   "6:3995e3b89c79afaf72e1f18b"
  ]
 }

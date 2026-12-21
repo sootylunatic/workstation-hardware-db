@@ -145,6 +145,13 @@ variants:
     source: doc
     page: 1
     quote: 4x ddr5 u-dimm slot
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 900
     status: source_supported
@@ -242,6 +249,13 @@ variants:
     source: doc2
     page: 1
     quote: ddr5
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 1
+    quote: 2x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 900
     status: source_supported
@@ -259,6 +273,12 @@ variants:
   memory:
     type: DDR5
     dimm_slots: 4
+  storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 900
   chipset: AMD B650
@@ -275,7 +295,7 @@ variants:
     name: Ryzen 7 7800X 3D
     cores: 8
     threads: 16
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-slots, dell-spec-table. Slot labels PCIE1..n
   are DERIVED (document order); the source lists slot groups without labels MERGED
   from 2 documents; also: product_page https://rog.asus.com/desktops/full-tower/rog-g700-2025-gm700/spec/.'

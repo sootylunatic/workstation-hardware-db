@@ -23,6 +23,13 @@ variants:
     source: doc
     page: 18
     quote: 1866/1600/1333 mhz
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 18
+    quote: ddr3l
   - field: storage.SATA3.count
     value: 1
     status: source_supported
@@ -32,6 +39,7 @@ variants:
     quote: one sata 3.0 port
   memory:
     max_mts: 1866
+    type: DDR3
   storage:
   - label: SATA3
     kind: sata
@@ -39,7 +47,7 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: nonstandard memory speed 1867 on p.52 (probable document
-  typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: nonstandard memory speed 1867 on p.52
+  (probable document typo)'

@@ -621,6 +621,6 @@ variants:
     count: 2
     standard: DisplayPort 1.4a
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-callouts, dell-spec-table, ports. From the CPU vendor''s family specification:
   socket (LGA1700) from the CPU family'

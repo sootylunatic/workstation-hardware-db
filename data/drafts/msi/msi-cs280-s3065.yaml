@@ -251,6 +251,6 @@ variants:
   form_factor: 2U
   dimensions_mm: 87 x 438 x 880 mm (H x W x D)
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.msi1). Not reviewed.
   Patterns: expansion-list. Slot labels PCIE1..n are DERIVED (document order); the
   source lists slot groups without labels'

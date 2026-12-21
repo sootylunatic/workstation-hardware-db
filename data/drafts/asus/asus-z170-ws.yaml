@@ -12,40 +12,10 @@ sources:
   fetched_at: '2026-12-13T09:41:50+00:00'
 variants:
 - id: z170-ws
-  cpu_socket_count: null
-  slots:
-  - label: SLOT3
-    generation: 2
-    electrical_lanes_max: 4
-    physical_width: null
-    upstream_type: unknown
-  topologies:
-  - name: all-slots
-    slots:
-    - slot: SLOT3
+  cpu_socket_count: 1
+  slots: []
+  topologies: []
   claims:
-  - field: slots.SLOT3.generation
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 27
-    quote: 'slot
-
-      3
-
-      pcie 2.0 x4'
-  - field: slots.SLOT3.electrical_lanes_max
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 27
-    quote: 'slot
-
-      3
-
-      pcie 2.0 x4'
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -109,6 +79,12 @@ variants:
     source: doc
     page: 11
     quote: 1 x u.2 connector
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: "inferred: singular socket '2. lga1151 cpu socket\a' (p.23) and no sign\
+      \ of a second CPU in the document"
   - field: form_factor
     value: ATX
     status: source_supported
@@ -134,10 +110,6 @@ variants:
     quote: 'intel®
 
       lga1151 socket'
-  - field: topologies.all-slots
-    value: sha256:2dc92add0d536e61
-    status: unverified
-    method: parser
   memory:
     type: DDR4
     max_mts: 2133
@@ -168,7 +140,7 @@ variants:
   form_factor: ATX
   chipset: Intel Z170
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 3466
-  on p.19 (probable document typo); nonstandard memory speed 4266 on p.92 (probable
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
+  Patterns: dell-spec-table. Not recorded: nonstandard memory speed 3466 on p.19 (probable
   document typo)'

@@ -17,118 +17,128 @@ variants:
   slots: []
   topologies: []
   claims:
-  - field: "power.psu_watts"
-    value: [65]
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+  - field: power.psu_watts
+    value:
+    - 65
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "65W Adapter 88%"
-    section: "Power Supply"
-  - field: "power.psu_type"
-    value: "External adapter"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: 65W Adapter 88%
+    section: Power Supply
+  - field: power.psu_type
+    value: External adapter
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "65W Adapter 88%"
-    section: "Power Supply"
-  - field: "storage.BAY-2.5.protocols"
-    value: ["sata"]
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: 65W Adapter 88%
+    section: Power Supply
+  - field: storage.BAY-2.5.protocols
+    value:
+    - sata
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "2.5\" SATA HDD SATA 6Gb/s"
-    section: "Storage Type"
-  - field: "bays.1x 2_5 disk bay.count"
+    quote: 2.5" SATA HDD SATA 6Gb/s
+    section: Storage Type
+  - field: bays.1x 2_5 disk bay.count
     value: 1
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "1x 2.5\" disk bay"
-    section: "Mechanical / Bays"
-  - field: "bays.1x 2_5 disk bay.kind"
-    value: "2.5-inch"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: 1x 2.5" disk bay
+    section: Mechanical / Bays
+  - field: bays.1x 2_5 disk bay.kind
+    value: 2.5-inch
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "1x 2.5\" disk bay"
-    section: "Mechanical / Bays"
-  - field: "storage.M.2.form_factors"
-    value: ["2242","2280"]
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: 1x 2.5" disk bay
+    section: Mechanical / Bays
+  - field: storage.M.2.form_factors
+    value:
+    - '2242'
+    - '2280'
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "M.2 2242 SSD\nPCIe® NVMe®, PCIe 3.0 x2 -\n-\nM.2 2280 SSD"
-    section: "Storage Type"
-  - field: "other_hardware.Realtek ALC233VB"
+    quote: 'M.2 2242 SSD
+
+      PCIe® NVMe®, PCIe 3.0 x2 -
+
+      -
+
+      M.2 2280 SSD'
+    section: Storage Type
+  - field: other_hardware.Realtek ALC233VB
     value: true
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "Realtek® ALC233VB"
-    section: "Audio"
-  - field: "other_hardware.Realtek ALC233VB.name"
-    value: "Realtek ALC233VB"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB
+    section: Audio
+  - field: other_hardware.Realtek ALC233VB.name
+    value: Realtek ALC233VB
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "Realtek® ALC233VB"
-    section: "Audio"
-  - field: "other_hardware.Realtek ALC233VB.kind"
-    value: "audio_codec"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB
+    section: Audio
+  - field: other_hardware.Realtek ALC233VB.kind
+    value: audio_codec
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "Realtek® ALC233VB"
-    section: "Audio"
-  - field: "dimensions_mm"
-    value: "34.5 x 179 x 183 mm (H x W x D)"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB
+    section: Audio
+  - field: dimensions_mm
+    value: 34.5 x 179 x 183 mm (H x W x D)
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "179 x 183 x 34.5 / 37 mm with rubber feet"
-    section: "Mechanical / without rubber feet"
-  - field: "ports.front USB 3_1 Gen 1.speed_gbps"
+    quote: 179 x 183 x 34.5 / 37 mm with rubber feet
+    section: Mechanical / without rubber feet
+  - field: ports.front USB 3_1 Gen 1.speed_gbps
     value: 5.0
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 5
-    quote: "USB 3.1 Gen 1): 5 Gbit/s"
-    section: "Ports (nominal transfer rate)"
-  - field: "ports.front USB-C 3_1 Gen 1.speed_gbps"
+    quote: 'USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+  - field: ports.front USB-C 3_1 Gen 1.speed_gbps
     value: 5.0
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 5
-    quote: "USB 3.1 Gen 1): 5 Gbit/s"
-    section: "Ports (nominal transfer rate)"
-  - field: "ports.rear USB 2_0.speed_gbps"
+    quote: 'USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
+  - field: ports.rear USB 2_0.speed_gbps
     value: 0.48
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 5
-    quote: "USB 2.0: 480 Mbit/s"
-    section: "Ports (nominal transfer rate)"
-  - field: "ports.rear USB 3_1 Gen 1.speed_gbps"
+    quote: 'USB 2.0: 480 Mbit/s'
+    section: Ports (nominal transfer rate)
+  - field: ports.rear USB 3_1 Gen 1.speed_gbps
     value: 5.0
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 5
-    quote: "USB 3.1 Gen 1): 5 Gbit/s"
-    section: "Ports (nominal transfer rate)"
+    quote: 'USB 3.1 Gen 1): 5 Gbit/s'
+    section: Ports (nominal transfer rate)
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -779,6 +789,14 @@ variants:
     source: doc
     page: 5
     quote: non-dash
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 4
+    quote: two m.2 slots (one for wlan, one for ssd)
+    note: 'officially none: the document''s own list'
   memory:
     type: DDR4
     max_capacity_gib: 16
@@ -795,19 +813,23 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic
-    form_factors: ["2242","2280"]
+    form_factors:
+    - '2242'
+    - '2280'
   - label: BAY-2.5
     kind: drive_bay
     count: 1
-    protocols: ["sata"]
+    protocols:
+    - sata
     form_factors:
     - 2.5-inch
     notes: 'auto-draft; drive bays: the largest stated configuration'
   power:
     max_psu_w: 65
     builtin: false
-    psu_watts: [65]
-    psu_type: "External adapter"
+    psu_watts:
+    - 65
+    psu_type: External adapter
   form_factor: Tiny (1L)
   chassis_type: mini
   chipset: Intel SoC (System on Chip) platform
@@ -834,7 +856,7 @@ variants:
   - label: 1x 2_5 disk bay
     name: 1x 2.5" disk bay
     count: 1
-    kind: "2.5-inch"
+    kind: 2.5-inch
   psu_options:
   - label: 65W-external
     name: 65W Adapter 88%
@@ -924,10 +946,12 @@ variants:
   - label: Non-DASH
     name: Non-DASH
   other_hardware:
-  - label: "Realtek ALC233VB"
-    name: "Realtek ALC233VB"
-    kind: "audio_codec"
-  dimensions_mm: "34.5 x 179 x 183 mm (H x W x D)"
+  - label: Realtek ALC233VB
+    name: Realtek ALC233VB
+    kind: audio_codec
+  dimensions_mm: 34.5 x 179 x 183 mm (H x W x D)
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: psref-layout. Notes: memory speeds per CPU model (processor table): 2133,

@@ -176,12 +176,12 @@ variants:
     page: 1
     quote: m.2 (up to 22110 , gen4 x4
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 2
-    quote: 1 m.2 connector
+    page: 1
+    quote: 2 x m.2 (ngff
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -208,13 +208,13 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols:
     - pcie
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

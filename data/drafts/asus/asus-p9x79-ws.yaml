@@ -34,6 +34,16 @@ variants:
     electrical_lanes_max: 16
     physical_width: 16
     upstream_type: unknown
+  - label: PCIE5
+    generation: 2
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE6
+    generation: 2
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
   topologies:
   - name: all-slots
     slots:
@@ -41,6 +51,8 @@ variants:
     - slot: PCIE2
     - slot: PCIE3
     - slot: PCIE4
+    - slot: PCIE5
+    - slot: PCIE6
   claims:
   - field: slots.PCIE1.generation
     value: 3
@@ -98,6 +110,34 @@ variants:
     source: doc
     page: 12
     quote: 4 x pcie 3.0 x16 slots (dual@x16/x16; quad@x8/x8/x8/
+  - field: slots.PCIE5.generation
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: 2 x pcie 2.0 x16 slot (white@x4 speed)
+  - field: slots.PCIE5.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: 2 x pcie 2.0 x16 slot (white@x4 speed)
+  - field: slots.PCIE6.generation
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: 2 x pcie 2.0 x16 slot (white@x4 speed)
+  - field: slots.PCIE6.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: 2 x pcie 2.0 x16 slot (white@x4 speed)
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -133,13 +173,24 @@ variants:
     source: doc
     page: 12
     quote: 8 x dimm
-  - field: storage.SATA.count
-    value: 2
+  - field: storage.SATA2.count
+    value: 4
     status: source_supported
     method: parser
     source: doc
     page: 12
-    quote: 2 x sata 6gb/s ports
+    quote: '2 x sata 6gb/s ports with raid 0,1,5 and 10 support - 4 x sata 3gb/s ports
+      with raid 0,1,5 and 10 support marvell® 9128 sata controllers: - 2 x sata 6gb/s
+      ports'
+  - field: storage.SATA3.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: '2 x sata 6gb/s ports with raid 0,1,5 and 10 support - 4 x sata 3gb/s ports
+      with raid 0,1,5 and 10 support marvell® 9128 sata controllers: - 2 x sata 6gb/s
+      ports'
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -170,7 +221,7 @@ variants:
     page: 12
     quote: lga 2011 socket
   - field: topologies.all-slots
-    value: sha256:d6f477a4bf4a2613
+    value: sha256:3874f993e30732a0
     status: unverified
     method: parser
   memory:
@@ -180,16 +231,22 @@ variants:
     ecc: true
     dimm_slots: 8
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
-    count: 2
+    count: 4
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
+  - label: SATA3
+    kind: sata
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: CEB
   chipset: Intel X79
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 1373
   on p.85 (probable document typo); nonstandard memory speed 1800 on p.12 (probable
   document typo); nonstandard memory speed 1800 on p.20 (probable document typo);

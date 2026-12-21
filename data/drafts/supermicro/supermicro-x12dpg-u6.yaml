@@ -50,8 +50,8 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: up to 8tb
+    page: 12
+    quote: up to 8 tb
   - field: memory.dimm_slots
     value: 32
     status: source_supported
@@ -88,13 +88,6 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''8tb of 3ds lrdimm/lrdimm/3ds
       rdimm/rdimm ddr4 ecc memory with speeds of'', p.3); RDIMM modules carry ECC
       (module-type source)'
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 12
-    quote: eight i-sata ports
   - field: storage.SATA3.count
     value: 10
     status: source_supported
@@ -125,12 +118,6 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 10
@@ -138,7 +125,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: ECC from the module type
-  (RDIMM); socket (LGA4189) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: ECC from
+  the module type (RDIMM); socket (LGA4189) from the CPU family'

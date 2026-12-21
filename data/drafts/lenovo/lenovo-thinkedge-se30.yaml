@@ -34,8 +34,9 @@ variants:
     method: llm
     source: doc
     page: 3
-    quote: "M.2 2230 SSD up to 1TB each \n• RAID 0/1 support\nStorage Type***\nDisk Type\nInterface\nSecurity\nM.2 2230\
-      \ SSD\nPCIe® NVMe®, PCIe® 3.0\n-\nM.2 2230 SSD\nPCIe® NVMe®, PCIe® 3.0\nOpal\nM.2 2280 SSD"
+    quote: "M.2 2230 SSD up to 1TB each \n• RAID 0/1 support\nStorage Type***\nDisk\
+      \ Type\nInterface\nSecurity\nM.2 2230 SSD\nPCIe® NVMe®, PCIe® 3.0\n-\nM.2 2230\
+      \ SSD\nPCIe® NVMe®, PCIe® 3.0\nOpal\nM.2 2280 SSD"
     section: Storage types
   - field: power.psu_watts
     value:
@@ -756,6 +757,14 @@ variants:
     source: doc
     page: 6
     quote: intel® vpro® with intel® amt 15 •
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 4
+    quote: three m.2 slots (one for wlan, two for ssd)
+    note: 'officially none: the document''s own list'
   memory:
     type: DDR4
     max_mts: 3200
@@ -902,6 +911,8 @@ variants:
   management:
   - label: Intel vPro with Intel AMT 15
     name: Intel vPro with Intel AMT 15
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: psref-layout. Notes: memory speeds per CPU model (processor table): 3200

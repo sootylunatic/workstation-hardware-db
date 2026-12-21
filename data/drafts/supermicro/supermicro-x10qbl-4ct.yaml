@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T16:09:12+00:00'
 variants:
 - id: x10qbl-4ct
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -183,12 +183,12 @@ variants:
     page: 15
     quote: 1866/1600/1333 mhz
   - field: memory.max_capacity_gib
-    value: 1024
+    value: 4096
     status: source_supported
     method: parser
     source: doc
     page: 15
-    quote: up to 1tb
+    quote: up to 1tb of registered (rdimm) or up to 4tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -222,20 +222,20 @@ variants:
     page: 15
     quote: two (2) sata 3.0 ports
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 11
-    quote: cpu2 slot2 pci-e 3.0 x8
+    page: 3
+    quote: motherboard supports four intel e7-4800 v4 (socket r1) series processors
   - field: topologies.all-slots
-    value: sha256:71526d78a51b52c7
+    value: sha256:b01f318ee27e974f
     status: unverified
     method: parser
   memory:
     type: DDR4
     max_mts: 1866
-    max_capacity_gib: 1024
+    max_capacity_gib: 4096
     ecc: true
     dimm_slots: 32
     supported_module_types: *id001
@@ -246,5 +246,6 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Notes: socket count 2 (''cpu2 slot2 pci-e 3.0
+  x8'', p.11) replaced: the document states 4'

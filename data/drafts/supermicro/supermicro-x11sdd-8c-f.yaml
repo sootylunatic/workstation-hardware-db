@@ -88,12 +88,12 @@ variants:
     page: 15
     quote: 2666/2400/2133/1866 mhz
   - field: memory.max_capacity_gib
-    value: 256
+    value: 512
     status: source_supported
     method: parser
     source: doc
     page: 22
-    quote: up to 256gb
+    quote: up to 256gb registered ecc rdimm and up to 512gb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -118,12 +118,12 @@ variants:
     quote: the x11sdd-8c/18c-f motherboard supports up to 256gb registered ecc rdimm
       and up
   - field: storage.M.2.count
-    value: 4
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 32
-    quote: 4 m.2 slots
+    quote: two m.2 slots
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -139,16 +139,16 @@ variants:
     pcie_gen: 3
   memory:
     max_mts: 2666
-    max_capacity_gib: 256
+    max_capacity_gib: 512
     ecc: true
     type: DDR4
     supported_module_types: *id001
   storage:
   - label: M.2
     kind: m2
-    count: 4
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document order); the
-  source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

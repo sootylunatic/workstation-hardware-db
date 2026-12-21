@@ -59,13 +59,6 @@ variants:
     source: doc
     page: 1
     quote: m.2_1 socket3, up to 2280 type (sata mode & pcie gen3 x4
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 4 x sata ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -458,12 +451,6 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
@@ -539,6 +526,6 @@ variants:
     count: 1
     location: rear
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-ports'

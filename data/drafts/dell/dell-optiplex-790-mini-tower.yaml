@@ -82,6 +82,6 @@ variants:
   form_factor: MINI-TOWER
   chassis_type: tower
   dimensions_mm: 360 x 175 x 417 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-cases, dell-spec-table'

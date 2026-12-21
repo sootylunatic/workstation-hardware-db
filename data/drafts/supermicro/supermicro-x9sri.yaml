@@ -162,13 +162,6 @@ variants:
     source: doc
     page: 25
     quote: eight sas ports
-  - field: storage.SATA.count
-    value: 6
-    status: source_supported
-    method: parser
-    source: doc
-    page: 65
-    quote: six sata ports
   - field: storage.SATA2.count
     value: 4
     status: source_supported
@@ -217,12 +210,6 @@ variants:
     - sas
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 6
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA2
     kind: sata
     count: 4
@@ -236,6 +223,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: memory channels: ''supports dual-channel memory
-  bus'' (p.21) contradicts 8 DIMM slots (> 3 DIMMs per channel)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: memory channels: ''supports dual-channel
+  memory bus'' (p.21) contradicts 8 DIMM slots (> 3 DIMMs per channel)'

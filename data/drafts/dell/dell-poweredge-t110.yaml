@@ -102,7 +102,7 @@ variants:
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 420.3 x 189 x 463.8 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (TOWER) from
   the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-t110_setup%20guide_en-us.pdf.'

@@ -1,7 +1,7 @@
 {
  "sha256": "60f590a7202e69c3d7c01d0df5f59ec870c63ee18fa17ebe4b935337289e223d",
  "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-h770-plus-d4-csm/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:14a5ee69acbbb103566bd179",
@@ -20,7 +20,6 @@
   "1:b6be90c681fc0d1059eb6134",
   "1:bec82c7f7b3da5f7bea58590",
   "1:c52214fb3f434cdb70ba893b",
-  "1:d826f4d90a79877dda380069",
-  "1:e1f3ddc080cc4c0018c65fcf"
+  "1:d826f4d90a79877dda380069"
  ]
 }

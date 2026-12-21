@@ -54,13 +54,6 @@ variants:
     source: doc
     page: 5
     quote: maximum memory 24 gb
-  - field: storage.SATA.count
-    value: 19
-    status: source_supported
-    method: parser
-    source: doc
-    page: 17
-    quote: 19 sata connectors
   - field: dimensions_mm
     value: 448 x 172 x 468 mm (H x W x D)
     status: source_supported
@@ -95,16 +88,9 @@ variants:
     max_mts: 1333
     ecc: true
     max_capacity_gib: 24
-  storage:
-  - label: SATA
-    kind: sata
-    count: 19
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 448 x 172 x 468 mm (H x W x D)
   chipset: Intel X58
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-t3500_setup%20guide_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-t3500_Setup-Guide4_en-us.pdf.'

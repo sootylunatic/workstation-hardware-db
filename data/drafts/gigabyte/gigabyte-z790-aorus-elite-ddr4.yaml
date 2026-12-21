@@ -755,6 +755,6 @@ variants:
     count: 2
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-manual. Not recorded: nonstandard memory speed 3000
   on p.9 (probable document typo)'

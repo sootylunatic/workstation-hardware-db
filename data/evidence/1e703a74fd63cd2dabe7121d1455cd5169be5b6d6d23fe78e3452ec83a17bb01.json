@@ -1,15 +1,13 @@
 {
  "sha256": "1e703a74fd63cd2dabe7121d1455cd5169be5b6d6d23fe78e3452ec83a17bb01",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-t5400_user%27s%20guide_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "187:c66434315f205a32478f6a05",
   "29:2b7a46da7756db16c00b6f14",
   "29:535f99497facc456a132618d",
-  "37:28c7f8dbfb5e5dfa01047655",
-  "37:7a635a94723b522cfde5bbda",
   "42:098628ba0b30138170fc173c",
-  "49:e2a06e4624e9aa1d2af2c378"
+  "93:a55f0fd640ba7c4541e7be78"
  ]
 }

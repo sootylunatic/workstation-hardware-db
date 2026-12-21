@@ -63,14 +63,18 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 3.0 x1 slot
+    quote: 'intel® h610 chipset
+
+      1 x pcie 3.0 x1 slot'
   - field: slots.PCIE2.electrical_lanes_max
     value: 1
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 3.0 x1 slot
+    quote: 'intel® h610 chipset
+
+      1 x pcie 3.0 x1 slot'
   - field: slots.PCIE2.upstream_type
     value: chipset
     status: source_supported
@@ -409,7 +413,7 @@ variants:
     count: 1
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports, dell-spec-table. From the CPU vendor''s
   family specification: ECC (no) from the chipset (Intel H610). Slot labels PCIE1..n
   are DERIVED (document order); the source lists slot groups without labels'

@@ -37,6 +37,15 @@ variants:
     source: doc
     page: 1
     quote: 100w x 72d (mm)
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '1 x 2230 m.2 e-key slot (pcie x1, usb2.0), supports wifi6 : azurewave
+      aw-xb468nf (ic:mt7921l)'
+    note: 'officially none: the document''s own list'
   - field: ports.rear Dc in power jack - system adapter 1224v
     value: true
     status: source_supported
@@ -216,6 +225,8 @@ variants:
     type: LPDDR4X
   form_factor: PICO-ITX
   dimensions_mm: 100 x 72 mm (board L x W)
+  field_states:
+    slots: none
   ports:
   - label: rear Dc in power jack - system adapter 1224v
     name: Dc in power jack - system adapter 12~24v
@@ -248,6 +259,5 @@ variants:
     kind: audio
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

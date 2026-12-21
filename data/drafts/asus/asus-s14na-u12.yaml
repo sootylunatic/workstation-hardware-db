@@ -177,6 +177,13 @@ variants:
     source: doc
     page: 8
     quote: m.2 socket (gen5x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 30
+    quote: m.2 socket 2
   - field: storage.MCIO.count
     value: 1
     status: source_supported
@@ -223,12 +230,12 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 5
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   - label: MCIO
     kind: mcio
     count: 1
@@ -236,6 +243,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: CEB
   socket: SP6
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

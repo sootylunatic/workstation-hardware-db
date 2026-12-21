@@ -34,7 +34,7 @@ sources:
   fetched_at: '2026-12-06T05:05:50+00:00'
 variants:
 - id: dell-poweredge-r830
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: null
@@ -839,12 +839,12 @@ variants:
       r830 system supports ddr4 registered dimms (rdimms) and load-reduced dimms (lrdimms).'',
       p.26); RDIMM modules carry ECC (module-type source)'
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 26
-    quote: dual processors
+    page: 25
+    quote: system supports up to four intel xeon e5-4600 v4 product family processors
   - field: power.max_psu_w
     value: 1600
     status: source_supported
@@ -1036,7 +1036,7 @@ variants:
     note: 'derived from the CPU family (Xeon E5-4600 v4): socket stated by the CPU
       vendor; the board document names no socket'
   - field: topologies.all-slots
-    value: sha256:dcfecc4600fa65de
+    value: sha256:ca515d3fe92b550c
     status: unverified
     method: parser
   - field: memory.max_module_gib
@@ -1108,8 +1108,9 @@ variants:
     count: 1
     location: rear
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
-  Patterns: dell-manual-riser, tables-ports. From the CPU vendor''s family specification:
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
+  Patterns: dell-manual-riser, tables-ports. Notes: socket count 2 (''dual processors'',
+  p.26) replaced: the document states 4. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); form factor (RACK) from the model name; socket
   (LGA2011-3) from the CPU family MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r830_Setup%20Guide2_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r830_Setup%20Guide_en-us.pdf.'

@@ -98,5 +98,5 @@ variants:
     type: DDR3
     max_mts: 1333
   dimensions_mm: 368.20 x 182.80 x 448.80 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-620_setup%20guide_en-us.pdf.'

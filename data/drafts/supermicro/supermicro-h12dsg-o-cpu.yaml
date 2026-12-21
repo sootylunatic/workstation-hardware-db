@@ -161,7 +161,7 @@ variants:
     max_gpu_count: 8
     notes: 'vendor statement: ''support up to 8 gpus'''
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: memory channels per CPU
-  (8) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: memory
+  channels per CPU (8) from the CPU family'

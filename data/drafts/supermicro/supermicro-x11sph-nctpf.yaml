@@ -171,12 +171,12 @@ variants:
     page: 3
     quote: ecc rdimm
   - field: memory.max_capacity_gib
-    value: 512
+    value: 2048
     status: source_supported
     method: parser
     source: doc
     page: 15
-    quote: up to 512gb
+    quote: up to 512gb of rdimm, 1tb of lrdimm, and 2tb
   - field: memory.dimm_slots
     value: 8
     status: source_supported
@@ -223,20 +223,14 @@ variants:
     source: doc
     page: 56
     quote: eight sas 3.0 ports
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 56
-    quote: two s-sata ports
   - field: storage.SATA3.count
-    value: 8
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: eight (8) sata 3.0 ports
+    quote: • eight (8) sata 3.0 ports at 6 gb/s (i-sata0-7 with raid 0, 1, 5, 10)
+      • two (2) sata 3.0 ports
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -265,7 +259,7 @@ variants:
     type: DDR4
     max_mts: 2933
     ecc: true
-    max_capacity_gib: 512
+    max_capacity_gib: 2048
     dimm_slots: 8
     max_module_gib: 256
     supported_module_types: *id001
@@ -288,20 +282,15 @@ variants:
     - sas
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 8
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: memory channels: CPU family has 6, but 8 DIMM
-  slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).
-  From the CPU vendor''s family specification: socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: memory channels: CPU family has
+  6, but 8 DIMM slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer
+  channels). From the CPU vendor''s family specification: socket (LGA3647) from the
+  CPU family'

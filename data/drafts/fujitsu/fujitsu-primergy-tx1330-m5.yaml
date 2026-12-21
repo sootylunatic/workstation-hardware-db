@@ -227,7 +227,7 @@ variants:
   dimensions_mm: 456.2 x 177.2 x 521.7 mm (H x W x D)
   chipset: Intel C256
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: count-table, dell-spec-table. From the CPU vendor''s family specification:
-  socket (LGA1200) from the CPU family. Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. Patterns: count-table, dell-spec-table. From the CPU vendor''s family
+  specification: socket (LGA1200) from the CPU family. Slot labels PCIE1..n are DERIVED
+  (document order); the source lists slot groups without labels'

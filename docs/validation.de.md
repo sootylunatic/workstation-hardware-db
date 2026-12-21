@@ -14,7 +14,12 @@
   stärker als diese Quelle.
 - Ein Feld ohne Wert kann einen `field_states`-Eintrag tragen: `none`, `not_stated` oder
   `unknown`. Der Maintainer setzt diese im Review-Editor, zusammen mit einem
-  `human_verified`-Claim mit dem Wert `null`, der die Entscheidung festhält.
+  `human_verified`-Claim mit dem Wert `null`, der die Entscheidung festhält. Ein Entwurf darf
+  `none` nur mit einem zitierten Claim (Wert `null`) tragen: eine abgeschlossene Slot-Liste ohne
+  Kartensteckplatz oder ein Gleichspannungseingang statt eines Netzteils.
+- Was ein Produkt nicht haben kann, ist „nicht zutreffend“ und nicht fehlend: der Sockel einer
+  verlöteten CPU, der Chipsatz eines SoC, die DIMM-Steckplätze von LPDDR-Speicher und belegte
+  `none`-Einträge. Ein leeres Feld allein ist dafür nie ein Beleg.
 - Feldstatus aus dem kanonischen Wert V: null → `unknown`; human_verified-Claim für V →
   `human_verified` (abweichende Claims bleiben erhalten und werden markiert); jeder geprüfte
   Claim ≠ V → `conflicting`; source_supported-Claim für V → `source_supported`; sonst

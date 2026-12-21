@@ -42,12 +42,12 @@ variants:
     page: 3
     quote: 3200 mhz
   - field: memory.max_capacity_gib
-    value: 12288
+    value: 8192
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: up to 12tb
+    page: 12
+    quote: up to 8tb
   - field: memory.dimm_slots
     value: 32
     status: source_supported
@@ -69,6 +69,13 @@ variants:
     source: doc
     page: 37
     quote: number of channels 8
+  - field: memory.max_module_gib
+    value: 256
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: dimm size • up to 256gb
   - field: memory.supported_module_types
     value: &id001
     - 3DS-LRDIMM
@@ -98,14 +105,14 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
-    max_capacity_gib: 12288
+    max_capacity_gib: 8192
     dimm_slots: 32
     ecc: true
     channels_per_cpu: 8
+    max_module_gib: 256
     supported_module_types: *id001
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size • up to 256gb'' (p.12) contradicts
-  12288 GiB in 32 DIMM slots. From the CPU vendor''s family specification: socket
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: socket
   (LGA4189) from the CPU family'

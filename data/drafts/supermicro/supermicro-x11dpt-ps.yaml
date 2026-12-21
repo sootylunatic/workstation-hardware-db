@@ -211,12 +211,13 @@ variants:
       motherboard supports up to 4tb of rdimm/lrdimm/nvdimm ddr4 ecc'', p.3); RDIMM
       modules carry ECC (module-type source)'
   - field: storage.SATA3.count
-    value: 6
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 14
-    quote: six (6) sata 3.0 ports
+    quote: • six (6) sata 3.0 ports supported by pch on sxb1 (s-sata 0-5 on sxb1)
+      • four (4) sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -253,13 +254,13 @@ variants:
   storage:
   - label: SATA3
     kind: sata
-    count: 6
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Not recorded: nonstandard memory speed 2993 on p.18 (probable
-  document typo). From the CPU vendor''s family specification: ECC from the module
-  type (RDIMM); socket (LGA3647) from the CPU family. Slot labels PCIE1..n are DERIVED
-  (document order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Not recorded: nonstandard memory speed
+  2993 on p.18 (probable document typo). From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family. Slot labels
+  PCIE1..n are DERIVED (document order); the source lists slot groups without labels'

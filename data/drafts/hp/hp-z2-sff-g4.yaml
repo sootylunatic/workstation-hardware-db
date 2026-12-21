@@ -18,11 +18,13 @@ variants:
   claims:
   - field: storage.SATA.count
     value: 9
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 103
     quote: 9 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: form_factor
     value: SFF
     status: source_supported
@@ -33,10 +35,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 9
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   form_factor: SFF
   chassis_type: sff
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

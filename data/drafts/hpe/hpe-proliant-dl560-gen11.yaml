@@ -375,12 +375,21 @@ variants:
     page: 8
     quote: 8 channels per processor
   - field: memory.dimm_slots
-    value: 16
+    value: 64
     status: source_supported
+    method: llm
+    source: doc
+    page: 8
+    quote: dimm slots available 64
+  - field: memory.dimm_slots
+    value: 16
+    status: rejected
     method: parser
     source: doc
     page: 8
     quote: 16 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -447,7 +456,7 @@ variants:
     type: DDR5
     max_mts: 4800
     channels_per_cpu: 8
-    dimm_slots: 16
+    dimm_slots: 64
     supported_module_types: *id001
     ecc: true
     max_module_gib: 256

@@ -106,13 +106,6 @@ variants:
     source: doc
     page: 57
     quote: two nvme slots
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 58
-    quote: two s-sata ports
   - field: storage.SATA3.count
     value: 10
     status: source_supported
@@ -155,12 +148,6 @@ variants:
     protocols:
     - pcie
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 10
@@ -168,9 +155,9 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size • up to 128gb'' (p.14) contradicts
-  4096 GiB in 16 DIMM slots; nonstandard memory speed 2993 on p.18 (probable document
-  typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM);
-  socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: largest module: ''dimm size • up to
+  128gb'' (p.14) contradicts 4096 GiB in 16 DIMM slots; nonstandard memory speed 2993
+  on p.18 (probable document typo). From the CPU vendor''s family specification: ECC
+  from the module type (RDIMM); socket (LGA3647) from the CPU family'

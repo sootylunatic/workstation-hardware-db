@@ -133,13 +133,6 @@ variants:
     source: doc
     page: 11
     quote: ddr3
-  - field: memory.max_mts
-    value: 2400
-    status: source_supported
-    method: parser
-    source: doc
-    page: 100
-    quote: 2400mhz
   - field: memory.max_capacity_gib
     value: 32
     status: source_supported
@@ -203,7 +196,6 @@ variants:
     method: parser
   memory:
     type: DDR3
-    max_mts: 2400
     max_capacity_gib: 32
     ecc: true
     dimm_slots: 4
@@ -212,13 +204,13 @@ variants:
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   chipset: Intel Z97
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, expansion-block. Not recorded: nonstandard memory speed
-  1800 on p.101 (probable document typo); nonstandard memory speed 1867 on p.100 (probable
-  document typo); nonstandard memory speed 2000 on p.101 (probable document typo);
-  nonstandard memory speed 2200 on p.100 (probable document typo); nonstandard memory
-  speed 2200 on p.101 (probable document typo); nonstandard memory speed 2600 on p.101
-  (probable document typo); nonstandard memory speed 3300 on p.22 (probable document
-  typo); nonstandard memory speed 3300 on p.40 (probable document typo); nonstandard
-  memory speed 3300 on p.72 (probable document typo). Slot labels PCIE1..n are DERIVED
-  (document order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, expansion-block. Not recorded: memory speed
+  2400 on p.101 contradicts DDR3: not recorded; nonstandard memory speed 1800 on p.101
+  (probable document typo); nonstandard memory speed 1867 on p.100 (probable document
+  typo); nonstandard memory speed 2000 on p.101 (probable document typo); nonstandard
+  memory speed 2200 on p.100 (probable document typo); nonstandard memory speed 2200
+  on p.101 (probable document typo); nonstandard memory speed 2600 on p.101 (probable
+  document typo); nonstandard memory speed 3300 on p.72 (probable document typo).
+  Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups
+  without labels'

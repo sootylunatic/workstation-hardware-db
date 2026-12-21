@@ -45,6 +45,14 @@ variants:
     source: doc
     page: 1
     quote: 1 x so-dimm, ddr4 2400 mhz, supports up to 32gb
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x m.2 2242 m-key socket, ( sata / pcie mode)
+    note: 'officially none: the document''s own list'
   - field: ports.port dp 1_2a supports up to 4096 x 2160 60 hz
     value: true
     status: source_supported
@@ -169,6 +177,8 @@ variants:
     max_mts: 2400
     max_capacity_gib: 32
     supported_module_types: *id001
+  field_states:
+    slots: none
   ports:
   - label: port dp 1_2a supports up to 4096 x 2160 60 hz
     name: dp 1.2a, supports up to 4096 x 2160 @ 60 hz
@@ -192,6 +202,5 @@ variants:
     name: 8bit gpio, db9
     kind: serial
     count: 1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-ports'

@@ -263,6 +263,13 @@ variants:
     source: doc
     page: 20
     quote: udimm
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 26
+    quote: m.2 connector 2
   - field: storage.U.2.count
     value: 2
     status: source_supported
@@ -317,6 +324,11 @@ variants:
     max_module_gib: 16
     supported_module_types: *id001
   storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: U.2
     kind: u2
     count: 2
@@ -326,7 +338,7 @@ variants:
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   chipset: Intel Z270
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 1867
-  on p.94 (probable document typo); nonstandard memory speed 2200 on p.94 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory
+  speed 1867 on p.94 (probable document typo); nonstandard memory speed 2200 on p.94
+  (probable document typo)'

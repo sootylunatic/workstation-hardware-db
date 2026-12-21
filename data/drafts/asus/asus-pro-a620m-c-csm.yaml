@@ -92,14 +92,18 @@ variants:
     method: parser
     source: doc
     page: 6
-    quote: 2 x pcie 3.0 x1 slots
+    quote: 'amd a620 chipset
+
+      2 x pcie 3.0 x1 slots'
   - field: slots.PCIE2.electrical_lanes_max
     value: 1
     status: source_supported
     method: parser
     source: doc
     page: 6
-    quote: 2 x pcie 3.0 x1 slots
+    quote: 'amd a620 chipset
+
+      2 x pcie 3.0 x1 slots'
   - field: slots.PCIE2.upstream_type
     value: chipset
     status: source_supported
@@ -115,14 +119,18 @@ variants:
     method: parser
     source: doc
     page: 6
-    quote: 2 x pcie 3.0 x1 slots
+    quote: 'amd a620 chipset
+
+      2 x pcie 3.0 x1 slots'
   - field: slots.PCIE3.electrical_lanes_max
     value: 1
     status: source_supported
     method: parser
     source: doc
     page: 6
-    quote: 2 x pcie 3.0 x1 slots
+    quote: 'amd a620 chipset
+
+      2 x pcie 3.0 x1 slots'
   - field: slots.PCIE3.upstream_type
     value: chipset
     status: source_supported
@@ -270,6 +278,6 @@ variants:
   chassis_type: mini
   chipset: AMD A620
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

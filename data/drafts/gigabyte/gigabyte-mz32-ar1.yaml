@@ -26,6 +26,16 @@ variants:
 - id: mz32-ar1
   cpu_socket_count: 1
   slots:
+  - label: SLOT1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT2
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 8
+    upstream_type: unknown
   - label: SLOT3
     generation: 4
     electrical_lanes_max: 16
@@ -54,12 +64,61 @@ variants:
   topologies:
   - name: all-slots
     slots:
+    - slot: SLOT1
+    - slot: SLOT2
     - slot: SLOT3
     - slot: SLOT4
     - slot: SLOT5
     - slot: SLOT6
     - slot: SLOT7
+    notes: 'p.1: slot_2: 1 x pcie x8 (gen3 x0 or x8) slot | p.1: slot_1: 1 x pcie
+      x16 (gen3 x16 or x8) slot; shared with slot_2'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.SLOT1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_1: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_1: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_1: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: 1 x pcie x8 (gen3 x0 or x8) slot'
+  - field: slots.SLOT2.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: 1 x pcie x8 (gen3 x0 or x8) slot'
+  - field: slots.SLOT2.physical_width
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: 1 x pcie x8 (gen3 x0 or x8) slot'
   - field: slots.SLOT3.generation
     value: 4
     status: source_supported
@@ -321,7 +380,7 @@ variants:
     page: 1
     quote: socket sp3
   - field: topologies.all-slots
-    value: sha256:d784e315da3f5126
+    value: sha256:6b4b54217924bc0e
     status: unverified
     method: parser
   cpu_support:
@@ -366,6 +425,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

@@ -366,13 +366,6 @@ variants:
     source: doc
     page: 8
     quote: ddr4
-  - field: memory.max_capacity_gib
-    value: 32
-    status: source_supported
-    method: parser
-    source: doc
-    page: 8
-    quote: up to 32gb
   - field: memory.max_mts
     value: 2933
     status: source_supported
@@ -452,7 +445,6 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    max_capacity_gib: 32
     max_mts: 2933
     dimm_slots: 24
     supported_module_types: *id001
@@ -466,6 +458,6 @@ variants:
   form_factor: TOWER (5U)
   chassis_type: tower
   chipset: Intel C620
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-spec-table, dell-tg-slot. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

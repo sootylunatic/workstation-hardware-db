@@ -176,11 +176,13 @@ variants:
     quote: for ecc dimms, use only industry-standard ecc unbuffered dimms. see http://www.hp.com/
   - field: storage.SATA.count
     value: 14
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 73
     quote: 14 sata ports
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: power.max_psu_w
     value: 400
     status: source_supported
@@ -221,10 +223,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 14
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   power:
     max_psu_w: 400
   form_factor: TOWER (CONVERTIBLE MINITOWER)

@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:07:57+00:00'
 variants:
 - id: dell-optiplex-7010-mini-tower
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -96,6 +96,13 @@ variants:
     source: doc
     page: 55
     quote: 'maximum memory: optiplex 7010 16 gb'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''insert the processor into the processor socket.
+      ensure the processor is properly seated.'' (p.25) and no sign of a second CPU
+      in the document'
   - field: power.max_psu_w
     value: 275
     status: source_supported
@@ -119,7 +126,7 @@ variants:
     quote: mini-tower 36.00 cm (14.17 inches) 17.50 cm (6.89 inches) 41.70 cm (16.42
       inches)
   - field: topologies.all-slots
-    value: sha256:9cf5ae7f7f67c431
+    value: sha256:c49bb8b5aafd5fc9
     status: unverified
     method: parser
   memory:
@@ -132,6 +139,6 @@ variants:
   form_factor: MINI-TOWER
   chassis_type: tower
   dimensions_mm: 360 x 175 x 417 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

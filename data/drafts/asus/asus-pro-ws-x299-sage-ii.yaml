@@ -362,7 +362,7 @@ variants:
     count: 1
     location: rear
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-ports, dell-spec-table. From the CPU vendor''s family specification:
   socket (LGA2066) from the CPU family'

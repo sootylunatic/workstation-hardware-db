@@ -71,13 +71,6 @@ variants:
     source: doc
     page: 17
     quote: dimm size • 4gb, 8gb, 16gb, 32gb, and 64gb
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 45
-    quote: eight sata ports
   - field: storage.SATA3.count
     value: 12
     status: source_supported
@@ -95,17 +88,11 @@ variants:
     max_capacity_gib: 256
     max_module_gib: 64
   storage:
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 12
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

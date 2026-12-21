@@ -200,12 +200,12 @@ variants:
     page: 14
     quote: 8 ddr4 dimm slots
   - field: memory.max_capacity_gib
-    value: 256
+    value: 2048
     status: source_supported
     method: parser
     source: doc
     page: 14
-    quote: up to 256gb
+    quote: up to 256gb (udimm)/2tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -277,7 +277,7 @@ variants:
     type: DDR4
     max_mts: 3200
     dimm_slots: 8
-    max_capacity_gib: 256
+    max_capacity_gib: 2048
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
@@ -297,5 +297,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

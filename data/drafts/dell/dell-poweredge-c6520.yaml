@@ -45,13 +45,6 @@ variants:
     source: doc
     page: 5
     quote: 3200 mt/s
-  - field: memory.max_capacity_gib
-    value: 64
-    status: source_supported
-    method: parser
-    source: doc
-    page: 5
-    quote: up to 64 gb
   - field: memory.channels_per_cpu
     value: 8
     status: source_supported
@@ -59,6 +52,13 @@ variants:
     source: doc
     page: 7
     quote: 8 channels per processor
+  - field: memory.max_capacity_gib
+    value: 2048
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: up to 2 tb
   - field: memory.dimm_slots
     value: 16
     status: source_supported
@@ -110,15 +110,15 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
-    max_capacity_gib: 64
     channels_per_cpu: 8
+    max_capacity_gib: 2048
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
   power:
     max_psu_w: 2600
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 2900 on p.7 (probable document
   typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM);

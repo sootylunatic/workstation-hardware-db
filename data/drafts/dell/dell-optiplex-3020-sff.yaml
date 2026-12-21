@@ -116,6 +116,6 @@ variants:
   chassis_type: sff
   dimensions_mm: 290.00 x 92.60 x 312.00 mm (H x W x D)
   chipset: Intel H81
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

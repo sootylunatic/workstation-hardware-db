@@ -275,6 +275,6 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT2'', ''SLOT4'',
-  ''SLOT5'', ''SLOT7'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT2'', ''SLOT4'', ''SLOT5'', ''SLOT7'']'

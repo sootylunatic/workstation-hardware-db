@@ -34,18 +34,20 @@ variants:
     section: HP model name
   - field: storage.SATA.count
     value: 1
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 13
     quote: 1 sata port
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   storage:
   - label: SATA
     kind: sata
-    count: 1
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   form_factor: TOWER (MICROTOWER)
   chassis_type: tower
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.

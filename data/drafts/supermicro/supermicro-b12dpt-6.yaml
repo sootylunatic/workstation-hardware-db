@@ -123,13 +123,6 @@ variants:
     quote: 'm.2 slot on the motherboard supports pcie
 
       4.0 x4'
-  - field: storage.SATA.count
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 12
-    quote: one sata connector
   - field: storage.SATA3.count
     value: 1
     status: source_supported
@@ -168,12 +161,6 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
-  - label: SATA
-    kind: sata
-    count: 1
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 1
@@ -181,6 +168,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-slots. Not recorded: nonstandard memory speed 2934 on p.83 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-slots. Not recorded: nonstandard memory speed 2934
+  on p.83 (probable document typo)'

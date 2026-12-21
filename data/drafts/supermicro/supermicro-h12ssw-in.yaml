@@ -221,6 +221,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: largest module: ''dimm size • up to 128gb''
-  (p.14) contradicts 2048 GiB in 8 DIMM slots'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  up to 128gb'' (p.14) contradicts 2048 GiB in 8 DIMM slots'

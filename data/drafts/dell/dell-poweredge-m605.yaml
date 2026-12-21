@@ -69,7 +69,7 @@ variants:
     channels_per_cpu: 4
   form_factor: BLADE
   dimensions_mm: 440 x 447 x 755 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (BLADE) from
   the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m605_setup%20guide3_en-us.pdf.'

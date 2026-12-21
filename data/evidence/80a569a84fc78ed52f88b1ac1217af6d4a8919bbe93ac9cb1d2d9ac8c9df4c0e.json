@@ -1,7 +1,7 @@
 {
  "sha256": "80a569a84fc78ed52f88b1ac1217af6d4a8919bbe93ac9cb1d2d9ac8c9df4c0e",
  "url": "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE%20MS03-CE0%20(Rev.%201.x/3.x)_datasheet.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:097f1a509df0927f4910c850",
@@ -9,17 +9,20 @@
   "1:23b44e9aedc40c749e00a25f",
   "1:2eff1b41f2369dcf66f91efd",
   "1:2f96870d8ac2b3075575b302",
+  "1:3860938072808d2ab334e1e5",
   "1:3995e3b89c79afaf72e1f18b",
   "1:3de0a98f9f56b846c48c30a0",
   "1:3e323713a51f8384dc384e1a",
-  "1:537298eff71c7958992a4925",
   "1:554f94009fff70ceab23a44d",
   "1:78bf6a7d9f8c5f37d63904df",
   "1:90f2035c446c74b42fdfdf03",
   "1:aa8d76d7751b42dc75845c46",
+  "1:b428102737629595acab1af2",
   "1:baeed2d1fb892c8e854b4ab7",
-  "1:c787a9188dbc22aea304a6c5",
+  "1:c4753891bb36932903926c6f",
   "1:e173db5de71926b01adf4e6e",
-  "1:e88581597030d7a9bb3ff628"
+  "1:e88581597030d7a9bb3ff628",
+  "1:f238dc3b50a5ae92d93f9a76",
+  "1:fcb8e5d2330a24efa4da5bc8"
  ]
 }

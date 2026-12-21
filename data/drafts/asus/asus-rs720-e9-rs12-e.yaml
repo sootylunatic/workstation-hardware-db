@@ -326,12 +326,13 @@ variants:
     page: 2
     quote: m.2 connector(sata 6gb/s & pci-e gen3 x4
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 2
-    quote: 1 x m.2 connector
+    quote: 1 x m.2 connector(sata 6gb/s & pci-e gen3 x4 link) or 9 x sata 6gb/s ports
+      + 2 x m.2 connector
   - field: storage.SATA.count
     value: 10
     status: source_supported
@@ -385,7 +386,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
@@ -401,7 +402,7 @@ variants:
     max_psu_w: 850
   dimensions_mm: 750 x 444 x 88 mm (as stated, axis order not given)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

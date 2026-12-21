@@ -25,7 +25,7 @@ sources:
   fetched_at: '2026-12-06T05:10:56+00:00'
 variants:
 - id: dell-poweredge-r940xa
-  cpu_socket_count: 1
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -85,12 +85,12 @@ variants:
     page: 8
     quote: front view of 32 x 2.5-inch drive system
   - field: cpu_socket_count
-    value: 1
+    value: 4
     status: source_supported
     method: parser
     source: doc
     page: 70
-    quote: single-processor
+    quote: for quad-processor systems, sockets
   - field: power.max_psu_w
     value: 2400
     status: source_supported
@@ -154,7 +154,7 @@ variants:
     max_psu_w: 2400
   form_factor: RACK
   chassis_type: rack
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: ECC from the module type
   (RDIMM); form factor (RACK) from the model name MERGED from 2 documents; also: manual

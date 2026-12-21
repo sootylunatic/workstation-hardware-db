@@ -276,7 +276,7 @@ variants:
     ecc: true
   form_factor: RACK
   chassis_type: rack
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-manual-legend. Not recorded: nonstandard memory speed 1067 on p.130
   (probable document typo). From the CPU vendor''s family specification: ECC from
   the module type (RDIMM); form factor (RACK) from the model name MERGED from 2 documents;

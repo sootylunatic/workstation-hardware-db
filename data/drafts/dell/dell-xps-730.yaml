@@ -95,13 +95,6 @@ variants:
     source: doc
     page: 103
     quote: ddr3
-  - field: storage.SATA.count
-    value: 7
-    status: source_supported
-    method: parser
-    source: doc
-    page: 9
-    quote: 7 sata ports
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -136,17 +129,10 @@ variants:
   memory:
     type: DDR3
     max_mts: 1066
-  storage:
-  - label: SATA
-    kind: sata
-    count: 7
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   gpu:
     max_gpu_count: 3
     notes: 'vendor statement: ''supports up to three pcie graphics cards. two or more'''
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels MERGED from 2 documents; also: manual
   https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-730_setup%20guide_en-us.pdf.'

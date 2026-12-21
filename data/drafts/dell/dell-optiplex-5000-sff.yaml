@@ -133,6 +133,13 @@ variants:
     quote: ecc memory supported ‡ no
     note: 'derived from the chipset: the document names Intel Q670 (''chipset intel
       q670'', p.12); the chipset vendor states no ECC memory support'
+  - field: storage.M.2.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 15
+    quote: one m.2 2230/2280 slot for ssd
   - field: storage.SATA3.count
     value: 3
     status: source_supported
@@ -494,6 +501,11 @@ variants:
     supported_module_types: *id001
     ecc: false
   storage:
+  - label: M.2
+    kind: m2
+    count: 1
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 3
@@ -559,7 +571,7 @@ variants:
     count: 2
     standard: DisplayPort 1.4a
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: ECC (no) from the chipset (Intel Q670); socket (LGA1700) from the
   CPU family. Slot labels PCIE1..n are DERIVED (document order); the source lists

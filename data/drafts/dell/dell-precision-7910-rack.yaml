@@ -997,7 +997,7 @@ variants:
   dimensions_mm: 87.3 x 482 x 755.8 mm (H x W x D)
   chipset: Intel C612
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-manual-riser, dell-spec-table. From the CPU vendor''s family specification:
   socket (LGA2011-3) from the CPU family MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-r7910-workstation_reference%20guide_en-us.pdf.
   CONFLICTS (first document kept, all claims on record): memory.max_mts: 2133 here,

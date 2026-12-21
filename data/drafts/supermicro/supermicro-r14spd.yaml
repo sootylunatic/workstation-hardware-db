@@ -48,13 +48,6 @@ variants:
     source: doc
     page: 16
     quote: 5600 mt/s
-  - field: memory.dimm_slots
-    value: 12
-    status: source_supported
-    method: parser
-    source: doc
-    page: 16
-    quote: 12 dimm slots
   - field: memory.ecc
     value: true
     status: source_supported
@@ -69,6 +62,13 @@ variants:
     source: doc
     page: 38
     quote: up to 1.5 tb
+  - field: memory.dimm_slots
+    value: 12
+    status: source_supported
+    method: parser
+    source: doc
+    page: 16
+    quote: in 12 dimm slots
   - field: memory.max_module_gib
     value: 128
     status: source_supported
@@ -118,9 +118,9 @@ variants:
   memory:
     type: DDR5
     max_mts: 5600
-    dimm_slots: 12
     ecc: true
     max_capacity_gib: 1536
+    dimm_slots: 12
     max_module_gib: 128
     supported_module_types: *id001
   storage:
@@ -133,6 +133,6 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   socket: LGA7228
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: '

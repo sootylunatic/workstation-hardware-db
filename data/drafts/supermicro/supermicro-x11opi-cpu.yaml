@@ -227,13 +227,6 @@ variants:
     source: doc
     page: 40
     quote: two m.2 connectors
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 64
-    quote: two s-sata ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -259,19 +252,13 @@ variants:
     count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: nonstandard memory speed 2993 on p.67 (probable
-  document typo). From the CPU vendor''s family specification: ECC from the module
-  type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: nonstandard memory speed 2993
+  on p.67 (probable document typo). From the CPU vendor''s family specification: ECC
+  from the module type (RDIMM)'

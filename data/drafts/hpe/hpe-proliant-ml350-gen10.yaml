@@ -68,19 +68,37 @@ variants:
     page: 3
     quote: ddr4
   - field: memory.dimm_slots
-    value: 12
+    value: 24
     status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: dimm slots available 24
+  - field: memory.dimm_slots
+    value: 12
+    status: rejected
     method: parser
     source: doc
     page: 3
     quote: 12 ddr4 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
+  - field: memory.max_capacity_gib
+    value: 3072
+    status: source_supported
+    method: llm
+    source: doc
+    page: 9
+    quote: maximum capacity (lrdimm) 3 tb
   - field: memory.max_capacity_gib
     value: 1024
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 6
     quote: up to 1.0 tb
+    note: The earlier quote is not the maximum of the server (one module, one processor
+      or a smaller configuration).
   - field: memory.channels_per_cpu
     value: 6
     status: source_supported
@@ -165,8 +183,8 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    dimm_slots: 12
-    max_capacity_gib: 1024
+    dimm_slots: 24
+    max_capacity_gib: 3072
     channels_per_cpu: 6
     max_mts: 2933
     supported_module_types: *id001

@@ -1,15 +1,17 @@
 {
  "sha256": "21ea9a2080701caab96b345720b44150cdc8ba9a315b5a3c32a825dbf3896ba7",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/PRIME_B365M-C/E15114_PRIME_B365M-C_UM_WEB.pdf",
- "verified_at": "2026-12-13T18:41:41+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:2e3f62bd86b3181607173da4",
+  "6:3c5ee5a1e8ab3def8231fabd",
   "6:580f31738b320114a3e0fe69",
   "6:718072954eda095e6b8a6609",
   "6:98804e8cdb1f57b5b2597aef",
   "6:b18ec71a8bb638af48504368",
   "6:baafab66b33828ffaf09c0ec",
+  "6:c3d93bf2f494217ec735fb78",
   "6:f37d90fb3bf02a977fadef81"
  ]
 }

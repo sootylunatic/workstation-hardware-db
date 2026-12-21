@@ -114,6 +114,13 @@ variants:
     source: doc2
     page: 7
     quote: dual-channel
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 7
+    quote: ddr3l
   - field: memory.supported_module_types
     value:
     - UDIMM
@@ -161,11 +168,12 @@ variants:
   memory:
     max_mts: 1600
     channels_per_cpu: 2
+    type: DDR3
     supported_module_types:
     - UDIMM
     ecc: false
   dimensions_mm: 352.90 x 154 x 303 mm (H x W x D)
   chipset: Intel H110
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-3650-desktop_Reference%20Guide_en-us.pdf.'

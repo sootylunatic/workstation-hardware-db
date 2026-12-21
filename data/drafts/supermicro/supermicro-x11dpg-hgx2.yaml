@@ -149,6 +149,13 @@ variants:
     source: doc
     page: 12
     quote: m.2 pcie 3.0 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 51
+    quote: m.2 slot 2
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -184,16 +191,16 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Not recorded: largest module: ''dimm size • up to 128gb''
-  (p.13) contradicts 6144 GiB in 24 DIMM slots; nonstandard memory speed 2993 on p.17
-  (probable document typo). From the CPU vendor''s family specification: socket (LGA3647)
-  from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Not recorded: largest module: ''dimm size
+  • up to 128gb'' (p.13) contradicts 6144 GiB in 24 DIMM slots; nonstandard memory
+  speed 2993 on p.17 (probable document typo). From the CPU vendor''s family specification:
+  socket (LGA3647) from the CPU family. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

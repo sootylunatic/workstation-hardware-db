@@ -67,6 +67,13 @@ variants:
     quote: 'slot 4
 
       pcie x4'
+  - field: memory.channels_per_cpu
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 49
+    quote: two channels
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -113,11 +120,11 @@ variants:
     quote: 1 sata connector
   - field: cpu_socket_count
     value: 1
-    status: unverified
+    status: source_supported
     method: parser
-    note: 'inferred: singular socket ''caution: do not touch the processor socket
-      pins, they are fragile and can be permanently damaged. be'' (p.65) and no sign
-      of a second CPU in the document'
+    source: doc
+    page: 7
+    quote: 'server that supports: ● one intel xeon e-series processor'
   - field: form_factor
     value: TOWER
     status: source_supported
@@ -340,6 +347,7 @@ variants:
     status: unverified
     method: parser
   memory:
+    channels_per_cpu: 2
     type: DDR4
     max_mts: 2666
     ecc: true
@@ -390,6 +398,6 @@ variants:
     kind: serial
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-slots, dell-spec-table, tables-memory, tables-ports. From the CPU
   vendor''s family specification: form factor (TOWER) from the model name'

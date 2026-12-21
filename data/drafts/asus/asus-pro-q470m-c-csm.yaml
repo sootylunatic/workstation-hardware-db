@@ -70,14 +70,18 @@ variants:
     method: parser
     source: doc
     page: 6
-    quote: 1 x pcie 3.0 x1 slot
+    quote: 'intel® q470 chipset
+
+      1 x pcie 3.0 x1 slot'
   - field: slots.PCIE2.electrical_lanes_max
     value: 1
     status: source_supported
     method: parser
     source: doc
     page: 6
-    quote: 1 x pcie 3.0 x1 slot
+    quote: 'intel® q470 chipset
+
+      1 x pcie 3.0 x1 slot'
   - field: slots.PCIE2.upstream_type
     value: chipset
     status: source_supported
@@ -199,7 +203,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel Q470
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2800
   on p.6 (probable document typo); nonstandard memory speed 3100 on p.22 (probable
   document typo). From the CPU vendor''s family specification: ECC (no) from the chipset

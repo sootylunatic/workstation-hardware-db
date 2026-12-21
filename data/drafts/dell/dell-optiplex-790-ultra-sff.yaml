@@ -83,6 +83,6 @@ variants:
   form_factor: ULTRA SMALL FORM FACTOR
   chassis_type: sff
   dimensions_mm: 237 x 65 x 240 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-cases, dell-spec-table'

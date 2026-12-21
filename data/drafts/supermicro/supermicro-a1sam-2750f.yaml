@@ -176,5 +176,5 @@ variants:
     max_module_gib: 16
     supported_module_types: *id001
   dimensions_mm: 243.84 x 190.5 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

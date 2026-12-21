@@ -88,6 +88,12 @@ def topology_fingerprint(variant: Variant, topo: Topology) -> str:
     return f"sha256:{digest[:16]}"
 
 
+def states_absence(variant: Variant, path: str, value: Any) -> bool:
+    """a claim with the value null on a field the record marks as officially absent (field_states: none): also
+    whole lists ("slots"), which have no claimable value of their own"""
+    return value is None and variant.field_states.get(path) == "none"
+
+
 def get_value(variant: Variant, path: str) -> Any:
     parts = path.split(".")
     head = parts[0]

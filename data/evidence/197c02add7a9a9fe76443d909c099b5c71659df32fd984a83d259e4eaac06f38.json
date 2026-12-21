@@ -1,13 +1,14 @@
 {
  "sha256": "197c02add7a9a9fe76443d909c099b5c71659df32fd984a83d259e4eaac06f38",
  "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkCentre/ThinkCentre_M90q_Gen_6/ThinkCentre_M90q_Gen_6_Spec.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "2:23786ea1c5ce69718822abe6",
   "3:bcc7aea499e0de533e0ed5b6",
   "4:910b854a1f390f8625286582",
   "4:d8513b94d7843b719ea7a2a3",
-  "4:e859c023bc1a7fd9127d5a98"
+  "4:e859c023bc1a7fd9127d5a98",
+  "5:e989b18463b5e52fbb087e8f"
  ]
 }

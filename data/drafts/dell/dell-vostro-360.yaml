@@ -121,6 +121,6 @@ variants:
     max_capacity_gib: 8
     supported_module_types: *id001
   chipset: Intel H61
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_vostro_desktop/vostro-360_setup%20guide_en-us.pdf.'

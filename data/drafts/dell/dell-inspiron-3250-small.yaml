@@ -52,6 +52,13 @@ variants:
     source: doc
     page: 7
     quote: dual-channel
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 7
+    quote: ddr3l
   - field: memory.supported_module_types
     value: &id001
     - UDIMM
@@ -105,12 +112,13 @@ variants:
   memory:
     max_mts: 1600
     channels_per_cpu: 2
+    type: DDR3
     supported_module_types: *id001
     ecc: false
   dimensions_mm: 293.10 x 92.60 x 314.50 mm (H x W x D)
   chipset: Intel H110
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC (no)
   from the chipset (Intel H110); socket (LGA1151) from the CPU family'

@@ -10,11 +10,6 @@ sources:
   source_type: manual
   sha256: 81e5ac6a07cb656c290372fdcd8ed716b55aecf210c6f27de7371428c08bce59
   fetched_at: '2026-12-06T08:23:06+00:00'
-- id: doc2
-  url: https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-625_service%20manual_en-us.pdf
-  source_type: manual
-  sha256: 10273fe4cdfc666e9ed23b9757b07930da9b8c4e35ae4435ae703b8973f498fe
-  fetched_at: '2026-12-06T08:23:00+00:00'
 variants:
 - id: dell-xps-625
   cpu_socket_count: null
@@ -38,23 +33,9 @@ variants:
     page: 53
     quote: height 48.8 cm (19.2 inches) width 19.5 cm (7.7 inches) depth 56 cm (22
       inches)
-  - field: storage.SATA.count
-    value: 31
-    status: source_supported
-    method: parser
-    source: doc2
-    page: 44
-    quote: 31 sata connectors
   memory:
     ecc: false
   dimensions_mm: 488 x 195 x 560 mm (H x W x D)
-  storage:
-  - label: SATA
-    kind: sata
-    count: 31
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-625_service%20manual_en-us.pdf.'
+  Patterns: dell-spec-table'

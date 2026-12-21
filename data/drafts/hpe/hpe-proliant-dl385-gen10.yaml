@@ -58,19 +58,37 @@ variants:
     page: 6
     quote: 8 channels per processor
   - field: memory.dimm_slots
-    value: 16
+    value: 32
     status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: dimm slots available 32
+  - field: memory.dimm_slots
+    value: 16
+    status: rejected
     method: parser
     source: doc
     page: 6
     quote: 16 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
+  - field: memory.max_capacity_gib
+    value: 4096
+    status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: maximum capacity (lrdimm) 4.0 tb
   - field: memory.max_capacity_gib
     value: 2048
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 6
     quote: up to 2tb
+    note: The earlier quote is not the maximum of the server (one module, one processor
+      or a smaller configuration).
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -108,8 +126,8 @@ variants:
     max_mts: 2933
     type: DDR4
     channels_per_cpu: 8
-    dimm_slots: 16
-    max_capacity_gib: 2048
+    dimm_slots: 32
+    max_capacity_gib: 4096
     supported_module_types: *id001
     ecc: true
   power:

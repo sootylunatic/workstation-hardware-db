@@ -234,7 +234,7 @@ variants:
   power:
     max_psu_w: 500
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: unlabelled-legend. Slots dropped as belonging to another model:
   [''SLOT1'', ''SLOT3'']. From the CPU vendor''s family specification: socket (AM5)
   from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source

@@ -253,7 +253,7 @@ variants:
   power:
     max_psu_w: 800
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: unlabelled-legend. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (SP3) from the CPU family. Slot labels
   PCIE1..n are DERIVED (document order); the source lists slot groups without labels'

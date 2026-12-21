@@ -152,10 +152,13 @@ def _derived(rv: ResolvedVariant) -> dict:
             "uplinks": [u.model_dump(mode="json") for u in t.uplinks],
             "slots": slots,
         })
-    from .coverage import GROUPS, groups_for
+    from .applicability import not_applicable
+    from .coverage import group_states
     return {
-        # field groups of the coverage report (src/hwdb/coverage.py): which are filled in this variant
-        "coverage": {g: GROUPS[g](rv) for g in groups_for(rv.product.category)},
+        # field groups of the coverage report (src/hwdb/coverage.py): which are filled in this variant; groups the
+        # product cannot have are left out, the fields and reasons are in not_applicable
+        "coverage": {g: s for g, s in group_states(rv).items() if s is not None},
+        "not_applicable": not_applicable(rv),
         "cpu_socket_count": v.cpu_socket_count,
         # evidence = min(support claim, PCIe generation claim): ceiling for results that need the family
         "cpu_families": [{**c.model_dump(mode="json"), "evidence": int(fam_ev[c.family])} for c in v.cpu_support],

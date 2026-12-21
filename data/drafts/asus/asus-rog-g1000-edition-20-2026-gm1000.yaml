@@ -23,6 +23,13 @@ variants:
     source: doc
     page: 1
     quote: ddr5
+  - field: storage.M.2.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 2000
     status: source_supported
@@ -32,8 +39,14 @@ variants:
     quote: 1000w power supply (80+ gold, peak 2000w)
   memory:
     type: DDR5
+  storage:
+  - label: M.2
+    kind: m2
+    count: 4
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 2000
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

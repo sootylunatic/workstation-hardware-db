@@ -91,6 +91,28 @@ variants:
     method: parser
     note: 'inferred: every CPU family the document names (Core Gen13) is for one-CPU
       systems only, and no sign of a second CPU in the document'
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 9 to 36 v dc, 2-pin terminal block
+  - field: power.psu_type
+    value: DC input 9-36 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 9 to 36 v dc, 2-pin terminal block
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 9 to 36 v dc, 2-pin terminal block
+    note: 'officially none: the document''s own list'
   - field: ports.port hdmi 2_0 supports up to 4k x 2k 60 hz
     value: true
     status: source_supported
@@ -368,6 +390,11 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
+  power:
+    builtin: false
+    psu_type: DC input 9-36 V
+  field_states:
+    power.max_psu_w: none
   ports:
   - label: port hdmi 2_0 supports up to 4k x 2k 60 hz
     name: hdmi 2.0, supports up to 4k x 2k @ 60 hz
@@ -420,6 +447,6 @@ variants:
     name: Core i5-1345UE
   - label: Core i3-1315UE
     name: Core i3-1315UE
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, asus-techspec-ports'

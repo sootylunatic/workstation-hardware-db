@@ -286,20 +286,14 @@ variants:
     source: doc
     page: 64
     quote: two nvme connectors
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 67
-    quote: two sata ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: eight sata 3.0 ports
+    page: 13
+    quote: • six sata 3.0 ports at 6gb/s (i-sata0-5 with raid 0, 1, 5, 10) • two sata
+      3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -349,12 +343,6 @@ variants:
     protocols:
     - pcie
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
@@ -362,6 +350,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: socket (LGA4189)
-  from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  socket (LGA4189) from the CPU family'

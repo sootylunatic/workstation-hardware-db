@@ -1,13 +1,11 @@
 {
  "sha256": "c41f9621ba98c6f7fed43b02919aec8e32334ea6f05ca099ecbb102790f0bcf3",
  "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b550m-k-wifi-csm/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:0080bb4bd0f4847937fd3d36",
   "1:041ddb3dcf258f0eb12c5b0a",
-  "1:1e0ed8c744bfb4d887a817e5",
-  "1:31951c4daea9ee9089c07c98",
   "1:4f86d1c26e51b81ded3c399b",
   "1:4fa952cf2f6b3d90c0164a32",
   "1:718072954eda095e6b8a6609",
@@ -15,7 +13,6 @@
   "1:7d3cdf01cb9ea2312100142e",
   "1:81fd18a3b2da5c50b5f5a6c6",
   "1:82efe1c8dcd52d0f11448aaf",
-  "1:89e236e5a0954ffbaae1604d",
   "1:8f04dd404f97f33e04874a47",
   "1:9ebe838bf93271eadb97425d",
   "1:b122646a4444735bd45fd72a",

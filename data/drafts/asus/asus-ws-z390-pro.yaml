@@ -13,67 +13,9 @@ sources:
 variants:
 - id: ws-z390-pro
   cpu_socket_count: 1
-  slots:
-  - label: SLOT2
-    generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: unknown
-  - label: SLOT5
-    generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: unknown
-  topologies:
-  - name: all-slots
-    slots:
-    - slot: SLOT2
-    - slot: SLOT5
+  slots: []
+  topologies: []
   claims:
-  - field: slots.SLOT2.generation
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 21
-    quote: 'slot
-
-      2
-
-      pcie 3.0 x16'
-  - field: slots.SLOT2.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 21
-    quote: 'slot
-
-      2
-
-      pcie 3.0 x16'
-  - field: slots.SLOT5.generation
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 21
-    quote: 'slot
-
-      5
-
-      pcie 3.0 x16'
-  - field: slots.SLOT5.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 21
-    quote: 'slot
-
-      5
-
-      pcie 3.0 x16'
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -143,10 +85,6 @@ variants:
     quote: 'intel®
 
       lga1151 socket'
-  - field: topologies.all-slots
-    value: sha256:82b7d6d850dec3a9
-    status: unverified
-    method: parser
   memory:
     type: DDR4
     max_mts: 2666
@@ -162,6 +100,6 @@ variants:
   form_factor: ATX
   chipset: Intel Z390
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 8533
-  on p.72 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
+  Patterns: dell-spec-table'

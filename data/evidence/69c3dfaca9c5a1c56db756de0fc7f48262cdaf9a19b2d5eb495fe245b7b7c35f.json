@@ -1,17 +1,14 @@
 {
  "sha256": "69c3dfaca9c5a1c56db756de0fc7f48262cdaf9a19b2d5eb495fe245b7b7c35f",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1150/Z97-WS/Manual%26QVL/E12543b_Z97-WS_UM_V2_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "14:90f2035c446c74b42fdfdf03",
-  "25:1e7d4d59034cb3806cde1ed5",
   "25:c77fa95868085ecad21e02e5",
-  "26:754749d55f0331c33bc31bc3",
-  "26:ebaeb5c5dc176504a77da47d",
-  "26:fa805e97f6a0f8aff4b7844f",
   "9:014ab85e2c1b52a12e25b78c",
   "9:8d7b205e13074b754e91574c",
+  "9:a5ef8ef73eabf5b04e1db1d2",
   "9:da1609c602a746b4f506f527",
   "9:dab78a6cba82efd1e40abf99",
   "9:de8108bd645ec9c3da0892de"

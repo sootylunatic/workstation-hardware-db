@@ -28,38 +28,22 @@ variants:
     source: doc
     page: 106
     quote: ecc ddr2
-  - field: storage.SATA.count
-    value: 11
-    status: source_supported
-    method: parser
-    source: doc
-    page: 6
-    quote: 11 sata connectors
   - field: cpu_socket_count
     value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 15
-    quote: one or two logical processors
-  - field: storage.SATA.count
-    value: 10
+    page: 6
+    quote: secondary processor connector
+  - field: cpu_socket_count
+    value: 2
     status: source_supported
     method: parser
     source: doc2
     page: 23
-    quote: 10 sata connectors
+    quote: secondary processor connector
   memory:
     ecc: true
-  storage:
-  - label: SATA
-    kind: sata
-    count: 11
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-690_setup%20guide_en-us.pdf.
-  CONFLICTS (first document kept, all claims on record): storage.SATA.count: 11 here,
-  10 in https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-690_setup%20guide_en-us.pdf.'
+  Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-690_setup%20guide_en-us.pdf.'

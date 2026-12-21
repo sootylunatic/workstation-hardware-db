@@ -62,11 +62,13 @@ variants:
     quote: memory module (sodimm, ddr4-2666 or ddr4-2400)
   - field: storage.SATA.count
     value: 11
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 118
     quote: 11 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -98,10 +100,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 11
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   power:
     max_psu_w: 150
   form_factor: MINI (DESKTOP MINI)

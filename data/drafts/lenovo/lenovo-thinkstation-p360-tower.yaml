@@ -362,12 +362,21 @@ variants:
     page: 3
     quote: four ddr5 udimm slots, dual-channel capable
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: 2 via onboard M.2 PCIe® Gen 4 slots
+    section: M.2 Slots
+  - field: storage.M.2.count
+    value: 1
+    status: rejected
     method: parser
     source: doc
     page: 5
     quote: one m.2 slot
+    note: The earlier quote counts the separate WLAN slot.
   - field: storage.BAY-2.5.count
     value: 2
     status: source_supported
@@ -2090,7 +2099,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
     form_factors:

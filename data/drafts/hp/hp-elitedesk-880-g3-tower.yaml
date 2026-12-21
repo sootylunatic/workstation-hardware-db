@@ -17,12 +17,23 @@ variants:
   topologies: []
   claims:
   - field: storage.SATA.count
-    value: 14
+    value: 5
     status: source_supported
+    method: llm
+    source: doc
+    page: 45
+    quote: labeled sata0. ● connect secondary hard drives and optical drives to any
+      of the light blue sata connectors on the system board (labeled sata1, sata2,
+      sata3, and sata4)
+  - field: storage.SATA.count
+    value: 14
+    status: rejected
     method: parser
     source: doc
     page: 165
     quote: 14 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: power.max_psu_w
     value: 500
     status: source_supported
@@ -47,7 +58,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 14
+    count: 5
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

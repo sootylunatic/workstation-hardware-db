@@ -1,22 +1,25 @@
 {
  "sha256": "f16f38f142b166ca75f61e1308056e4952dc3adfcffbffa37c82491b3b4a3103",
  "url": "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE%20MS24-SU1%20(Rev.%201.x)_datasheet.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:2360d28aaf9e451cb6f91c69",
   "1:2eff1b41f2369dcf66f91efd",
   "1:3995e3b89c79afaf72e1f18b",
-  "1:537298eff71c7958992a4925",
   "1:54c3687f0fb3db87ba20e479",
+  "1:6b0b496f7c40db02c40c56e8",
+  "1:74f36adbc96ff4c92a765fcb",
   "1:78bf6a7d9f8c5f37d63904df",
   "1:8a07f476b10a0191f49dc136",
   "1:9220cadf130a78e077d00017",
   "1:94be22abd27a8faaa97f0163",
   "1:96d46107309d377a98b17732",
-  "1:c787a9188dbc22aea304a6c5",
-  "1:d6cf5883a1ee967979cab267",
+  "1:b428102737629595acab1af2",
   "1:d8b82838da80f5d0c5f5b7ed",
-  "1:f27f46320067aa8f92d7daa7"
+  "1:df7227986177373f3af5d0a4",
+  "1:f27f46320067aa8f92d7daa7",
+  "1:fa6b9b004447d95859a4d426",
+  "1:fcb8e5d2330a24efa4da5bc8"
  ]
 }

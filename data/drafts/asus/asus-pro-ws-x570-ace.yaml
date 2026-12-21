@@ -13,9 +13,174 @@ sources:
 variants:
 - id: pro-ws-x570-ace
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE2
+    generation: 4
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE3
+    generation: 4
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: chipset
+  - label: PCIE4
+    generation: 4
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  topologies:
+  - name: mode-1
+    slots:
+    - slot: PCIE1
+      lanes: 16
+    - slot: PCIE2
+      enabled: false
+      lanes: null
+    - &id001
+      slot: PCIE3
+    - &id002
+      slot: PCIE4
+    notes: 'p.6: - 2 x pci express 3.0 x16 slots (single at x16 or dual at x8/x8 mode)
+      (with another processor family) | p.6: - 1 x pci express 3.0 x 16 slot (x8 mode)
+      (with another processor family) | documented slot configuration 1 of 2: p.6:
+      - 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
+    tradeoffs:
+    - PCIE2 unused in this configuration
+  - name: mode-2
+    slots:
+    - slot: PCIE1
+      lanes: 8
+    - slot: PCIE2
+      lanes: 8
+    - *id001
+    - *id002
+    notes: 'p.6: - 2 x pci express 3.0 x16 slots (single at x16 or dual at x8/x8 mode)
+      (with another processor family) | p.6: - 1 x pci express 3.0 x 16 slot (x8 mode)
+      (with another processor family) | documented slot configuration 2 of 2: p.6:
+      - 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.PCIE1.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE1.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '3rd gen amd ryzentm processors
+
+      - 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE2.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE2.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '3rd gen amd ryzentm processors
+
+      - 2 x pci express 4.0 x16 slots (single at x16 or dual at x8/x8 mode)'
+  - field: slots.PCIE3.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 'amd x570 chipset
+
+      - 1 x pci express 4.0 x 16 slots (max. at x8 mode)'
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 'amd x570 chipset
+
+      - 1 x pci express 4.0 x 16 slots (max. at x8 mode)'
+  - field: slots.PCIE3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 'amd x570 chipset
+
+      - 1 x pci express 4.0 x 16 slots (max. at x8 mode)'
+  - field: slots.PCIE3.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 'amd x570 chipset
+
+      - 1 x pci express 4.0 x 16 slots (max. at x8 mode)'
+  - field: slots.PCIE4.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 1 x pci express 4.0 x1 slot'
+  - field: slots.PCIE4.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: '- 1 x pci express 4.0 x1 slot'
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -96,6 +261,14 @@ variants:
     source: doc
     page: 6
     quote: am4 socket
+  - field: topologies.mode-1
+    value: sha256:a2d1f0da38dc4494
+    status: unverified
+    method: parser
+  - field: topologies.mode-2
+    value: sha256:f0801768f2e3b8ef
+    status: unverified
+    method: parser
   memory:
     type: DDR4
     max_mts: 2933
@@ -120,7 +293,8 @@ variants:
   form_factor: ATX
   chipset: AMD X570
   socket: AM4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2800 on p.6 (probable
-  document typo); nonstandard memory speed 3000 on p.6 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2800
+  on p.6 (probable document typo); nonstandard memory speed 3000 on p.6 (probable
+  document typo). Slot labels PCIE1..n are DERIVED (document order); the source lists
+  slot groups without labels'

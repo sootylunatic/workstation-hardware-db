@@ -65,13 +65,6 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''registered memory.'',
       p.4); RDIMM modules carry ECC (module-type source)'
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 17
-    quote: 2 sata connectors
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -106,14 +99,7 @@ variants:
     max_capacity_gib: 16
     supported_module_types: *id001
     ecc: true
-  storage:
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels MERGED from 2 documents; also: manual

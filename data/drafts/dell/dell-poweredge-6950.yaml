@@ -17,7 +17,7 @@ sources:
   fetched_at: '2026-12-06T02:11:11+00:00'
 variants:
 - id: dell-poweredge-6950
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -28,6 +28,13 @@ variants:
     source: doc
     page: 57
     quote: each processor has four memory channels
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 62
+    quote: supports either two or four processors
   - field: power.max_psu_w
     value: 1570
     status: source_supported
@@ -37,12 +44,12 @@ variants:
     quote: your system supports two power supplies rated at an output of 1570 w. the
       second power supply serves
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc2
     page: 5
-    quote: dual-processor
+    quote: four-processor systems
   - field: dimensions_mm
     value: 173 x 447 x 701 mm (H x W x D)
     status: source_supported
@@ -56,6 +63,6 @@ variants:
   power:
     max_psu_w: 1570
   dimensions_mm: 173 x 447 x 701 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-6950_setup%20guide_en-us.pdf.'

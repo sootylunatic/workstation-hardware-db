@@ -1,7 +1,7 @@
 {
  "sha256": "47a4082276eb8264b58852ec1a4c67c9a5dc344fb25a126b7f7b43b759cfeba4",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1150/P9D_WS/Manual%26QVL/E12545b_P9D_WS_UM_V2_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "10:014ab85e2c1b52a12e25b78c",
@@ -15,10 +15,7 @@
   "14:00be046023d9381f00f91433",
   "14:554e62cd928012633e9cff00",
   "14:7043cb55cb69ef5ab8cd8c05",
-  "15:cef94cf385bd8294e08434a6",
-  "24:c77fa95868085ecad21e02e5",
-  "29:b259e82388f0439bb9d4382a",
-  "29:e6effe39d04c0479826e463d",
-  "29:f982afe09c6665e8d1dff806"
+  "14:8a68180c8fc57618ee639844",
+  "24:c77fa95868085ecad21e02e5"
  ]
 }

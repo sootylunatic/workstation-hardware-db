@@ -1,7 +1,7 @@
 {
  "sha256": "b2c2a8e6b289fba67997d9f1aec73fd7380ca2c01596b12ca046cc5adb94a9ca",
  "url": "https://www.supermicro.com/manuals/motherboard/D/MNL-2227.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "15:04f34c1d8ae8c59877840e81",
@@ -13,7 +13,6 @@
   "38:2e3f62bd86b3181607173da4",
   "3:04f34c1d8ae8c59877840e81",
   "3:682da877428f65429661dce4",
-  "3:a5be1159bb624e77a63536c7",
   "3:ccc79fad65d152488718f444"
  ]
 }

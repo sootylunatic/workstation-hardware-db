@@ -31,12 +31,27 @@ variants:
     electrical_lanes_max: 8
     physical_width: 16
     upstream_type: unknown
+  - label: SLOT2
+    generation: 5
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
   - label: SLOT3
     generation: 5
     electrical_lanes_max: 8
     physical_width: 16
     upstream_type: unknown
+  - label: SLOT4
+    generation: 5
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
   - label: SLOT5
+    generation: 5
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT6
     generation: 5
     electrical_lanes_max: 16
     physical_width: 16
@@ -50,9 +65,17 @@ variants:
   - name: all-slots
     slots:
     - slot: SLOT1
+    - slot: SLOT2
     - slot: SLOT3
+    - slot: SLOT4
     - slot: SLOT5
+    - slot: SLOT6
     - slot: SLOT7
+    notes: 'p.1: slot_4: pcie x16 (gen5 x16 or x8), shared with slot_3 | p.1: slot_2:
+      pcie x16 (gen5 x16 or x8), shared with slot_1'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
   - field: slots.SLOT1.generation
     value: 5
@@ -75,6 +98,27 @@ variants:
     source: doc
     page: 1
     quote: 'slot_1: pcie x16 (gen5 x8)'
+  - field: slots.SLOT2.generation
+    value: 5
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: pcie x16 (gen5 x16 or x8)'
+  - field: slots.SLOT2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: pcie x16 (gen5 x16 or x8)'
+  - field: slots.SLOT2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: pcie x16 (gen5 x16 or x8)'
   - field: slots.SLOT3.generation
     value: 5
     status: source_supported
@@ -96,60 +140,90 @@ variants:
     source: doc
     page: 1
     quote: 'slot_3: pcie x16 (gen5 x8)'
+  - field: slots.SLOT4.generation
+    value: 5
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: pcie x16 (gen5 x16 or x8)'
+  - field: slots.SLOT4.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: pcie x16 (gen5 x16 or x8)'
+  - field: slots.SLOT4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: pcie x16 (gen5 x16 or x8)'
   - field: slots.SLOT5.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_5: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_5: pcie x16 (gen5 x16)'
   - field: slots.SLOT5.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_5: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_5: pcie x16 (gen5 x16)'
   - field: slots.SLOT5.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_5: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_5: pcie x16 (gen5 x16)'
+  - field: slots.SLOT6.generation
+    value: 5
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_6: pcie x16 (gen5 x16)'
+  - field: slots.SLOT6.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_6: pcie x16 (gen5 x16)'
+  - field: slots.SLOT6.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_6: pcie x16 (gen5 x16)'
   - field: slots.SLOT7.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_7: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_7: pcie x16 (gen5 x16)'
   - field: slots.SLOT7.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_7: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_7: pcie x16 (gen5 x16)'
   - field: slots.SLOT7.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_7: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_7: pcie x16 (gen5 x16)'
   - field: cpu_support.Xeon Scalable Gen4
     value: true
     status: source_supported
@@ -276,7 +350,7 @@ variants:
     page: 1
     quote: lga 4677 (socket e)
   - field: topologies.all-slots
-    value: sha256:2675a5b3a4d4c781
+    value: sha256:689c3a5899e47749
     status: unverified
     method: parser
   cpu_support:
@@ -303,6 +377,6 @@ variants:
   form_factor: ATX
   chipset: Intel C741
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: dell-spec-table, gigabyte. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

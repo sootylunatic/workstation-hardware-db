@@ -23,6 +23,13 @@ variants:
     source: doc
     page: 1
     quote: onboard 8gb lpddr4x
+  - field: power.max_psu_w
+    value: 65
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12~24vdc (adapter 19v/65w)
   - field: dimensions_mm
     value: 30.55 x 112 x 75.5 mm (H x W x D)
     status: source_supported
@@ -30,6 +37,22 @@ variants:
     source: doc
     page: 1
     quote: 112w x 75.5d x 30.55h (mm)
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12~24vdc (adapter 19v/65w)
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: '1 x 2230 m.2 e-key slot (pcie x1, usb2.0), supports wifi6 : azurewave
+      awxb468nf (ic:mt7921l)'
+    note: 'officially none: the document''s own list'
   - field: ports.rear Combo audio jack headphone headset
     value: true
     status: source_supported
@@ -214,7 +237,12 @@ variants:
     quote: rear l/o
   memory:
     type: LPDDR4X
+  power:
+    max_psu_w: 65
+    builtin: false
   dimensions_mm: 30.55 x 112 x 75.5 mm (H x W x D)
+  field_states:
+    slots: none
   ports:
   - label: rear Combo audio jack headphone headset
     name: Combo audio jack (headphone & headset)
@@ -248,6 +276,5 @@ variants:
     kind: hdmi
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

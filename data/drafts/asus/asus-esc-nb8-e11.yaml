@@ -409,7 +409,7 @@ variants:
     max_psu_w: 3000
   dimensions_mm: 885 x 447 x 435.95 mm (as stated, axis order not given)
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM); socket (LGA4677) from the CPU family. Slot labels
   PCIE1..n are DERIVED (document order); the source lists slot groups without labels'

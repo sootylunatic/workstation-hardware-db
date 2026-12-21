@@ -16,6 +16,13 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: supports up to 8gb of ddr3l
   - field: memory.max_mts
     value: 1866
     status: source_supported
@@ -53,6 +60,7 @@ variants:
     page: 14
     quote: one sata 3.0 port
   memory:
+    type: DDR3
     max_mts: 1866
     max_capacity_gib: 8
     supported_module_types: *id001
@@ -68,8 +76,8 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: nonstandard memory speed 1867 on p.14 (probable document
-  typo); nonstandard memory speed 1867 on p.23 (probable document typo); nonstandard
-  memory speed 1867 on p.46 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: nonstandard memory speed 1867 on p.14
+  (probable document typo); nonstandard memory speed 1867 on p.23 (probable document
+  typo); nonstandard memory speed 1867 on p.46 (probable document typo)'

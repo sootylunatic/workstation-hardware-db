@@ -299,7 +299,7 @@ variants:
     count: 1
     location: rear
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: ports. Not recorded: memory channels: CPU family has 8, but 24
   DIMM slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).

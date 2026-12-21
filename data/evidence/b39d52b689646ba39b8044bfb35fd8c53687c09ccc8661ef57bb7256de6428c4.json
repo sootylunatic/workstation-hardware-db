@@ -1,20 +1,25 @@
 {
  "sha256": "b39d52b689646ba39b8044bfb35fd8c53687c09ccc8661ef57bb7256de6428c4",
  "url": "https://download.gigabyte.com/FileList/DataSheet/W281-G40_datasheet_v1.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:2b3e1c7d66fd6a44d8f87a7b",
   "1:2eff1b41f2369dcf66f91efd",
   "1:718072954eda095e6b8a6609",
-  "1:b521a389983fd0b9be4c94ea",
   "1:f1d1eb94a6355140a4f04bcf",
   "2:2e043b8a5ce6dd64a3fbdee0",
+  "2:6da8728d8a23f4876c12ef52",
   "2:70dac2241221021c711e0eae",
+  "2:9dee960f6801434d8c44d791",
   "2:a9831afc4146e361e96ed1a8",
   "2:b2ab8771ce294a315876dd5f",
   "2:bd4f2bb5d69de1d2e64fac03",
+  "2:bf097376172fd37925bb07a7",
+  "2:d2cabfcc249bf905b1afeb94",
   "2:e173db5de71926b01adf4e6e",
-  "2:e45a8f913dbe8f424a81c316"
+  "2:e45a8f913dbe8f424a81c316",
+  "2:f2cf0abd4a16fbbf85d17354",
+  "2:f628cbd76cb5dfea0374972b"
  ]
 }

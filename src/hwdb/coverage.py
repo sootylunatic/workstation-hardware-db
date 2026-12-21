@@ -5,6 +5,8 @@ filled with PROVEN values: a source-supported (quote found) or human-verified cl
 unchecked value (unverified) and an unknown field do not count (review 2026-12-05: "complete" overclaimed).
 Exceptions, stated in the legend: the CPU count may be the guarded inference from a singular socket statement
 or from CPU families that only exist for one-CPU systems;
+what a product cannot have (applicability.py: soldered CPU, SoC, soldered memory, no card slot, DC input) is "not
+applicable": neither filled nor missing (owner decision 2026-12-19);
 channels per CPU may be derived from the CPU family's official spec (owner decision 2026-12-05); a SoC platform
 (soldered CPU, proven chipset statement) needs no socket (owner decision 2026-12-06).
 """
@@ -17,14 +19,11 @@ from pathlib import Path
 
 import yaml
 
+from .applicability import not_applicable
 from .catalog import Catalog
 from .evidence import QuoteResult
 from .resolve import ResolvedVariant
 from .schema import VERIFIED_STATUSES, Category
-
-# CPU platforms without a chipset (SoC): the chipset group does not apply
-SOC_FAMILY = ("EPYC", "Ampere", "Altra", "Xeon D", "Grace")
-
 
 def _ok(rv: ResolvedVariant, *paths: str) -> bool:
     return all(rv.status(p) in VERIFIED_STATUSES for p in paths)
@@ -58,8 +57,8 @@ def _channels(rv: ResolvedVariant) -> bool:
 
 def _memory(rv: ResolvedVariant) -> bool:
     m = rv.variant.memory
-    return m.ecc is not None and _channels(rv) and _ok(rv, "memory.type", "memory.dimm_slots",
-                                                       "memory.max_capacity_gib", "memory.ecc")
+    return m.ecc is not None and _channels(rv) and _ok(rv, "memory.type", "memory.max_capacity_gib", "memory.ecc") \
+        and (_ok(rv, "memory.dimm_slots") or "memory.dimm_slots" in not_applicable(rv))
 
 
 def _soc(rv: ResolvedVariant) -> bool:
@@ -71,14 +70,15 @@ def _soc(rv: ResolvedVariant) -> bool:
 
 def _cpu(rv: ResolvedVariant) -> bool:
     v = rv.variant
-    return bool(v.cpu_socket_count and (v.cpu_support or v.cpu_options)) and (_ok(rv, "socket") or _soc(rv)) \
+    soldered = "socket" in not_applicable(rv)
+    # two soldered CPUs exist (NVIDIA Grace superchip): there the count stays a field to fill
+    one = soldered and not any("Grace" in f.family for f in v.cpu_support)
+    return bool((v.cpu_socket_count or one) and (v.cpu_support or v.cpu_options)) \
+        and (_ok(rv, "socket") or _soc(rv) or soldered) \
         and (_any_ok(rv, "cpu_support") or _any_ok(rv, "cpu_options"))
 
 
 def _chipset(rv: ResolvedVariant) -> bool:
-    v = rv.variant
-    if v.cpu_support and all(f.family.startswith(SOC_FAMILY) for f in v.cpu_support):
-        return True
     return _ok(rv, "chipset")
 
 
@@ -103,6 +103,17 @@ def groups_for(category: Category) -> tuple[str, ...]:
     return BOARD_GROUPS if category == Category.motherboard else tuple(GROUPS)
 
 
+# a whole group does not apply when this field does not; socket and DIMM slots are only parts of their group
+GROUP_FIELD = {"pcie": "slots", "chipset": "chipset", "power": "power.max_psu_w"}
+
+
+def group_states(rv: ResolvedVariant) -> dict[str, bool | None]:
+    """per field group of the category: True = filled, False = missing, None = not applicable to this product"""
+    na = not_applicable(rv)
+    return {g: True if GROUPS[g](rv) else None if GROUP_FIELD.get(g) in na else False
+            for g in groups_for(rv.product.category)}
+
+
 def report(cat: Catalog, target: dict, draft_ids: set[str] | frozenset = frozenset()) -> dict:
     """draft_ids: records that are automatic drafts (everything else was reviewed by a human: hand-written or
     approved in the review editor)"""
@@ -119,11 +130,13 @@ def report(cat: Catalog, target: dict, draft_ids: set[str] | frozenset = frozens
         r["reviewed"] += p.id not in draft_ids
         gs = groups_for(p.category)
         rvs = resolved.get(id(p), [])
-        filled = {g: any(GROUPS[g](rv) for rv in rvs) for g in gs}
+        states = [group_states(rv) for rv in rvs]
         for g in gs:
+            if states and all(s[g] is None for s in states):
+                continue  # the product cannot have it: neither filled nor missing
             r[f"{g}_of"] += 1
-            r[g] += filled[g]
-        r["detailed"] += any(all(GROUPS[g](rv) for g in gs) for rv in rvs)
+            r[g] += any(s[g] for s in states)
+        r["detailed"] += any(all(x is not False for x in s.values()) for s in states)
     out = []
     for name in vendors + sorted(set(rows) - set(vendors)):
         r = dict(rows[name]) if name in rows else {"records": 0, "detailed": 0, "reviewed": 0}
@@ -150,9 +163,9 @@ def format_report(rep: dict) -> str:
                  + ("READY to publish" if rep["ready"] else "NOT ready"))
     lines.append("detailed = every applicable group PROVEN in one variant (quote found or human-verified; computed /"
                  " inferred / unchecked values do not count, except an inferred CPU count of 1 and channels per CPU from the"
-                 " CPU family's official spec; a SoC platform needs no socket)\n"
-                 "groups: boards pcie, memory (incl. ECC), cpu, chipset (n/a for SoC CPUs), storage; systems + chassis,"
-                 " power; '+' = vendor not in target list")
+                 " CPU family's official spec); what a product provably cannot have (soldered CPU, SoC, no card slot,"
+                 " DC input) is left out of the count\n"
+                 "groups: boards pcie, memory (incl. ECC), cpu, chipset, storage; systems + chassis, power; '+' = vendor not in target list")
     return "\n".join(lines)
 
 
@@ -165,21 +178,24 @@ TEXT = {
            "asof": "As of {date}.",
            "legend": "*Coverage*: detailed records against the target of {need} per vendor. *Filled*: "
                      "share of the field groups (PCIe, memory, CPU, chipset, storage; for systems also chassis and "
-                     "power) proven by a quote found in the document or by human review. *Reviewed*: records "
+                     "power) proven by a quote found in the document or by human review; what a product cannot "
+                     "have (e.g. a socket when the CPU is soldered on) is not counted. *Reviewed*: records "
                      "checked field by field by the maintainer; the rest are automatic drafts."},
     "de": {"head": ("Hersteller", "Datensätze", "Abdeckung", "Ausgefüllt", "Geprüft"),
            "asof": "Stand: {date}.",
            "legend": "*Abdeckung*: detaillierte Datensätze gemessen am Ziel von {need} je "
                      "Hersteller. *Ausgefüllt*: Anteil der Feldgruppen (PCIe, Speicher, CPU, Chipsatz, Laufwerke; "
                      "bei Systemen auch Gehäuse und Stromversorgung), die durch ein im Dokument gefundenes Zitat "
-                     "oder eine manuelle Prüfung belegt sind. *Geprüft*: vom Maintainer Feld für Feld geprüfte "
+                     "oder eine manuelle Prüfung belegt sind; was ein Produkt nicht haben kann (z. B. ein Sockel "
+                     "bei verlöteter CPU), zählt nicht mit. *Geprüft*: vom Maintainer Feld für Feld geprüfte "
                      "Datensätze; der Rest sind automatische Entwürfe."},
     "hu": {"head": ("Gyártó", "Rekord", "Lefedettség", "Kitöltöttség", "Ellenőrizve"),
            "asof": "Állapot: {date}.",
            "legend": "*Lefedettség*: részletes rekordok a gyártónkénti {need} darabos célhoz mérve. "
                      "*Kitöltöttség*: a mezőcsoportok (PCIe, memória, CPU, chipset, tárolók; rendszereknél a ház "
                      "és a tápellátás is) hányadát igazolja a dokumentumban megtalált idézet vagy emberi "
-                     "ellenőrzés. *Ellenőrizve*: a karbantartó által mezőnként ellenőrzött rekordok; a többi "
+                     "ellenőrzés; ami egy terméknél eleve nem létezhet (pl. foglalat forrasztott CPU-nál), az nem "
+                     "számít bele. *Ellenőrizve*: a karbantartó által mezőnként ellenőrzött rekordok; a többi "
                      "automatikus vázlat."},
 }
 

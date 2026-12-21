@@ -1,7 +1,7 @@
 {
  "sha256": "4fe23d965d37b107ccd955acb6424357a7c00dab7476e838a3bb3deaabebed87",
  "url": "https://download-2.msi.com/archive/mnu_exe/server/S322-S2205-2U24-v1.4-UG.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "10:4ddd753be26801ae737ccc60",
@@ -14,6 +14,7 @@
   "9:3995e3b89c79afaf72e1f18b",
   "9:4354b69790afac682dbfa873",
   "9:530ef0d06644e8b6634bc3f5",
+  "9:7c50ecdfdfe11ac04ebd4e29",
   "9:971c791859b976f48a882a8a",
   "9:f4cf1f8793789228ad3d234d"
  ]

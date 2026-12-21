@@ -131,9 +131,9 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size • up to 256gb'' (p.14) contradicts
-  12288 GiB in 32 DIMM slots; nonstandard memory speed 2934 on p.95 (probable document
-  typo). From the CPU vendor''s family specification: socket (LGA4189) from the CPU
-  family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: largest module: ''dimm size • up to
+  256gb'' (p.14) contradicts 12288 GiB in 32 DIMM slots; nonstandard memory speed
+  2934 on p.95 (probable document typo). From the CPU vendor''s family specification:
+  socket (LGA4189) from the CPU family'

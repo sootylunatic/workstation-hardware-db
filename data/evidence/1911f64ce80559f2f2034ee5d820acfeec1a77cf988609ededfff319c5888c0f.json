@@ -1,12 +1,12 @@
 {
  "sha256": "1911f64ce80559f2f2034ee5d820acfeec1a77cf988609ededfff319c5888c0f",
  "url": "https://download.gigabyte.com/FileList/Manual/server_manual_e_G383-R80_v1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
+  "11:c156c64c941ef69535cd16a9",
   "11:e173db5de71926b01adf4e6e",
   "12:1ea585811fd1c944dba5eb77",
-  "32:0dc660a9e5d1fa7dd33ee310",
-  "73:a55f0fd640ba7c4541e7be78"
+  "32:0dc660a9e5d1fa7dd33ee310"
  ]
 }

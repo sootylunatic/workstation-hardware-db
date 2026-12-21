@@ -535,6 +535,6 @@ variants:
     kind: displayport
     count: 3
     standard: DisplayPort 1.4a
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

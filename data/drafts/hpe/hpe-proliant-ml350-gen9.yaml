@@ -260,12 +260,21 @@ variants:
     page: 4
     quote: ddr4
   - field: memory.dimm_slots
-    value: 4
+    value: 24
     status: source_supported
+    method: llm
+    source: doc
+    page: 6
+    quote: dimm slots available 24
+  - field: memory.dimm_slots
+    value: 4
+    status: rejected
     method: parser
     source: doc
     page: 4
     quote: four dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.channels_per_cpu
     value: 4
     status: source_supported
@@ -340,7 +349,7 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    dimm_slots: 4
+    dimm_slots: 24
     channels_per_cpu: 4
     max_mts: 2400
     supported_module_types: *id001

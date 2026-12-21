@@ -1,7 +1,7 @@
 {
  "sha256": "59e0c92c0f02715af9c5a92edff7037eb987e3626e0717a1433159057e29b3bc",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/EG520-E11-RS10-R/Datasheet/DataSheet_EG520-E11-RS10-R_NVIDIA_L4_V1.pdf",
- "verified_at": "2026-12-14T12:52:53+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "1:10a95d4ce03f771fd13603f5",
@@ -13,6 +13,7 @@
   "2:11b67d2361ccb570652ea7cb",
   "2:130f6e013d87cc9ac2f124da",
   "2:2360d28aaf9e451cb6f91c69",
+  "2:2802c3cfb2c7f084d9ce1f9d",
   "2:415fb082d2714176e91058aa",
   "2:7ff697bff310ecba1bf077c3",
   "2:98c2ce705a4a3894dd5007e8",

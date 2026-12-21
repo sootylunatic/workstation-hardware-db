@@ -212,7 +212,7 @@ variants:
     pcie_lanes: 2
     notes: auto-draft; label is generic, count not stated
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: nonstandard memory speed 5400 on p.68 (probable
-  document typo). From the CPU vendor''s family specification: memory channels per
-  CPU (8) from the CPU family; ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: nonstandard memory speed 5400
+  on p.68 (probable document typo). From the CPU vendor''s family specification: memory
+  channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

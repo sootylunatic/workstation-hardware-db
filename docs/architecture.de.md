@@ -29,6 +29,7 @@ eigene Hardware).
 - `stamps.py` – Prüfstempel, die der Sammler-Rechner aus seinem Dokumentarchiv schreibt.
 - `coverage.py` – Anzahl der Datensätze und Feldabdeckung pro Hersteller, gemessen am
   Ziel je Hersteller.
+- `applicability.py` – welche Felder ein Produkt belegbar nicht haben kann (zählen nicht als fehlend).
 - `gpurows.py` – hält GPU-Optionslisten frei von Zeilen, die keine GPUs sind.
 - Der Sammler (Hersteller-Adapter, Fetcher, Extraktor, Job-Queue) und der Review-Editor laufen auf
   einem privaten Server und sind nicht Teil dieses Repositorys. Ihre Ausgabe sind `data/drafts/`,

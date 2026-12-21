@@ -410,12 +410,12 @@ variants:
     page: 3
     quote: 2933mhz
   - field: memory.max_capacity_gib
-    value: 2048
+    value: 4096
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: up to 2tb
+    page: 15
+    quote: up to 4tb
   - field: memory.channels_per_cpu
     value: 6
     status: source_supported
@@ -493,7 +493,7 @@ variants:
   memory:
     type: DDR4
     max_mts: 2933
-    max_capacity_gib: 2048
+    max_capacity_gib: 4096
     channels_per_cpu: 6
     dimm_slots: 16
     max_module_gib: 256
@@ -507,6 +507,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: ECC from the
-  module type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

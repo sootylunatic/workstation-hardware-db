@@ -202,6 +202,6 @@ variants:
     ecc: true
   dimensions_mm: 431 x 165 mm (board L x W)
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: asrock-long. From the CPU vendor''s family specification: ECC from the
-  module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. Patterns: asrock-long. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM)'

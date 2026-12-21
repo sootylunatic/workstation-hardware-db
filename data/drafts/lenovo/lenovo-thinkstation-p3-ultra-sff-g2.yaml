@@ -1,0 +1,2098 @@
+# restored from an approved record that was reopened in the admin editor
+schema_version: 1
+id: lenovo-thinkstation-p3-ultra-sff-g2
+manufacturer: lenovo
+canonical_model: ThinkStation P3 Ultra SFF G2
+category: workstation
+sources:
+- id: doc
+  url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Ultra_SFF_G2/ThinkStation_P3_Ultra_SFF_G2_Spec.pdf
+  source_type: psref
+  sha256: 0e9e053a23806173f65ad49b00f61fdbe1afd2f508c8ac2ea12e8c34f3ae13e0
+  fetched_at: '2026-12-05T16:06:13+00:00'
+- id: intel-core-ultra200-ds
+  url: https://cdrdv2-public.intel.com/832586/832586_007.pdf
+  source_type: datasheet
+  sha256: 77526d762a645d0f9567d865261539fa9af7fd92988bbccbfadcdaf88942b389
+variants:
+- id: thinkstation-p3-ultra-sff-g2
+  cpu_socket_count: 1
+  slots:
+  - label: SLOT1
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    connector_type: riser
+    riser_required: true
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: SLOT1
+  claims:
+  - field: slots.SLOT1.generation
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: 'slot 1: pcie® 4.0 x16, by riser card'
+    reviewed_by: maintainer
+  - field: slots.SLOT1.electrical_lanes_max
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: 'slot 1: pcie® 4.0 x16, by riser card'
+    reviewed_by: maintainer
+  - field: slots.SLOT1.physical_width
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: 'slot 1: pcie® 4.0 x16, by riser card'
+    reviewed_by: maintainer
+  - field: slots.SLOT1.riser_required
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: 'slot 1: pcie® 4.0 x16, by riser card'
+    reviewed_by: maintainer
+  - field: cpu_support.Core Ultra 200S
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225 10 (6 p-core + 4 e-core) 10 p-core 3.3ghz / e-core 2.7ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_support.Core Ultra 200S.pcie_gen
+    value: 5
+    status: human_verified
+    method: parser
+    source: intel-core-ultra200-ds
+    page: 173
+    quote: Maximum of 20 PCIe Lanes support up to Gen5 transfer rate
+    reviewed_by: maintainer
+  - field: memory.type
+    value: DDR5
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: ddr5-6400 csodimm, ecc or non-ecc, maximum transfer speeds of up to 6400 mt/s •
+    reviewed_by: maintainer
+  - field: memory.max_mts
+    value: 6400
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: ddr5-6400 csodimm, ecc or non-ecc, maximum transfer speeds of up to 6400 mt/s •
+    reviewed_by: maintainer
+  - field: memory.max_capacity_gib
+    value: 128
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: up to 128gb (2x 64gb ddr5 csodimm)
+    reviewed_by: maintainer
+  - field: memory.ecc
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: ddr5-5600 sodimm, ecc or non-ecc, maximum transfer speeds of up to 5600 mt/s •
+    reviewed_by: maintainer
+  - field: memory.channels_per_cpu
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: two ddr5 sodimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: memory.dimm_slots
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: two ddr5 sodimm slots, dual-channel capable
+    reviewed_by: maintainer
+  - field: storage.M.2.count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: one m.2 slot
+    reviewed_by: maintainer
+  - field: cpu_socket_count
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: up to one 125w intel® coretm ultra (series 2) processor
+    reviewed_by: maintainer
+  - field: gpu.max_gpu_count
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: supports up to one nvidia® rtx pro 4000 blackwell sff edition; or two nvidia rtx a1000
+    reviewed_by: maintainer
+  - field: power.max_psu_w
+    value: 330
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 330w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: form_factor
+    value: Mini-tower (3.9L)
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: mini-tower (3.9l)
+    reviewed_by: maintainer
+  - field: dimensions_mm
+    value: 202 x 87 x 223 mm (H x W x D)
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 87 x 223 x 202 mm (3.43 x 8.78 x 7.95 inches)
+    reviewed_by: maintainer
+  - field: chipset
+    value: Intel W880
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® w880 chipset
+    reviewed_by: maintainer
+  - field: gpu.factory_configurable
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 4000 blackwell sff edition 24gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: memory.speeds_mts
+    value:
+    - 5600
+    - 6400
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: ddr5-5600 sodimm, ecc or non-ecc, maximum transfer speeds of up to 5600 mt/s • ddr5-6400 csodimm, ecc or non-ecc,
+      maximum transfer speeds of up to 6400 mt/s •
+    reviewed_by: maintainer
+  - field: memory.supported_module_types
+    value:
+    - CSODIMM
+    - SODIMM
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: ddr5-5600 sodimm, ecc or non-ecc, maximum transfer speeds of up to 5600 mt/s • ddr5-6400 csodimm, ecc or non-ecc,
+      maximum transfer speeds of up to 6400 mt/s •
+    reviewed_by: maintainer
+  - field: npu.tops
+    value: 13
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: tops
+    reviewed_by: maintainer
+  - field: power.builtin
+    value: false
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 330w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: tpm
+    value: Discrete TPM 2.0, TCG certified, FIPS 140-2 certified
+    status: human_verified
+    method: parser
+    source: doc
+    page: 7
+    quote: discrete tpm 2.0, tcg certified, fips 140-2 certified
+    reviewed_by: maintainer
+  - field: weight_kg
+    value: 3.6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 3.6 kg (7.94 lbs, maximum configuration)
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 225
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225 10 (6 p-core + 4 e-core) 10 p-core 3.3ghz / e-core 2.7ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 225.cores
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225 10 (6 p-core + 4 e-core) 10 p-core 3.3ghz / e-core 2.7ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 225.threads
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225 10 (6 p-core + 4 e-core) 10 p-core 3.3ghz / e-core 2.7ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 225T
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225t 10 (6 p-core + 4 e-core) 10 p-core 2.5ghz / e-core 1.9ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 225T.cores
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225t 10 (6 p-core + 4 e-core) 10 p-core 2.5ghz / e-core 1.9ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 225T.threads
+    value: 10
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 225t 10 (6 p-core + 4 e-core) 10 p-core 2.5ghz / e-core 1.9ghz max turbo up to 4.9ghz / p-core 4.9ghz
+      / e-core 4.4ghz 22mb l2 cache / 20mb intel® smart cache ddr5-6400 intel® graphics, up to 4 tops intel® ai boost, up
+      to 13 tops -up to 23 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235 14 (6 p-core + 8 e-core) 14 p-core 3.4ghz / e-core 2.9ghz max turbo up to 5.0ghz / p-core 5.0ghz
+      / e-core 4.4ghz 26mb l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235.cores
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235 14 (6 p-core + 8 e-core) 14 p-core 3.4ghz / e-core 2.9ghz max turbo up to 5.0ghz / p-core 5.0ghz
+      / e-core 4.4ghz 26mb l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235.threads
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235 14 (6 p-core + 8 e-core) 14 p-core 3.4ghz / e-core 2.9ghz max turbo up to 5.0ghz / p-core 5.0ghz
+      / e-core 4.4ghz 26mb l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235A
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235a 14 (6 p-core + 8 e-core) 14 p-core 3.4ghz / e-core 2.9ghz p-core 5.0ghz / e-core 4.4ghz 26mb
+      l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up to 13 tops intel® vpro®
+      enterprise up to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235A.cores
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235a 14 (6 p-core + 8 e-core) 14 p-core 3.4ghz / e-core 2.9ghz p-core 5.0ghz / e-core 4.4ghz 26mb
+      l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up to 13 tops intel® vpro®
+      enterprise up to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235A.threads
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235a 14 (6 p-core + 8 e-core) 14 p-core 3.4ghz / e-core 2.9ghz p-core 5.0ghz / e-core 4.4ghz 26mb
+      l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up to 13 tops intel® vpro®
+      enterprise up to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235TA
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235ta 14 (6 p-core + 8 e-core) 14 p-core 2.2ghz / e-core 1.6ghz p-core 5.0ghz / e-core 4.4ghz 24mb
+      intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up to 13 tops intel® vpro® enterprise up
+      to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235TA.cores
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235ta 14 (6 p-core + 8 e-core) 14 p-core 2.2ghz / e-core 1.6ghz p-core 5.0ghz / e-core 4.4ghz 24mb
+      intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up to 13 tops intel® vpro® enterprise up
+      to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 235TA.threads
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 235ta 14 (6 p-core + 8 e-core) 14 p-core 2.2ghz / e-core 1.6ghz p-core 5.0ghz / e-core 4.4ghz 24mb
+      intel® smart cache ddr5-6400 intel® graphics, up to 6 tops intel® ai boost, up to 13 tops intel® vpro® enterprise up
+      to 27 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 245K
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 245k 14 (6 p-core + 8 e-core) 14 p-core 4.2ghz / e-core 3.6ghz max turbo up to 5.2ghz / p-core 5.2ghz
+      / e-core 4.6ghz 26mb l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 30 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 245K.cores
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 245k 14 (6 p-core + 8 e-core) 14 p-core 4.2ghz / e-core 3.6ghz max turbo up to 5.2ghz / p-core 5.2ghz
+      / e-core 4.6ghz 26mb l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 30 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 245K.threads
+    value: 14
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 245k 14 (6 p-core + 8 e-core) 14 p-core 4.2ghz / e-core 3.6ghz max turbo up to 5.2ghz / p-core 5.2ghz
+      / e-core 4.6ghz 26mb l2 cache / 24mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 30 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 250K Plus
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 250k plus 18 (6 p-core + 12 e-core) 18 p-core 4.2ghz / e-core 3.3ghz max turbo up to 5.3ghz / p-core
+      5.3ghz / e-core 4.6ghz 30mb l2 cache / 30mb intel® smart cache ddr5-7200 intel® graphics, up to 8 tops intel® ai boost,
+      up to 13 tops intel® vpro® enterprise up to 30 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 250K Plus.cores
+    value: 18
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 250k plus 18 (6 p-core + 12 e-core) 18 p-core 4.2ghz / e-core 3.3ghz max turbo up to 5.3ghz / p-core
+      5.3ghz / e-core 4.6ghz 30mb l2 cache / 30mb intel® smart cache ddr5-7200 intel® graphics, up to 8 tops intel® ai boost,
+      up to 13 tops intel® vpro® enterprise up to 30 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 5 250K Plus.threads
+    value: 18
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 5 250k plus 18 (6 p-core + 12 e-core) 18 p-core 4.2ghz / e-core 3.3ghz max turbo up to 5.3ghz / p-core
+      5.3ghz / e-core 4.6ghz 30mb l2 cache / 30mb intel® smart cache ddr5-7200 intel® graphics, up to 8 tops intel® ai boost,
+      up to 13 tops intel® vpro® enterprise up to 30 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 7 265 20 (8 p-core + 12 e-core) 20 p-core 2.4ghz / e-core 1.8ghz max turbo up to 5.3ghz / p-core 5.2ghz
+      / e-core 4.6ghz 36mb l2 cache / 30mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 33 tops 36mb l2 cache / 30mb intel® smart
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265.cores
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 7 265 20 (8 p-core + 12 e-core) 20 p-core 2.4ghz / e-core 1.8ghz max turbo up to 5.3ghz / p-core 5.2ghz
+      / e-core 4.6ghz 36mb l2 cache / 30mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 33 tops 36mb l2 cache / 30mb intel® smart
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265.threads
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 7 265 20 (8 p-core + 12 e-core) 20 p-core 2.4ghz / e-core 1.8ghz max turbo up to 5.3ghz / p-core 5.2ghz
+      / e-core 4.6ghz 36mb l2 cache / 30mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 33 tops 36mb l2 cache / 30mb intel® smart
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265K
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 7 265k 20 (8 p-core + 12 e-core) 20 p-core 3.9ghz / e-core 3.3ghz max turbo up to 5.5ghz / p-core 5.4ghz
+      / e-core 4.6ghz ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up to 13 tops intel® vpro® enterprise up to
+      33 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265K.cores
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 7 265k 20 (8 p-core + 12 e-core) 20 p-core 3.9ghz / e-core 3.3ghz max turbo up to 5.5ghz / p-core 5.4ghz
+      / e-core 4.6ghz ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up to 13 tops intel® vpro® enterprise up to
+      33 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265K.threads
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 2
+    quote: core ultra 7 265k 20 (8 p-core + 12 e-core) 20 p-core 3.9ghz / e-core 3.3ghz max turbo up to 5.5ghz / p-core 5.4ghz
+      / e-core 4.6ghz ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up to 13 tops intel® vpro® enterprise up to
+      33 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265T
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 7 265t 20 (8 p-core + 12 e-core) 20 p-core 1.5ghz / e-core 1.2ghz max turbo up to 5.3ghz / p-core 5.2ghz
+      / e-core 4.6ghz 36mb l2 cache / 30mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 33 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265T.cores
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 7 265t 20 (8 p-core + 12 e-core) 20 p-core 1.5ghz / e-core 1.2ghz max turbo up to 5.3ghz / p-core 5.2ghz
+      / e-core 4.6ghz 36mb l2 cache / 30mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 33 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 265T.threads
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 7 265t 20 (8 p-core + 12 e-core) 20 p-core 1.5ghz / e-core 1.2ghz max turbo up to 5.3ghz / p-core 5.2ghz
+      / e-core 4.6ghz 36mb l2 cache / 30mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 33 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 270K Plus
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 7 270k plus 24 (8 p-core + 16 e-core) 24 p-core 3.7ghz / e-core 3.2ghz max turbo up to 5.5ghz / p-core
+      5.4ghz / e-core 4.7ghz 40mb l2 cache / 36mb intel® smart cache ddr5-7200 intel® graphics, up to 8 tops intel® ai boost,
+      up to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 270K Plus.cores
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 7 270k plus 24 (8 p-core + 16 e-core) 24 p-core 3.7ghz / e-core 3.2ghz max turbo up to 5.5ghz / p-core
+      5.4ghz / e-core 4.7ghz 40mb l2 cache / 36mb intel® smart cache ddr5-7200 intel® graphics, up to 8 tops intel® ai boost,
+      up to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 7 270K Plus.threads
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 7 270k plus 24 (8 p-core + 16 e-core) 24 p-core 3.7ghz / e-core 3.2ghz max turbo up to 5.5ghz / p-core
+      5.4ghz / e-core 4.7ghz 40mb l2 cache / 36mb intel® smart cache ddr5-7200 intel® graphics, up to 8 tops intel® ai boost,
+      up to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285 24 (8 p-core + 16 e-core) 24 p-core 2.5ghz / e-core 1.9ghz max turbo up to 5.6ghz / p-core 5.4ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285.cores
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285 24 (8 p-core + 16 e-core) 24 p-core 2.5ghz / e-core 1.9ghz max turbo up to 5.6ghz / p-core 5.4ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285.threads
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285 24 (8 p-core + 16 e-core) 24 p-core 2.5ghz / e-core 1.9ghz max turbo up to 5.6ghz / p-core 5.4ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285K
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285k 24 (8 p-core + 16 e-core) 24 p-core 3.7ghz / e-core 3.2ghz max turbo up to 5.7ghz / p-core 5.5ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285K.cores
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285k 24 (8 p-core + 16 e-core) 24 p-core 3.7ghz / e-core 3.2ghz max turbo up to 5.7ghz / p-core 5.5ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285K.threads
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285k 24 (8 p-core + 16 e-core) 24 p-core 3.7ghz / e-core 3.2ghz max turbo up to 5.7ghz / p-core 5.5ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 36 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285T
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285t 24 (8 p-core + 16 e-core) 24 p-core 1.4ghz / e-core 1.2ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 35 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285T.cores
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285t 24 (8 p-core + 16 e-core) 24 p-core 1.4ghz / e-core 1.2ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 35 tops
+    reviewed_by: maintainer
+  - field: cpu_options.Core Ultra 9 285T.threads
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: core ultra 9 285t 24 (8 p-core + 16 e-core) 24 p-core 1.4ghz / e-core 1.2ghz max turbo up to 5.4ghz / p-core 5.3ghz
+      / e-core 4.6ghz 40mb l2 cache / 36mb intel® smart cache ddr5-6400 intel® graphics, up to 8 tops intel® ai boost, up
+      to 13 tops intel® vpro® enterprise up to 35 tops
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 4000 blackwell sff edition 24gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.memory_gib
+    value: 24
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 4000 blackwell sff edition 24gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.memory_type
+    value: GDDR7
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 4000 blackwell sff edition 24gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.power_w
+    value: 70
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 4000 blackwell sff edition 24gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.slot_width
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 4000 blackwell sff edition 24gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 2000 Blackwell
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 2000 blackwell 16gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.memory_gib
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 2000 blackwell 16gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.memory_type
+    value: GDDR7
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 2000 blackwell 16gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.power_w
+    value: 70
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 2000 blackwell 16gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.slot_width
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx pro 2000 blackwell 16gb gddr7 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 4000 sff ada generation 20gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.memory_gib
+    value: 20
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 4000 sff ada generation 20gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 4000 sff ada generation 20gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.power_w
+    value: 70
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 4000 sff ada generation 20gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.slot_width
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 4000 sff ada generation 20gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 2000 Ada Generation
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 2000 ada generation 16gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 2000 Ada Generation.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA RTX 2000 Ada Generation.memory_gib
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 2000 ada generation 16gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 2000 Ada Generation.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 2000 ada generation 16gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 2000 Ada Generation.power_w
+    value: 70
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 2000 ada generation 16gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX 2000 Ada Generation.slot_width
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx 2000 ada generation 16gb gddr6 with ecc 70w 4x minidp 1.4a dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA T1000 8GB
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® t1000 8gb 8gb gddr6 50w 4x minidp 1.4 single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA T1000 8GB.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA T1000 8GB.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® t1000 8gb 8gb gddr6 50w 4x minidp 1.4 single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA T1000 8GB.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® t1000 8gb 8gb gddr6 50w 4x minidp 1.4 single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA T1000 8GB.power_w
+    value: 50
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® t1000 8gb 8gb gddr6 50w 4x minidp 1.4 single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA T1000 8GB.slot_width
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® t1000 8gb 8gb gddr6 50w 4x minidp 1.4 single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A1000
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a1000 8gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A1000.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA RTX A1000.memory_gib
+    value: 8
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a1000 8gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A1000.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a1000 8gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A1000.power_w
+    value: 50
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a1000 8gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A1000.slot_width
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a1000 8gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A400
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a400 4gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A400.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.NVIDIA RTX A400.memory_gib
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a400 4gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A400.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a400 4gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A400.power_w
+    value: 50
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a400 4gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.NVIDIA RTX A400.slot_width
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: nvidia® rtx a400 4gb gddr6 50w 4x minidp 1.4a single slot
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® arctm pro b50 graphics 16gb gddr6 16gb gddr6 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.kind
+    value: discrete
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.memory_gib
+    value: 16
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® arctm pro b50 graphics 16gb gddr6 16gb gddr6 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.memory_type
+    value: GDDR6
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® arctm pro b50 graphics 16gb gddr6 16gb gddr6 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.power_w
+    value: 70
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® arctm pro b50 graphics 16gb gddr6 16gb gddr6 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.slot_width
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® arctm pro b50 graphics 16gb gddr6 16gb gddr6 with ecc 70w 4x minidp 2.1 dual slot
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Graphics
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 4
+    quote: intel® graphics
+    reviewed_by: maintainer
+  - field: gpu_options.Intel Graphics.kind
+    value: integrated
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.4): read from the table layout'
+  - field: raid.Integrated NVMe controller
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: integrated nvme® controller standard pcie® nvme® 0/1/5
+    reviewed_by: maintainer
+  - field: raid.Integrated NVMe controller.kind
+    value: standard
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: integrated nvme® controller standard pcie® nvme® 0/1/5
+    reviewed_by: maintainer
+  - field: psu_options.170W-external
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 170w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.170W-external.watts
+    value: 170
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 170w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.170W-external.kind
+    value: external
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 170w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.170W-external.efficiency_pct
+    value: 90
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 170w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.230W-external
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 230w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.230W-external.watts
+    value: 230
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 230w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.230W-external.kind
+    value: external
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 230w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.230W-external.efficiency_pct
+    value: 90
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 230w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.245W-external
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 245w adapter 90% autosensing
+    reviewed_by: maintainer
+  - field: psu_options.245W-external.watts
+    value: 245
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 245w adapter 90% autosensing
+    reviewed_by: maintainer
+  - field: psu_options.245W-external.kind
+    value: external
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 245w adapter 90% autosensing
+    reviewed_by: maintainer
+  - field: psu_options.245W-external.efficiency_pct
+    value: 90
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 245w adapter 90% autosensing
+    reviewed_by: maintainer
+  - field: psu_options.330W-external
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 330w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.330W-external.watts
+    value: 330
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 330w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.330W-external.kind
+    value: external
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 330w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: psu_options.330W-external.efficiency_pct
+    value: 90
+    status: human_verified
+    method: parser
+    source: doc
+    page: 5
+    quote: 330w adapter 90% 100v - 240v
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: gigabit ethernet, intel® ethernet connection i219-lm, 1x rj-45, supports wake-on-lan
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.kind
+    value: onboard
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: gigabit ethernet, intel® ethernet connection i219-lm, 1x rj-45, supports wake-on-lan
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.ports
+    value: 1
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: gigabit ethernet, intel® ethernet connection i219-lm, 1x rj-45, supports wake-on-lan
+    reviewed_by: maintainer
+  - field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.controller
+    value: Intel Ethernet Connection I219-LM
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: gigabit ethernet, intel® ethernet connection i219-lm, 1x rj-45, supports wake-on-lan
+    reviewed_by: maintainer
+  - field: network.optional One additional Ethernet adapter support up to two
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: one additional ethernet adapter support, up to two additional 25gbe ports
+    reviewed_by: maintainer
+  - field: network.optional One additional Ethernet adapter support up to two.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional One additional Ethernet adapter support up to two.speed_gbps
+    value: 25.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: one additional ethernet adapter support, up to two additional 25gbe ports
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, intel® i350-t2, 2x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, intel® i350-t2, 2x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.ports
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, intel® i350-t2, 2x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, intel® i350-t4, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, intel® i350-t4, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.ports
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, intel® i350-t4, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5719, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5719, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.ports
+    value: 4
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5719, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.controller
+    value: Broadcom BCM5719
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5719, 4x rj-45, pcie® x4
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5720, 2x rj-45, pcie® x1
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.speed_gbps
+    value: 1.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5720, 2x rj-45, pcie® x1
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.ports
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5720, 2x rj-45, pcie® x1
+    reviewed_by: maintainer
+  - field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.controller
+    value: Broadcom BCM5720
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • gigabit ethernet, broadcom bcm5720, 2x rj-45, pcie® x1
+    reviewed_by: maintainer
+  - field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • 10 gigabit ethernet, intel® x710-t2l, 2x rj-45, pcie® x8
+    reviewed_by: maintainer
+  - field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.speed_gbps
+    value: 10.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • 10 gigabit ethernet, intel® x710-t2l, 2x rj-45, pcie® x8
+    reviewed_by: maintainer
+  - field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.ports
+    value: 2
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • 10 gigabit ethernet, intel® x710-t2l, 2x rj-45, pcie® x8
+    reviewed_by: maintainer
+  - field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • 25 gigabit ethernet, nvidia® mellanox connectx-6, 2x sfp28, pcie® x8
+    reviewed_by: maintainer
+  - field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2.kind
+    value: optional
+    status: unverified
+    method: parser
+    note: 'not in the row quote (p.6): read from the table layout'
+  - field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2.speed_gbps
+    value: 25.0
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: • 25 gigabit ethernet, nvidia® mellanox connectx-6, 2x sfp28, pcie® x8
+    reviewed_by: maintainer
+  - field: network.wlan Intel Wi-Fi 7 BE200 802_11be 2x2 Wi-Fi + Bluetoot
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: intel® wi-fi® 7 be200, 802.11be 2x2 wi-fi® + bluetooth® 5.4, intel® vpro® technology support •
+    reviewed_by: maintainer
+  - field: network.wlan Intel Wi-Fi 7 BE200 802_11be 2x2 Wi-Fi + Bluetoot.kind
+    value: wlan
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: intel® wi-fi® 7 be200, 802.11be 2x2 wi-fi® + bluetooth® 5.4, intel® vpro® technology support •
+    reviewed_by: maintainer
+  - field: network.wlan Intel Wi-Fi 7 BE200 802_11be 2x2 Wi-Fi + Bluetoot.controller
+    value: Intel Wi-Fi 7 BE200
+    status: human_verified
+    method: parser
+    source: doc
+    page: 6
+    quote: intel® wi-fi® 7 be200, 802.11be 2x2 wi-fi® + bluetooth® 5.4, intel® vpro® technology support •
+    reviewed_by: maintainer
+  - field: management.Optional Aspeed AST2600 graphics / management processor I
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 7
+    quote: (optional) aspeed ast2600 graphics / management processor, ipmi 2.0-compliant baseboard management controller (bmc)
+      •
+    reviewed_by: maintainer
+  - field: management.Optional Intel vPro Enterprise with Intel AMT 16
+    value: true
+    status: human_verified
+    method: parser
+    source: doc
+    page: 7
+    quote: (optional) intel® vpro® enterprise with intel® amt 16 •
+    reviewed_by: maintainer
+  - field: socket
+    value: LGA1851
+    status: human_verified
+    method: parser
+    source: doc
+    page: 3
+    quote: processor sockets 1x fclga1851
+    reviewed_by: maintainer
+  - field: topologies.all-slots
+    value: sha256:459db3eb494716c3
+    status: unverified
+    method: parser
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: chassis_type
+    value: tower
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 225.name
+    value: Core Ultra 5 225
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 225T.name
+    value: Core Ultra 5 225T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 235.name
+    value: Core Ultra 5 235
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 235A.name
+    value: Core Ultra 5 235A
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 235TA.name
+    value: Core Ultra 5 235TA
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 245K.name
+    value: Core Ultra 5 245K
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 250K Plus.name
+    value: Core Ultra 5 250K Plus
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 265.name
+    value: Core Ultra 7 265
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 265K.name
+    value: Core Ultra 7 265K
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 265T.name
+    value: Core Ultra 7 265T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 270K Plus.name
+    value: Core Ultra 7 270K Plus
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 9 285.name
+    value: Core Ultra 9 285
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 9 285K.name
+    value: Core Ultra 9 285K
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 9 285T.name
+    value: Core Ultra 9 285T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: npu.name
+    value: Intel NPU 3
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: memory.max_module_gib
+    value: 32
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: memory.module_sizes_gib
+    value: &id001
+    - 8
+    - 16
+    - 32
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Graphics.name
+    value: Intel Graphics
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Graphics.kind
+    value: integrated
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.name
+    value: NVIDIA RTX PRO 4000 Blackwell SFF Edition
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.name
+    value: NVIDIA RTX PRO 2000 Blackwell
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.name
+    value: NVIDIA RTX 4000 SFF Ada Generation
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 2000 Ada Generation.name
+    value: NVIDIA RTX 2000 Ada Generation
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 2000 Ada Generation.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA T1000 8GB.name
+    value: NVIDIA T1000 8GB
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA T1000 8GB.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A1000.name
+    value: NVIDIA RTX A1000
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A1000.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A400.name
+    value: NVIDIA RTX A400
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A400.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.name
+    value: Intel Arc Pro B50 Graphics 16GB GDDR6
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.kind
+    value: discrete
+  - field: gpu.max_slot_width
+    value: null
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: not stated by the vendor
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: slots.SLOT1.connector_type
+    value: riser
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.M.2.kind
+    value: m2
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: raid.Integrated NVMe controller.name
+    value: 'Integrated NVMe controller: RAID 0/1/5'
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.name
+    value: Gigabit Ethernet, Intel Ethernet Connection I219-LM, 1x RJ-45, supports Wake-on-LAN
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.kind
+    value: onboard
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional One additional Ethernet adapter support up to two.name
+    value: One additional Ethernet adapter support, up to two additional 25GbE ports
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional One additional Ethernet adapter support up to two.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.name
+    value: Gigabit Ethernet, Intel I350-T2, 2x RJ-45, PCIe x4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.name
+    value: Gigabit Ethernet, Intel I350-T4, 4x RJ-45, PCIe x4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.name
+    value: Gigabit Ethernet, Broadcom BCM5719, 4x RJ-45, PCIe x4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.name
+    value: Gigabit Ethernet, Broadcom BCM5720, 2x RJ-45, PCIe x1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.name
+    value: 10 Gigabit Ethernet, Intel X710-T2L, 2x RJ-45, PCIe x8
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2.name
+    value: 25 Gigabit Ethernet, NVIDIA Mellanox ConnectX-6, 2x SFP28, PCIe x8
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan Intel Wi-Fi 7 BE200 802_11be 2x2 Wi-Fi + Bluetoot.name
+    value: Intel Wi-Fi 7 BE200, 802.11be 2x2 Wi-Fi + Bluetooth 5.4, Intel vPro technology support
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: management.Optional Aspeed AST2600 graphics / management processor I.name
+    value: (Optional) Aspeed AST2600 graphics / management processor, IPMI 2.0-compliant baseboard management controller (BMC)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: management.Optional Intel vPro Enterprise with Intel AMT 16.name
+    value: (Optional) Intel vPro Enterprise with Intel AMT 16
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.170W-external.name
+    value: 170W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.230W-external.name
+    value: 230W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.245W-external.name
+    value: 245W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.330W-external.name
+    value: 330W Adapter 90%
+  cpu_support:
+  - family: Core Ultra 200S
+    pcie_gen: 5
+  memory:
+    type: DDR5
+    max_mts: 6400
+    max_capacity_gib: 128
+    ecc: true
+    channels_per_cpu: 2
+    dimm_slots: 2
+    speeds_mts:
+    - 5600
+    - 6400
+    supported_module_types:
+    - CSODIMM
+    - SODIMM
+    max_module_gib: 32
+    module_sizes_gib: *id001
+  storage:
+  - notes: auto-draft; label is generic (connector group from the specification table)
+    label: M.2
+    kind: m2
+    count: 1
+  gpu:
+    max_gpu_count: 2
+    notes: 'vendor statement: ''supports up to one nvidia® rtx pro 4000 blackwell sff edition; or two nvidia rtx a1000'''
+    factory_configurable: true
+    max_slot_width: null
+  power:
+    max_psu_w: 330
+    builtin: false
+  form_factor: Mini-tower (3.9L)
+  chassis_type: tower
+  dimensions_mm: 202 x 87 x 223 mm (H x W x D)
+  chipset: Intel W880
+  npu:
+    tops: 13
+    name: Intel NPU 3
+  tpm: Discrete TPM 2.0, TCG certified, FIPS 140-2 certified
+  weight_kg: 3.6
+  cpu_options:
+  - label: Core Ultra 5 225
+    name: Core Ultra 5 225
+    cores: 10
+    threads: 10
+  - label: Core Ultra 5 225T
+    name: Core Ultra 5 225T
+    cores: 10
+    threads: 10
+  - label: Core Ultra 5 235
+    name: Core Ultra 5 235
+    cores: 14
+    threads: 14
+  - label: Core Ultra 5 235A
+    name: Core Ultra 5 235A
+    cores: 14
+    threads: 14
+  - label: Core Ultra 5 235TA
+    name: Core Ultra 5 235TA
+    cores: 14
+    threads: 14
+  - label: Core Ultra 5 245K
+    name: Core Ultra 5 245K
+    cores: 14
+    threads: 14
+  - label: Core Ultra 5 250K Plus
+    name: Core Ultra 5 250K Plus
+    cores: 18
+    threads: 18
+  - label: Core Ultra 7 265
+    name: Core Ultra 7 265
+    cores: 20
+    threads: 20
+  - label: Core Ultra 7 265K
+    name: Core Ultra 7 265K
+    cores: 20
+    threads: 20
+  - label: Core Ultra 7 265T
+    name: Core Ultra 7 265T
+    cores: 20
+    threads: 20
+  - label: Core Ultra 7 270K Plus
+    name: Core Ultra 7 270K Plus
+    cores: 24
+    threads: 24
+  - label: Core Ultra 9 285
+    name: Core Ultra 9 285
+    cores: 24
+    threads: 24
+  - label: Core Ultra 9 285K
+    name: Core Ultra 9 285K
+    cores: 24
+    threads: 24
+  - label: Core Ultra 9 285T
+    name: Core Ultra 9 285T
+    cores: 24
+    threads: 24
+  gpu_options:
+  - label: NVIDIA RTX PRO 4000 Blackwell SFF Edition
+    kind: discrete
+    name: NVIDIA RTX PRO 4000 Blackwell SFF Edition
+    memory_gib: 24
+    memory_type: GDDR7
+    power_w: 70
+    slot_width: 2
+  - label: NVIDIA RTX PRO 2000 Blackwell
+    kind: discrete
+    name: NVIDIA RTX PRO 2000 Blackwell
+    memory_gib: 16
+    memory_type: GDDR7
+    power_w: 70
+    slot_width: 2
+  - label: NVIDIA RTX 4000 SFF Ada Generation
+    kind: discrete
+    name: NVIDIA RTX 4000 SFF Ada Generation
+    memory_gib: 20
+    memory_type: GDDR6
+    power_w: 70
+    slot_width: 2
+  - label: NVIDIA RTX 2000 Ada Generation
+    kind: discrete
+    name: NVIDIA RTX 2000 Ada Generation
+    memory_gib: 16
+    memory_type: GDDR6
+    power_w: 70
+    slot_width: 2
+  - label: NVIDIA T1000 8GB
+    kind: discrete
+    name: NVIDIA T1000 8GB
+    memory_gib: 8
+    memory_type: GDDR6
+    power_w: 50
+    slot_width: 1
+  - label: NVIDIA RTX A1000
+    kind: discrete
+    name: NVIDIA RTX A1000
+    memory_gib: 8
+    memory_type: GDDR6
+    power_w: 50
+    slot_width: 1
+  - label: NVIDIA RTX A400
+    kind: discrete
+    name: NVIDIA RTX A400
+    memory_gib: 4
+    memory_type: GDDR6
+    power_w: 50
+    slot_width: 1
+  - label: Intel Arc Pro B50 Graphics 16GB GDDR6
+    kind: discrete
+    name: Intel Arc Pro B50 Graphics 16GB GDDR6
+    memory_gib: 16
+    memory_type: GDDR6
+    power_w: 70
+    slot_width: 2
+  - label: Intel Graphics
+    kind: integrated
+    name: Intel Graphics
+  raid:
+  - label: Integrated NVMe controller
+    name: 'Integrated NVMe controller: RAID 0/1/5'
+    kind: standard
+  psu_options:
+  - label: 170W-external
+    name: 170W Adapter 90%
+    watts: 170
+    kind: external
+    efficiency_pct: 90
+  - label: 230W-external
+    name: 230W Adapter 90%
+    watts: 230
+    kind: external
+    efficiency_pct: 90
+  - label: 245W-external
+    name: 245W Adapter 90%
+    watts: 245
+    kind: external
+    efficiency_pct: 90
+  - label: 330W-external
+    name: 330W Adapter 90%
+    watts: 330
+    kind: external
+    efficiency_pct: 90
+  network:
+  - label: onboard Gigabit Ethernet Intel Ethernet Connection I219-L
+    name: Gigabit Ethernet, Intel Ethernet Connection I219-LM, 1x RJ-45, supports Wake-on-LAN
+    kind: onboard
+    speed_gbps: 1.0
+    ports: 1
+    controller: Intel Ethernet Connection I219-LM
+  - label: optional One additional Ethernet adapter support up to two
+    name: One additional Ethernet adapter support, up to two additional 25GbE ports
+    kind: optional
+    speed_gbps: 25.0
+  - label: optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4
+    name: Gigabit Ethernet, Intel I350-T2, 2x RJ-45, PCIe x4
+    kind: optional
+    speed_gbps: 1.0
+    ports: 2
+  - label: optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4
+    name: Gigabit Ethernet, Intel I350-T4, 4x RJ-45, PCIe x4
+    kind: optional
+    speed_gbps: 1.0
+    ports: 4
+  - label: optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe
+    name: Gigabit Ethernet, Broadcom BCM5719, 4x RJ-45, PCIe x4
+    kind: optional
+    speed_gbps: 1.0
+    ports: 4
+    controller: Broadcom BCM5719
+  - label: optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe
+    name: Gigabit Ethernet, Broadcom BCM5720, 2x RJ-45, PCIe x1
+    kind: optional
+    speed_gbps: 1.0
+    ports: 2
+    controller: Broadcom BCM5720
+  - label: optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI
+    name: 10 Gigabit Ethernet, Intel X710-T2L, 2x RJ-45, PCIe x8
+    kind: optional
+    speed_gbps: 10.0
+    ports: 2
+  - label: optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2
+    name: 25 Gigabit Ethernet, NVIDIA Mellanox ConnectX-6, 2x SFP28, PCIe x8
+    kind: optional
+    speed_gbps: 25.0
+  - label: wlan Intel Wi-Fi 7 BE200 802_11be 2x2 Wi-Fi + Bluetoot
+    name: Intel Wi-Fi 7 BE200, 802.11be 2x2 Wi-Fi + Bluetooth 5.4, Intel vPro technology support
+    kind: wlan
+    controller: Intel Wi-Fi 7 BE200
+  management:
+  - label: Optional Aspeed AST2600 graphics / management processor I
+    name: (Optional) Aspeed AST2600 graphics / management processor, IPMI 2.0-compliant baseboard management controller (BMC)
+  - label: Optional Intel vPro Enterprise with Intel AMT 16
+    name: (Optional) Intel vPro Enterprise with Intel AMT 16
+  socket: LGA1851
+  field_states:
+    gpu.max_slot_width: not_stated
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.06-10). Not reviewed. Patterns: dell-spec-table, psref-layout,
+  psref-nosrc. Notes: memory speeds per CPU model (processor table): 6400, 7200 MT/s'
+release_year: 2026
+official_url: https://www.lenovo.com/at/de/p/workstations/thinkstationp/lenovo-thinkstation-p3-ultra-sff-gen-2-intel/30j5cto1wwat1#tech_specs

@@ -70,7 +70,7 @@ variants:
   memory:
     dimm_slots: 3
   dimensions_mm: 109 x 408.9 x 436.9 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 4 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-g1_reference%20guide_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-g1_service%20manual_en-us.pdf;

@@ -18,122 +18,192 @@ variants:
 - id: ws-c422-pro-se
   cpu_socket_count: null
   slots:
-  - label: SLOT2
+  - label: PCIE1
     generation: 3
     electrical_lanes_max: 16
     physical_width: 16
     upstream_type: unknown
-  - label: SLOT3
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE3
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE4
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE5
     generation: 3
     electrical_lanes_max: 4
-    physical_width: null
-    upstream_type: unknown
-  - label: SLOT4
-    generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: unknown
-  - label: SLOT5
-    generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
+    physical_width: 4
     upstream_type: unknown
   topologies:
-  - name: all-slots
+  - name: mode-1
     slots:
-    - slot: SLOT2
-    - slot: SLOT3
-    - slot: SLOT4
-    - slot: SLOT5
+    - &id001
+      slot: PCIE1
+    - &id002
+      slot: PCIE2
+    - slot: PCIE3
+      lanes: 16
+    - slot: PCIE4
+      enabled: false
+      lanes: null
+    - &id003
+      slot: PCIE5
+    notes: 'p.82: configuration options: [thunderbolt disabled] [pcie4_1] [pcie16_1]
+      [pcie16_2] [pcie16_3]
+
+      [pcie16_4]
+
+      3.5.14
+
+      pch-fw configuration
+
+      this item allows you to configure the firmware tpm. | documented slot configuration
+      1 of 2: p.9: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8
+      link)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
+    tradeoffs:
+    - PCIE4 unused in this configuration
+  - name: mode-2
+    slots:
+    - *id001
+    - *id002
+    - slot: PCIE3
+      lanes: 8
+    - slot: PCIE4
+      lanes: 8
+    - *id003
+    notes: 'p.82: configuration options: [thunderbolt disabled] [pcie4_1] [pcie16_1]
+      [pcie16_2] [pcie16_3]
+
+      [pcie16_4]
+
+      3.5.14
+
+      pch-fw configuration
+
+      this item allows you to configure the firmware tpm. | documented slot configuration
+      2 of 2: p.9: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8
+      link)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
-  - field: slots.SLOT2.generation
+  - field: slots.PCIE1.generation
     value: 3
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      2
-
-      pcie 3.0 x16'
-  - field: slots.SLOT2.electrical_lanes_max
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (x16 link)
+  - field: slots.PCIE1.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      2
-
-      pcie 3.0 x16'
-  - field: slots.SLOT3.generation
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (x16 link)
+  - field: slots.PCIE1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (x16 link)
+  - field: slots.PCIE2.generation
     value: 3
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      3
-
-      pcie 3.0 x4'
-  - field: slots.SLOT3.electrical_lanes_max
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (x16 link)
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (x16 link)
+  - field: slots.PCIE2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (x16 link)
+  - field: slots.PCIE3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8 link)
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8 link)
+  - field: slots.PCIE3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8 link)
+  - field: slots.PCIE4.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8 link)
+  - field: slots.PCIE4.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8 link)
+  - field: slots.PCIE4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 2 x pci express 3.0 x 16 slot (single @ x16 link, dual @ x8/x8 link)
+  - field: slots.PCIE5.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 1 x pci express 3.0 x 4 slot (x4 link)
+  - field: slots.PCIE5.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      3
-
-      pcie 3.0 x4'
-  - field: slots.SLOT4.generation
-    value: 3
+    page: 9
+    quote: 1 x pci express 3.0 x 4 slot (x4 link)
+  - field: slots.PCIE5.physical_width
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      4
-
-      pcie 3.0 x16'
-  - field: slots.SLOT4.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 23
-    quote: 'slot
-
-      4
-
-      pcie 3.0 x16'
-  - field: slots.SLOT5.generation
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 23
-    quote: 'slot
-
-      5
-
-      pcie 3.0 x16'
-  - field: slots.SLOT5.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 23
-    quote: 'slot
-
-      5
-
-      pcie 3.0 x16'
+    page: 9
+    quote: 1 x pci express 3.0 x 4 slot (x4 link)
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -156,7 +226,7 @@ variants:
     page: 9
     quote: 8 x dimm
   - field: memory.supported_module_types
-    value: &id001
+    value: &id004
     - RDIMM
     status: source_supported
     method: parser
@@ -225,15 +295,19 @@ variants:
     source: doc
     page: 9
     quote: lga2066 socket
-  - field: topologies.all-slots
-    value: sha256:283705e0b2e2de87
+  - field: topologies.mode-1
+    value: sha256:c686e4e785423978
+    status: unverified
+    method: parser
+  - field: topologies.mode-2
+    value: sha256:65b7b7381b60f752
     status: unverified
     method: parser
   memory:
     type: DDR4
     max_capacity_gib: 1024
     dimm_slots: 8
-    supported_module_types: *id001
+    supported_module_types: *id004
     ecc: true
   storage:
   - label: M.2
@@ -259,6 +333,7 @@ variants:
   form_factor: ATX
   chipset: Intel C422
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: dell-spec-table, supermicro. From the CPU vendor''s family specification:
-  ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
+  the source lists slot groups without labels'

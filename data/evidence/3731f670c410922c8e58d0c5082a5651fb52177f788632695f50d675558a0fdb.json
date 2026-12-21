@@ -1,7 +1,7 @@
 {
  "sha256": "3731f670c410922c8e58d0c5082a5651fb52177f788632695f50d675558a0fdb",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1151/Z170-WS/Manual/E12537_Z170_WS_UM_V3_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:21581ff4d4291a315553bdb8",
@@ -14,7 +14,6 @@
   "19:41e08d651dc5cf71c5188bec",
   "19:7845a31086f6d46b6e28948a",
   "26:2e3f62bd86b3181607173da4",
-  "27:953f1020bb5937a00a394072",
   "58:f8aba11b05e0698e1e6f4cfb"
  ]
 }

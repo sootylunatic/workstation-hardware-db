@@ -1,12 +1,13 @@
 {
  "sha256": "1e0436f870fac1ff4451b1b4d04c6864415ff40ff040ad7de3ec6ebbe3a6b3c4",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS100-E11-PI2/Datasheet/DataSheet_RS100-E11-PI2_20220612.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "1:26ac25368369f18b18aebc28",
   "1:2e103ccc69e39a6c4098002d",
   "1:718072954eda095e6b8a6609",
+  "1:8b031c00909d227bda0f7735",
   "1:be8b5964248702d3e861a168",
   "2:058efd50bd090ced84e69f99",
   "2:094f4306d8190b386f0ac402",

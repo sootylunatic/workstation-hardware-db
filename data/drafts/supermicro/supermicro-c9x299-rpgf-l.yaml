@@ -165,6 +165,13 @@ variants:
     source: doc
     page: 18
     quote: non-ecc udimm
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 61
+    quote: m.2 connector 2
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -180,6 +187,12 @@ variants:
     type: DDR4
     max_module_gib: 256
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT2'',
-  ''SLOT3'', ''SLOT5'', ''SLOT7'']'
+  storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT5'', ''SLOT7'']'

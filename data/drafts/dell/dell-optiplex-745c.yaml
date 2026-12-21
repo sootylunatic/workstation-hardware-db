@@ -17,7 +17,7 @@ sources:
   fetched_at: '2026-12-05T23:15:20+00:00'
 variants:
 - id: dell-optiplex-745c
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -53,12 +53,11 @@ variants:
     page: 48
     quote: ecc ddr2
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 10
-    quote: one or two logical processors
+    note: 'inferred: singular socket ''4 processor socket'' (p.58) and no sign of
+      a second CPU in the document'
   - field: dimensions_mm
     value: 414 x 185 x 439 mm (H x W x D)
     status: source_supported
@@ -78,7 +77,7 @@ variants:
     ecc: true
   dimensions_mm: 414 x 185 x 439 mm (H x W x D)
   chipset: Intel Q965
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-745c_setup%20guide_en-us.pdf.

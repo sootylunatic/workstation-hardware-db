@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:20:41+00:00'
 variants:
 - id: dell-optiplex-7010-ultra-sff
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -44,6 +44,13 @@ variants:
     source: doc
     page: 53
     quote: 'maximum memory: optiplex 7010 16 gb'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''insert the processor into the processor socket.
+      ensure the processor is properly seated.'' (p.30) and no sign of a second CPU
+      in the document'
   - field: power.max_psu_w
     value: 200
     status: source_supported
@@ -76,6 +83,6 @@ variants:
   form_factor: ULTRA SMALL FORM FACTOR
   chassis_type: sff
   dimensions_mm: 237 x 65 x 240 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-cases, dell-spec-table'

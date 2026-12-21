@@ -55,13 +55,6 @@ variants:
     source: doc
     page: 28
     quote: ecc ddr3
-  - field: memory.max_mts
-    value: 1333
-    status: source_supported
-    method: parser
-    source: doc
-    page: 88
-    quote: 1333 mhz
   - field: memory.dimm_slots
     value: 4
     status: source_supported
@@ -107,12 +100,11 @@ variants:
     type: DDR3
     channels_per_cpu: 2
     ecc: true
-    max_mts: 1333
     dimm_slots: 4
     supported_module_types: *id001
   power:
     max_psu_w: 250
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

@@ -107,7 +107,7 @@ variants:
     method: parser
     source: doc
     page: 2
-    quote: 1 x m.2 connector
+    quote: m.2 connector 1
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -138,6 +138,6 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

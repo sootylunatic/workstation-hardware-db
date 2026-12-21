@@ -315,7 +315,7 @@ variants:
     standard: USB 2.0
     location: rear
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: tables-ports. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM)'

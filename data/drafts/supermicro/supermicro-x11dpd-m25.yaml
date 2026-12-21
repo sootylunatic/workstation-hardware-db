@@ -203,6 +203,13 @@ variants:
     source: doc
     page: 60
     quote: m.2-h_1) supports pcie 3.0 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 60
+    quote: m.2 socket 2
   - field: storage.NVMe.count
     value: 2
     status: source_supported
@@ -210,13 +217,20 @@ variants:
     source: doc
     page: 61
     quote: two nvme connectors
+  - field: storage.S-SATA.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 62
+    quote: eight i-sata 3.0 ports (i-sata0~7) and four s-sata 3.0 ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
     method: parser
     source: doc
     page: 62
-    quote: eight i-sata 3.0 ports
+    quote: eight i-sata 3.0 ports (i-sata0~7) and four s-sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -252,17 +266,23 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   - label: NVMe
     kind: other
     count: 2
     protocols:
     - pcie
+    notes: auto-draft; label is generic (connector group from the specification table)
+  - label: S-SATA
+    kind: sata
+    count: 4
+    protocols:
+    - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
@@ -271,9 +291,10 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT5'', ''SLOT6'',
-  ''SLOT9'']. Not recorded: memory channels: CPU family has 6, but 16 DIMM slots /
-  2 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels); nonstandard
-  memory speed 2993 on p.19 (probable document typo). From the CPU vendor''s family
-  specification: ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT5'', ''SLOT6'', ''SLOT9'']. Not recorded: memory channels: CPU family has
+  6, but 16 DIMM slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer
+  channels); nonstandard memory speed 2993 on p.19 (probable document typo). From
+  the CPU vendor''s family specification: ECC from the module type (RDIMM); socket
+  (LGA3647) from the CPU family'

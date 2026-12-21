@@ -98,6 +98,13 @@ variants:
       lga1155
     note: 'derived from the CPU family (Xeon E3-1200): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''insert the processor into the processor socket.
+      ensure the processor is properly'' (p.31) and no sign of a second CPU in the
+      document'
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -145,7 +152,7 @@ variants:
   dimensions_mm: 360 x 175 x 431.5 mm (H x W x D)
   chipset: Intel C206
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA1155)
   from the CPU family MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-t1600_owner%27s%20manual_en-us.pdf.'

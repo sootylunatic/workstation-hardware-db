@@ -211,12 +211,12 @@ variants:
     page: 3
     quote: 3200 mt/s
   - field: memory.max_capacity_gib
-    value: 1024
+    value: 4096
     status: source_supported
     method: parser
     source: doc
     page: 3
-    quote: up to 1 tb
+    quote: up to 1 tb of ecc rdimm, 4 tb of 3ds rdimm, 2 tb of lrdimm, 4 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -274,7 +274,7 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
-    max_capacity_gib: 1024
+    max_capacity_gib: 4096
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
@@ -287,5 +287,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

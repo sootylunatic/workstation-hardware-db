@@ -30,7 +30,8 @@ variants:
     method: llm
     source: doc
     page: 36
-    quote: ● Unbuffered non-ECC PC4-21300 DDR4-2666 MHz or PC4-25600 DDR4-3200 MHz (select products only)
+    quote: ● Unbuffered non-ECC PC4-21300 DDR4-2666 MHz or PC4-25600 DDR4-3200 MHz
+      (select products only)
     section: Required desktop memory
   - field: ports.Front USB-C
     value: true
@@ -126,12 +127,22 @@ variants:
     page: 16
     quote: memory modules (udimm, necc)
   - field: storage.SATA.count
-    value: 15
+    value: 3
     status: source_supported
+    method: llm
+    source: doc
+    page: 43
+    quote: labeled sata0. ● connect an optical drive to one of the sata connectors
+      on the system board labeled sata1 and sata2
+  - field: storage.SATA.count
+    value: 15
+    status: rejected
     method: parser
     source: doc
     page: 136
     quote: 15 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -170,7 +181,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 15
+    count: 3
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

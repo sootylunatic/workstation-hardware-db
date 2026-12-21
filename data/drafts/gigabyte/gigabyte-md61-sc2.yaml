@@ -199,6 +199,6 @@ variants:
     supported_module_types: *id001
     ecc: true
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-legend. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

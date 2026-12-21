@@ -121,6 +121,14 @@ variants:
     source: doc
     page: 1
     quote: intel® h610 chipset
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2280 m.2 m-key (pcie x4)
+    note: 'officially none: the document''s own list'
   - field: network.2 x GbE LAN Ports
     value: true
     status: source_supported
@@ -363,6 +371,8 @@ variants:
   form_factor: THIN MINI-ITX
   dimensions_mm: 170 x 170 mm (board L x W)
   chipset: Intel H610
+  field_states:
+    slots: none
   network:
   - label: 2 x GbE LAN Ports
     name: 2 x GbE LAN Ports
@@ -403,7 +413,6 @@ variants:
     standard: USB 3.2 Gen 1
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: dell-spec-table, gigaipc-page. From the CPU vendor''s family
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: dell-spec-table, gigaipc-page. From the CPU vendor''s family
   specification: ECC (no) from the chipset (Intel H610)'

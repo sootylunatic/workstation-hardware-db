@@ -1,7 +1,7 @@
 {
  "sha256": "2d87f15a5e0346de2fa48c860bcc463f678c55773a30b2ea3e0e6cb41bd2e9cd",
  "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-2195.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "12:346959e92689273d811406d2",
@@ -14,6 +14,7 @@
   "3:7f8d185c34633815bd1f8867",
   "3:9177d89159c842501ddcfcef",
   "3:cef94cf385bd8294e08434a6",
-  "3:f3d75429a2776dc6e239c72a"
+  "3:f3d75429a2776dc6e239c72a",
+  "51:5222ca46350649603e6b3fec"
  ]
 }

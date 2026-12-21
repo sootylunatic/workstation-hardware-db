@@ -52,12 +52,12 @@ variants:
       weight (maximum configuration) 178.3 kg (392.2 lb) weight (empty) 44.6 kg (98.1
       lb)
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc2
-    page: 114
-    quote: dual processors
+    page: 103
+    quote: processor cpu4 and heat sink
   - field: memory.channels_per_cpu
     value: 4
     status: source_supported
@@ -69,7 +69,9 @@ variants:
   dimensions_mm: 440 x 447 x 755 mm (H x W x D)
   memory:
     channels_per_cpu: 4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: form factor
-  (BLADE) from the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m905_owner%27s%20manual_en-us.pdf.'
+  (BLADE) from the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m905_owner%27s%20manual_en-us.pdf.
+  CONFLICTS (first document kept, all claims on record): cpu_socket_count: 2 here,
+  4 in https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-m905_owner%27s%20manual_en-us.pdf.'

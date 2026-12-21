@@ -50,6 +50,6 @@ variants:
     max_mts: 1600
   dimensions_mm: 271 x 100 x 376 mm (H x W x D)
   chipset: Intel B75
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

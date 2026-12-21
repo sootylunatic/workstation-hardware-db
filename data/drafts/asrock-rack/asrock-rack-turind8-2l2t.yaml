@@ -107,7 +107,7 @@ variants:
   form_factor: CEB
   dimensions_mm: 304.8 x 266.7 mm (board L x W)
   socket: SP5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: ECC from the module type
-  (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: ECC from
+  the module type (RDIMM)'

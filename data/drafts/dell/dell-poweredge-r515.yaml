@@ -154,6 +154,13 @@ variants:
     source: doc3
     page: 2
     quote: 1600 mhz
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc3
+    page: 2
+    quote: ddr3l
   memory:
     channels_per_cpu: 2
     type: DDR3
@@ -170,7 +177,7 @@ variants:
     pcie_gen: null
   - family: Opteron 4200
     pcie_gen: null
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 1067 on p.104 (probable document
   typo); nonstandard memory speed 1067 on p.106 (probable document typo). From the

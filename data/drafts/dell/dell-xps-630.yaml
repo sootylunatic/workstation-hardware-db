@@ -10,14 +10,9 @@ sources:
   source_type: manual
   sha256: cb086a94d1dac855bf3c6ed1b7e69b8c0942471baed160f8846247a890bc1989
   fetched_at: '2026-12-06T08:23:47+00:00'
-- id: doc2
-  url: https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-630_service%20manual_en-us.pdf
-  source_type: manual
-  sha256: 3534a97ebffd7be35de9858fb7f38b82ee76d1d32316cdd491a2eaefd0b2d23c
-  fetched_at: '2026-12-06T08:23:57+00:00'
 variants:
 - id: dell-xps-630
-  cpu_socket_count: 1
+  cpu_socket_count: null
   slots: []
   topologies: []
   claims:
@@ -36,13 +31,6 @@ variants:
     source: doc
     page: 130
     quote: maximum memory 8 gb
-  - field: cpu_socket_count
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 148
-    quote: single processor
   - field: dimensions_mm
     value: 488 x 195 x 560 mm (H x W x D)
     status: source_supported
@@ -50,24 +38,10 @@ variants:
     source: doc
     page: 133
     quote: height 488 mm width 195 mm depth 560 mm
-  - field: storage.SATA.count
-    value: 26
-    status: source_supported
-    method: parser
-    source: doc2
-    page: 17
-    quote: 26 sata connectors
   memory:
     dimm_slots: 4
     max_capacity_gib: 8
   dimensions_mm: 488 x 195 x 560 mm (H x W x D)
-  storage:
-  - label: SATA
-    kind: sata
-    count: 26
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-630_service%20manual_en-us.pdf.'
+  Patterns: dell-spec-table'

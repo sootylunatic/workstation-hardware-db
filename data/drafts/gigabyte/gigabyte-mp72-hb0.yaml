@@ -250,6 +250,6 @@ variants:
   aliases:
   - alias: 9MP72HB0NR-00-3
     type: oem_part_number
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

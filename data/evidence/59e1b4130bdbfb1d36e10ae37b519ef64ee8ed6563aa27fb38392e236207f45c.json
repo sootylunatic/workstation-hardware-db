@@ -1,9 +1,10 @@
 {
  "sha256": "59e1b4130bdbfb1d36e10ae37b519ef64ee8ed6563aa27fb38392e236207f45c",
  "url": "https://www.supermicro.com/manuals/motherboard/H61/MNL-1455-C7H61.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
+  "16:b7033ae1eb1761f82c541820",
   "16:c77fa95868085ecad21e02e5",
   "16:e8f29ca15f4530ace8e54473",
   "19:01a8bb2003029d5c4d77edda",
@@ -14,6 +15,7 @@
   "19:d6ac3b73ee14a472cff5039f",
   "22:a213e0f73d5bfa0f741c3ce3",
   "3:c66b07fe51ae83d28c706c42",
+  "51:b7033ae1eb1761f82c541820",
   "51:c77fa95868085ecad21e02e5",
   "51:da1609c602a746b4f506f527",
   "51:e8f29ca15f4530ace8e54473",

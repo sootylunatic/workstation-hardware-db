@@ -185,6 +185,6 @@ variants:
     max_module_gib: 512
     supported_module_types: *id001
   socket: SP7
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document order); the
-  source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

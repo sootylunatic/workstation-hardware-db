@@ -19,10 +19,22 @@ variants:
     electrical_lanes_max: 16
     physical_width: 16
     upstream_type: direct_cpu
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: chipset
+  - label: PCIE3
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: chipset
   topologies:
   - name: all-slots
     slots:
     - slot: PCIE1
+    - slot: PCIE2
+    - slot: PCIE3
   claims:
   - field: slots.PCIE1.generation
     value: 4
@@ -47,6 +59,48 @@ variants:
     quote: 'intel® 11th & 10th gen processors
 
       1 x pcie 4.0/3.0 x16 slot'
+  - field: slots.PCIE2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® h510 chipset 2 x pcie 3.0 x1 slots
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® h510 chipset 2 x pcie 3.0 x1 slots
+  - field: slots.PCIE2.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® h510 chipset 2 x pcie 3.0 x1 slots
+  - field: slots.PCIE3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® h510 chipset 2 x pcie 3.0 x1 slots
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® h510 chipset 2 x pcie 3.0 x1 slots
+  - field: slots.PCIE3.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: intel® h510 chipset 2 x pcie 3.0 x1 slots
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -266,7 +320,7 @@ variants:
     page: 1
     quote: socket lga1200
   - field: topologies.all-slots
-    value: sha256:57f44cfee1c9dd0a
+    value: sha256:b304f407a047518c
     status: unverified
     method: parser
   memory:
@@ -316,7 +370,7 @@ variants:
     count: 3
     location: rear
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports. Not recorded: nonstandard memory speed
   2800 on p.1 (probable document typo). Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

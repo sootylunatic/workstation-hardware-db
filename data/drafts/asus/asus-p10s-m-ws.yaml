@@ -22,70 +22,109 @@ variants:
 - id: p10s-m-ws
   cpu_socket_count: 1
   slots:
-  - label: SLOT2
+  - label: PCIEX1_1
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: 1
+    upstream_type: chipset
+  - label: PCIEX8_1
+    generation: 3
+    electrical_lanes_max: 4
+    physical_width: 8
+    upstream_type: chipset
+  - label: PCIEX16_1
     generation: 3
     electrical_lanes_max: 16
     physical_width: 16
     upstream_type: unknown
-  - label: SLOT3
-    generation: 3
-    electrical_lanes_max: 8
-    physical_width: null
-    upstream_type: unknown
   topologies:
   - name: all-slots
     slots:
-    - slot: SLOT2
-    - slot: SLOT3
+    - slot: PCIEX1_1
+    - slot: PCIEX8_1
+    - slot: PCIEX16_1
     requirements:
       other:
       - 'manual covers 2 models (P10S-M WS, P10S-M WS/IPMI-O): slot set not verified
         for this model (auto-draft)'
   claims:
-  - field: slots.SLOT2.generation
+  - field: slots.PCIEX1_1.generation
     value: 3
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      2
-
-      pcie 3.0 x16'
-  - field: slots.SLOT2.electrical_lanes_max
-    value: 16
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_1.electrical_lanes_max
+    value: 1
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      2
-
-      pcie 3.0 x16'
-  - field: slots.SLOT3.generation
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_1.physical_width
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX1_1.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex1_1: pci-e x1 slot, x1 gen3 link, from pch'
+  - field: slots.PCIEX8_1.generation
     value: 3
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      3
-
-      pcie 3.0 x8'
-  - field: slots.SLOT3.electrical_lanes_max
+    page: 9
+    quote: 'pciex8_1: pci-e x8 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX8_1.electrical_lanes_max
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex8_1: pci-e x8 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX8_1.physical_width
     value: 8
     status: source_supported
     method: parser
     source: doc
-    page: 23
-    quote: 'slot
-
-      3
-
-      pcie 3.0 x8'
+    page: 9
+    quote: 'pciex8_1: pci-e x8 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX8_1.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex8_1: pci-e x8 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 gen3 link'
+  - field: slots.PCIEX16_1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 gen3 link'
+  - field: slots.PCIEX16_1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 9
+    quote: 'pciex16_1: pci-e x16 slot, x16 gen3 link'
   - field: cpu_support.Xeon E3-1200 v5
     value: true
     status: source_supported
@@ -180,7 +219,7 @@ variants:
     page: 9
     quote: lga1151 socket
   - field: topologies.all-slots
-    value: sha256:4db6d7f58e552691
+    value: sha256:e450090208f1147e
     status: unverified
     method: parser
   cpu_support:
@@ -203,6 +242,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel C236
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: dell-spec-table, supermicro. From the CPU vendor''s family specification:
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-link, dell-spec-table. From the CPU vendor''s family specification:
   ECC (yes) from the chipset (Intel C236)'

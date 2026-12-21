@@ -13,9 +13,31 @@ sources:
 variants:
 - id: h81i-plus-csm
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 2
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
   claims:
+  - field: slots.PCIE1.generation
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 2.0 x16 slot
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 2.0 x16 slot
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -24,12 +46,12 @@ variants:
     page: 6
     quote: ddr3
   - field: memory.max_mts
-    value: 2133
+    value: 1600
     status: source_supported
     method: parser
     source: doc
-    page: 15
-    quote: 2133 mhz
+    page: 6
+    quote: 1600/1333/1066mhz
   - field: memory.max_capacity_gib
     value: 16
     status: source_supported
@@ -88,9 +110,13 @@ variants:
     source: doc
     page: 11
     quote: socket lga1150
+  - field: topologies.all-slots
+    value: sha256:61245c92e2f8c1dd
+    status: unverified
+    method: parser
   memory:
     type: DDR3
-    max_mts: 2133
+    max_mts: 1600
     max_capacity_gib: 16
     ecc: true
   power:
@@ -100,6 +126,6 @@ variants:
   dimensions_mm: 170 x 170 mm (board L x W)
   chipset: Intel H81
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

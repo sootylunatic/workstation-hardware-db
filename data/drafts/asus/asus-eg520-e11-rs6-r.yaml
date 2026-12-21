@@ -99,6 +99,13 @@ variants:
     source: doc
     page: 2
     quote: m.2 (22110/2280, gen5 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2x m.2 (22110
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -206,12 +213,12 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 5
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   power:
     max_psu_w: 2000
   form_factor: 2U
@@ -229,7 +236,7 @@ variants:
     count: 1
     location: front
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-ports. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM)'

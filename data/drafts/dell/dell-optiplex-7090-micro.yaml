@@ -104,12 +104,12 @@ variants:
     note: 'derived from the chipset: the document names Intel Q570 (''chipset intel
       q570'', p.17); the chipset vendor states no ECC memory support'
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 21
-    quote: one m.2 slot
+    quote: two m.2 2230/2280 slot for ssd
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -162,7 +162,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: MICRO
@@ -170,7 +170,7 @@ variants:
   dimensions_mm: 182 x 178.50 x 36 mm (H x W x D)
   chipset: Intel Q570
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels
   per CPU (2) from the CPU family; ECC (no) from the chipset (Intel Q570); socket

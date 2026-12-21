@@ -1,12 +1,10 @@
 {
  "sha256": "a68a4ca6d3f558945e7788ffc2f8ff702c9538a21c898e7e18ef4bdb20d7768f",
  "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-x670-p-wifi-csm/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
-  "1:0ac60a25d0a48459562ca16d",
   "1:14a5ee69acbbb103566bd179",
-  "1:1c76d6849086ff4bd942d31a",
   "1:3995e3b89c79afaf72e1f18b",
   "1:40eff15ffc3ae01b08cb0f01",
   "1:65ce1a6d7f1f952f76833163",
@@ -27,7 +25,6 @@
   "1:d52011d99d85c94fcb53a848",
   "1:d826f4d90a79877dda380069",
   "1:db43ed50eb751ffa07f54428",
-  "1:e1f3ddc080cc4c0018c65fcf",
   "1:fe7f79bee475a6a2c7d3e069"
  ]
 }

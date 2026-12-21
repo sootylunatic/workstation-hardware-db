@@ -21,9 +21,180 @@ sources:
 variants:
 - id: mu71-su0
   cpu_socket_count: null
-  slots: []
-  topologies: []
+  slots:
+  - label: SLOT2
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT3
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT4
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT5
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT6
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT7
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: SLOT2
+    - slot: SLOT3
+    - slot: SLOT4
+    - slot: SLOT5
+    - slot: SLOT6
+    - slot: SLOT7
+    notes: 'p.1: slot_7: 1 x pcie x16 (gen3 x0 or x8) slot | p.1: slot_6: 1 x pcie
+      x16 (gen3 x16 or x8) slot, shared with slot_7 | p.1: slot_5: 1 x pcie x16 (gen3
+      x0 or x8) slot | p.1: slot_4: 1 x pcie x16 (gen3 x16 or x8) slot, shared with
+      slot_5 | p.1: slot_3: 1 x pcie x16 (gen3 x0 or x8) slot'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.SLOT2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_2: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_3: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT3.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_3: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_3: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT4.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT4.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT5.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_5: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT5.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_5: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT5.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_5: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT6.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_6: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT6.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_6: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT6.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_6: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT7.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_7: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT7.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_7: 1 x pcie x16 (gen3 x0 or x8) slot'
+  - field: slots.SLOT7.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_7: 1 x pcie x16 (gen3 x0 or x8) slot'
   - field: cpu_support.Xeon Scalable Gen2
     value: true
     status: source_supported
@@ -122,13 +293,6 @@ variants:
     source: doc
     page: 1
     quote: 1 x m.2 slot
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 8 x sata 6gb/s) ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -143,6 +307,10 @@ variants:
     source: doc
     page: 1
     quote: 2 x slimsas connectors
+  - field: topologies.all-slots
+    value: sha256:217b1622d24ed62f
+    status: unverified
+    method: parser
   cpu_support:
   - family: Xeon Scalable Gen2
     pcie_gen: 3
@@ -165,12 +333,6 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
@@ -182,7 +344,6 @@ variants:
     count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: . From the CPU vendor''s family specification: ECC from the module
-  type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
+  the module type (RDIMM)'

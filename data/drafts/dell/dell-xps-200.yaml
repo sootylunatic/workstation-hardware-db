@@ -25,6 +25,6 @@ variants:
     quote: height 31.8 cm (12.5 inches) width 9.4 cm (3.7 inches) depth 36.8 cm (14.5
       inches)
   dimensions_mm: 318 x 94 x 368 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

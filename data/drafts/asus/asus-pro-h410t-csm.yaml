@@ -115,7 +115,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel H410
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2800 on p.6 (probable
   document typo); nonstandard memory speed 3800 on p.20 (probable document typo)'

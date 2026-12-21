@@ -45,7 +45,7 @@ variants:
     upstream_type: unknown
   - label: PCIE6
     generation: 5
-    electrical_lanes_max: 16
+    electrical_lanes_max: 8
     physical_width: 16
     upstream_type: unknown
   - label: PCIE7
@@ -69,99 +69,148 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie1 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE1.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie1 (pcie 5.0 x16 slot) is used for pcie x16 lane width
+  - field: slots.PCIE1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie1 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE2.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie2 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE2.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie2 (pcie 5.0 x16 slot) is used for pcie x16 lane width
+  - field: slots.PCIE2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie2 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE3.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie3 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE3.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie3 (pcie 5.0 x16 slot) is used for pcie x16 lane width
+  - field: slots.PCIE3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie3 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE4.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie4 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE4.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie4 (pcie 5.0 x16 slot) is used for pcie x16 lane width
+  - field: slots.PCIE4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie4 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE5.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie5 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE5.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie5 (pcie 5.0 x16 slot) is used for pcie x16 lane width
+  - field: slots.PCIE5.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie5 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE6.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie6 (pcie 5.0 x16 slot) is used for pcie x8 lane width
   - field: slots.PCIE6.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie6 (pcie 5.0 x16 slot) is used for pcie x8 lane width
+  - field: slots.PCIE6.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie6 (pcie 5.0 x16 slot) is used for pcie x8 lane width
   - field: slots.PCIE7.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie7 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: slots.PCIE7.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
-    page: 6
-    quote: • 7 x pcie 5.0 x16 slots (pcie1/pcie2/pcie3/pcie4/pcie5/
+    page: 32
+    quote: pcie7 (pcie 5.0 x16 slot) is used for pcie x16 lane width
+  - field: slots.PCIE7.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 32
+    quote: pcie7 (pcie 5.0 x16 slot) is used for pcie x16 lane width
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -244,7 +293,7 @@ variants:
     page: 6
     quote: socket str5
   - field: topologies.all-slots
-    value: sha256:cb1414b2a85d06db
+    value: sha256:177733201bb81e0a
     status: unverified
     method: parser
   memory:
@@ -274,7 +323,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: STR5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: asus-groups. From the CPU vendor''s family specification: ECC from the
-  module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. Patterns: asrock-used. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM)'

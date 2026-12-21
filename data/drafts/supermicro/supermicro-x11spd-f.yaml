@@ -209,8 +209,8 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: memory channels: CPU family has 6, but 4 DIMM
-  slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).
-  From the CPU vendor''s family specification: ECC from the module type (RDIMM); socket
-  (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: memory channels: CPU family has
+  6, but 4 DIMM slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer
+  channels). From the CPU vendor''s family specification: ECC from the module type
+  (RDIMM); socket (LGA3647) from the CPU family'

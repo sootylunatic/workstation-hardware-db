@@ -70,7 +70,7 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 3
+    page: 12
     quote: up to 8tb
   - field: memory.ecc
     value: true
@@ -162,5 +162,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-slots'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-slots'

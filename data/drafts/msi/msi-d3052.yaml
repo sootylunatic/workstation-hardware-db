@@ -218,7 +218,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: AMD B650
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.msi1). Not reviewed.
   Patterns: dell-spec-table, expansion-list. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels'

@@ -64,6 +64,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 569.98 x 638.98 x 272.71 mm (H x W x D)
   chipset: Intel X99
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

@@ -1274,6 +1274,14 @@ variants:
     source: doc
     page: 7
     quote: non-dash •
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 5
+    quote: three m.2 slots (one for wlan, two for ssd)
+    note: 'officially none: the document''s own list'
   memory:
     type: DDR5
     max_capacity_gib: 32
@@ -1508,6 +1516,8 @@ variants:
   - label: Realtek ALC233
     name: Realtek ALC233
     kind: audio_codec
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, psref-layout. Notes: memory speeds per CPU model (processor

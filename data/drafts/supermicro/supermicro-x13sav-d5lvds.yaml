@@ -184,20 +184,14 @@ variants:
     source: doc
     page: 49
     quote: two m.2 slots
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 50
-    quote: four sata ports
   - field: storage.SATA3.count
-    value: 4
+    value: 5
     status: source_supported
     method: parser
     source: doc
     page: 14
-    quote: four sata 3.0 ports
+    quote: • four sata 3.0 ports via oculink connector (i-sata0/1/2/3) • one sata
+      3.0 connector
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -235,19 +229,13 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 4
+    count: 5
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: largest module: ''dimm size • up to 8 gb'' (p.14)
-  contradicts 64 GiB in 2 DIMM slots'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  up to 8 gb'' (p.14) contradicts 64 GiB in 2 DIMM slots'

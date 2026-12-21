@@ -286,12 +286,13 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''ddr5 rdimm'',
       p.19); RDIMM modules carry ECC (module-type source)'
   - field: storage.SATA3.count
-    value: 2
+    value: 5
     status: source_supported
     method: parser
     source: doc2
     page: 21
-    quote: two sata 3.0 slots
+    quote: two sata 3.0 slots for 3.5-inch/2.5-inch hard drives ● two sata 3.0 slots
+      for externally facing storage flex bays ● one sata 3.0 slot for
   - field: power.max_psu_w
     value: 1350
     status: source_supported
@@ -659,7 +660,7 @@ variants:
     notes: auto-draft; label is generic, count not stated
   - label: SATA3
     kind: sata
-    count: 2
+    count: 5
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -730,7 +731,7 @@ variants:
     count: 1
     location: rear
   socket: STR5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
   manual https://www.dell.com/support/product-details/en-us/product/precision-t7875-workstation/resources/manuals?document=precision-7875-tower-owner-s-manual.

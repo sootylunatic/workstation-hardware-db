@@ -1,7 +1,7 @@
 {
  "sha256": "1d2a8e598336db2b05f3cd44f112c0c97886e2d1f077ee0abc18ce527cf55c89",
  "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-1946.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "10:26e84d04be8e72d498c7884a",
@@ -18,6 +18,6 @@
   "3:cef94cf385bd8294e08434a6",
   "3:f4a9dfdc7f3330c59bd6ae36",
   "3:f52cf6a6dddd964c540933ee",
-  "51:9958cf7287e6615c47f6e86a"
+  "51:f0a8548597f92a510576c5cc"
  ]
 }

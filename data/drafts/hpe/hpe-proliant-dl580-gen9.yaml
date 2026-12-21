@@ -289,12 +289,20 @@ variants:
     page: 4
     quote: ddr4
   - field: memory.max_mts
-    value: 3200
+    value: 1866
     status: source_supported
+    method: llm
+    source: doc
+    page: 37
+    quote: ddr4 transfer rate (1866 mt/s max)
+  - field: memory.max_mts
+    value: 3200
+    status: rejected
     method: parser
     source: doc
     page: 37
     quote: 3200 mt/s
+    note: 3200 MT/s is the speed of the SMI2 link, not of the memory.
   - field: memory.dimm_slots
     value: 96
     status: source_supported
@@ -362,7 +370,7 @@ variants:
     pcie_gen: null
   memory:
     type: DDR4
-    max_mts: 3200
+    max_mts: 1866
     dimm_slots: 96
     supported_module_types: *id001
     ecc: true

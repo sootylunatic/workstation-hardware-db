@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-04T03:11:54+00:00'
 variants:
 - id: dell-precision-t3610
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots:
   - label: SLOT1
     generation: 3
@@ -170,12 +170,12 @@ variants:
     page: 45
     quote: 1600 and 1866 ddr3 rdimm and 32 gb lrdimm ecc
   - field: cpu_socket_count
-    value: 2
+    value: 1
     status: source_supported
     method: parser
     source: doc
-    page: 27
-    quote: dual processor
+    page: 48
+    quote: t3610 one lga-2011 socket
   - field: power.max_psu_w
     value: 685
     status: source_supported
@@ -198,7 +198,7 @@ variants:
     page: 48
     quote: lga-2011 socket
   - field: topologies.all-slots
-    value: sha256:fdde92d2bffd3c6c
+    value: sha256:ceb50f8cf0c0afae
     status: unverified
     method: parser
   memory:
@@ -211,5 +211,6 @@ variants:
     max_psu_w: 685
   chipset: Intel C600
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
-  Patterns: dell-board-legend, dell-spec-table'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
+  Patterns: dell-board-legend, dell-spec-table. Notes: socket count 2 (''dual processor'',
+  p.27) replaced: the document states 1'

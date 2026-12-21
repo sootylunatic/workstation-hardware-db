@@ -119,7 +119,7 @@ variants:
   chassis_type: desktop
   dimensions_mm: 114 x 399 x 353 mm (H x W x D)
   chipset: Intel G41
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table. Not recorded: nonstandard
   memory speed 1067 on p.43 (probable document typo) MERGED from 2 documents; also:
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-380_Service-Manual_en-us.pdf.

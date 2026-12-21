@@ -67,6 +67,6 @@ variants:
     supported_module_types: *id001
   dimensions_mm: 55 x 200 x 200 mm (H x W x D)
   chipset: Intel H81
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

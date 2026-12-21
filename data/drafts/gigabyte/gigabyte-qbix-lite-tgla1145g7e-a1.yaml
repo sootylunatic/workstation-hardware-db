@@ -66,6 +66,13 @@ variants:
     source: doc
     page: 1
     quote: 1 x 2280 m.2 m-key (pcie x2, sata 6gb/s)
+  - field: power.max_psu_w
+    value: 135
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~24vdc (adapter 19.5v/135w)
   - field: dimensions_mm
     value: 30 x 234 x 155 mm (H x W x D)
     status: source_supported
@@ -73,6 +80,21 @@ variants:
     source: doc
     page: 1
     quote: 234w x 155d x 30h (mm)
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~24vdc (adapter 19.5v/135w)
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2280 m.2 m-key (pcie x2, sata 6gb/s)
+    note: 'officially none: the document''s own list'
   - field: network.2 x GbE LAN Ports Intel I219LM and Intel I211AT
     value: true
     status: source_supported
@@ -442,7 +464,12 @@ variants:
     - '2280'
     pcie_lanes: 2
     notes: auto-draft
+  power:
+    max_psu_w: 135
+    builtin: false
   dimensions_mm: 30 x 234 x 155 mm (H x W x D)
+  field_states:
+    slots: none
   network:
   - label: 2 x GbE LAN Ports Intel I219LM and Intel I211AT
     name: 2 x GbE LAN Ports (Intel I219LM and Intel I211AT)
@@ -507,6 +534,5 @@ variants:
     kind: audio
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

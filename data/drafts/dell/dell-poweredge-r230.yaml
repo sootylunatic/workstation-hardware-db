@@ -59,8 +59,8 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 57
-    quote: single-processor
+    page: 58
+    quote: single processor
   - field: power.max_psu_w
     value: 250
     status: source_supported
@@ -111,7 +111,7 @@ variants:
     max_psu_w: 250
   form_factor: RACK
   chassis_type: rack
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (RACK) from
   the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r230_Setup%20Guide2_en-us.pdf.'

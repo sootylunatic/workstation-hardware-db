@@ -346,7 +346,7 @@ variants:
   power:
     max_psu_w: 500
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte, gigabyte-legend. From the CPU vendor''s family specification:
   memory channels per CPU (8) from the CPU family; ECC from the module type (RDIMM);
   socket (LGA4677) from the CPU family'

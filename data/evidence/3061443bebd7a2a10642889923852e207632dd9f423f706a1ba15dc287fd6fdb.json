@@ -1,7 +1,7 @@
 {
  "sha256": "3061443bebd7a2a10642889923852e207632dd9f423f706a1ba15dc287fd6fdb",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1851/Pro_H810M-C_II/E27358_Pro_H810M-C_II_EM_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "12:76d78984010f2f778f286212",
@@ -17,7 +17,6 @@
   "9:bfd77a3c6ef19202093bd84e",
   "9:c52214fb3f434cdb70ba893b",
   "9:c6eb06ce970faee4d52de076",
-  "9:d2f0e188074f0f17d2e08373",
   "9:e83640d4fc1c6a3b1cadbf65"
  ]
 }

@@ -93,21 +93,27 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE2.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE2.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE2.upstream_type
     value: chipset
     status: source_supported
@@ -123,21 +129,27 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE3.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE3.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE3.upstream_type
     value: chipset
     status: source_supported
@@ -153,21 +165,27 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE4.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE4.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 3 x pcie 4.0 x16 slots (support x4 mode)
+    quote: 'intel® z790 chipset
+
+      3 x pcie 4.0 x16 slots (support x4 mode)'
   - field: slots.PCIE4.upstream_type
     value: chipset
     status: source_supported
@@ -587,6 +605,6 @@ variants:
     count: 1
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports, dell-spec-table. Slot labels PCIE1..n
   are DERIVED (document order); the source lists slot groups without labels'

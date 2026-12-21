@@ -223,13 +223,20 @@ variants:
       options, rdimm provides dependable performance
     note: 'derived from the module type: the document names RDIMM (''ddr3 1066/1333/1600
       rdimm'', p.12); RDIMM modules carry ECC (module-type source)'
-  - field: storage.SATA.count
+  - field: storage.SATA2.count
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: 4 sata 3gb/s ports
+    quote: 4 sata 3gb/s ports; 2 sata 6gb/s ports
+  - field: storage.SATA3.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: 4 sata 3gb/s ports; 2 sata 6gb/s ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -268,14 +275,20 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
     count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  - label: SATA3
+    kind: sata
+    count: 2
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: EEB
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

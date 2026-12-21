@@ -99,13 +99,6 @@ variants:
     quote: ecc memory supported ‡ no
     note: 'derived from the chipset: the document names Intel Z370 (''chipset intel
       z370 chipset'', p.13); the chipset vendor states no ECC memory support'
-  - field: storage.M.2.count
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 15
-    quote: one m.2 slot
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -140,15 +133,9 @@ variants:
     max_capacity_gib: 64
     channels_per_cpu: 2
     ecc: false
-  storage:
-  - label: M.2
-    kind: m2
-    count: 1
-    protocols: []
-    notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel Z370
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels
   per CPU (2) from the CPU family; ECC (no) from the chipset (Intel Z370); socket

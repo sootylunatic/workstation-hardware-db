@@ -205,9 +205,9 @@ variants:
     channels_per_cpu: 8
     supported_module_types: *id001
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: memory channels per CPU
-  (8) from the CPU family MERGED from 2 documents; also: manual https://www.supermicro.com/manuals/motherboard/X14/MNL-2862.pdf.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: memory
+  channels per CPU (8) from the CPU family MERGED from 2 documents; also: manual https://www.supermicro.com/manuals/motherboard/X14/MNL-2862.pdf.
   CONFLICTS (first document kept, all claims on record): memory.max_mts: 8000 here,
   6400 in https://www.supermicro.com/manuals/motherboard/X14/MNL-2862.pdf.'

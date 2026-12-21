@@ -21,11 +21,6 @@ variants:
     upstream_type: direct_cpu
   - label: PCIE2
     generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: direct_cpu
-  - label: PCIE3
-    generation: 3
     electrical_lanes_max: 4
     physical_width: null
     upstream_type: chipset
@@ -34,18 +29,8 @@ variants:
     slots:
     - slot: PCIE1
     - slot: PCIE2
-    - slot: PCIE3
-    notes: 'p.6: expansion slots
-
-      amd ryzentm 3000 series desktop processors*
-
-      1 x pcie 4.0 x16 slot (supports x16 mode)
-
-      amd ryzentm 4000 g-series desktop processors
-
-      1 x pcie 3.0 x16 slot (supports x16 mode)
-
-      amd b550 ch'
+    notes: 'p.6: 1 x pcie 3.0 x16 slot (supports x16 mode) (with another processor
+      family)'
     requirements:
       other:
       - possible slot sharing described in the source (auto-draft, not analysed)
@@ -86,45 +71,19 @@ variants:
     method: parser
     source: doc
     page: 6
-    quote: 1 x pcie 3.0 x16 slot (supports x16 mode)
-  - field: slots.PCIE2.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 6
-    quote: 1 x pcie 3.0 x16 slot (supports x16 mode)
-  - field: slots.PCIE2.physical_width
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 6
-    quote: 1 x pcie 3.0 x16 slot (supports x16 mode)
-  - field: slots.PCIE2.upstream_type
-    value: direct_cpu
-    status: source_supported
-    method: parser
-    source: doc
-    page: 6
-    quote: 'amd ryzentm 4000 g-series desktop processors
+    quote: 'amd b550 chipset
 
-      1 x pcie 3.0 x16 slot (supports x16 mode)'
-  - field: slots.PCIE3.generation
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 6
-    quote: 1 x pcie 3.0 x4 slot**
-  - field: slots.PCIE3.electrical_lanes_max
+      1 x pcie 3.0 x4 slot**'
+  - field: slots.PCIE2.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 6
-    quote: 1 x pcie 3.0 x4 slot**
-  - field: slots.PCIE3.upstream_type
+    quote: 'amd b550 chipset
+
+      1 x pcie 3.0 x4 slot**'
+  - field: slots.PCIE2.upstream_type
     value: chipset
     status: source_supported
     method: parser
@@ -233,7 +192,7 @@ variants:
     page: 6
     quote: socket am4
   - field: topologies.all-slots
-    value: sha256:cd41328fb4cfdc40
+    value: sha256:af90a9d2b2746fd2
     status: unverified
     method: parser
   cpu_support:
@@ -264,7 +223,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: AMD B550
   socket: AM4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2800
   on p.6 (probable document typo); nonstandard memory speed 3000 on p.6 (probable
   document typo). Slot labels PCIE1..n are DERIVED (document order); the source lists

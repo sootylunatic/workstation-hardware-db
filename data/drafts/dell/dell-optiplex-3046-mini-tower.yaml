@@ -197,7 +197,7 @@ variants:
   chassis_type: tower
   chipset: Intel H110
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Not recorded: dimensions ''height
   18.2 cm (7.2 inches) width 3.6 cm (1.4 inches) depth 17.6 cm (7 inches)'' (p.43):
   the size of a micro PC, not of a tower. From the CPU vendor''s family specification:

@@ -49,6 +49,13 @@ variants:
     source: doc
     page: 10
     quote: slot1 pci-e 2.0 x1 (in x8)
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: supports up to 8 gb of ddr3l
   - field: memory.max_mts
     value: 1600
     status: source_supported
@@ -91,6 +98,7 @@ variants:
     status: unverified
     method: parser
   memory:
+    type: DDR3
     max_mts: 1600
     max_capacity_gib: 8
     max_module_gib: 4
@@ -102,5 +110,5 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

@@ -513,6 +513,6 @@ variants:
     standard: USB 3.2 Gen 1
     location: rear
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: dell-spec-table, gigaipc-page. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels'

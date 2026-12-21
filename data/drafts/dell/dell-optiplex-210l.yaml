@@ -39,7 +39,7 @@ variants:
     method: parser
     note: 'inferred: singular socket ''4 processor socket'' (p.79) and no sign of
       a second CPU in the document'
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels MERGED from 2 documents; also: manual
   https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-210l_setup%20guide_en-us.pdf.

@@ -73,12 +73,21 @@ variants:
     page: 3
     quote: 3 channels per processor
   - field: memory.dimm_slots
-    value: 3
+    value: 18
     status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: dimm slots available 18
+  - field: memory.dimm_slots
+    value: 3
+    status: rejected
     method: parser
     source: doc
     page: 3
     quote: 3 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -135,7 +144,7 @@ variants:
     type: DDR3
     max_mts: 1333
     channels_per_cpu: 3
-    dimm_slots: 3
+    dimm_slots: 18
     supported_module_types: *id001
     ecc: true
   power:

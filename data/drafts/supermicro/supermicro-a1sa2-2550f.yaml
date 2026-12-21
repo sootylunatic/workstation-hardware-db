@@ -73,7 +73,7 @@ variants:
     dimm_slots: 8
     supported_module_types: *id001
   dimensions_mm: 323.85 x 119.38 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: memory channels: ''dual-channel memory'' (p.14) contradicts
-  8 DIMM slots (> 3 DIMMs per channel)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: memory channels: ''dual-channel memory''
+  (p.14) contradicts 8 DIMM slots (> 3 DIMMs per channel)'

@@ -80,6 +80,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel X99
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table'
+  Patterns: dell-spec-table. Not recorded: slot list not read: p.10 states link widths
+  per number of cards (single / dual / triple)'

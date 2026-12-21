@@ -106,6 +106,6 @@ variants:
     max_psu_w: 250
   dimensions_mm: 377.9 x 106 x 426.1 mm (H x W x D)
   chipset: Intel G43
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-560s_reference%20guide_en-us.pdf.'

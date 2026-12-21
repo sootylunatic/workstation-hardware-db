@@ -107,7 +107,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 1x m.2 connector
+    quote: 1x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 660
     status: source_supported
@@ -526,6 +526,6 @@ variants:
     name: Ryzen AI 5 330
     cores: 4
     threads: 8
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots. Slot labels
   PCIE1..n are DERIVED (document order); the source lists slot groups without labels'

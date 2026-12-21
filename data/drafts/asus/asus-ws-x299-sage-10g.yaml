@@ -42,12 +42,12 @@ variants:
     page: 9
     quote: ddr4
   - field: memory.max_mts
-    value: 4400
+    value: 2666
     status: source_supported
     method: parser
     source: doc
-    page: 75
-    quote: 4400mhz
+    page: 9
+    quote: 2666 / 2400 / 2133 mhz
   - field: memory.max_capacity_gib
     value: 256
     status: source_supported
@@ -147,7 +147,7 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    max_mts: 4400
+    max_mts: 2666
     max_capacity_gib: 256
     channels_per_cpu: 8
     ecc: true
@@ -178,6 +178,6 @@ variants:
   form_factor: CEB
   chipset: Intel X299
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

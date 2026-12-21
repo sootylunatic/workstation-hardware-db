@@ -17,7 +17,7 @@ sources:
   fetched_at: '2026-12-06T08:18:36+00:00'
 variants:
 - id: dell-xps-210
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -50,12 +50,11 @@ variants:
     page: 45
     quote: pci express x16 connector
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 39
-    quote: one or two logical processors
+    note: 'inferred: singular socket ''processor socket'' (p.25) and no sign of a
+      second CPU in the document'
   - field: dimensions_mm
     value: 318 x 94 x 368 mm (H x W x D)
     status: source_supported
@@ -72,16 +71,9 @@ variants:
     page: 34
     quote: chipset intel g965 express
   - field: topologies.all-slots
-    value: sha256:b596a15bf82a455d
+    value: sha256:60fccf1a0182d603
     status: unverified
     method: parser
-  - field: cpu_socket_count
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc2
-    page: 31
-    quote: single cpu
   - field: dimensions_mm
     value: 318 x 94 x 368 mm (H x W x D)
     status: source_supported
@@ -99,9 +91,7 @@ variants:
     quote: chipset intel g965 express
   dimensions_mm: 318 x 94 x 368 mm (H x W x D)
   chipset: Intel G965
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
-  manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-210_owner%27s%20manual_en-us.pdf.
-  CONFLICTS (first document kept, all claims on record): cpu_socket_count: 2 here,
-  1 in https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-210_owner%27s%20manual_en-us.pdf.'
+  manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-210_owner%27s%20manual_en-us.pdf.'

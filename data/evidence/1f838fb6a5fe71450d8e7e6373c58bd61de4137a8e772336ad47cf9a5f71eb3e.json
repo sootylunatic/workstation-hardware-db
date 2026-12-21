@@ -1,13 +1,10 @@
 {
  "sha256": "1f838fb6a5fe71450d8e7e6373c58bd61de4137a8e772336ad47cf9a5f71eb3e",
  "url": "https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-410_owner%27s%20manual_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
-  "123:606b544789fa0621753641fa",
   "123:6393a3ae313976b21ebdaaa3",
-  "126:1b4c7a9a495dcd57fc82cdea",
-  "161:099da7994d0fa3efdbe5869f",
-  "81:31da18d5b57e7fcfb6fb6713"
+  "126:1b4c7a9a495dcd57fc82cdea"
  ]
 }

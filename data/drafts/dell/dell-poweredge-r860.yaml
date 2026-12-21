@@ -28,7 +28,7 @@ sources:
   sha256: 1090cc8e4b65d07a063641f25dd371449e8a0328d753e1de2376e5594c1cdc03
 variants:
 - id: dell-poweredge-r860
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT2
     generation: 5
@@ -305,12 +305,12 @@ variants:
     page: 9
     quote: front view of 24 x 2.5-inch drive system
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 37
-    quote: dual processor
+    page: 9
+    quote: 'server that supports: ● up to 4 x 4th gen intel® xeon® scalable processors'
   - field: power.max_psu_w
     value: 2400
     status: source_supported
@@ -450,7 +450,7 @@ variants:
       ports usb port type no. of ports usb 2.0-compliant port one usb 2.0-compliant
       port one internal usb 3.0-compliant port one
   - field: topologies.all-slots
-    value: sha256:fa0fb19c41f4a5c9
+    value: sha256:413af4c8a0cbf718
     status: unverified
     method: parser
   cpu_support:
@@ -499,8 +499,9 @@ variants:
     count: 1
     standard: USB 3.0
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
-  Patterns: dell-riser-configs, dell-spec-table, tables-ports. Notes: Dell riser configuration
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
+  Patterns: dell-riser-configs, dell-spec-table, tables-ports. Notes: socket count
+  2 (''dual processor'', p.37) replaced: the document states 4; Dell riser configuration
   2 of 4 recorded (most x16 slots); the other configurations are alternatives. From
   the CPU vendor''s family specification: ECC from the module type (RDIMM); form factor
   (RACK) from the model name'

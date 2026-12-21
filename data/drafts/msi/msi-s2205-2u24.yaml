@@ -20,7 +20,7 @@ sources:
   sha256: 75e03483e5d4f2f67e5c985c04a7a896d68b645122e057dfd11a6987c10064ca
 variants:
 - id: msi-s2205-2u24
-  cpu_socket_count: 1
+  cpu_socket_count: 2
   slots: []
   topologies: []
   claims:
@@ -59,6 +59,16 @@ variants:
     source: doc
     page: 9
     quote: 32 x ddr5 dimm slots
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: parser
+    source: intel-xeon-gen5-brief
+    page: 5
+    quote: 8 memory channels per processor at up to 5,600 mt/s
+    note: 'inferred, derived from the CPU family (Xeon Scalable Gen5): 8 channels
+      per CPU (CPU vendor), 16 DIMM slots per CPU = 2 per channel; the board''s channel
+      wiring is not stated'
   - field: memory.supported_module_types
     value: &id001
     - 3DS-RDIMM
@@ -103,11 +113,12 @@ variants:
 
       hot-swap drive bays'
   - field: cpu_socket_count
-    value: 1
-    status: unverified
+    value: 2
+    status: source_supported
     method: parser
-    note: 'inferred: singular socket ''lga 4677 (socket e)'' (p.9) and no sign of
-      a second CPU in the document'
+    source: doc
+    page: 9
+    quote: 2 x intel lga
   - field: power.max_psu_w
     value: 1600
     status: source_supported
@@ -150,6 +161,7 @@ variants:
     type: DDR5
     max_mts: 5600
     dimm_slots: 32
+    channels_per_cpu: 8
     supported_module_types: *id001
     ecc: true
   storage:
@@ -176,8 +188,7 @@ variants:
   dimensions_mm: 87 x 438 x 770 mm (H x W x D)
   chipset: Intel C741
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.msi1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. Not recorded: memory channels: CPU family has 8, but
-  32 DIMM slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).
-  From the CPU vendor''s family specification: ECC from the module type (RDIMM)'
+  Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels
+  per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

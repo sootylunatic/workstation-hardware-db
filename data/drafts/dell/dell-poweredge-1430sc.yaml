@@ -10,6 +10,11 @@ sources:
   source_type: manual
   sha256: b85812a4c863f064c998841b19a16b01cfadd7b054062de5fc468f13a16a81d4
   fetched_at: '2026-12-06T01:09:03+00:00'
+- id: doc2
+  url: https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1430sc_owner%27s%20manual_en-us.pdf
+  source_type: manual
+  sha256: 490a7c3a18cf4c5a42695ab29417880d553f109ddc4ed0609974f6742034c2cf
+  fetched_at: '2026-12-06T01:08:50+00:00'
 variants:
 - id: dell-poweredge-1430sc
   cpu_socket_count: 2
@@ -31,7 +36,14 @@ variants:
     page: 12
     quote: height 44.68 cm (17.59 in) width 16.99 cm (6.69 in) depth 46.84 cm (18.44
       in) weight (maximum configuration) 19.5 kg (43 lb)
+  - field: cpu_socket_count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 121
+    quote: secondary processor connector
   dimensions_mm: 446.8 x 169.9 x 468.4 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table'
+  Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1430sc_owner%27s%20manual_en-us.pdf.'

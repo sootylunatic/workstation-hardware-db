@@ -142,7 +142,7 @@ variants:
   dimensions_mm: 305 x 244 mm (board L x W)
   chipset: Intel C621A
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: dell-spec-table. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM)'

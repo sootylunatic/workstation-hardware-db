@@ -190,8 +190,8 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 332.3 x 116.99 mm (board L x W)
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Not recorded: largest module: ''dimm size • 4 gb, 8 gb,
-  16 gb'' (p.13) contradicts 128 GiB in 4 DIMM slots. From the CPU vendor''s family
-  specification: memory channels per CPU (2) from the CPU family. Slot labels PCIE1..n
-  are DERIVED (document order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Not recorded: largest module: ''dimm size
+  • 4 gb, 8 gb, 16 gb'' (p.13) contradicts 128 GiB in 4 DIMM slots. From the CPU vendor''s
+  family specification: memory channels per CPU (2) from the CPU family. Slot labels
+  PCIE1..n are DERIVED (document order); the source lists slot groups without labels'

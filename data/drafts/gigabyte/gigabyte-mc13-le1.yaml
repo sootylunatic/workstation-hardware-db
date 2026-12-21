@@ -207,8 +207,8 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 10
-    quote: 1 x m.2 slot
+    page: 9
+    quote: 1 x m.2 (2242
   - field: storage.SATA.count
     value: 4
     status: source_supported
@@ -277,6 +277,6 @@ variants:
   power:
     max_psu_w: 500
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: socket
   (AM5) from the CPU family'

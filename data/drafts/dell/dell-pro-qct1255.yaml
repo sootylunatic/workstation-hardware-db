@@ -108,12 +108,12 @@ variants:
     page: 19
     quote: two udimm slots
   - field: storage.SATA3.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 21
-    quote: one sata 3.0 slot
+    quote: one sata 3.0 slot for 3.5-inch hard drive ● one sata 3.0 slot for
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -397,7 +397,7 @@ variants:
   storage:
   - label: SATA3
     kind: sata
-    count: 1
+    count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -448,6 +448,6 @@ variants:
     kind: hdmi
     count: 1
     standard: HDMI 2.1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

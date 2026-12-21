@@ -21,9 +21,137 @@ sources:
 variants:
 - id: p10s-ws
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIEX16_1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIEX16_2
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIEX16_3
+    generation: 3
+    electrical_lanes_max: 4
+    physical_width: 16
+    upstream_type: chipset
+  - label: PCIEX16_4
+    generation: 3
+    electrical_lanes_max: 4
+    physical_width: 16
+    upstream_type: chipset
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIEX16_1
+    - slot: PCIEX16_2
+    - slot: PCIEX16_3
+    - slot: PCIEX16_4
+    notes: 'p.10: pciex16_1: pci-e x16 slot, x16/ x8 gen3 link'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.PCIEX16_1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_1: pci-e x16 slot, x16/ x8 gen3 link'
+  - field: slots.PCIEX16_1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_1: pci-e x16 slot, x16/ x8 gen3 link'
+  - field: slots.PCIEX16_1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_1: pci-e x16 slot, x16/ x8 gen3 link'
+  - field: slots.PCIEX16_2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_2: pci-e x16 slot, x8 gen3 link'
+  - field: slots.PCIEX16_2.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_2: pci-e x16 slot, x8 gen3 link'
+  - field: slots.PCIEX16_2.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_2: pci-e x16 slot, x8 gen3 link'
+  - field: slots.PCIEX16_3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_3.electrical_lanes_max
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_3.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_3: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_4.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_4: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_4.electrical_lanes_max
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_4: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_4: pci-e x16 slot, x4 gen3 link, from pch'
+  - field: slots.PCIEX16_4.upstream_type
+    value: chipset
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 'pciex16_4: pci-e x16 slot, x4 gen3 link, from pch'
   - field: cpu_support.Xeon E3-1200 v5
     value: true
     status: source_supported
@@ -127,8 +255,8 @@ variants:
     value: 1
     status: unverified
     method: parser
-    note: 'inferred: every CPU family the document names (Xeon E3-1200 v5, Xeon E3-1200
-      v6) is for one-CPU systems only, and no sign of a second CPU in the document'
+    note: "inferred: singular socket 'lga1151 cpu socket\a' (p.19) and no sign of\
+      \ a second CPU in the document"
   - field: form_factor
     value: ATX
     status: source_supported
@@ -152,6 +280,10 @@ variants:
     source: doc
     page: 10
     quote: lga1151 socket
+  - field: topologies.all-slots
+    value: sha256:3590dbf25ba491e0
+    status: unverified
+    method: parser
   cpu_support:
   - family: Xeon E3-1200 v5
     pcie_gen: 3
@@ -183,6 +315,5 @@ variants:
   form_factor: ATX
   chipset: Intel C236
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-link, dell-spec-table'

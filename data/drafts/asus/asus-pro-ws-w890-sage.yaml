@@ -184,21 +184,27 @@ variants:
     method: parser
     source: doc
     page: 9
-    quote: 1 x pcie 4.0 x16 slot (supports x4 mode)
+    quote: 'intel® w890 chipset
+
+      1 x pcie 4.0 x16 slot (supports x4 mode)'
   - field: slots.PCIE5.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 9
-    quote: 1 x pcie 4.0 x16 slot (supports x4 mode)
+    quote: 'intel® w890 chipset
+
+      1 x pcie 4.0 x16 slot (supports x4 mode)'
   - field: slots.PCIE5.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 9
-    quote: 1 x pcie 4.0 x16 slot (supports x4 mode)
+    quote: 'intel® w890 chipset
+
+      1 x pcie 4.0 x16 slot (supports x4 mode)'
   - field: slots.PCIE5.upstream_type
     value: chipset
     status: source_supported
@@ -360,6 +366,6 @@ variants:
   form_factor: CEB
   chipset: Intel W890
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

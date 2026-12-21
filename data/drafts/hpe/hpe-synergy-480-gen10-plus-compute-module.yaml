@@ -62,12 +62,21 @@ variants:
     page: 3
     quote: 3200mt/s
   - field: memory.max_capacity_gib
-    value: 4096
+    value: 8192
     status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: maximum capacity (ldimm) 8.0 tb
+  - field: memory.max_capacity_gib
+    value: 4096
+    status: rejected
     method: parser
     source: doc
     page: 3
     quote: up to 4tb
+    note: The earlier quote is not the maximum of the server (one module, one processor
+      or a smaller configuration).
   - field: memory.channels_per_cpu
     value: 8
     status: source_supported
@@ -76,12 +85,21 @@ variants:
     page: 12
     quote: 8 channels per processor
   - field: memory.dimm_slots
-    value: 16
+    value: 32
     status: source_supported
+    method: llm
+    source: doc
+    page: 12
+    quote: dimm slots available 32
+  - field: memory.dimm_slots
+    value: 16
+    status: rejected
     method: parser
     source: doc
     page: 12
     quote: 16 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -139,9 +157,9 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
-    max_capacity_gib: 4096
+    max_capacity_gib: 8192
     channels_per_cpu: 8
-    dimm_slots: 16
+    dimm_slots: 32
     supported_module_types: *id001
     ecc: true
   dimensions_mm: 63.5 x 214 x 600 mm (H x W x D)

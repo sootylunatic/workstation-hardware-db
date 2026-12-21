@@ -233,12 +233,12 @@ variants:
     page: 3
     quote: 2933mhz
   - field: memory.max_capacity_gib
-    value: 5120
+    value: 4096
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: up to 5tb
+    page: 14
+    quote: up to 4tb
   - field: memory.channels_per_cpu
     value: 6
     status: source_supported
@@ -253,6 +253,13 @@ variants:
     source: doc
     page: 37
     quote: 16 dimm slots
+  - field: memory.max_module_gib
+    value: 256
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: dimm size • up to 256gb
   - field: memory.supported_module_types
     value: &id001
     - 3DS-LRDIMM
@@ -316,9 +323,10 @@ variants:
   memory:
     type: DDR4
     max_mts: 2933
-    max_capacity_gib: 5120
+    max_capacity_gib: 4096
     channels_per_cpu: 6
     dimm_slots: 16
+    max_module_gib: 256
     supported_module_types: *id001
     ecc: true
   storage:
@@ -335,9 +343,9 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT2'',
-  ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'']. Not recorded: largest module: ''dimm
-  size • up to 256gb'' (p.14) contradicts 5120 GiB in 16 DIMM slots; nonstandard memory
-  speed 2993 on p.18 (probable document typo). From the CPU vendor''s family specification:
-  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'']. Not recorded:
+  nonstandard memory speed 2993 on p.18 (probable document typo). From the CPU vendor''s
+  family specification: ECC from the module type (RDIMM); socket (LGA3647) from the
+  CPU family'

@@ -302,7 +302,7 @@ variants:
   form_factor: TOWER
   chassis_type: tower
   socket: LGA1356
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: tables-slots. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM); form factor (TOWER) from the model name; socket (LGA1356) from
   the CPU family'

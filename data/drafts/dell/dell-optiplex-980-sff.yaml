@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:24:40+00:00'
 variants:
 - id: dell-optiplex-980-sff
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -72,6 +72,12 @@ variants:
     source: doc
     page: 4
     quote: maximum memory 16 gb
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''boot, inspect the cpu socket for damage.''
+      (p.22) and no sign of a second CPU in the document'
   - field: power.max_psu_w
     value: 235
     status: source_supported
@@ -105,7 +111,7 @@ variants:
     page: 5
     quote: chipset intel q57 express chipset
   - field: topologies.all-slots
-    value: sha256:030b1c3b25d2e6f1
+    value: sha256:bc778971ce31b70c
     status: unverified
     method: parser
   memory:
@@ -119,6 +125,6 @@ variants:
   chassis_type: sff
   dimensions_mm: 290 x 85 x 324 mm (H x W x D)
   chipset: Intel Q57
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

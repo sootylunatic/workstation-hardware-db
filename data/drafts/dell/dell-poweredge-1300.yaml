@@ -88,12 +88,12 @@ variants:
     page: 8
     quote: dual intel
   - field: cpu_socket_count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc3
     page: 77
-    quote: single-processor
+    quote: secondary processor connector
   memory:
     max_capacity_gib: 1
     supported_module_types: *id001
@@ -101,10 +101,8 @@ variants:
   power:
     max_psu_w: 330
   dimensions_mm: 459 x 216 x 436 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM) MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1300_User%27s%20Guide2_en-us.pdf;
-  manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1300_User%27s%20Guide_en-us.pdf.
-  CONFLICTS (first document kept, all claims on record): cpu_socket_count: 2 here,
-  1 in https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1300_User%27s%20Guide_en-us.pdf.'
+  manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1300_User%27s%20Guide_en-us.pdf.'

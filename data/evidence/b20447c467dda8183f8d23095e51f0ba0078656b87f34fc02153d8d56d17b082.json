@@ -1,7 +1,7 @@
 {
  "sha256": "b20447c467dda8183f8d23095e51f0ba0078656b87f34fc02153d8d56d17b082",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/RS520A-E11/Datasheet/DataSheet_Server_RS520A-E11-RS24U_20220317.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "1:08e14c7e0bdda09f2333f792",
@@ -15,6 +15,7 @@
   "1:fcbd3d2f4c2c397b51fe3eb0",
   "2:0aeb1eaecf0e86ff4eb389e5",
   "2:10ad765ade467e15df8685e9",
+  "2:2802c3cfb2c7f084d9ce1f9d",
   "2:75f100524c330cf40d6e7fdf",
   "2:cc2dd170f273c8590a3ee66c",
   "2:e40191a0aa34bb765edc7e35",

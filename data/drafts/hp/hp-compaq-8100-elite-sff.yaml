@@ -71,12 +71,20 @@ variants:
     page: 32
     quote: ecc ddr3
   - field: storage.SATA.count
-    value: 4
+    value: 3
     status: source_supported
+    method: llm
+    source: doc
+    page: 21
+    quote: 3 sata ports in sff
+  - field: storage.SATA.count
+    value: 4
+    status: rejected
     method: parser
     source: doc
     page: 21
     quote: 4 sata ports
+    note: The earlier quote counts the ports of another case.
   memory:
     type: DDR3
     max_mts: 1333
@@ -88,7 +96,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 4
+    count: 3
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

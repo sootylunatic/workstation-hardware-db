@@ -23,16 +23,8 @@ variants:
     source: doc
     page: 1
     quote: ddr3
-  - field: memory.max_mts
-    value: 2666
-    status: source_supported
-    method: parser
-    source: doc
-    page: 2
-    quote: 2400/2666 mhz
   memory:
     type: DDR3
-    max_mts: 2666
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+  Patterns: . Not recorded: memory speed 2666 on p.2 contradicts DDR3: not recorded'

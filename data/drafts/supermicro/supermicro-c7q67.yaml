@@ -191,7 +191,7 @@ variants:
     supported_module_types: *id001
   chipset: Intel Q67
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, expansion-block. Not recorded: nonstandard memory speed
-  3100 on p.66 (probable document typo). Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, expansion-block. Not recorded: nonstandard
+  memory speed 3100 on p.66 (probable document typo). Slot labels PCIE1..n are DERIVED
+  (document order); the source lists slot groups without labels'

@@ -1,7 +1,7 @@
 {
  "sha256": "3352ee24828cc9889dc4b4412e705cd89746823bed35432550594a191f1210c6",
  "url": "https://www.supermicro.com/manuals/motherboard/C606_602/MNL-1317.pdf",
- "verified_at": "2026-12-12T17:57:35+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "15:3249a6dc12617e13e6243d27",
@@ -29,7 +29,6 @@
   "57:b5018ea1c6b379dfc61e10fd",
   "57:bc0a7f5cdff7b2339a659591",
   "57:c16f3e426908b9e97ff364e8",
-  "61:259ecb47e8d18fac1668e18e",
   "6:8ac8214344e4a33afa5c98f8",
   "79:5c4c6b0f187cbe3316ce7726",
   "79:6d09f01a8442593d27daae40",

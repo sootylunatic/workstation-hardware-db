@@ -25,12 +25,12 @@ variants:
   - label: SLOT4
     generation: 2
     electrical_lanes_max: 4
-    physical_width: null
+    physical_width: 8
     upstream_type: unknown
   - label: SLOT5
     generation: 2
     electrical_lanes_max: 4
-    physical_width: null
+    physical_width: 8
     upstream_type: unknown
   - label: SLOT6
     generation: 2
@@ -56,28 +56,42 @@ variants:
     method: parser
     source: doc
     page: 16
-    quote: slot4 pci-e 2.0 x4
+    quote: slot4 pci-e 2.0 x4 on x8
   - field: slots.SLOT4.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: slot4 pci-e 2.0 x4
+    quote: slot4 pci-e 2.0 x4 on x8
+  - field: slots.SLOT4.physical_width
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 16
+    quote: slot4 pci-e 2.0 x4 on x8
   - field: slots.SLOT5.generation
     value: 2
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: slot5 pci-e 2.0 x4
+    quote: slot5 pci-e 2.0 x4 on x8
   - field: slots.SLOT5.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: slot5 pci-e 2.0 x4
+    quote: slot5 pci-e 2.0 x4 on x8
+  - field: slots.SLOT5.physical_width
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 16
+    quote: slot5 pci-e 2.0 x4 on x8
   - field: slots.SLOT6.generation
     value: 2
     status: source_supported
@@ -221,7 +235,7 @@ variants:
     page: 3
     quote: lga 1155 socket
   - field: topologies.all-slots
-    value: sha256:0d48928abe802ab3
+    value: sha256:e68079918a5cfe58
     status: unverified
     method: parser
   cpu_support:
@@ -241,5 +255,5 @@ variants:
   dimensions_mm: 243.84 x 243.84 mm (board L x W)
   chipset: Intel C204
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro'

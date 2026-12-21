@@ -153,7 +153,7 @@ variants:
     dimm_slots: 10
     supported_module_types: *id001
     ecc: true
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-groups. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'

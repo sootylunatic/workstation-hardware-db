@@ -166,20 +166,14 @@ variants:
     source: doc
     page: 42
     quote: two m.2 slots
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 14
-    quote: eight sata 6gb/s ports
   - field: storage.SATA3.count
-    value: 2
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 14
-    quote: two sata 3.0 connectors
+    quote: • eight sata 6gb/s ports (raid 0, 1, 5, 10) via slimsas lp x4 • two sata
+      3.0 connectors
   - field: socket
     value: LGA4677
     status: source_supported
@@ -215,19 +209,13 @@ variants:
     pcie_generation: 3
     pcie_lanes: 2
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 2
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: socket (LGA4677)
-  from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  socket (LGA4677) from the CPU family'

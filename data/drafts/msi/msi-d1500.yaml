@@ -187,6 +187,6 @@ variants:
     notes: auto-draft; label is generic, count not stated
   chipset: Intel C266
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.msi1). Not reviewed.
   Patterns: dell-spec-table, expansion-list. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

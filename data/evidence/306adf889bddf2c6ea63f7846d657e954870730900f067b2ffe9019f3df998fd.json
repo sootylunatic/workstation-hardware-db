@@ -1,7 +1,7 @@
 {
  "sha256": "306adf889bddf2c6ea63f7846d657e954870730900f067b2ffe9019f3df998fd",
  "url": "https://sp.ts.fujitsu.com/dmsp/Publications/public/ds-celsius-w580.pdf",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "1:718072954eda095e6b8a6609",
@@ -15,7 +15,6 @@
   "5:089681cec6753daf6642f955",
   "5:3688cee97b8d5500cc6d444e",
   "5:9476178b643d3514890358d8",
-  "6:41d3d5b89892f85803dd4aaa",
   "6:9268a62d1a3789d61e742975"
  ]
 }

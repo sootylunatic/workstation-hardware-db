@@ -23,6 +23,13 @@ variants:
     source: doc
     page: 8
     quote: 1600 mhz
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 8
+    quote: ddr3l
   - field: memory.supported_module_types
     value: &id001
     - SODIMM
@@ -41,8 +48,9 @@ variants:
       depth 131 mm
   memory:
     max_mts: 1600
+    type: DDR3
     supported_module_types: *id001
   dimensions_mm: 52.50 x 131 x 131 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

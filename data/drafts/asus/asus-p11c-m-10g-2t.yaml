@@ -111,12 +111,12 @@ variants:
     page: 9
     quote: ddr4 2666/2400 ecc/non-ecc udimm
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 10
-    quote: 1 m.2 connector
+    quote: m.2 connector 2
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -144,9 +144,9 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations'

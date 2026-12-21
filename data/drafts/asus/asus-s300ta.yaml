@@ -104,14 +104,14 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 2x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
+    quote: 2x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
   - field: memory.max_capacity_gib
     value: 64
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 2x ddr4 u-dimm slot, 8gb ddr4 u-dimm, memory max up to:64gb
+    quote: 2x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
   - field: memory.channels_per_cpu
     value: 2
     status: unverified
@@ -128,7 +128,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 1x m.2 connector
+    quote: 1x m.2 connector for storage
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -850,7 +850,7 @@ variants:
     name: Celeron G5905
     cores: 2
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   From the CPU vendor''s family specification: memory channels per CPU (2) from the
   CPU family; socket (LGA1200) from the CPU family. Slot labels PCIE1..n are DERIVED

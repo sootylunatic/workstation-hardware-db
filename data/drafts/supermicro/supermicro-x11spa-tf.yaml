@@ -214,12 +214,12 @@ variants:
     page: 3
     quote: ecc rdimm
   - field: memory.max_capacity_gib
-    value: 768
+    value: 3072
     status: source_supported
     method: parser
     source: doc
     page: 33
-    quote: up to 768gb
+    quote: up to 768gb of ecc rdimm, 3tb of 3ds rdimm, 1.5tb of lrdimm, and 3tb
   - field: memory.dimm_slots
     value: 12
     status: source_supported
@@ -285,7 +285,7 @@ variants:
     channels_per_cpu: 6
     max_mts: 2933
     ecc: true
-    max_capacity_gib: 768
+    max_capacity_gib: 3072
     dimm_slots: 12
     supported_module_types: *id001
   storage:
@@ -304,5 +304,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

@@ -24,12 +24,12 @@ variants:
     page: 10
     quote: ddr3
   - field: memory.max_mts
-    value: 2133
+    value: 1600
     status: source_supported
     method: parser
     source: doc
-    page: 29
-    quote: 2133mhz
+    page: 10
+    quote: 1600 / 1333 mhz
   - field: memory.max_capacity_gib
     value: 32
     status: source_supported
@@ -89,7 +89,7 @@ variants:
     quote: lga1150 socket
   memory:
     type: DDR3
-    max_mts: 2133
+    max_mts: 1600
     max_capacity_gib: 32
     ecc: true
     dimm_slots: 4
@@ -103,6 +103,7 @@ variants:
   form_factor: ATX
   chipset: Intel Z87
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table'
+  Patterns: dell-spec-table. Not recorded: slot list not read: p.10 states link widths
+  per number of cards (single / dual / triple)'

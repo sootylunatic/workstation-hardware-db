@@ -1,7 +1,7 @@
 {
  "sha256": "c5d21c878007cf380dd326e5e81440f367c9278dc6408023ef75873dc1dde39a",
  "url": "https://www.dell.com/support/product-details/en-us/product/poweredge-r830/resources/manuals?document=poweredge-r830-owner-s-manual",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "102:b903f957699a28457279e8d6",
@@ -12,6 +12,7 @@
   "110:e74c2357e468a5e6b92a2123",
   "110:efa66dcf6295e8db1329d553",
   "110:f504a9cdfd711d7f6711b328",
+  "25:3635b343143a93cb2934bee8",
   "26:03605966db7b32714511d670",
   "26:0db57c65a010e29c904b663d",
   "26:3560749fbe0f93ec43257998",
@@ -23,7 +24,6 @@
   "26:cd68224ab34099f246767dc2",
   "26:dd6ea1033b8df87094cca651",
   "26:f8dd12579dcaf070af24f5a0",
-  "26:fa3acf42bf1276cac5e82143",
   "27:c073b841a6304ce3e0e9f62a",
   "83:8f7e83fc1ca0225a00cbb636",
   "85:33fb48d3b4c50a4260cebb28",

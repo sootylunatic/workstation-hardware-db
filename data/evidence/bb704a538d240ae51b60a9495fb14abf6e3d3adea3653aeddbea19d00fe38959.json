@@ -1,12 +1,11 @@
 {
  "sha256": "bb704a538d240ae51b60a9495fb14abf6e3d3adea3653aeddbea19d00fe38959",
  "url": "https://download.gigabyte.com/FileList/Manual/sever_manual_MC13-LE0_1_e_v1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "10:94e40f4125195e148e43537e",
   "10:a8594fc014d368615e8a6708",
-  "10:e173db5de71926b01adf4e6e",
   "10:fa6b9b004447d95859a4d426",
   "19:1c9759ff2c83cd9cf64c8e4e",
   "3:8a68180c8fc57618ee639844",
@@ -20,6 +19,7 @@
   "9:3de0a98f9f56b846c48c30a0",
   "9:42cda131d9a7653df9155ddb",
   "9:e179fdc8b4c7f9378b18efab",
+  "9:f0ca3a3ab8d49f179abf60e9",
   "9:f597247dc9de06bef2c18762",
   "9:f5d2b4484f3279094d37da0a"
  ]

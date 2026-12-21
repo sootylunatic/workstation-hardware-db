@@ -65,6 +65,13 @@ variants:
     source: doc
     page: 2
     quote: maximum up to 64gb (udimm)
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x m.2 (ngff
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -101,10 +108,16 @@ variants:
     channels_per_cpu: 2
     dimm_slots: 4
     supported_module_types: *id001
+  storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 250
   dimensions_mm: 380 x 430 x 44 mm (as stated, axis order not given)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

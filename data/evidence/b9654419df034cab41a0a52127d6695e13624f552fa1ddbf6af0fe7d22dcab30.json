@@ -1,21 +1,24 @@
 {
  "sha256": "b9654419df034cab41a0a52127d6695e13624f552fa1ddbf6af0fe7d22dcab30",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket2066/WS_X299_PRO/Manual/E16045_WS_X299_PRO_Series_UM_V4_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
+  "10:346978c4079c55897d285946",
   "10:40eff15ffc3ae01b08cb0f01",
   "10:5dd7da8cc18638371b63d788",
   "10:718072954eda095e6b8a6609",
+  "10:7bed8679211a3457c9a41e61",
   "10:84adee819bafbe166b7eb27a",
+  "10:b577f8dfd197af82b382b08d",
   "10:b92bc3ce255df3a58c804b23",
+  "10:f06f8d103e5977d7921ec183",
   "10:f177318677f1198605db1fa9",
   "11:2360d28aaf9e451cb6f91c69",
   "11:b2ab8771ce294a315876dd5f",
   "11:f0c4fd3534248acbe0c1878b",
   "15:90f2035c446c74b42fdfdf03",
   "24:2e3f62bd86b3181607173da4",
-  "46:76b481c0e2cdc93ffd6ca45e",
-  "89:331ce710f9a97fe4cf522915"
+  "46:76b481c0e2cdc93ffd6ca45e"
  ]
 }

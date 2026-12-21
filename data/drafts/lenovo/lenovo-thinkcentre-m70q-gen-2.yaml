@@ -24,7 +24,8 @@ sources:
   source_type: psref
   sha256: a8d809b051daf8b78ed3a7f82ff8a81fc0f3ab9d10e0aa2d28429a165a6e63bb
   fetched_at: '2026-12-10T15:04:49+00:00'
-  access_notes: Official HTML specification; the archive stores the page as a single text page.
+  access_notes: Official HTML specification; the archive stores the page as a single
+    text page.
 variants:
 - id: thinkcentre-m70q-gen-2
   cpu_socket_count: 1
@@ -148,7 +149,7 @@ variants:
   - field: storage.M.2.count
     value: 2
     status: rejected
-    note: "Two includes the WLAN connector; only one M.2 slot is for an SSD."
+    note: Two includes the WLAN connector; only one M.2 slot is for an SSD.
     method: parser
     source: doc
     page: 5
@@ -193,7 +194,8 @@ variants:
   - field: chipset
     value: AMD PRO 560
     status: rejected
-    note: "The Lenovo PSREF HTML revision and Lenovo Linux certification identify Intel B560."
+    note: The Lenovo PSREF HTML revision and Lenovo Linux certification identify Intel
+      B560.
     method: parser
     source: doc
     page: 3
@@ -992,6 +994,14 @@ variants:
     quote: lga package (lga1200) for s-processor line
     note: 'derived from the CPU family (Core Gen10, Core Gen11): socket stated by
       the CPU vendor; the board document names no socket'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 5
+    quote: two m.2 slots (one for wlan, one for ssd)
+    note: 'officially none: the document''s own list'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -1009,8 +1019,11 @@ variants:
   - label: M.2
     kind: m2
     count: 1
-    protocols: [pcie]
-    form_factors: ["2242", "2280"]
+    protocols:
+    - pcie
+    form_factors:
+    - '2242'
+    - '2280'
     notes: SSD slot only; the other M.2 slot is reserved for WLAN.
   - label: BAY-2.5
     kind: drive_bay
@@ -1170,6 +1183,8 @@ variants:
     count: 1
     location: rear
   socket: LGA1200
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, psref-layout. Notes: memory speeds per CPU model (processor

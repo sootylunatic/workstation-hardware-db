@@ -22,9 +22,10 @@ variants:
     method: llm
     source: doc
     page: 41
-    quote: HP ProDesk 400 G2 and 480 G2 models The memory sockets on the system board can be populated with up to two industry-standard
-      DIMMs. These memory sockets are populated with at least one preinstalled DIMM. To achieve the maximum memory support,
-      you can populate the system board with up to 16-GB of memory
+    quote: HP ProDesk 400 G2 and 480 G2 models The memory sockets on the system board
+      can be populated with up to two industry-standard DIMMs. These memory sockets
+      are populated with at least one preinstalled DIMM. To achieve the maximum memory
+      support, you can populate the system board with up to 16-GB of memory
     section: Manual – model-specific memory
   - field: memory.ecc
     value: false
@@ -65,12 +66,23 @@ variants:
     page: 42
     quote: two dimm sockets
   - field: storage.SATA.count
-    value: 22
+    value: 4
     status: source_supported
+    method: llm
+    source: doc
+    page: 48
+    quote: labeled sata0. ● connect a secondary hard drive to the light blue sata
+      connector on the system board labeled sata1. ● connect an optical drive to one
+      of the white sata connectors on the system board labeled sata4 or sata5
+  - field: storage.SATA.count
+    value: 22
+    status: rejected
     method: parser
     source: doc
     page: 162
     quote: 22 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: power.max_psu_w
     value: 300
     status: source_supported
@@ -104,7 +116,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 22
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

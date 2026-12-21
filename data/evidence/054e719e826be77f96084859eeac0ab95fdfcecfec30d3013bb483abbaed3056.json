@@ -1,10 +1,9 @@
 {
  "sha256": "054e719e826be77f96084859eeac0ab95fdfcecfec30d3013bb483abbaed3056",
  "url": "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE%20MW53-HP0%20(Rev.%201.x/3.x)_datasheet.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
-  "1:08720cd2fcf68adbd4916c55",
   "1:215de095cdd557c344ca4519",
   "1:2bcf9cb07feffa6a6520beae",
   "1:2eff1b41f2369dcf66f91efd",
@@ -21,6 +20,7 @@
   "1:b544b51823163bea2d5f916a",
   "1:c4753891bb36932903926c6f",
   "1:c4cf5a8d96ac0ab8ba1b268f",
+  "1:ce623f2b8d4d9cf37cec47af",
   "1:ea08bf0a0d209e232231f57c",
   "1:fcb8e5d2330a24efa4da5bc8"
  ]

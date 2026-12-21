@@ -139,10 +139,10 @@ variants:
   dimensions_mm: 86.9 x 482.5 x 800 mm (H x W x D)
   chipset: Intel C621A
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-groups, dell-spec-table. Not recorded: slot set dropped: 1 slot(s)
-  found but the document states ''up to 8 pcie gen 4 slots'' (p.1) - incomplete. From
-  the CPU vendor''s family specification: socket (LGA4189) from the CPU family. Slot
-  labels PCIE1..n are DERIVED (document order); the source lists slot groups without
-  labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
+  unknown. Patterns: dell-groups, dell-spec-table. Not recorded: slot set dropped:
+  1 slot(s) found but the document states ''up to 8 pcie gen 4 slots'' (p.1) - incomplete.
+  From the CPU vendor''s family specification: socket (LGA4189) from the CPU family.
+  Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups
+  without labels'

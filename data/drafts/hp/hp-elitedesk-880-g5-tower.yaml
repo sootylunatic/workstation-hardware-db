@@ -53,12 +53,23 @@ variants:
     page: 14
     quote: memory module (udimm, non-ecc, 1.2v, pc4-2666)
   - field: storage.SATA.count
-    value: 12
+    value: 4
     status: source_supported
+    method: llm
+    source: doc
+    page: 39
+    quote: labeled sata0. ● connect secondary hard drives and optical drives to any
+      of the light-blue sata connectors on the system board (labeled sata1, sata2,
+      and sata3)
+  - field: storage.SATA.count
+    value: 12
+    status: rejected
     method: parser
     source: doc
     page: 148
     quote: 12 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -89,7 +100,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 12
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

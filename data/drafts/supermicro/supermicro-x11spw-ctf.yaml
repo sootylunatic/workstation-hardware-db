@@ -78,12 +78,12 @@ variants:
     page: 3
     quote: ecc rdimm
   - field: memory.max_capacity_gib
-    value: 384
+    value: 1536
     status: source_supported
     method: parser
     source: doc
     page: 15
-    quote: up to 384gb
+    quote: up to 384gb of rdimm, 768gb of lrdimm, and 1.5tb
   - field: memory.dimm_slots
     value: 6
     status: source_supported
@@ -119,6 +119,13 @@ variants:
     page: 15
     quote: • up to 384gb of rdimm, 768gb of lrdimm, and 1.5tb of 3ds lrdimm ddr4 (288-pin)
       ecc memory with speeds of
+  - field: storage.S-SATA.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 54
+    quote: eight i-sata 3.0 ports and two s-sata 3.0 ports
   - field: storage.SAS3.count
     value: 4
     status: source_supported
@@ -132,7 +139,7 @@ variants:
     method: parser
     source: doc
     page: 54
-    quote: eight i-sata 3.0 ports
+    quote: eight i-sata 3.0 ports and two s-sata 3.0 ports
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -157,12 +164,18 @@ variants:
     type: DDR4
     max_mts: 2933
     ecc: true
-    max_capacity_gib: 384
+    max_capacity_gib: 1536
     dimm_slots: 6
     max_module_gib: 256
     channels_per_cpu: 6
     supported_module_types: *id001
   storage:
+  - label: S-SATA
+    kind: sata
+    count: 2
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SAS3
     kind: sas
     count: 4
@@ -177,7 +190,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: memory channels per CPU
-  (6) from the CPU family; socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: memory
+  channels per CPU (6) from the CPU family; socket (LGA3647) from the CPU family'

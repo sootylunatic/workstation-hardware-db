@@ -154,12 +154,12 @@ variants:
     page: 26
     quote: ecc ddr4
   - field: memory.max_mts
-    value: 2400
+    value: 2133
     status: source_supported
     method: parser
     source: doc
-    page: 105
-    quote: 2400mhz
+    page: 27
+    quote: 2133/1866/1600mhz
   - field: memory.dimm_slots
     value: 4
     status: source_supported
@@ -226,7 +226,7 @@ variants:
     type: DDR4
     max_capacity_gib: 64
     ecc: true
-    max_mts: 2400
+    max_mts: 2133
     dimm_slots: 4
     channels_per_cpu: 2
     supported_module_types: *id001
@@ -240,9 +240,8 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic, count not stated
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: nonstandard memory speed 1867 on p.105 (probable
-  document typo); nonstandard memory speed 2200 on p.105 (probable document typo);
-  nonstandard memory speed 3300 on p.20 (probable document typo); nonstandard memory
-  speed 3300 on p.40 (probable document typo). From the CPU vendor''s family specification:
-  memory channels per CPU (2) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: nonstandard memory speed 1867
+  on p.105 (probable document typo); nonstandard memory speed 2200 on p.105 (probable
+  document typo). From the CPU vendor''s family specification: memory channels per
+  CPU (2) from the CPU family'

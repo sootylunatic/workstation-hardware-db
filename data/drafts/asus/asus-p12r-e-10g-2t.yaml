@@ -131,12 +131,12 @@ variants:
     page: 2
     quote: 2 x pci-e x8 (gen3 x4 link
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 2
-    quote: 1 m.2 connector
+    quote: m.2 connector 2
   - field: topologies.all-slots
     value: sha256:43f9acdf5dc46c03
     status: unverified
@@ -144,9 +144,9 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

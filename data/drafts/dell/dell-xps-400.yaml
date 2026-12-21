@@ -44,7 +44,7 @@ variants:
     quote: height 46.05 cm (18.13 inches) width 18.75 cm (7.38 inches) depth 45.42
       cm (17.88inches)
   dimensions_mm: 464.8 x 185.4 x 454.2 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-400_owner%27s%20manual_en-us.pdf.
   CONFLICTS (first document kept, all claims on record): dimensions_mm: "464.8 x 185.4

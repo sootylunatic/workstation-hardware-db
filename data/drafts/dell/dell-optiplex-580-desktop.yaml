@@ -118,5 +118,5 @@ variants:
   form_factor: DESKTOP
   chassis_type: desktop
   dimensions_mm: 114 x 399 x 353 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table'

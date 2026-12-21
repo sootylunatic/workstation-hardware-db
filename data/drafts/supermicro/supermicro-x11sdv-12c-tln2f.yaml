@@ -98,13 +98,6 @@ variants:
     source: doc
     page: 14
     quote: dimm size • 4gb, 8gb, 16gb, 32gb, 64gb, and 128gb
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 37
-    quote: four sata ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -131,17 +124,12 @@ variants:
     type: DDR4
     max_module_gib: 128
   storage:
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT7'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT7'']'

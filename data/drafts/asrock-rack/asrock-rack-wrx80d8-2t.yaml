@@ -22,6 +22,36 @@ variants:
 - id: wrx80d8-2t
   cpu_socket_count: 1
   slots:
+  - label: PCIE1
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE2
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE3
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE4
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE5
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
+  - label: PCIE6
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: direct_cpu
   - label: PCIE7
     generation: 4
     electrical_lanes_max: 16
@@ -30,8 +60,140 @@ variants:
   topologies:
   - name: all-slots
     slots:
+    - slot: PCIE1
+    - slot: PCIE2
+    - slot: PCIE3
+    - slot: PCIE4
+    - slot: PCIE5
+    - slot: PCIE6
     - slot: PCIE7
   claims:
+  - field: slots.PCIE1.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE1.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE2.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE2.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE3.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE3.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE4.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE4.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE4.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE5.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE5.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE5.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE6.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE6.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
+  - field: slots.PCIE6.upstream_type
+    value: direct_cpu
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: pcie1~pcie7 (pcie 4.0 x16 slot, from cpu)
   - field: slots.PCIE7.generation
     value: 4
     status: source_supported
@@ -182,7 +344,7 @@ variants:
     page: 8
     quote: socket sp3
   - field: topologies.all-slots
-    value: sha256:e047777313112408
+    value: sha256:bf023a813fe2f3dc
     status: unverified
     method: parser
   cpu_support:
@@ -215,6 +377,6 @@ variants:
   dimensions_mm: 305 x 244 mm (board L x W)
   chipset: AMD WRX80
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: asrock-long, dell-spec-table. From the CPU vendor''s family specification:
-  ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. Patterns: asrock-long, dell-spec-table. From the CPU vendor''s family
+  specification: ECC from the module type (RDIMM)'

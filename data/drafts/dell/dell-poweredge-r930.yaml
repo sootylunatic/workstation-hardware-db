@@ -35,7 +35,7 @@ sources:
   fetched_at: '2026-12-05T21:25:04+00:00'
 variants:
 - id: dell-poweredge-r930
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -102,6 +102,13 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''up to 12tb (96
       dimm slots): 8gb/16gb/32gb/64gb/128gb ddr4, rdimm, lrdimm up 2400mt/s'', p.2);
       RDIMM modules carry ECC (module-type source)'
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: processor sockets 4
   - field: form_factor
     value: 4U
     status: source_supported
@@ -451,14 +458,15 @@ variants:
     kind: serial
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM) MERGED from 4 documents; also: manual https://www.dell.com/support/product-details/en-us/product/poweredge-r930/resources/manuals?document=poweredge-r930-owner-s-manual;
   manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r930_Reference%20Guide3_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r930_Setup%20Guide_en-us.pdf.
-  CONFLICTS (first document kept, all claims on record): memory.max_capacity_gib:
-  12288 here, 3072 in https://www.dell.com/support/product-details/en-us/product/poweredge-r930/resources/manuals?document=poweredge-r930-owner-s-manual
+  CONFLICTS (first document kept, all claims on record): cpu_socket_count: 4 here,
+  2 in https://www.dell.com/support/product-details/en-us/product/poweredge-r930/resources/manuals?document=poweredge-r930-owner-s-manual
+  | memory.max_capacity_gib: 12288 here, 3072 in https://www.dell.com/support/product-details/en-us/product/poweredge-r930/resources/manuals?document=poweredge-r930-owner-s-manual
   | form_factor: "4U" here, "RACK" in https://www.dell.com/support/product-details/en-us/product/poweredge-r930/resources/manuals?document=poweredge-r930-owner-s-manual
   | form_factor: "4U" here, "RACK" in https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r930_Reference%20Guide3_en-us.pdf
   | form_factor: "4U" here, "RACK" in https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r930_Setup%20Guide_en-us.pdf.'

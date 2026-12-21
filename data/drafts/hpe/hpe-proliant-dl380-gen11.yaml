@@ -141,7 +141,8 @@ variants:
     method: llm
     source: doc
     page: 14
-    quote: Maximum capacity 8.0 TB 32 x 256 GB RDIMM @ 4800 MT/s (32 DIMMs only with 8SFF or 16SFF, 16 DIMMs maximum
+    quote: Maximum capacity 8.0 TB 32 x 256 GB RDIMM @ 4800 MT/s (32 DIMMs only with
+      8SFF or 16SFF, 16 DIMMs maximum
     section: Maximum memory population
   - field: slots.SLOT1.generation
     value: 5
@@ -1105,12 +1106,21 @@ variants:
     page: 14
     quote: 8 channels per processor
   - field: memory.dimm_slots
-    value: 16
+    value: 32
     status: source_supported
+    method: llm
+    source: doc
+    page: 14
+    quote: dimm slots available 32
+  - field: memory.dimm_slots
+    value: 16
+    status: rejected
     method: parser
     source: doc
     page: 14
     quote: 16 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -1194,7 +1204,7 @@ variants:
     type: DDR5
     max_mts: 5600
     channels_per_cpu: 8
-    dimm_slots: 16
+    dimm_slots: 32
     supported_module_types: *id001
     ecc: true
     max_module_gib: 256

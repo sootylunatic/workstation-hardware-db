@@ -1,14 +1,14 @@
 {
  "sha256": "dd4a5d7906a4caf091c938ebc53d16fe8ee42f0fdb5f3c4d842670380bc61dbb",
  "url": "https://www.dell.com/support/product-details/en-us/product/poweredge-R7715/resources/manuals?document=poweredge-r7715-installation-and-service-manual",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
+  "105:fde393de38b014aa670f685e",
   "190:5b252d7135ea563a2350752f",
   "30:87f8c3c9cf22ff826e4c12ed",
   "31:3995e3b89c79afaf72e1f18b",
   "31:6fea60999a86669095f39545",
-  "31:a55f0fd640ba7c4541e7be78",
   "31:bf9280049d5f271ac7ea1171",
   "31:f82bf2c980e9b93f9ca26b11",
   "32:c4229b46dd5646ed6f04324e",
@@ -17,6 +17,7 @@
   "38:78c5ac70e632e77ae54a52b5",
   "38:d91b317b96cde1b27797be3b",
   "9:0205f672201c37a462a40c63",
+  "9:285af40efe86cf1ce223cfa7",
   "9:c7c719a6faf7b2d205218ec9"
  ]
 }

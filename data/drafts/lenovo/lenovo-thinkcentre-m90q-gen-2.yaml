@@ -108,7 +108,8 @@ variants:
     method: llm
     source: doc
     page: 4
-    quote: 65W Adapter 89% Autosensing 90W Adapter 89% Autosensing 135W Adapter 89% Autosensing 230W Adapter
+    quote: 65W Adapter 89% Autosensing 90W Adapter 89% Autosensing 135W Adapter 89%
+      Autosensing 230W Adapter
     section: Power Supply
   - field: power.psu_type
     value: External adapter
@@ -1329,6 +1330,14 @@ variants:
     quote: lga package (lga1200) for s-processor line
     note: 'derived from the CPU family (Core Gen10, Core Gen11): socket stated by
       the CPU vendor; the board document names no socket'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 5
+    quote: three m.2 slots (one for wlan, two for ssd)
+    note: 'officially none: the document''s own list'
   cpu_support:
   - family: Core Gen10
     pcie_gen: 3
@@ -1578,6 +1587,8 @@ variants:
   - label: Realtek ALC233VB
     name: Realtek ALC233VB
     kind: audio_codec
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, psref-layout. Notes: memory speeds per CPU model (processor

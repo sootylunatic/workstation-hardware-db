@@ -194,7 +194,7 @@ variants:
   chassis_type: mini
   chipset: Intel H410
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
   product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-h410i-plus-csm/techspec/.'

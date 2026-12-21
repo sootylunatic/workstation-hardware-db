@@ -168,12 +168,12 @@ variants:
     page: 13
     quote: ddr4
   - field: memory.max_mts
-    value: 4000
+    value: 2933
     status: source_supported
     method: parser
     source: doc
-    page: 17
-    quote: 4000mhz
+    page: 13
+    quote: 2933mhz
   - field: memory.max_capacity_gib
     value: 256
     status: source_supported
@@ -275,7 +275,7 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    max_mts: 4000
+    max_mts: 2933
     max_capacity_gib: 256
     ecc: true
     dimm_slots: 8
@@ -304,5 +304,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

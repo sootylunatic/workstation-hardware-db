@@ -70,13 +70,6 @@ variants:
     source: doc
     page: 13
     quote: 2400 mhz
-  - field: memory.max_capacity_gib
-    value: 6
-    status: source_supported
-    method: parser
-    source: doc
-    page: 15
-    quote: up to 6 gb
   - field: memory.dimm_slots
     value: 4
     status: source_supported
@@ -141,14 +134,13 @@ variants:
   memory:
     type: DDR4
     max_mts: 2400
-    max_capacity_gib: 6
     dimm_slots: 4
     channels_per_cpu: 2
     ecc: false
   dimensions_mm: 472.5 x 212 x 360.50 mm (H x W x D)
   chipset: Intel Z170
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels
   per CPU (2) from the CPU family; ECC (no) from the chipset (Intel Z170); socket

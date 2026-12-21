@@ -73,6 +73,14 @@ variants:
     source: doc
     page: 1
     quote: 105w x 110d(mm)
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2280 m.2 m-key (sata 6gb/s)
+    note: 'officially none: the document''s own list'
   - field: cpu_options.Celeron J4125
     value: true
     status: source_supported
@@ -331,6 +339,8 @@ variants:
     - '2280'
     notes: auto-draft
   dimensions_mm: 105 x 110 mm (board L x W)
+  field_states:
+    slots: none
   cpu_options:
   - label: Celeron J4125
     name: Celeron J4125
@@ -376,6 +386,5 @@ variants:
     kind: hdmi
     count: 2
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

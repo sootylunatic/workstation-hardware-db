@@ -51,6 +51,36 @@ variants:
     source: doc
     page: 1
     quote: 175w x 145d x 85h (mm)
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +19v~24vdc (terminal block)
+  - field: power.psu_type
+    value: DC input 19-24 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +19v~24vdc (terminal block)
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +19v~24vdc (terminal block)
+    note: 'officially none: the document''s own list'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x 2280 m.2 m-key (pcie x4)
+    note: 'officially none: the document''s own list'
   - field: network.1 x GbE RTL8211F-CG
     value: true
     status: source_supported
@@ -334,6 +364,12 @@ variants:
     pcie_lanes: 4
     notes: auto-draft
   dimensions_mm: 85 x 175 x 145 mm (H x W x D)
+  power:
+    builtin: false
+    psu_type: DC input 19-24 V
+  field_states:
+    power.max_psu_w: none
+    slots: none
   network:
   - label: 1 x GbE RTL8211F-CG
     name: 1 x GbE RTL8211F-CG
@@ -384,6 +420,5 @@ variants:
     count: 2
     standard: USB 3.2 Gen 2
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

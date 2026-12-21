@@ -189,12 +189,12 @@ variants:
     page: 53
     quote: two memory channels
   - field: memory.max_mts
-    value: 3200
+    value: 2666
     status: source_supported
     method: parser
     source: doc
     page: 54
-    quote: 3200 mt/s
+    quote: 2666 mt/s
   - field: memory.supported_module_types
     value: &id001
     - UDIMM
@@ -217,7 +217,7 @@ variants:
     method: parser
     source: doc
     page: 54
-    quote: single-processor
+    quote: single processor
   - field: form_factor
     value: TOWER
     status: source_supported
@@ -259,7 +259,7 @@ variants:
     dimm_slots: 4
     type: DDR4
     channels_per_cpu: 2
-    max_mts: 3200
+    max_mts: 2666
     supported_module_types: *id001
     max_module_gib: 16
   storage:
@@ -273,6 +273,6 @@ variants:
       / sizes are stated'
   form_factor: TOWER
   chassis_type: tower
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: tables-slots. From the CPU vendor''s family specification: form factor
   (TOWER) from the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-t340_Reference-Guide2_en-us.pdf.'

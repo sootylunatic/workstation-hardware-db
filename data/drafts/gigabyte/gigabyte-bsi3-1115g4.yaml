@@ -163,6 +163,6 @@ variants:
   - label: Core i3-1115G4
     name: Core i3-1115G4
     cores: 2
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: gigabyte-brix'

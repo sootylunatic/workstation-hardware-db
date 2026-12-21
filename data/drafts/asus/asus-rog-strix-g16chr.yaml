@@ -37,12 +37,12 @@ variants:
     note: 'derived from the chipset: the document names Intel B760 (''chipset intel®
       b760 chipset'', p.1); the chipset vendor states no ECC memory support'
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1x m.2 connector
+    quote: 2x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 900
     status: source_supported
@@ -63,13 +63,13 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 900
   chipset: Intel B760
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC (no)
   from the chipset (Intel B760)'

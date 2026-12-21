@@ -156,12 +156,13 @@ variants:
     page: 18
     quote: one m.2 slot
   - field: storage.SATA.count
-    value: 3
+    value: 4
     status: source_supported
     method: parser
     source: doc
     page: 18
-    quote: three sata slots
+    quote: three sata slots for 3.5-inch hard-disk drive/2.5-inch hard-disk drive,
+      1 sata slot for
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -557,7 +558,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA
     kind: sata
-    count: 3
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -626,7 +627,7 @@ variants:
     standard: DisplayPort 1.4
     location: rear
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: memory channels per CPU (2) from the CPU family; ECC (no) from the
   chipset (Intel Q470); socket (LGA1200) from the CPU family. Slot labels PCIE1..n

@@ -54,8 +54,8 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 11
-    quote: ddr3
+    page: 27
+    quote: supports up to 8 gb of ddr3l
   - field: memory.ecc
     value: true
     status: source_supported
@@ -141,5 +141,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 170.18 x 170.18 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

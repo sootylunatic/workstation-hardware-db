@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T20:39:02+00:00'
 variants:
 - id: dell-vostro-3900
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -85,6 +85,12 @@ variants:
     source: doc
     page: 34
     quote: maximum memory 16 gb
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''processor socket'' (p.22) and no sign of a
+      second CPU in the document'
   - field: chipset
     value: Intel H81
     status: source_supported
@@ -93,7 +99,7 @@ variants:
     page: 35
     quote: chipset intel h81
   - field: topologies.all-slots
-    value: sha256:d8bc167e4a7c9f2e
+    value: sha256:cfd1f177f804205e
     status: unverified
     method: parser
   memory:
@@ -102,6 +108,6 @@ variants:
     dimm_slots: 2
     max_capacity_gib: 16
   chipset: Intel H81
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

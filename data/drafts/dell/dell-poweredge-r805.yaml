@@ -101,6 +101,6 @@ variants:
   form_factor: RACK
   chassis_type: rack
   dimensions_mm: 86.7 x 444 x 712.6 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-slots. From the CPU vendor''s family specification: form factor (RACK)
   from the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r805_setup%20guide_en-us.pdf.'

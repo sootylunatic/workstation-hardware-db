@@ -92,12 +92,12 @@ variants:
     page: 10
     quote: ddr4
   - field: memory.max_mts
-    value: 4000
+    value: 2400
     status: source_supported
     method: parser
     source: doc
-    page: 90
-    quote: 4000mhz
+    page: 10
+    quote: 2400/2133/1866 mhz
   - field: memory.max_capacity_gib
     value: 128
     status: source_supported
@@ -162,7 +162,7 @@ variants:
     pcie_gen: 3
   memory:
     type: DDR4
-    max_mts: 4000
+    max_mts: 2400
     max_capacity_gib: 128
     ecc: true
     dimm_slots: 8
@@ -181,7 +181,8 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel X99
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA2011-3)
-  from the CPU family'
+  Patterns: dell-spec-table. Not recorded: slot list not read: p.10 states link widths
+  per number of cards (single / dual / triple). From the CPU vendor''s family specification:
+  socket (LGA2011-3) from the CPU family'

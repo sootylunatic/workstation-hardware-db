@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T18:52:55+00:00'
 variants:
 - id: c7z87-oce
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: SLOT1
     generation: 2
@@ -239,6 +239,14 @@ variants:
     source: doc
     page: 14
     quote: udimm
+  - field: cpu_socket_count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 17
+    quote: motherboard supports a single 4th generation intel® coretm i7/ i5/i3 dt
+      processor
   - field: dimensions_mm
     value: 304.8 x 243.84 mm (board L x W)
     status: source_supported
@@ -261,7 +269,7 @@ variants:
     page: 3
     quote: lga 1150 (h3) socket
   - field: topologies.all-slots
-    value: sha256:988bac5b7761935e
+    value: sha256:dd276e0b9970896b
     status: unverified
     method: parser
   memory:
@@ -275,5 +283,5 @@ variants:
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   chipset: Intel Z87
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro'

@@ -215,12 +215,12 @@ variants:
     page: 22
     quote: ecc ddr4
   - field: memory.max_mts
-    value: 2400
+    value: 2133
     status: source_supported
     method: parser
     source: doc
-    page: 101
-    quote: 2400mhz
+    page: 23
+    quote: 2133/1866/1600mhz
   - field: memory.channels_per_cpu
     value: 2
     status: source_supported
@@ -316,7 +316,7 @@ variants:
     type: DDR4
     max_capacity_gib: 64
     ecc: true
-    max_mts: 2400
+    max_mts: 2133
     channels_per_cpu: 2
     dimm_slots: 4
     max_module_gib: 16
@@ -333,7 +333,8 @@ variants:
   dimensions_mm: 304.8 x 243.84 mm (board L x W)
   chipset: Intel Z170
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 1867
-  on p.101 (probable document typo); nonstandard memory speed 2200 on p.101 (probable
-  document typo); nonstandard memory speed 3000 on p.64 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory
+  speed 1867 on p.101 (probable document typo); nonstandard memory speed 2200 on p.101
+  (probable document typo); nonstandard memory speed 3000 on p.64 (probable document
+  typo)'

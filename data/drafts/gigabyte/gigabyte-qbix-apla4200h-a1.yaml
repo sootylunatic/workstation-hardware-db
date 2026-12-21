@@ -52,6 +52,13 @@ variants:
     source: doc
     page: 1
     quote: 1 x ddr3l so-dimm socket, max. capacity 8 gb
+  - field: power.max_psu_w
+    value: 65
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~24vdc (adapter 19v/65w)
   - field: dimensions_mm
     value: 54.4 x 118 x 109.4 mm (H x W x D)
     status: source_supported
@@ -59,6 +66,21 @@ variants:
     source: doc
     page: 1
     quote: 118w x 109.4d x 54.4h(mm)
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: +12v~24vdc (adapter 19v/65w)
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 2230 m.2 e-key (wifi/bt)
+    note: 'officially none: the document''s own list'
   - field: cpu_options.Pentium N4200
     value: true
     status: source_supported
@@ -301,7 +323,12 @@ variants:
     type: DDR3
     max_capacity_gib: 8
     supported_module_types: *id001
+  power:
+    max_psu_w: 65
+    builtin: false
   dimensions_mm: 54.4 x 118 x 109.4 mm (H x W x D)
+  field_states:
+    slots: none
   cpu_options:
   - label: Pentium N4200
     name: Pentium N4200
@@ -347,6 +374,5 @@ variants:
     kind: vga
     count: 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

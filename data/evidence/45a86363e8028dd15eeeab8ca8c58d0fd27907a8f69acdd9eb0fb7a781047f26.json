@@ -1,7 +1,7 @@
 {
  "sha256": "45a86363e8028dd15eeeab8ca8c58d0fd27907a8f69acdd9eb0fb7a781047f26",
  "url": "https://www.dell.com/support/product-details/en-us/product/poweredge-r960/resources/manuals?document=poweredge-r960-installation-and-service-manual",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "10:918045b62ec204931cc4db7d",
@@ -18,7 +18,6 @@
   "37:1f88bf6d5054cf59d79bdc62",
   "37:3995e3b89c79afaf72e1f18b",
   "37:3de0a98f9f56b846c48c30a0",
-  "37:a55f0fd640ba7c4541e7be78",
   "37:f7b9354d66bff0b4ff8d7409",
   "38:1c7328821e9518c74623af7f",
   "38:774fac307201eb7e40fb397e",
@@ -26,6 +25,7 @@
   "38:c5a46e749ed18664b2eb6128",
   "38:d5c38b788f423d27dd8cbf7e",
   "9:4aab34c830b840391f29552b",
+  "9:7ba13f9d6fec5c95d879424a",
   "9:aeb442753ac09d3daf1a0750"
  ]
 }

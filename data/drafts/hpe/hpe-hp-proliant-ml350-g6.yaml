@@ -58,12 +58,20 @@ variants:
     page: 2
     quote: ddr3-1333
   - field: memory.dimm_slots
-    value: 3
+    value: 18
     status: source_supported
+    method: llm
+    source: doc
+    page: 30
+    quote: eighteen (18) total slots
+  - field: memory.dimm_slots
+    value: 3
+    status: rejected
     method: parser
     source: doc
     page: 30
     quote: three (3) dimm slots
+    note: The earlier quote counts the slots of one channel.
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -119,7 +127,7 @@ variants:
   memory:
     type: DDR3
     max_mts: 1333
-    dimm_slots: 3
+    dimm_slots: 18
     supported_module_types: *id001
     ecc: true
     max_module_gib: 16

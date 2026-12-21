@@ -140,7 +140,7 @@ variants:
   form_factor: TOWER
   chassis_type: tower
   dimensions_mm: 445 x 218 x 617 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . Not recorded: nonstandard memory speed 1067 on p.107 (probable document
   typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM);

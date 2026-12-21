@@ -50,7 +50,8 @@ variants:
     method: llm
     source: doc
     page: 13
-    quote: Maximum capacity 8.0 TB 32 x 256 GB RDIMM and up to 6400 MT/s (depending on processor configuration)
+    quote: Maximum capacity 8.0 TB 32 x 256 GB RDIMM and up to 6400 MT/s (depending
+      on processor configuration)
     section: Maximum memory population
   - field: cpu_support.Xeon 6500
     value: true
@@ -88,12 +89,21 @@ variants:
     page: 13
     quote: 8 channels per processor
   - field: memory.dimm_slots
-    value: 16
+    value: 32
     status: source_supported
+    method: llm
+    source: doc
+    page: 13
+    quote: dimm slots available 32
+  - field: memory.dimm_slots
+    value: 16
+    status: rejected
     method: parser
     source: doc
     page: 13
     quote: 16 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -142,7 +152,7 @@ variants:
     type: DDR5
     max_mts: 6400
     channels_per_cpu: 8
-    dimm_slots: 16
+    dimm_slots: 32
     supported_module_types: *id001
     ecc: true
     max_module_gib: 256

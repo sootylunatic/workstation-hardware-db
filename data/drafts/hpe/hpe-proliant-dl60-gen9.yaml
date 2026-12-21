@@ -104,12 +104,21 @@ variants:
     page: 3
     quote: 2400mhz
   - field: memory.dimm_slots
-    value: 4
+    value: 8
     status: source_supported
+    method: llm
+    source: doc
+    page: 3
+    quote: dimm slots available 8
+  - field: memory.dimm_slots
+    value: 4
+    status: rejected
     method: parser
     source: doc
     page: 3
     quote: 4 dimm slots
+    note: The earlier quote is not the total of the server (slots per processor, per
+      channel or per riser).
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -170,7 +179,7 @@ variants:
     type: DDR4
     channels_per_cpu: 4
     max_mts: 2400
-    dimm_slots: 4
+    dimm_slots: 8
     supported_module_types: *id001
     ecc: true
     max_module_gib: 32

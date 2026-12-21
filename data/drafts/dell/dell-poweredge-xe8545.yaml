@@ -20,7 +20,7 @@ sources:
   sha256: 75e03483e5d4f2f67e5c985c04a7a896d68b645122e057dfd11a6987c10064ca
 variants:
 - id: dell-poweredge-xe8545
-  cpu_socket_count: 1
+  cpu_socket_count: 2
   slots: []
   topologies: []
   claims:
@@ -59,6 +59,16 @@ variants:
     source: doc
     page: 5
     quote: up to 32 dimms
+  - field: memory.channels_per_cpu
+    value: 8
+    status: unverified
+    method: parser
+    source: amd-7003-ds
+    page: 1
+    quote: up to 8 channels of fast, inexpensive ddr4 memory
+    note: 'inferred, derived from the CPU family (EPYC 7003): 8 channels per CPU (CPU
+      vendor), 16 DIMM slots per CPU = 2 per channel; the board''s channel wiring
+      is not stated'
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -85,11 +95,12 @@ variants:
     page: 7
     quote: front view of 10 x 2.5-inch drive system
   - field: cpu_socket_count
-    value: 1
-    status: unverified
+    value: 2
+    status: source_supported
     method: parser
-    note: 'inferred: singular socket ''sp3 socket'' (p.14) and no sign of a second
-      CPU in the document'
+    source: doc
+    page: 5
+    quote: is a 2-socket
   - field: power.max_psu_w
     value: 2400
     status: source_supported
@@ -247,6 +258,7 @@ variants:
     type: DDR4
     max_mts: 3200
     dimm_slots: 32
+    channels_per_cpu: 8
     supported_module_types: *id001
     ecc: true
   storage:
@@ -285,9 +297,7 @@ variants:
     speed_gbps: 1.0
     ports: 2
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: tables-network, tables-ports. Not recorded: memory channels: CPU family
-  has 8, but 32 DIMM slots / 1 CPU is not 1-3 DIMMs on every channel (board may wire
-  fewer channels). From the CPU vendor''s family specification: ECC from the module
-  type (RDIMM)'
+  Patterns: tables-network, tables-ports. From the CPU vendor''s family specification:
+  memory channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

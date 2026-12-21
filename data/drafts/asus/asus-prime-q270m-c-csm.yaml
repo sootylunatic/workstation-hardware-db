@@ -17,9 +17,71 @@ sources:
 variants:
 - id: prime-q270m-c-csm
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  - label: PCIE3
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
+    - slot: PCIE2
+    - slot: PCIE3
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slot
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slot
+  - field: slots.PCIE2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x1 slots
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x1 slots
+  - field: slots.PCIE3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x1 slots
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 3.0/2.0 x1 slots
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -84,6 +146,10 @@ variants:
     source: doc
     page: 6
     quote: lga1151 socket
+  - field: topologies.all-slots
+    value: sha256:67b8305a462d9f26
+    status: unverified
+    method: parser
   memory:
     type: DDR4
     max_mts: 2400
@@ -93,8 +159,9 @@ variants:
   dimensions_mm: 244 x 244 mm (board L x W)
   chipset: Intel Q270
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. Not recorded: nonstandard memory speed 2300 on p.6 (probable
-  document typo); nonstandard memory speed 3800 on p.19 (probable document typo).
-  From the CPU vendor''s family specification: ECC (no) from the chipset (Intel Q270)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 2300
+  on p.6 (probable document typo); nonstandard memory speed 3800 on p.19 (probable
+  document typo). From the CPU vendor''s family specification: ECC (no) from the chipset
+  (Intel Q270). Slot labels PCIE1..n are DERIVED (document order); the source lists
+  slot groups without labels'

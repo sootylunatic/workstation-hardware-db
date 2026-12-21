@@ -109,12 +109,13 @@ variants:
     page: 62
     quote: 13 nvme connectors
   - field: storage.SATA3.count
-    value: 8
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 16
-    quote: eight (8) sata 3.0 ports
+    quote: • eight (8) sata 3.0 ports supported by intel pch (i-sata 0-3, i-sata 4-7)
+      • two (2) sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -152,14 +153,14 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 8
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size • up to 128 gb'' (p.16) contradicts
-  6144 GiB in 24 DIMM slots; nonstandard memory speed 2993 on p.20 (probable document
-  typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM);
-  socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: largest module: ''dimm size • up to
+  128 gb'' (p.16) contradicts 6144 GiB in 24 DIMM slots; nonstandard memory speed
+  2993 on p.20 (probable document typo). From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

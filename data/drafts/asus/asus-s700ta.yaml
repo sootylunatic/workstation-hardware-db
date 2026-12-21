@@ -79,6 +79,13 @@ variants:
     quote: ecc memory supported ‡ no
     note: 'derived from the chipset: the document names Intel B460 (''chipset intel®
       b460 chipset'', p.1); the chipset vendor states no ECC memory support'
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x m.2 connector for storage
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -737,6 +744,12 @@ variants:
     max_capacity_gib: 128
     channels_per_cpu: 2
     ecc: false
+  storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 550
   form_factor: TOWER
@@ -856,7 +869,7 @@ variants:
     name: Core i5-10400
     cores: 6
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, asus-techspec-ports, dell-spec-table. From the CPU
   vendor''s family specification: memory channels per CPU (2) from the CPU family;

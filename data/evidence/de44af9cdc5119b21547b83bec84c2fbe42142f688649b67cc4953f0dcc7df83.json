@@ -1,7 +1,7 @@
 {
  "sha256": "de44af9cdc5119b21547b83bec84c2fbe42142f688649b67cc4953f0dcc7df83",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket2011-R3/Z10PR-D16/Manual/E13697_Z10PR-D16_UM_V3_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "12:3e8d49951e7d9fd5ab2998ce",
@@ -16,7 +16,6 @@
   "17:9331c579af7bace3dd36cfba",
   "17:a065cf2826efa5f0ea524808",
   "18:bcf6ca6355e12bfc820dd425",
-  "31:c40d32a631fdc12bac097c50",
-  "55:df7ebfed31ade959c339bca0"
+  "31:c40d32a631fdc12bac097c50"
  ]
 }

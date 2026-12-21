@@ -1,7 +1,7 @@
 {
  "sha256": "c7265fa8bcdbbf72ac9c22350b7954382ed6e5bc91b23ece931e223aeecdb327",
  "url": "https://www.dell.com/support/product-details/en-us/product/optiplex-5090-micro/resources/manuals?document=optiplex-5090-micro-form-factor-setup-and-specifications",
- "verified_at": "2026-12-11T18:10:17+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "12:163e00645a21c22546771b52",
@@ -30,6 +30,7 @@
   "16:e51d8b65c971b186b8ae8343",
   "16:f8192fd7c1cbc1d722d4380f",
   "16:fc7675360683364d61c94600",
+  "17:2e82480b458a1f2852a8b37b",
   "1:f1cd11a90a6ecdf6b5d28cea"
  ]
 }

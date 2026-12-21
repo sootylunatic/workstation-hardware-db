@@ -332,13 +332,6 @@ variants:
     source: doc
     page: 1
     quote: 1 x m.2 slot
-  - field: storage.SATA.count
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 16 x sata 6gb/s) ports
   - field: storage.SATA3.count
     value: 16
     status: source_supported
@@ -401,12 +394,6 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 16
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 16
@@ -420,6 +407,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

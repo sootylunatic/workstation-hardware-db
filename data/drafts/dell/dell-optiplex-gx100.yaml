@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-06T00:07:53+00:00'
 variants:
 - id: dell-optiplex-gx100
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -23,8 +23,14 @@ variants:
     source: doc
     page: 65
     quote: two dimm sockets
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''the shroud should engage the top of the processor
+      socket.'' (p.80) and no sign of a second CPU in the document'
   memory:
     dimm_slots: 2
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

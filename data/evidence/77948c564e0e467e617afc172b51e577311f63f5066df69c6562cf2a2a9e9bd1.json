@@ -1,15 +1,17 @@
 {
  "sha256": "77948c564e0e467e617afc172b51e577311f63f5066df69c6562cf2a2a9e9bd1",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/PRIME_Q370M-C/E14162_PRIME_Q370M-C_UM_WEB.pdf",
- "verified_at": "2026-12-13T18:41:41+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:2e3f62bd86b3181607173da4",
+  "6:3c5ee5a1e8ab3def8231fabd",
   "6:580f31738b320114a3e0fe69",
   "6:718072954eda095e6b8a6609",
   "6:84adee819bafbe166b7eb27a",
   "6:b8d2e0687fb97b59fe0a2242",
   "6:baafab66b33828ffaf09c0ec",
+  "6:c3d93bf2f494217ec735fb78",
   "6:f37d90fb3bf02a977fadef81"
  ]
 }

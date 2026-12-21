@@ -126,14 +126,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 2 x m.2 slots
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 4 x sata 6gb/s ports
+    quote: 2 x m.2 slots for storage
   - field: storage.SATA3.count
     value: 4
     status: source_supported
@@ -182,12 +175,6 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 4
@@ -203,7 +190,7 @@ variants:
   - alias: 9MC62G41NR-00-1
     type: oem_part_number
   socket: SWRX8
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: . From the CPU vendor''s family specification: ECC from the module
   type (RDIMM)'

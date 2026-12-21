@@ -1,14 +1,13 @@
 {
  "sha256": "7484270d1425594b12e1f12523f51b728748214bcb364c45756fb4bb5481a393",
  "url": "https://dlcdnets.asus.com/pub/ASUS/server/TS700-E9/RS8/Datasheet/TS700-E9-RS8_Data_Sheet.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "1:718072954eda095e6b8a6609",
   "2:073e3860ad6fa90edf8409ad",
   "2:0b084cdb35416be40b3b12a4",
   "2:3588801e30cf033c497b79f8",
-  "2:4de30d48b563bfbe19b8ef05",
   "2:51aac665a366892253e3ed3f",
   "2:8acfc3c9031f8ce75117d92b",
   "2:9ec1c1a5c84b186ed8c656f8",
@@ -19,6 +18,7 @@
   "2:e5bca20f9768ced88d9abad4",
   "2:efc9857f426069d7aecbf2aa",
   "2:f248718af1bc2bdc05721d62",
+  "2:f8d67be53891f8ed700b8996",
   "2:fbde916c6eb9f1d3a39fd30a"
  ]
 }

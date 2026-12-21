@@ -49,12 +49,12 @@ variants:
     page: 14
     quote: 2666mhz
   - field: memory.max_capacity_gib
-    value: 256
+    value: 512
     status: source_supported
     method: parser
     source: doc
     page: 14
-    quote: up to 256gb
+    quote: up to 256gb of ecc rdimm or 512gb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -119,7 +119,7 @@ variants:
   memory:
     type: DDR4
     max_mts: 2666
-    max_capacity_gib: 256
+    max_capacity_gib: 512
     ecc: true
     dimm_slots: 4
     max_module_gib: 128
@@ -137,6 +137,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 349.25 x 183.9 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: '

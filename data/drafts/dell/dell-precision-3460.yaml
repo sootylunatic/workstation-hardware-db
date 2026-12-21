@@ -160,6 +160,13 @@ variants:
     quote: ecc memory supported ‡ yes
     note: 'derived from the chipset: the document names Intel W680 (''chipset intel
       w680'', p.12); the chipset vendor states ECC memory support'
+  - field: storage.M.2.count
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 15
+    quote: three m.2 2230/2280 slots for ssd
   - field: storage.SATA3.count
     value: 3
     status: source_supported
@@ -595,6 +602,11 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
+  - label: M.2
+    kind: m2
+    count: 3
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 3
@@ -672,7 +684,7 @@ variants:
     standard: DisplayPort 1.4a
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: ECC (yes) from the chipset (Intel W680); socket (LGA1700) from the
   CPU family. Slot labels PCIE1..n are DERIVED (document order); the source lists

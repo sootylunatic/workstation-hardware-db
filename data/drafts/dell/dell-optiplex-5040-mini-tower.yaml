@@ -99,7 +99,7 @@ variants:
   chassis_type: tower
   dimensions_mm: 350.00 x 154.00 x 274.00 mm (H x W x D)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: socket (LGA1151)
   from the CPU family'

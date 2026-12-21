@@ -48,6 +48,6 @@ variants:
     max_mts: 3200
     channels_per_cpu: 8
     max_module_gib: 128
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Slots dropped as belonging to another model: [''SLOT1'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Slots dropped as belonging to another model: [''SLOT1'']'

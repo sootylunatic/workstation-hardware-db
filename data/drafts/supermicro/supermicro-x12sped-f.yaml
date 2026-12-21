@@ -207,7 +207,7 @@ variants:
     notes: auto-draft; label is generic
   dimensions_mm: 415.57 x 216.56 mm (board L x W)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. From the CPU vendor''s family specification: socket (LGA4189)
-  from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. From the CPU vendor''s family specification:
+  socket (LGA4189) from the CPU family. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

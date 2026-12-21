@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:16:38+00:00'
 variants:
 - id: dell-optiplex-755
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots:
   - label: SLOT1
     generation: null
@@ -32,12 +32,11 @@ variants:
     page: 36
     quote: pci express x16 connector (slot1)
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 11
-    quote: one or two logical processors
+    note: 'inferred: singular socket ''processor socket'' (p.54) and no sign of a
+      second CPU in the document'
   - field: chipset
     value: Intel Q35
     status: source_supported
@@ -46,9 +45,9 @@ variants:
     page: 78
     quote: chipset intel q35 express chipset w/ich9do
   - field: topologies.all-slots
-    value: sha256:203b6745bd4d99f9
+    value: sha256:a553eb277520f2df
     status: unverified
     method: parser
   chipset: Intel Q35
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table'

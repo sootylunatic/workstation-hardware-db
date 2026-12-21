@@ -26,6 +26,7 @@ GPU- és tápegység-opciók, egy változaton belül opcióként felsorolva, soh
   egyezésvizsgálati rács).
 - `stamps.py` – ellenőrzési bélyegek, amelyeket a gyűjtőgép ír a saját dokumentumarchívumából.
 - `coverage.py` – gyártónkénti rekordszám és mezőlefedettség a gyártónkénti célhoz mérve.
+- `applicability.py` – mely mezők nem létezhetnek igazoltan egy terméknél (nem számítanak hiányzónak).
 - `gpurows.py` – a GPU-opciók listáiból kiszűri azokat a sorokat, amelyek nem GPU-k.
 - A gyűjtő (gyártói adapterek, letöltő, kiolvasó, feladatsor) és az ellenőrző szerkesztő privát
   szerveren fut, és nem része ennek a repónak. A kimenetük a `data/drafts/`, a

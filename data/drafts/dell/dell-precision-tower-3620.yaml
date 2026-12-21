@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-04T04:08:26+00:00'
 variants:
 - id: dell-precision-tower-3620
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -106,6 +106,12 @@ variants:
     source: doc
     page: 42
     quote: maximum memory 64 gb
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''cpu socket'' (p.23) and no sign of a second
+      CPU in the document'
   - field: form_factor
     value: TOWER
     status: source_supported
@@ -121,7 +127,7 @@ variants:
     page: 43
     quote: system chipset intel c236 chipset
   - field: topologies.all-slots
-    value: sha256:d6c882154c503a9a
+    value: sha256:65a9188a759f9d0a
     status: unverified
     method: parser
   memory:
@@ -133,6 +139,6 @@ variants:
   form_factor: TOWER
   chassis_type: tower
   chipset: Intel C236
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

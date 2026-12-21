@@ -258,13 +258,6 @@ variants:
     source: doc
     page: 3
     quote: 2933 mhz
-  - field: memory.max_capacity_gib
-    value: 5120
-    status: source_supported
-    method: parser
-    source: doc
-    page: 3
-    quote: up to 5tb
   - field: memory.channels_per_cpu
     value: 6
     status: source_supported
@@ -272,6 +265,13 @@ variants:
     source: doc
     page: 35
     quote: number of channels 1, 2, 3, 4, 5, or 6
+  - field: memory.max_capacity_gib
+    value: 4096
+    status: source_supported
+    method: parser
+    source: doc
+    page: 33
+    quote: up to 4tb
   - field: memory.dimm_slots
     value: 16
     status: source_supported
@@ -324,8 +324,8 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: ten sata3 ports
+    page: 14
+    quote: • eight (8) sata 3.0 ports (i-sata0~3, i-sata4~7) • two (2) sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -353,8 +353,8 @@ variants:
   memory:
     type: DDR4
     max_mts: 2933
-    max_capacity_gib: 5120
     channels_per_cpu: 6
+    max_capacity_gib: 4096
     dimm_slots: 16
     supported_module_types: *id001
     ecc: true
@@ -374,7 +374,7 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: nonstandard memory speed 2993 on p.18 (probable
-  document typo). From the CPU vendor''s family specification: ECC from the module
-  type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: nonstandard memory speed 2993
+  on p.18 (probable document typo). From the CPU vendor''s family specification: ECC
+  from the module type (RDIMM); socket (LGA3647) from the CPU family'

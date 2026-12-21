@@ -208,7 +208,7 @@ variants:
   dimensions_mm: 360 x 175 x 435 mm (H x W x D)
   chipset: Intel C216
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. From the CPU vendor''s family specification:
   socket (LGA1155) from the CPU family. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:

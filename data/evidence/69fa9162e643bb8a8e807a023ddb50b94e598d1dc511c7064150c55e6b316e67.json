@@ -1,7 +1,7 @@
 {
  "sha256": "69fa9162e643bb8a8e807a023ddb50b94e598d1dc511c7064150c55e6b316e67",
  "url": "https://www.supermicro.com/manuals/motherboard/X12/MNL-2225.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "10:0b90eff7480cb92f2d3dc685",
@@ -10,17 +10,16 @@
   "10:a9992c08f574e259330f29c2",
   "10:cf41c246467671ace3e5a6b2",
   "12:38c390c8c2fdf0becd27ea82",
+  "14:42244778a70f91bf1f3ed5cc",
   "14:b3b749d2fb8746edca0c4f8e",
   "14:ba3e201eb123a827b40836b8",
   "14:c38c10ffbafa2c5751b08055",
-  "14:f9f4c3bb838a480aca9c0e1e",
   "3:307abdceb2e876690353173f",
   "3:462299d6106f4dc3a15e5a57",
   "3:718072954eda095e6b8a6609",
   "3:7ffa52f877c26fdba709ed89",
   "3:acb2e4e0e1176c4b36dd6532",
   "51:25d50794002820c2d3de0216",
-  "53:3a5240d9dfc91f494495aa53",
   "62:2e3f62bd86b3181607173da4"
  ]
 }

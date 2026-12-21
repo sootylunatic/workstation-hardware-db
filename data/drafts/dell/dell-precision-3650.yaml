@@ -494,7 +494,7 @@ variants:
     standard: DisplayPort 1.4
     location: rear
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. Notes: Dell slot list per
   processor generation; recorded: for 11th generation processors. From the CPU vendor''s
   family specification: ECC (yes) from the chipset (Intel W580); socket (LGA1200)

@@ -1,7 +1,7 @@
 {
  "sha256": "27a2345ea01b41f0b53fedd65a837ebd67ea6eb3573e7ce071f6fa3b6693c89e",
  "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-h610m-e-d4-csm/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:14a5ee69acbbb103566bd179",
@@ -16,6 +16,7 @@
   "1:9ebe838bf93271eadb97425d",
   "1:aed3bf79a6db694ca436d74b",
   "1:b5366efb7cce10abcec08188",
+  "1:da400ec802dfe5ce5b4f8637",
   "1:f13ab4b2bda5f03d41f51330",
   "1:f99a9ae669624055177c1e1d"
  ]

@@ -145,6 +145,13 @@ variants:
     source: doc
     page: 1
     quote: 4x ddr5 u-dimm slot
+  - field: storage.M.2.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 4x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 2000
     status: source_supported
@@ -170,6 +177,13 @@ variants:
     source: doc2
     page: 1
     quote: ddr5
+  - field: storage.M.2.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 1
+    quote: 4x m.2 2280 connector for storage
   - field: power.max_psu_w
     value: 2000
     status: source_supported
@@ -187,11 +201,17 @@ variants:
   memory:
     type: DDR5
     dimm_slots: 4
+  storage:
+  - label: M.2
+    kind: m2
+    count: 4
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 2000
   form_factor: DESKTOP
   chassis_type: desktop
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-slots, dell-spec-table. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels MERGED from 2 documents;
   also: product_page https://rog.asus.com/desktops/full-tower/rog-g1000-2026-gm1000/spec/.'

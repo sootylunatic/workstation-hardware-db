@@ -15,11 +15,6 @@ sources:
   source_type: manual
   sha256: 665b4ea62345b22cd8455b4b3f6a838dbf0a4e0ba6c124063b3a96824a32c784
   fetched_at: '2026-12-06T01:07:12+00:00'
-- id: doc3
-  url: https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1420sc_user%27s%20guide2_en-us.pdf
-  source_type: manual
-  sha256: d6cc96dc99e78fb9cecbd47776b667903430cf7a0452c4dd619bdae323274e2c
-  fetched_at: '2026-12-06T01:07:06+00:00'
 variants:
 - id: dell-poweredge-1420sc
   cpu_socket_count: 2
@@ -38,8 +33,8 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 17
-    quote: one or two logical cpus
+    page: 2
+    quote: up to two intel® xeontm processors
   - field: dimensions_mm
     value: 491 x 222 x 488 mm (H x W x D)
     status: source_supported
@@ -62,17 +57,9 @@ variants:
     source: doc2
     page: 48
     quote: registered ecc
-  - field: cpu_socket_count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc3
-    page: 13
-    quote: one or two logical processors
   memory:
     ecc: true
   dimensions_mm: 491 x 222 x 488 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1420sc_user%27s%20guide_en-us.pdf;
-  manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1420sc_user%27s%20guide2_en-us.pdf.'
+  Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-1420sc_user%27s%20guide_en-us.pdf.'

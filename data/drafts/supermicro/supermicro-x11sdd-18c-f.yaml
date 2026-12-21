@@ -81,12 +81,12 @@ variants:
     page: 1
     quote: 32 Gen3 lanes
   - field: memory.max_capacity_gib
-    value: 256
+    value: 512
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: up to 256gb
+    quote: up to 256gb registered ecc rdimm and up to 512gb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -159,7 +159,7 @@ variants:
   - family: Xeon D-2100
     pcie_gen: 3
   memory:
-    max_capacity_gib: 256
+    max_capacity_gib: 512
     ecc: true
     type: DDR4
     max_mts: 2666
@@ -185,6 +185,6 @@ variants:
     - sas
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document order); the
-  source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

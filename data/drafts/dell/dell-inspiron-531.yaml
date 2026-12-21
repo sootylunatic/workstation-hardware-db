@@ -25,11 +25,10 @@ variants:
     quote: maximum memory 4 gb
   - field: cpu_socket_count
     value: 1
-    status: source_supported
+    status: unverified
     method: parser
-    source: doc
-    page: 192
-    quote: single processor
+    note: 'inferred: singular socket ''processor socket'' (p.103) and no sign of a
+      second CPU in the document'
   - field: dimensions_mm
     value: 362 x 170 x 435 mm (H x W x D)
     status: source_supported
@@ -41,6 +40,6 @@ variants:
   memory:
     max_capacity_gib: 4
   dimensions_mm: 362 x 170 x 435 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

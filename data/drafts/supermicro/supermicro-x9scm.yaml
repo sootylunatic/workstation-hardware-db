@@ -25,11 +25,21 @@ variants:
   - label: SLOT4
     generation: 2
     electrical_lanes_max: 4
-    physical_width: null
+    physical_width: 8
     upstream_type: unknown
   - label: SLOT5
     generation: 2
     electrical_lanes_max: 4
+    physical_width: 8
+    upstream_type: unknown
+  - label: SLOT6
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: null
+    upstream_type: unknown
+  - label: SLOT7
+    generation: 3
+    electrical_lanes_max: 8
     physical_width: null
     upstream_type: unknown
   topologies:
@@ -37,6 +47,8 @@ variants:
     slots:
     - slot: SLOT4
     - slot: SLOT5
+    - slot: SLOT6
+    - slot: SLOT7
     requirements:
       other:
       - 'manual covers 4 models (X9SCL, X9SCL-F, X9SCM, X9SCM-F): slot set not verified
@@ -48,28 +60,70 @@ variants:
     method: parser
     source: doc
     page: 13
-    quote: slot4 pci-e 2.0 x4
+    quote: slot4 pci-e 2.0 x4 on x8
   - field: slots.SLOT4.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: slot4 pci-e 2.0 x4
+    quote: slot4 pci-e 2.0 x4 on x8
+  - field: slots.SLOT4.physical_width
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: slot4 pci-e 2.0 x4 on x8
   - field: slots.SLOT5.generation
     value: 2
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: slot5 pci-e 2.0 x4
+    quote: slot5 pci-e 2.0 x4 on x8
   - field: slots.SLOT5.electrical_lanes_max
     value: 4
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: slot5 pci-e 2.0 x4
+    quote: slot5 pci-e 2.0 x4 on x8
+  - field: slots.SLOT5.physical_width
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: slot5 pci-e 2.0 x4 on x8
+  - field: slots.SLOT6.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: slot6 pci-e 3.0/2.0 x8
+  - field: slots.SLOT6.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: slot6 pci-e 3.0/2.0 x8
+  - field: slots.SLOT7.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: slot7 pci-e 3.0/2.0 x8
+  - field: slots.SLOT7.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 13
+    quote: slot7 pci-e 3.0/2.0 x8
   - field: cpu_support.Core Gen2
     value: true
     status: source_supported
@@ -207,7 +261,7 @@ variants:
     page: 3
     quote: lga 1155 socket
   - field: topologies.all-slots
-    value: sha256:a51c047fff123844
+    value: sha256:97d8003253a0e2ad
     status: unverified
     method: parser
   cpu_support:
@@ -231,5 +285,5 @@ variants:
   dimensions_mm: 243.84 x 243.84 mm (board L x W)
   chipset: Intel C204
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro'

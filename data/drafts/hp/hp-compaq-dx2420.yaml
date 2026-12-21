@@ -31,19 +31,29 @@ variants:
     page: 43
     quote: two dimm sockets
   - field: storage.SATA.count
-    value: 23
+    value: 4
     status: source_supported
+    method: llm
+    source: doc
+    page: 22
+    quote: dark blue sata 0 1 primary channel, device 1 light blue sata 2 4 secondary
+      channel, device 0 white sata 1 2 secondary channel, device 1 orange sata 3
+  - field: storage.SATA.count
+    value: 23
+    status: rejected
     method: parser
     source: doc
     page: 96
     quote: 23 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   memory:
     max_capacity_gib: 4
     dimm_slots: 2
   storage:
   - label: SATA
     kind: sata
-    count: 23
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

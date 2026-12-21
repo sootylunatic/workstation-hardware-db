@@ -1,7 +1,7 @@
 {
  "sha256": "5ef94af23f7f6125f9abc527457a439c8184083112cfbabf1056fb8636f4dc14",
  "url": "https://www.dell.com/support/product-details/en-us/product/poweredge-r6515/resources/manuals?document=poweredge-r6515-installation-and-service-manual",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "10:1bf48d17d96d37f2dd000e0f",
@@ -10,8 +10,8 @@
   "47:a67f3d439a03be9249bf6f9d",
   "48:2e419194bab924b7535782e1",
   "49:a043a13a6db62b637e25561f",
-  "49:a55f0fd640ba7c4541e7be78",
   "8:2a9c52d2f5d9423d8214e438",
+  "8:b07fcbb7a3d3669184c2fb58",
   "8:e288ff0c3782ecf708f8aec5"
  ]
 }

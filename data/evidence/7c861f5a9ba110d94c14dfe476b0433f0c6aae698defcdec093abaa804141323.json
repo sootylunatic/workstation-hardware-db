@@ -1,7 +1,7 @@
 {
  "sha256": "7c861f5a9ba110d94c14dfe476b0433f0c6aae698defcdec093abaa804141323",
  "url": "https://www.asus.com/displays-desktops/tower-pcs/expertcenter/asus-expertcenter-d7-sff-d701ser/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "1:02fe7493fbc3f9642ec4253d",
@@ -19,7 +19,6 @@
   "1:81bda829d6eddefc9f260f43",
   "1:92b13d09371927a13e6d355b",
   "1:a016c87447905560dac99fe7",
-  "1:a1447b9a117038813c0a0247",
   "1:a25773f4284988f1fac0281d",
   "1:a55274c2750fe9529ba61d55",
   "1:b14e9f48d48fe649be750650",
@@ -28,6 +27,7 @@
   "1:d6d61551abc6a35822afe42a",
   "1:ee92942b48fd73aa27598f3d",
   "1:ef8f16f264afb873c0237616",
+  "1:f2b1109b8b50aba11a58b1db",
   "1:f697bd98ba3434295d92f617"
  ]
 }

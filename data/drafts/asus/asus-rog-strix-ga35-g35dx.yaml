@@ -30,6 +30,13 @@ variants:
     source: doc
     page: 1
     quote: ddr4-3200
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x m.2 connector for ssd
   - field: power.max_psu_w
     value: 900
     status: source_supported
@@ -77,6 +84,12 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
+  storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 900
   chipset: AMD X570
@@ -89,6 +102,6 @@ variants:
     name: Ryzen 9 3950X
   - label: Ryzen 9 5900X Desktop
     name: Ryzen 9 5900X Desktop
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, dell-spec-table'

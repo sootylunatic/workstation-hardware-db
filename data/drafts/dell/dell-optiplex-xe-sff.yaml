@@ -145,5 +145,6 @@ variants:
   form_factor: SFF
   chassis_type: sff
   dimensions_mm: 85.2 x 289.6 x 323.6 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
-  Patterns: dell-board-legend, dell-cases MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-xe_service%20manual2_en-us.pdf.'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
+  Patterns: dell-board-legend, dell-cases, dell-spec-table MERGED from 2 documents;
+  also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-xe_service%20manual2_en-us.pdf.'

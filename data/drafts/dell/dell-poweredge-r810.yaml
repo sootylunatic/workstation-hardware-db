@@ -38,7 +38,7 @@ sources:
   sha256: fc91f41a1ced4976e882a43d175ac3f943e578d67fc4fffe57685518da3b25fe
 variants:
 - id: dell-poweredge-r810
-  cpu_socket_count: null
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: null
@@ -161,6 +161,13 @@ variants:
     source: doc
     page: 100
     quote: your system supports ecc ddr3 registered dimms (rdimms). single-,
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 133
+    quote: four-processor configurations
   - field: power.max_psu_w
     value: 1100
     status: source_supported
@@ -178,9 +185,16 @@ variants:
     note: 'derived from the model name (Dell PowerEdge R810): the vendor''s naming
       convention gives the form factor; the documents state none'
   - field: topologies.all-slots
-    value: sha256:5dde903ff50ea4db
+    value: sha256:00fed63767a0085d
     status: unverified
     method: parser
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 11
+    quote: up to four intel® xeon® 7500 series processors
   - field: cpu_support.Xeon 6500
     value: true
     status: source_supported
@@ -257,8 +271,15 @@ variants:
     status: source_supported
     method: parser
     source: doc3
-    page: 6
+    page: 16
     quote: 1333 mt/s
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc3
+    page: 6
+    quote: ddr3l
   - field: memory.supported_module_types
     value:
     - RDIMM
@@ -308,7 +329,7 @@ variants:
   - family: Xeon E7-8800
     pcie_gen: null
   socket: LGA1567
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-manual-legend. From the CPU vendor''s family specification: form
   factor (RACK) from the model name MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r810_setup%20guide_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r810_user%27s%20guide4_en-us.pdf.

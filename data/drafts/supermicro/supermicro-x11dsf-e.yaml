@@ -175,8 +175,8 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: largest module: ''dimm size • up to 128gb''
-  (p.14) contradicts 6144 GiB in 24 DIMM slots; nonstandard memory speed 2993 on p.18
-  (probable document typo). From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  up to 128gb'' (p.14) contradicts 6144 GiB in 24 DIMM slots; nonstandard memory speed
+  2993 on p.18 (probable document typo). From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

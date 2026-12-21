@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T16:09:27+00:00'
 variants:
 - id: x10qrh
-  cpu_socket_count: null
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -120,6 +120,13 @@ variants:
     source: doc
     page: 59
     quote: ten sata 3.0 ports
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 3
+    quote: motherboard supports quad intel® e5-4600v3/v4 series (socket r3) processors
   - field: socket
     value: LGA2011
     status: source_supported
@@ -128,7 +135,7 @@ variants:
     page: 15
     quote: socket r3 lga 2011
   - field: topologies.all-slots
-    value: sha256:f07fce39afdd86f4
+    value: sha256:c0bfc0fdd7157b28
     status: unverified
     method: parser
   memory:
@@ -147,5 +154,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

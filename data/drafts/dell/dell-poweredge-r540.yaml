@@ -172,7 +172,7 @@ variants:
   dimensions_mm: 86.8 x 434.0 x 647.07 mm (H x W x D)
   chipset: Intel C620
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: memory channels: CPU family has 6, but
   16 DIMM slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).

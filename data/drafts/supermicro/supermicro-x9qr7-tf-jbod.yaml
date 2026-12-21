@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T16:10:33+00:00'
 variants:
 - id: x9qr7-tf-jbod
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -267,12 +267,12 @@ variants:
     page: 36
     quote: registered (rdimm)/load reduced (lrdimm) ecc and unbuffered (udimm)
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 11
-    quote: cpu2 slot7 pci-e 3.0 x16
+    page: 3
+    quote: motherboard supports quad intel e5-4600(v2) (socket r) series processors
   - field: socket
     value: LGA2011
     status: source_supported
@@ -281,7 +281,7 @@ variants:
     page: 29
     quote: lga2011 socket
   - field: topologies.all-slots
-    value: sha256:0f8911dffac70bf0
+    value: sha256:da33546559a612c3
     status: unverified
     method: parser
   memory:
@@ -292,6 +292,8 @@ variants:
     dimm_slots: 24
     supported_module_types: *id001
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT2'',
-  ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'', ''SLOT7'', ''SLOT8'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'', ''SLOT7'', ''SLOT8''].
+  Notes: socket count 2 (''cpu2 slot7 pci-e 3.0 x16'', p.11) replaced: the document
+  states 4'

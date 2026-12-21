@@ -105,12 +105,21 @@ variants:
     page: 5
     quote: 8 channels per processor
   - field: memory.max_capacity_gib
-    value: 1024
+    value: 1536
     status: source_supported
+    method: llm
+    source: doc
+    page: 7
+    quote: maximum capacity (rdimm) 1.5 tb
+  - field: memory.max_capacity_gib
+    value: 1024
+    status: rejected
     method: parser
     source: doc
     page: 5
     quote: up to 1 tb
+    note: The earlier quote is not the maximum of the server (one module, one processor
+      or a smaller configuration).
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -177,7 +186,7 @@ variants:
     dimm_slots: 16
     max_mts: 5600
     channels_per_cpu: 8
-    max_capacity_gib: 1024
+    max_capacity_gib: 1536
     supported_module_types: *id001
     ecc: true
   storage:

@@ -17,7 +17,7 @@ sources:
   fetched_at: '2026-12-06T02:18:37+00:00'
 variants:
 - id: dell-poweredge-850
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -30,6 +30,20 @@ variants:
     page: 7
     quote: unbuffered ecc memory modules in four memory module sockets on the system
       board.
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''pga - pin grid array. a type of processor socket
+      that allows you to remove the processor chip.'' (p.19) and no sign of a second
+      CPU in the document'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''press down on the processor socket release
+      lever, then pull the release lever upward to the fully open position. see figure
+      6-10.'' (p.54) and no sign of a second CPU in the document'
   - field: memory.supported_module_types
     value:
     - UDIMM
@@ -41,6 +55,6 @@ variants:
       512-mb, 1-gb, and 2-gb unbuffered memory modules. if you receive an error
   memory:
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-850_user%27s%20guide_en-us.pdf.'

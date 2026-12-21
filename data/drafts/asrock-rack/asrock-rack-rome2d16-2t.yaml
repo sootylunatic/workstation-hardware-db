@@ -24,7 +24,7 @@ sources:
   sha256: 75e03483e5d4f2f67e5c985c04a7a896d68b645122e057dfd11a6987c10064ca
 variants:
 - id: rome2d16-2t
-  cpu_socket_count: 1
+  cpu_socket_count: 2
   slots:
   - label: SLOT1
     generation: 4
@@ -231,7 +231,7 @@ variants:
     page: 2
     quote: epyc 7002 series has 8 memory channels
     note: 'inferred, derived from the CPU family (EPYC 7002, EPYC 7003): 8 channels
-      per CPU (CPU vendor), 16 DIMM slots per CPU = 2 per channel; the board''s channel
+      per CPU (CPU vendor), 8 DIMM slots per CPU = 1 per channel; the board''s channel
       wiring is not stated'
   - field: memory.supported_module_types
     value: &id001
@@ -276,11 +276,12 @@ variants:
     page: 36
     quote: four sata3 connectors
   - field: cpu_socket_count
-    value: 1
-    status: unverified
+    value: 2
+    status: source_supported
     method: parser
-    note: 'inferred: singular socket ''socket sp3'' (p.8) and no sign of a second
-      CPU in the document'
+    source: doc
+    page: 8
+    quote: socket 2 amd socket
   - field: form_factor
     value: SSI-EEB
     status: source_supported
@@ -305,7 +306,7 @@ variants:
     page: 8
     quote: socket sp3
   - field: topologies.all-slots
-    value: sha256:4bbe461b0a5cd536
+    value: sha256:28886147898f0a7c
     status: unverified
     method: parser
   cpu_support:
@@ -338,6 +339,6 @@ variants:
   form_factor: SSI-EEB
   dimensions_mm: 305 x 330 mm (board L x W)
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: lenovo-slot-list. From the CPU vendor''s family specification: memory
-  channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asrock-rack2).
+  Not reviewed. Patterns: lenovo-slot-list. From the CPU vendor''s family specification:
+  memory channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

@@ -17,7 +17,7 @@ sources:
   fetched_at: '2026-12-06T09:11:39+00:00'
 variants:
 - id: dell-xps-dxg
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -74,6 +74,12 @@ variants:
     value: sha256:cd9613f3d47e8cec
     status: unverified
     method: parser
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''processor socket'' (p.61) and no sign of a
+      second CPU in the document'
   - field: dimensions_mm
     value: 491 x 222 x 488 mm (H x W x D)
     status: source_supported
@@ -83,7 +89,7 @@ variants:
     quote: height 49.1 cm (19.3 inches) width 22.2 cm (8.7 inches) depth 48.8 cm (19.2
       inches)
   dimensions_mm: 491 x 222 x 488 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_xps_desktop/xps-dxg_service%20manual_en-us.pdf.'

@@ -195,7 +195,7 @@ variants:
   dimensions_mm: 42.4 x 434 x 393.7 mm (H x W x D)
   power:
     max_psu_w: 250
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (RACK) from
   the model name; socket (LGA1155) from the CPU family MERGED from 4 documents; also:

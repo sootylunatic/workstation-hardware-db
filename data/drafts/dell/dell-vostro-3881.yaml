@@ -417,7 +417,7 @@ variants:
     kind: vga
     count: 1
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: memory channels per CPU (2) from the CPU family; socket (LGA1200)
   from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source

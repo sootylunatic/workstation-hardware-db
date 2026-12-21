@@ -1,10 +1,9 @@
 {
  "sha256": "e9a99e547f9021332a64d1675b56aad7f4ed40aa186713ff824d80e804998ea9",
  "url": "https://downloads.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-t3600_owner's%20manual_en-us.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
-  "23:a55f0fd640ba7c4541e7be78",
   "37:72c3a3cd5f17ab56770655c6",
   "37:7a7ee9a17efab1a26a7471ba",
   "37:7dcdd9585015fcd7163de9c3",
@@ -13,6 +12,7 @@
   "55:5d866e8793dc55b8e2cb3e3f",
   "55:6b7a7f92e8c94bfe92ef2187",
   "55:94bafeb657c299093083827f",
-  "58:6c12541d5f4c9de994ba6963"
+  "58:6c12541d5f4c9de994ba6963",
+  "58:839e6b3fbeb449a78e60c67d"
  ]
 }

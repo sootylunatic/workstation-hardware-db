@@ -23,20 +23,12 @@ variants:
     source: doc
     page: 33
     quote: ecc ddr2
-  - field: storage.SATA.count
-    value: 6
-    status: source_supported
-    method: parser
-    source: doc
-    page: 148
-    quote: 6 sata connectors
   - field: cpu_socket_count
     value: 1
-    status: source_supported
+    status: unverified
     method: parser
-    source: doc
-    page: 276
-    quote: single processor
+    note: 'inferred: singular socket ''processor socket'' (p.246) and no sign of a
+      second CPU in the document'
   - field: dimensions_mm
     value: 448 x 171 x 467 mm (H x W x D)
     status: source_supported
@@ -47,14 +39,7 @@ variants:
       inches)
   memory:
     ecc: true
-  storage:
-  - label: SATA
-    kind: sata
-    count: 6
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 448 x 171 x 467 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

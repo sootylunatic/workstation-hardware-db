@@ -17,7 +17,7 @@ sources:
   fetched_at: '2026-12-06T02:07:04+00:00'
 variants:
 - id: dell-poweredge-6300
-  cpu_socket_count: null
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -35,6 +35,13 @@ variants:
     source: doc
     page: 4
     quote: 16 dimm sockets
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc2
+    page: 75
+    quote: one to four intel® pentium® ii xeontm processors
   - field: memory.dimm_slots
     value: 16
     status: source_supported
@@ -45,6 +52,6 @@ variants:
   memory:
     max_capacity_gib: 4
     dimm_slots: 16
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-6300_User%27s%20Guide_en-us.pdf.'

@@ -1,22 +1,28 @@
 {
  "sha256": "38f2a12b12d7769de4ad9fa163b16fcfa440fb7cb30179746196de59a15ccad7",
  "url": "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE%20MU92-TU1%20(Rev.%201.x/2.x)_datasheet.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
+  "1:0485a20fd0d4a86fc8fd33a4",
   "1:099da7994d0fa3efdbe5869f",
   "1:1c2cc04b8cc71bc6b742c8f7",
   "1:2360d28aaf9e451cb6f91c69",
   "1:360ccaa19577203c9df6261e",
+  "1:37a71bf9fc460b6f2856ea68",
   "1:45177fa16ca63d7962626ee8",
   "1:554f94009fff70ceab23a44d",
   "1:6cdb66e0dc95700d962213f4",
   "1:6ec9411fe06eb869bc4b893c",
   "1:718072954eda095e6b8a6609",
   "1:79577b6a3a48b2d2a08964ab",
-  "1:8f5c3088f441ab9cee989f2e",
+  "1:81f59b30aa15712f417ae183",
+  "1:8b449a2f7595ff3514d2de9c",
   "1:a0687c6e82962a52a8888663",
   "1:b8eeca462e732a1215e4ae7b",
-  "1:e173db5de71926b01adf4e6e"
+  "1:c86e6452327dc42e20b7215e",
+  "1:e173db5de71926b01adf4e6e",
+  "1:f25ad52a6de8ad551d89a998",
+  "1:f5e3ba933dbe67946f3fcbaf"
  ]
 }

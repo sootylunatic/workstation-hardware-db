@@ -16,6 +16,28 @@ variants:
   slots: []
   topologies: []
   claims:
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 12 to 24 vdc, 3-pin terminal block (1-pin for remote power button)
+  - field: power.psu_type
+    value: DC input 12-24 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 12 to 24 vdc, 3-pin terminal block (1-pin for remote power button)
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 12 to 24 vdc, 3-pin terminal block (1-pin for remote power button)
+    note: 'officially none: the document''s own list'
   - field: ports.port 10/100/1000 mbps rj45
     value: true
     status: source_supported
@@ -65,6 +87,11 @@ variants:
     source: doc
     page: 1
     quote: 1 x hdmi 2.0b, 3840 x 2160 @60hz
+  power:
+    builtin: false
+    psu_type: DC input 12-24 V
+  field_states:
+    power.max_psu_w: none
   ports:
   - label: port 10/100/1000 mbps rj45
     name: 10/100/1000 mbps, rj45
@@ -75,6 +102,6 @@ variants:
     kind: hdmi
     count: 1
     standard: HDMI 2.0b
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-ports'

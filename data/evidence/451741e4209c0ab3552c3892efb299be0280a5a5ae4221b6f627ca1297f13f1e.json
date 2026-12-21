@@ -1,17 +1,17 @@
 {
  "sha256": "451741e4209c0ab3552c3892efb299be0280a5a5ae4221b6f627ca1297f13f1e",
  "url": "https://www.supermicro.com/manuals/motherboard/B11/MNL-2182.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "12:22ff5da8fc37f508dd3b1180",
   "12:c386bc7863ad078460a6a7d9",
   "23:9b50bfd5eae623f0217a2be1",
   "30:10cccb6478856d21f2d89c07",
-  "3:0c5c394a4b9e0e01d95d8ea3",
   "3:718072954eda095e6b8a6609",
   "3:b18ec71a8bb638af48504368",
   "3:f177318677f1198605db1fa9",
+  "3:fcb63d9fbb1e3ad9ef79d196",
   "45:9233bbc7384ea486f9a6400f"
  ]
 }

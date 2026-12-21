@@ -481,7 +481,7 @@ variants:
     speed_gbps: 1.0
     ports: 2
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-riser-configs, dell-spec-table, tables-memory, tables-network, tables-ports.
   Notes: Dell riser configuration 1 of 2 recorded (most x16 slots); the other configurations
   are alternatives. From the CPU vendor''s family specification: form factor (RACK)

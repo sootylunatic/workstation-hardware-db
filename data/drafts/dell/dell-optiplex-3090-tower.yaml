@@ -131,6 +131,13 @@ variants:
     source: doc
     page: 14
     quote: maximum memory configuration 64 gb
+  - field: storage.M.2.count
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 16
+    quote: one m.2 2230/2280 slot for ssd
   - field: storage.SATA.count
     value: 3
     status: source_supported
@@ -406,6 +413,11 @@ variants:
     max_mts: 3200
     max_capacity_gib: 64
   storage:
+  - label: M.2
+    kind: m2
+    count: 1
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA
     kind: sata
     count: 3
@@ -457,7 +469,7 @@ variants:
     standard: DisplayPort 1.4
     location: rear
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: socket (LGA1200) from the CPU family. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels'

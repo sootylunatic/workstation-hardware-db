@@ -779,7 +779,7 @@ variants:
     count: 6
     location: rear
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-manual. Not recorded: expansion slots: ''1 x pci slot''
   (conventional PCI / mini slot, not a PCIe card slot). From the CPU vendor''s family
   specification: ECC (no) from the chipset (Intel B760). Slot labels PCIE1..n are

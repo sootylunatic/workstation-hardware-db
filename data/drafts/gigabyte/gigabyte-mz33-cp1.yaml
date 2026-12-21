@@ -18,7 +18,17 @@ variants:
 - id: mz33-cp1
   cpu_socket_count: 1
   slots:
+  - label: SLOT1
+    generation: 4
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
   - label: SLOT2
+    generation: 5
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT4
     generation: 5
     electrical_lanes_max: 16
     physical_width: 16
@@ -31,63 +41,95 @@ variants:
   topologies:
   - name: all-slots
     slots:
+    - slot: SLOT1
     - slot: SLOT2
+    - slot: SLOT4
     - slot: SLOT6
   claims:
+  - field: slots.SLOT1.generation
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_1: pcie x16 (gen4 x16)'
+  - field: slots.SLOT1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_1: pcie x16 (gen4 x16)'
+  - field: slots.SLOT1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_1: pcie x16 (gen4 x16)'
   - field: slots.SLOT2.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_2: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_2: pcie x16 (gen5 x16)'
   - field: slots.SLOT2.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_2: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_2: pcie x16 (gen5 x16)'
   - field: slots.SLOT2.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_2: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_2: pcie x16 (gen5 x16)'
+  - field: slots.SLOT4.generation
+    value: 5
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: pcie x16 (gen5 x16)'
+  - field: slots.SLOT4.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: pcie x16 (gen5 x16)'
+  - field: slots.SLOT4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 'slot_4: pcie x16 (gen5 x16)'
   - field: slots.SLOT6.generation
     value: 5
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_6: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_6: pcie x16 (gen5 x16)'
   - field: slots.SLOT6.electrical_lanes_max
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_6: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_6: pcie x16 (gen5 x16)'
   - field: slots.SLOT6.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 'slot_6: pcie x16 (gen5 x16)
-
-      slot'
+    quote: 'slot_6: pcie x16 (gen5 x16)'
   - field: memory.type
     value: DDR5
     status: source_supported
@@ -180,7 +222,7 @@ variants:
     page: 1
     quote: socket sp5
   - field: topologies.all-slots
-    value: sha256:e57d871aec35b8b7
+    value: sha256:0e6b34fc82890d85
     status: unverified
     method: parser
   memory:
@@ -201,6 +243,6 @@ variants:
     notes: auto-draft; label is generic
   form_factor: E-ATX
   socket: SP5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

@@ -226,12 +226,12 @@ variants:
     page: 52
     quote: ddr4
   - field: memory.max_mts
-    value: 3200
+    value: 2666
     status: source_supported
     method: parser
     source: doc
     page: 52
-    quote: 3200 mt/s
+    quote: 2666 mt/s
   - field: memory.supported_module_types
     value: &id001
     - UDIMM
@@ -246,7 +246,7 @@ variants:
     method: parser
     source: doc
     page: 53
-    quote: single-processor
+    quote: single processor
   - field: form_factor
     value: TOWER
     status: source_supported
@@ -476,7 +476,7 @@ variants:
     dimm_slots: 4
     channels_per_cpu: 2
     type: DDR4
-    max_mts: 3200
+    max_mts: 2666
     supported_module_types: *id001
     max_module_gib: 16
   form_factor: TOWER
@@ -512,7 +512,7 @@ variants:
     count: 1
     location: rear
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: tables-ports, tables-slots. From the CPU vendor''s family specification:
   form factor (TOWER) from the model name; socket (LGA1151) from the CPU family MERGED
   from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-t140_Reference-Guide2_en-us.pdf.'

@@ -25,7 +25,7 @@ sources:
   fetched_at: '2026-12-06T05:10:18+00:00'
 variants:
 - id: dell-poweredge-r920
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -96,12 +96,12 @@ variants:
     quote: your system supports ddr3 ecc registered dimms (rdimms) and load reduced
       dimms (lrdimms) at ddr3 (1.5v) and
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 38
-    quote: dual-processor
+    page: 21
+    quote: when all four processors are installed
   - field: power.max_psu_w
     value: 1600
     status: source_supported
@@ -162,7 +162,7 @@ variants:
   form_factor: RACK
   chassis_type: rack
   socket: LGA2011-1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (RACK) from
   the model name; socket (LGA2011-1) from the CPU family MERGED from 2 documents;

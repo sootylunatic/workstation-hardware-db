@@ -20,96 +20,10 @@ sources:
   sha256: 4dbc21276161be5071db40520fb8d225504ecf7286a9fc4280908bbbfb3ae81a
 variants:
 - id: p9d-ws
-  cpu_socket_count: 2
-  slots:
-  - label: SLOT3
-    generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: unknown
-  - label: SLOT5
-    generation: 3
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: unknown
-  - label: SLOT7
-    generation: 2
-    electrical_lanes_max: 16
-    physical_width: 16
-    upstream_type: unknown
-  topologies:
-  - name: all-slots
-    slots:
-    - slot: SLOT3
-    - slot: SLOT5
-    - slot: SLOT7
+  cpu_socket_count: 1
+  slots: []
+  topologies: []
   claims:
-  - field: slots.SLOT3.generation
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: 'slot
-
-      3
-
-      pcie 3.0 x16'
-  - field: slots.SLOT3.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: 'slot
-
-      3
-
-      pcie 3.0 x16'
-  - field: slots.SLOT5.generation
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: 'slot
-
-      5
-
-      pcie 3.0 x16'
-  - field: slots.SLOT5.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: 'slot
-
-      5
-
-      pcie 3.0 x16'
-  - field: slots.SLOT7.generation
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: 'slot
-
-      7
-
-      pcie 2.0 x16'
-  - field: slots.SLOT7.electrical_lanes_max
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 29
-    quote: 'slot
-
-      7
-
-      pcie 2.0 x16'
   - field: cpu_support.Core Gen4
     value: true
     status: source_supported
@@ -166,6 +80,13 @@ variants:
     source: doc
     page: 10
     quote: max. 32gb
+  - field: memory.channels_per_cpu
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: 2-channel
   - field: memory.ecc
     value: true
     status: source_supported
@@ -188,12 +109,11 @@ variants:
     page: 14
     quote: 6 sata 6gb/s ports
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 15
-    quote: dual intel
+    note: 'inferred: singular socket ''lga1150 socket'' (p.10) and no sign of a second
+      CPU in the document'
   - field: form_factor
     value: ATX
     status: source_supported
@@ -217,10 +137,6 @@ variants:
     source: doc
     page: 10
     quote: lga1150 socket
-  - field: topologies.all-slots
-    value: sha256:0df20245e19f8108
-    status: unverified
-    method: parser
   cpu_support:
   - family: Core Gen4
     pcie_gen: 3
@@ -232,6 +148,7 @@ variants:
     type: DDR3
     max_mts: 1600
     max_capacity_gib: 32
+    channels_per_cpu: 2
     ecc: true
     dimm_slots: 4
   storage:
@@ -244,5 +161,6 @@ variants:
   form_factor: ATX
   chipset: Intel C226
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
+  Patterns: dell-spec-table'

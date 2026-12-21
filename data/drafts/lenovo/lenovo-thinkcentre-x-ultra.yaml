@@ -716,6 +716,14 @@ variants:
     source: doc
     page: 5
     quote: dash •
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 4
+    quote: three m.2 slots (one for wlan, two for ssd)
+    note: 'officially none: the document''s own list'
   memory:
     channels_per_cpu: 2
     max_mts: 8533
@@ -845,6 +853,8 @@ variants:
   - label: Realtek ALC233VB
     name: Realtek ALC233VB
     kind: audio_codec
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: psref-layout'

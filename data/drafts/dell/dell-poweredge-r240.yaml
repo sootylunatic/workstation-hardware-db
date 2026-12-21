@@ -40,12 +40,12 @@ variants:
     page: 40
     quote: two channels
   - field: memory.max_mts
-    value: 3200
+    value: 2666
     status: source_supported
     method: parser
     source: doc
     page: 41
-    quote: 3200 mt/s
+    quote: 2666 mt/s
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -74,7 +74,7 @@ variants:
     method: parser
     source: doc
     page: 42
-    quote: single-processor
+    quote: single processor
   - field: form_factor
     value: RACK
     status: source_supported
@@ -111,7 +111,7 @@ variants:
   memory:
     dimm_slots: 4
     channels_per_cpu: 2
-    max_mts: 3200
+    max_mts: 2666
     type: DDR4
     supported_module_types: *id001
     max_module_gib: 16
@@ -125,7 +125,7 @@ variants:
     notes: 'auto-draft; drive bays: the largest stated configuration'
   form_factor: RACK
   chassis_type: rack
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (RACK) from
   the model name MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r240_Reference-Guide2_en-us.pdf.'

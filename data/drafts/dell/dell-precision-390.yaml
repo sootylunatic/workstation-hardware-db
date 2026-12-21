@@ -10,14 +10,9 @@ sources:
   source_type: manual
   sha256: 8618e108173c1145ddaef13b0bf5df0e79b75bff255bf5a3d0e52481d81b9e00
   fetched_at: '2026-12-06T06:17:27+00:00'
-- id: doc2
-  url: https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-390_setup%20guide_en-us.pdf
-  source_type: manual
-  sha256: 946614a69cd81dfeb3b63f7e7ef5911fe4e605d128610948c00c194ce13f4e0c
-  fetched_at: '2026-12-06T06:17:10+00:00'
 variants:
 - id: dell-precision-390
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -28,20 +23,12 @@ variants:
     source: doc
     page: 31
     quote: ecc ddr2
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 30
-    quote: 8 sata connectors
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 8
-    quote: one or two logical processors
+    note: 'inferred: singular socket ''4 processor socket'' (p.98) and no sign of
+      a second CPU in the document'
   - field: dimensions_mm
     value: 448 x 171 x 467 mm (H x W x D)
     status: source_supported
@@ -50,23 +37,9 @@ variants:
     page: 33
     quote: height 44.8 cm (17.6 inches) width 17.1 cm (6.8 inches) depth 46.7 cm (18.4
       inches)
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc2
-    page: 29
-    quote: 8 sata connectors
   memory:
     ecc: true
-  storage:
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 448 x 171 x 467 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-390_setup%20guide_en-us.pdf.'
+  Patterns: dell-spec-table'

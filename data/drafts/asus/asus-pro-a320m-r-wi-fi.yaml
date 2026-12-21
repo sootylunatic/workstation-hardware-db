@@ -13,9 +13,51 @@ sources:
 variants:
 - id: pro-a320m-r-wi-fi
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
+    - slot: PCIE2
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slot*
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slot*
+  - field: slots.PCIE2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x1 slot
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x1 slot
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -85,6 +127,10 @@ variants:
     source: doc
     page: 6
     quote: am4 socket
+  - field: topologies.all-slots
+    value: sha256:b45fb65965a2c48c
+    status: unverified
+    method: parser
   memory:
     type: DDR4
     max_mts: 2933
@@ -96,7 +142,7 @@ variants:
   dimensions_mm: 229 x 203 mm (board L x W)
   chipset: AMD A320
   socket: AM4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. Not recorded: nonstandard memory speed 3100 on p.19 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Not recorded: nonstandard memory speed 3100
+  on p.19 (probable document typo). Slot labels PCIE1..n are DERIVED (document order);
+  the source lists slot groups without labels'

@@ -30,11 +30,10 @@ variants:
     quote: maximum memory 4 gb
   - field: cpu_socket_count
     value: 1
-    status: source_supported
+    status: unverified
     method: parser
-    source: doc
-    page: 188
-    quote: single processor
+    note: 'inferred: singular socket ''processor socket'' (p.105) and no sign of a
+      second CPU in the document'
   - field: dimensions_mm
     value: 362 x 100 x 435 mm (H x W x D)
     status: source_supported
@@ -45,11 +44,10 @@ variants:
       inches)
   - field: cpu_socket_count
     value: 1
-    status: source_supported
+    status: unverified
     method: parser
-    source: doc2
-    page: 192
-    quote: single processor
+    note: 'inferred: singular socket ''processor socket'' (p.106) and no sign of a
+      second CPU in the document'
   - field: memory.max_capacity_gib
     value: 4
     status: source_supported
@@ -67,7 +65,7 @@ variants:
   memory:
     max_capacity_gib: 4
   dimensions_mm: 362 x 100 x 435 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_vostro_desktop/vostro-200_owner%27s%20manual_en-us.pdf.
   CONFLICTS (first document kept, all claims on record): dimensions_mm: "362 x 100

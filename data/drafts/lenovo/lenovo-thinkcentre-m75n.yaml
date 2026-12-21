@@ -99,7 +99,8 @@ variants:
     page: 5
     quote: 'USB 3.1 Gen 2): 10 Gbit/s'
     section: Port transfer rate
-  - field: ports.rear USB-C 3_2 Gen 2 support display function and power-in 20V and 45W.speed_gbps
+  - field: ports.rear USB-C 3_2 Gen 2 support display function and power-in 20V and
+      45W.speed_gbps
     value: 10.0
     status: source_supported
     method: llm
@@ -768,6 +769,15 @@ variants:
     source: doc
     page: 5
     quote: dash 1.1 / 1.2
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 4
+    quote: two m.2 slots (for ssd, one supports up to pcie® 3.0 x4, one supports up
+      to pcie® 3.0 x2) •
+    note: 'officially none: the document''s own list'
   memory:
     type: DDR4
     max_mts: 2400
@@ -909,6 +919,8 @@ variants:
   - label: Realtek ALC233
     name: Realtek ALC233
     kind: audio_codec
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: psref-layout. Notes: memory speeds per CPU model (processor table): 2400

@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T16:09:00+00:00'
 variants:
 - id: x10qbl
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -149,12 +149,12 @@ variants:
     page: 19
     quote: ddr3
   - field: memory.max_capacity_gib
-    value: 1024
+    value: 2048
     status: source_supported
     method: parser
     source: doc
     page: 36
-    quote: up to 1 tb
+    quote: up to 1 tb of registered (rdimm) or up to 2 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -179,22 +179,24 @@ variants:
     page: 36
     quote: of registered (rdimm) or up to 2 tb of load reduced (lrdimm) 1600/1333/1066
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 39
-    quote: cpu2 slot2 pci-e 3.0 x8
+    page: 3
+    quote: motherboard supports four intel e7-4800 v4 (socket r1) series processors
   - field: topologies.all-slots
-    value: sha256:76941946c2a351e0
+    value: sha256:da1b2acd45e625de
     status: unverified
     method: parser
   memory:
     max_mts: 1600
     type: DDR3
-    max_capacity_gib: 1024
+    max_capacity_gib: 2048
     ecc: true
     dimm_slots: 32
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT2'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT2'']. Notes: socket count 2 (''cpu2 slot2 pci-e 3.0 x8'', p.39)
+  replaced: the document states 4'

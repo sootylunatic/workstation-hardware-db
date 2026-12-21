@@ -15,7 +15,12 @@
   elmagyarázza a lépést; soha nem erősebb ennél a forrásnál.
 - Az érték nélküli mezőnek lehet `field_states` bejegyzése: `none`, `not_stated` vagy
   `unknown`. Ezeket a karbantartó állítja be az ellenőrző szerkesztőben, egy `null` értékű
-  `human_verified` claimmel együtt, amely rögzíti a döntést.
+  `human_verified` claimmel együtt, amely rögzíti a döntést. Vázlatban `none` csak idézett
+  (`null` értékű) claimmel állhat: kártyahely nélküli, zárt bővítőhely-lista, vagy tápegység
+  helyett egyenáramú bemenet.
+- Ami egy terméknél nem létezhet, az „nem értelmezhető”, nem pedig hiányzó: a forrasztott CPU
+  foglalata, a SoC chipsete, az LPDDR memória DIMM-helye és az igazolt `none` állapotok. Egy üres
+  mező önmagában ezt sosem bizonyítja.
 - Mezőstátusz a V kanonikus értékből: null → `unknown`; human_verified claim V-re →
   `human_verified` (az eltérő claimek megmaradnak, jelölve); bármely ellenőrzött claim ≠ V →
   `conflicting`; source_supported claim V-re → `source_supported`; egyébként `unverified`.

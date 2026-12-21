@@ -198,26 +198,19 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''ddr4 2666/2400/2133
       rdimm/lrdimm/lrdimm 3ds'', p.11); RDIMM modules carry ECC (module-type source)'
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 12
-    quote: 1 m.2 connector
+    quote: m.2 connector 2
   - field: storage.OCuLink.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 12
-    quote: 1 oculink connector
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 12
-    quote: 4 x sata 6gb/s ports
+    quote: oculink connector 2
   - field: storage.SATA3.count
     value: 12
     status: source_supported
@@ -270,19 +263,13 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: OCuLink
     kind: oculink
-    count: 1
+    count: 2
     protocols: []
-    notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
@@ -294,6 +281,6 @@ variants:
     max_psu_w: 500
   form_factor: CEB
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

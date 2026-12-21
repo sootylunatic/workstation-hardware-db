@@ -137,7 +137,7 @@ variants:
     method: parser
     source: doc
     page: 14
-    quote: up to 512gb
+    quote: up to 512gb ecc 3ds lrdimm, 256gb ecc lrdimm, and 128gb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -175,13 +175,6 @@ variants:
     source: doc
     page: 53
     quote: two sas 3.0 connectors
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 14
-    quote: two (2) sata ports
   - field: storage.SATA3.count
     value: 2
     status: source_supported
@@ -240,12 +233,6 @@ variants:
     - sas
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 2
@@ -254,5 +241,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel C612
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro'

@@ -151,7 +151,7 @@ variants:
   - field: dimensions_mm
     value: 64 x 204.2 x 186.6 mm (H x W x D)
     status: rejected
-    note: "The earlier dimensions apply with the optional optical-drive box."
+    note: The earlier dimensions apply with the optional optical-drive box.
     method: parser
     source: doc
     page: 4
@@ -551,7 +551,8 @@ variants:
   - field: psu_options.300W.kind
     value: internal
     status: rejected
-    note: "Fixed does not establish that the 300 W power supply is internal to the Tiny system."
+    note: Fixed does not establish that the 300 W power supply is internal to the
+      Tiny system.
     method: parser
     source: doc
     page: 4
@@ -1109,6 +1110,14 @@ variants:
     quote: s - processor lga1700
     note: 'derived from the CPU family (Core Gen12): socket stated by the CPU vendor;
       the board document names no socket'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 5
+    quote: two m.2 slots (one for wlan, one for ssd)
+    note: 'officially none: the document''s own list'
   cpu_support:
   - family: Core Gen12
     pcie_gen: 5
@@ -1318,6 +1327,8 @@ variants:
   - label: Intel vPro Enterprise
     name: Intel vPro Enterprise
   socket: LGA1700
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, psref-layout. From the CPU vendor''s family specification:

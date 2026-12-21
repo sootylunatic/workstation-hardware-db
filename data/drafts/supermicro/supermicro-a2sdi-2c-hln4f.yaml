@@ -95,13 +95,6 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''• up to 256gb
       rdimm or 64gb udimm ddr4 ecc/non ecc up to 2400mhz'', p.17); RDIMM modules carry
       ECC (module-type source)'
-  - field: storage.SATA.count
-    value: 8
-    status: source_supported
-    method: parser
-    source: doc
-    page: 45
-    quote: eight sata ports
   - field: storage.SATA3.count
     value: 12
     status: source_supported
@@ -121,19 +114,13 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
-  - label: SATA
-    kind: sata
-    count: 8
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 12
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: largest module: ''dimm size • 4gb, 8gb, 16gb,
-  32gb, and 64gb'' (p.17) contradicts 256 GiB in 2 DIMM slots. From the CPU vendor''s
-  family specification: ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  4gb, 8gb, 16gb, 32gb, and 64gb'' (p.17) contradicts 256 GiB in 2 DIMM slots. From
+  the CPU vendor''s family specification: ECC from the module type (RDIMM)'

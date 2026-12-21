@@ -62,6 +62,6 @@ variants:
     type: DDR4
     max_mts: 2666
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns:  MERGED from 2 documents; also: manual https://dlcdnets.asus.com/pub/ASUS/Desktop/MiniPC/PN62S/E17628_PN62S_EM_V2_WEB.pdf.'

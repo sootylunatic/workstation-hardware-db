@@ -234,12 +234,12 @@ variants:
     page: 20
     quote: 8000 mt/s
   - field: memory.max_capacity_gib
-    value: 1024
+    value: 2048
     status: source_supported
     method: parser
     source: doc
     page: 20
-    quote: up to 1 tb
+    quote: up to 1 tb of ecc rdimm and 2 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -321,7 +321,7 @@ variants:
     type: DDR5
     dimm_slots: 8
     max_mts: 8000
-    max_capacity_gib: 1024
+    max_capacity_gib: 2048
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
@@ -345,5 +345,5 @@ variants:
     notes: 'vendor statement: ''supports up to four double-width fhfl graphics cards
       (slot3/5/7/9)'''
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

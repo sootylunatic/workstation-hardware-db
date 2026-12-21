@@ -1,18 +1,20 @@
 {
  "sha256": "8d4b99e0d9951e277e53c6f91d93d0ef513505eaa42e4d5b4987e2928e26ad2e",
  "url": "https://download.asrock.com/Manual/W790 WS.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "15:3913c9274b2d5113cb9fa090",
   "24:d486cb90fdb0f99a8e1bc5ee",
+  "31:7329409b44046e86dedad11a",
+  "31:9b8e2911a48ac0fd5c6e89bf",
+  "31:c6a234722094354337b9bea9",
+  "31:e461ecac04f7580f9ba8a90b",
+  "31:f84afa4463495a7f8a6acfb0",
   "38:357acf6763d03741d06b55fb",
   "6:277077bab66e8991e3f8f6d4",
   "6:3995e3b89c79afaf72e1f18b",
   "6:7c2fcc0911060065dabedddd",
-  "7:4232db1af6ac1fd1d94ffe09",
-  "7:6098df78d63be79fd757f526",
-  "7:a18d74e492987ed9d64a7028",
   "8:b2ab8771ce294a315876dd5f"
  ]
 }

@@ -154,8 +154,8 @@ variants:
     value: 1
     status: unverified
     method: parser
-    note: 'inferred: every CPU family the document names (Core Gen8, Core Gen9, Xeon
-      E-2100) is for one-CPU systems only, and no sign of a second CPU in the document'
+    note: 'inferred: singular socket ''cpu socket before you install the cpu heatsink.''
+      (p.22) and no sign of a second CPU in the document'
   - field: dimensions_mm
     value: 231.14 x 160.02 mm (board L x W)
     status: source_supported
@@ -202,6 +202,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 231.14 x 160.02 mm (board L x W)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document order); the
-  source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels'

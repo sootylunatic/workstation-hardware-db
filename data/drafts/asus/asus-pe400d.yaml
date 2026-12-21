@@ -86,6 +86,28 @@ variants:
     method: parser
     note: 'inferred: every CPU family the document names (Core Gen10) is for one-CPU
       systems only, and no sign of a second CPU in the document'
+  - field: power.builtin
+    value: false
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 9 to 36 vdc, 2-pin terminal block
+  - field: power.psu_type
+    value: DC input 9-36 V
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 9 to 36 vdc, 2-pin terminal block
+  - field: power.max_psu_w
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 9 to 36 vdc, 2-pin terminal block
+    note: 'officially none: the document''s own list'
   - field: ports.port hdmi 2_0 supports up to 4096 x 2160 60 hz
     value: true
     status: source_supported
@@ -364,6 +386,11 @@ variants:
     dimm_slots: 2
     channels_per_cpu: 2
     supported_module_types: *id001
+  power:
+    builtin: false
+    psu_type: DC input 9-36 V
+  field_states:
+    power.max_psu_w: none
   ports:
   - label: port hdmi 2_0 supports up to 4096 x 2160 60 hz
     name: hdmi 2.0, supports up to 4096 x 2160 @ 60 hz
@@ -418,7 +445,7 @@ variants:
   - label: Core i3-10100E
     name: Core i3-10100E
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: asus-techspec-cpu, asus-techspec-ports. From the CPU vendor''s family
   specification: memory channels per CPU (2) from the CPU family; socket (LGA1200)

@@ -37,6 +37,14 @@ variants:
     source: doc
     page: 1
     quote: 210w x 169.8d x 55.2h (mm)
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 1 x 3052 m.2 b-key
+    note: 'officially none: the document''s own list'
   - field: network.2 x GbE LAN Ports
     value: true
     status: source_supported
@@ -221,6 +229,8 @@ variants:
     max_mts: 1600
     type: LPDDR4
   dimensions_mm: 55.2 x 210 x 169.8 mm (H x W x D)
+  field_states:
+    slots: none
   network:
   - label: 2 x GbE LAN Ports
     name: 2 x GbE LAN Ports
@@ -255,6 +265,5 @@ variants:
     count: 4
     standard: USB 3.2 Gen 1
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
-  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
-  unknown. Patterns: gigaipc-page'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
+  reviewed. Patterns: gigaipc-page'

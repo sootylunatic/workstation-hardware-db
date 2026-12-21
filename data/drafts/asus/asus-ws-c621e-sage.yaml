@@ -17,9 +17,210 @@ sources:
 variants:
 - id: ws-c621e-sage
   cpu_socket_count: 2
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE3
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE4
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE5
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE6
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE7
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  topologies:
+  - name: mode-1
+    slots:
+    - &id001
+      slot: PCIE1
+    - &id002
+      slot: PCIE2
+    - &id003
+      slot: PCIE3
+    - slot: PCIE4
+      lanes: 16
+    - slot: PCIE5
+      enabled: false
+      lanes: null
+    - &id004
+      slot: PCIE6
+    - &id005
+      slot: PCIE7
+    notes: 'p.77: configuration options: [disabled] [enabled]
+
+      pcie oprom slot options
+
+      pcie1-7 slot oprom
+
+      this option allows you to enable or disable the oprom of the pcie slots. | documented
+      slot configuration 1 of 2: p.10: 2 x pcie 3.0 x 16 slots (single @ x16, dual
+      @ x8/x8 link)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
+    tradeoffs:
+    - PCIE5 unused in this configuration
+  - name: mode-2
+    slots:
+    - *id001
+    - *id002
+    - *id003
+    - slot: PCIE4
+      lanes: 8
+    - slot: PCIE5
+      lanes: 8
+    - *id004
+    - *id005
+    notes: 'p.77: configuration options: [disabled] [enabled]
+
+      pcie oprom slot options
+
+      pcie1-7 slot oprom
+
+      this option allows you to enable or disable the oprom of the pcie slots. | documented
+      slot configuration 2 of 2: p.10: 2 x pcie 3.0 x 16 slots (single @ x16, dual
+      @ x8/x8 link)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 3 x pcie 3.0 x 16 slots (@x16 link)
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 3 x pcie 3.0 x 16 slots (@x16 link)
+  - field: slots.PCIE2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 3 x pcie 3.0 x 16 slots (@x16 link)
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 3 x pcie 3.0 x 16 slots (@x16 link)
+  - field: slots.PCIE3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 3 x pcie 3.0 x 16 slots (@x16 link)
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 3 x pcie 3.0 x 16 slots (@x16 link)
+  - field: slots.PCIE4.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slots (single @ x16, dual @ x8/x8 link)
+  - field: slots.PCIE4.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slots (single @ x16, dual @ x8/x8 link)
+  - field: slots.PCIE4.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slots (single @ x16, dual @ x8/x8 link)
+  - field: slots.PCIE5.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slots (single @ x16, dual @ x8/x8 link)
+  - field: slots.PCIE5.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slots (single @ x16, dual @ x8/x8 link)
+  - field: slots.PCIE5.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slots (single @ x16, dual @ x8/x8 link)
+  - field: slots.PCIE6.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slot (@x8 link)
+  - field: slots.PCIE6.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slot (@x8 link)
+  - field: slots.PCIE7.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slot (@x8 link)
+  - field: slots.PCIE7.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 10
+    quote: 2 x pcie 3.0 x 16 slot (@x8 link)
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -42,7 +243,7 @@ variants:
     page: 10
     quote: max. 1536 gb
   - field: memory.supported_module_types
-    value: &id001
+    value: &id006
     - LRDIMM
     - RDIMM
     status: source_supported
@@ -62,13 +263,14 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''cpu ddr4 2933*
       / 2666** / 2400 / 2133 rdimm / lr-dimm /'', p.10); RDIMM modules carry ECC (module-type
       source)'
-  - field: storage.SATA.count
-    value: 2
+  - field: storage.SATA3.count
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 10
-    quote: 2 x sata 6gb/s ports
+    quote: 8 x sata 6gb/s ports (gray) asmedia® sata raid controller* 2 x sata 6gb/s
+      ports
   - field: storage.U.2.count
     value: 4
     status: source_supported
@@ -106,16 +308,24 @@ variants:
     source: doc
     page: 20
     quote: lga 3647 socket
+  - field: topologies.mode-1
+    value: sha256:90461d0e5dda42d7
+    status: unverified
+    method: parser
+  - field: topologies.mode-2
+    value: sha256:aa717b9655fe2bdb
+    status: unverified
+    method: parser
   memory:
     type: DDR4
     channels_per_cpu: 6
     max_capacity_gib: 1536
-    supported_module_types: *id001
+    supported_module_types: *id006
     ecc: true
   storage:
-  - label: SATA
+  - label: SATA3
     kind: sata
-    count: 2
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -128,7 +338,7 @@ variants:
   form_factor: EEB
   chipset: Intel C621
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
+  the source lists slot groups without labels'

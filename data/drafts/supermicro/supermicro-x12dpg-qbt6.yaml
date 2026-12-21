@@ -240,7 +240,7 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 3
+    page: 13
     quote: up to 4 tb
   - field: memory.ecc
     value: true
@@ -274,20 +274,20 @@ variants:
     source: doc
     page: 3
     quote: 4 tb of 3ds lrdimm/lrdimm/3ds rdimm/rdimm ddr4 ecc memory with speeds of
-  - field: storage.SATA.count
+  - field: storage.S-SATA.count
     value: 2
     status: source_supported
     method: parser
     source: doc
     page: 65
-    quote: two s-sata ports
+    quote: eight i-sata 3.0 ports (i-sata0~3, i-sata4~7) and two s-sata ports
   - field: storage.SATA3.count
-    value: 10
+    value: 8
     status: source_supported
     method: parser
     source: doc
-    page: 3
-    quote: ten sata 3.0 ports
+    page: 65
+    quote: eight i-sata 3.0 ports (i-sata0~3, i-sata4~7) and two s-sata ports
   - field: storage.SlimSAS.count
     value: 2
     status: source_supported
@@ -325,7 +325,7 @@ variants:
     max_module_gib: 256
     supported_module_types: *id001
   storage:
-  - label: SATA
+  - label: S-SATA
     kind: sata
     count: 2
     protocols:
@@ -333,7 +333,7 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 10
+    count: 8
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -343,5 +343,5 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

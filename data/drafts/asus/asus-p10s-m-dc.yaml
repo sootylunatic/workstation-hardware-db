@@ -129,12 +129,12 @@ variants:
     page: 11
     quote: ddr4 2133 ecc/non-ecc udimm
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 12
-    quote: 1 m.2 connector
+    page: 11
+    quote: 2 x m.2 (ngff
   - field: storage.SATA.count
     value: 6
     status: source_supported
@@ -172,7 +172,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA
@@ -182,5 +182,5 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations'

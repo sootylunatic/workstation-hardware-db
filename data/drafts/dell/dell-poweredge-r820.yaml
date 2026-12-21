@@ -34,7 +34,7 @@ sources:
   fetched_at: '2026-12-06T05:04:58+00:00'
 variants:
 - id: dell-poweredge-r820
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -881,12 +881,12 @@ variants:
       ddr3 unbuffered ecc dimms (ecc udimms), registered dimms (rdimms), and load
       reduced'', p.41); RDIMM modules carry ECC (module-type source)'
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 44
-    quote: dual-processor
+    page: 35
+    quote: supports two or four processor configurations
   - field: power.max_psu_w
     value: 1100
     status: source_supported
@@ -914,7 +914,7 @@ variants:
     note: 'derived from the CPU family (Xeon E5-4600): socket stated by the CPU vendor;
       the board document names no socket'
   - field: topologies.all-slots
-    value: sha256:7e36ced9824c970c
+    value: sha256:8c0f936c8b8e2fc7
     status: unverified
     method: parser
   - field: memory.max_module_gib
@@ -948,8 +948,9 @@ variants:
   form_factor: RACK
   chassis_type: rack
   socket: LGA2011
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
-  Patterns: dell-manual-riser. From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM); form factor (RACK) from the model name; socket (LGA2011)
-  from the CPU family MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r820_reference%20guide_en-us.pdf;
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
+  Patterns: dell-manual-riser. Notes: socket count 2 (''dual-processor'', p.44) replaced:
+  the document states 4. From the CPU vendor''s family specification: ECC from the
+  module type (RDIMM); form factor (RACK) from the model name; socket (LGA2011) from
+  the CPU family MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r820_reference%20guide_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r820_setup%20guide_en-us.pdf.'

@@ -150,7 +150,7 @@ variants:
     source: doc
     page: 18
     quote: 4 udimm
-  - field: storage.SATA.count
+  - field: storage.SATA2.count
     value: 4
     status: source_supported
     method: parser
@@ -195,7 +195,7 @@ variants:
     max_module_gib: 8
     supported_module_types: *id001
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
     count: 4
     protocols:
@@ -203,5 +203,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   chipset: Intel C204
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro'

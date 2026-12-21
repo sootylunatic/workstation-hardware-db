@@ -110,6 +110,13 @@ variants:
     source: doc
     page: 1
     quote: 4 x ddr4-3200 ecc udimm
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x m.2 (ngff
   - field: storage.SATA.count
     value: 8
     status: source_supported
@@ -156,6 +163,11 @@ variants:
     dimm_slots: 4
     supported_module_types: *id001
   storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA
     kind: sata
     count: 8
@@ -166,6 +178,6 @@ variants:
     max_psu_w: 750
   dimensions_mm: 423 x 190 x 435 mm (as stated, axis order not given)
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

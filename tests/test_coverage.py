@@ -70,7 +70,8 @@ def test_computed_or_unknown_values_are_not_coverage():
                                        if c["field"] != "cpu_support.EPYC 7003"] + [hv("cpu_support.Xeon 6700", True)]
         row = report(_cat(r2), t)["vendors"][0]
         assert row["memory"] == 0 and row["detailed"] == 0, field
-    assert report(_cat(_proven("test-epyc", **FULL)), t)["vendors"][0]["chipset"] == 1  # SoC: n/a
+    row = report(_cat(_proven("test-epyc", **FULL)), t)["vendors"][0]
+    assert row["chipset_of"] == 0 and row["detailed"] == 1  # SoC: not applicable, neither filled nor missing
 
 
 def test_load_dirs_does_not_load_a_nested_draft_dir_twice(tmp_path):
@@ -137,10 +138,10 @@ def test_readme_status_table_per_language_between_the_markers(tmp_path):
     assert "| Dell | 100 | `█████░░░░░` 50% | `█████░░░░░` 50% | `█░░░░░░░░░` 10% |" in t
     assert "TYAN" not in t
     f = tmp_path / "README.md"
-    f.write_text("intro\n<!-- coverage:start -->\nold\n<!-- coverage:end -->\nrest\n", encoding="utf-8")
+    f.write_text("intro\n<!-- coverage:start -->\nOUTDATED\n<!-- coverage:end -->\nrest\n", encoding="utf-8")
     assert update_readme(f, rep, "en", "2026-12-10")
     s = f.read_text(encoding="utf-8")
-    assert "old" not in s and s.startswith("intro\n") and s.endswith("<!-- coverage:end -->\nrest\n")
+    assert "OUTDATED" not in s and s.startswith("intro\n") and s.endswith("<!-- coverage:end -->\nrest\n")
     assert "As of 2026-12-10." in s
     g = tmp_path / "plain.md"
     g.write_text("no markers\n", encoding="utf-8")

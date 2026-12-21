@@ -148,13 +148,6 @@ variants:
     source: doc
     page: 3
     quote: 2933 mhz
-  - field: memory.max_capacity_gib
-    value: 2048
-    status: source_supported
-    method: parser
-    source: doc
-    page: 3
-    quote: up to 2tb
   - field: memory.channels_per_cpu
     value: 6
     status: source_supported
@@ -162,6 +155,13 @@ variants:
     source: doc
     page: 36
     quote: number of channels 1, 2, 3, 4, 5, or 6
+  - field: memory.max_capacity_gib
+    value: 4096
+    status: source_supported
+    method: parser
+    source: doc
+    page: 34
+    quote: up to 4tb
   - field: memory.dimm_slots
     value: 16
     status: source_supported
@@ -212,6 +212,13 @@ variants:
     source: doc
     page: 60
     quote: m.2-h_1) supports pcie 3.0 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 60
+    quote: m.2 socket 2
   - field: storage.NVMe.count
     value: 2
     status: source_supported
@@ -219,13 +226,20 @@ variants:
     source: doc
     page: 61
     quote: two nvme connectors
+  - field: storage.S-SATA.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 62
+    quote: eight i-sata 3.0 ports (i-sata0~7) and four s-sata 3.0 ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
     method: parser
     source: doc
     page: 62
-    quote: eight i-sata 3.0 ports
+    quote: eight i-sata 3.0 ports (i-sata0~7) and four s-sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -253,8 +267,8 @@ variants:
   memory:
     type: DDR4
     max_mts: 2933
-    max_capacity_gib: 2048
     channels_per_cpu: 6
+    max_capacity_gib: 4096
     dimm_slots: 16
     max_module_gib: 256
     supported_module_types: *id001
@@ -262,17 +276,23 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   - label: NVMe
     kind: other
     count: 2
     protocols:
     - pcie
+    notes: auto-draft; label is generic (connector group from the specification table)
+  - label: S-SATA
+    kind: sata
+    count: 4
+    protocols:
+    - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
@@ -281,8 +301,8 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT5'', ''SLOT6'',
-  ''SLOT9'']. Not recorded: nonstandard memory speed 2993 on p.19 (probable document
-  typo). From the CPU vendor''s family specification: ECC from the module type (RDIMM);
-  socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT5'', ''SLOT6'', ''SLOT9'']. Not recorded: nonstandard memory speed 2993 on
+  p.19 (probable document typo). From the CPU vendor''s family specification: ECC
+  from the module type (RDIMM); socket (LGA3647) from the CPU family'

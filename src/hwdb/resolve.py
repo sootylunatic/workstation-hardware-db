@@ -24,7 +24,7 @@ from typing import Any
 from .evidence import Archive, QuoteResult
 import re
 
-from .paths import FINGERPRINT_RE, PathError, get_value
+from .paths import FINGERPRINT_RE, PathError, get_value, states_absence
 from .schema import VERIFIED_STATUSES, Claim, ClaimStatus, Product, Variant
 
 
@@ -92,7 +92,8 @@ def resolve_variant(product: Product, variant: Variant, archive: Archive) -> Res
 
     for c in variant.claims:
         try:
-            get_value(variant, c.field)
+            if not states_absence(variant, c.field, c.value):
+                get_value(variant, c.field)
         except PathError:
             issue("error", f"claim points at unknown field path {c.field!r}", c.field)
             out.claims.append(ResolvedClaim(c, ClaimStatus.rejected))

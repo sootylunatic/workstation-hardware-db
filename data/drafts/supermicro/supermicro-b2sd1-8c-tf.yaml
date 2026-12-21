@@ -45,13 +45,6 @@ variants:
     source: doc
     page: 3
     quote: 2400mhz
-  - field: memory.dimm_slots
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 3
-    quote: four dimm slots
   - field: memory.supported_module_types
     value: &id001
     - RDIMM
@@ -77,10 +70,9 @@ variants:
     pcie_gen: 3
   memory:
     max_mts: 2400
-    dimm_slots: 4
     supported_module_types: *id001
     ecc: true
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: ECC from the module type
-  (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . From the CPU vendor''s family specification: ECC from
+  the module type (RDIMM)'

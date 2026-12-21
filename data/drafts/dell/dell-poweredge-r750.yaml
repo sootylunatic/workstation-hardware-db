@@ -236,13 +236,6 @@ variants:
     source: doc
     page: 6
     quote: 3200 mt/s
-  - field: memory.max_capacity_gib
-    value: 256
-    status: source_supported
-    method: parser
-    source: doc
-    page: 13
-    quote: up to 256gb
   - field: memory.dimm_slots
     value: 32
     status: source_supported
@@ -324,7 +317,6 @@ variants:
   memory:
     type: DDR4
     max_mts: 3200
-    max_capacity_gib: 256
     dimm_slots: 32
     supported_module_types: *id001
     ecc: true
@@ -334,7 +326,7 @@ variants:
   chassis_type: rack
   dimensions_mm: 86.8 x 434 x 700.7 mm (H x W x D)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-riser-offerings, dell-spec-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); form factor (RACK) from the model name; socket
   (LGA4189) from the CPU family. Slot labels PCIE1..n are DERIVED (document order);

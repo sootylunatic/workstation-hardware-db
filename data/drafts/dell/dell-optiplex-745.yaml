@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T23:14:34+00:00'
 variants:
 - id: dell-optiplex-745
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -24,12 +24,11 @@ variants:
     page: 83
     quote: ecc ddr2
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 9
-    quote: one or two logical processors
+    note: 'inferred: singular socket ''4 processor socket'' (p.38) and no sign of
+      a second CPU in the document'
   - field: chipset
     value: Intel Q965
     status: source_supported
@@ -40,6 +39,6 @@ variants:
   memory:
     ecc: true
   chipset: Intel Q965
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

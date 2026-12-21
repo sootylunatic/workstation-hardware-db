@@ -1,7 +1,7 @@
 {
  "sha256": "c9f534160fc064699aa7483be28aad9fb471a5a5a1d3eb6def2044f5d32ecf76",
  "url": "https://download.gigabyte.com/FileList/DataSheet/R272-Z31_datasheet_v1.0.pdf",
- "verified_at": "2026-12-17T16:52:35+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:1badde9b54a88df934cd0ff6",
@@ -16,8 +16,10 @@
   "2:18f3f04ce759566702ab36a6",
   "2:1bfaa81da4a3c5d1fc3dc0d2",
   "2:54c3687f0fb3db87ba20e479",
+  "2:6da8728d8a23f4876c12ef52",
   "2:95c8d9765d515ff494c45d1e",
   "2:a42e7536ede123e1ca189c52",
+  "2:b3137f1f2952e1a89b03644f",
   "2:ca157be8dfbca7e31f675cae",
   "2:e3a2ffcfdeaf6d77cb08e50e",
   "2:e45a8f913dbe8f424a81c316"

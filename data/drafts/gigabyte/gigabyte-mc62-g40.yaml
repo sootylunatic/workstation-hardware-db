@@ -274,12 +274,12 @@ variants:
     page: 7
     quote: m.2 slot (pcie gen4 x4
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 11
-    quote: 1 x m.2 slot
+    page: 10
+    quote: 2 x m.2 slot for storage
   - field: storage.SATA3.count
     value: 4
     status: source_supported
@@ -322,7 +322,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols:
     - pcie
     pcie_generation: 4
@@ -341,6 +341,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 500
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

@@ -176,7 +176,7 @@ variants:
     ecc: false
   dimensions_mm: 420 x 570 x 90 mm (H x W x D)
   chipset: Intel HM57
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_vostro_desktop/vostro-330_setup%20guide_en-us.pdf;
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_vostro_desktop/vostro-330_service%20manual_en-us.pdf.'

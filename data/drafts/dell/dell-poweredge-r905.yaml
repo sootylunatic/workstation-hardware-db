@@ -16,7 +16,7 @@ sources:
   sha256: 1090cc8e4b65d07a063641f25dd371449e8a0328d753e1de2376e5594c1cdc03
 variants:
 - id: dell-poweredge-r905
-  cpu_socket_count: null
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -27,6 +27,13 @@ variants:
     source: doc
     page: 94
     quote: each processor has two memory channels
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 100
+    quote: supports either two or four processors
   - field: form_factor
     value: RACK
     status: source_supported
@@ -40,7 +47,7 @@ variants:
     channels_per_cpu: 2
   form_factor: RACK
   chassis_type: rack
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: . From the CPU vendor''s family specification: form factor (RACK) from
   the model name'

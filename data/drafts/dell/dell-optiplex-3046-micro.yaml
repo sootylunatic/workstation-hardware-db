@@ -130,7 +130,7 @@ variants:
   dimensions_mm: 182 x 36 x 176 mm (H x W x D)
   chipset: Intel H110
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. From the CPU vendor''s family specification: memory channels
   per CPU (2) from the CPU family; ECC (no) from the chipset (Intel H110); socket

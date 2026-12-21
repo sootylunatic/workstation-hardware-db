@@ -203,6 +203,13 @@ variants:
     source: doc
     page: 1
     quote: m.2 pcie gen4 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2 x m.2 (2280
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -378,12 +385,12 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 4
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   power:
     max_psu_w: 800
   form_factor: 1U
@@ -411,7 +418,7 @@ variants:
     count: 1
     location: front
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: ports, server-slot-list. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (SP3) from the CPU family. Slot labels
   PCIE1..n are DERIVED (document order); the source lists slot groups without labels'

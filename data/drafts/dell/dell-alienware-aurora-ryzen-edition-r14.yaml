@@ -506,7 +506,7 @@ variants:
     name: Front l/r surround line-out port
     kind: audio
     count: 1
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. Not recorded: nonstandard
   memory speed 3466 on p.13 (probable document typo). Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels'

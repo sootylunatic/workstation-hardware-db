@@ -230,6 +230,6 @@ variants:
   chassis_type: tower
   dimensions_mm: 417.9 x 176.5 x 518.3 mm (H x W x D)
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-slots, dell-spec-table. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA2066) from the CPU family'

@@ -319,7 +319,7 @@ variants:
   chassis_type: tower
   dimensions_mm: 433 x 218 x 566 mm (H x W x D)
   chipset: Intel C620
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-groups, dell-spec-table. Not recorded: socket count 1 (''single cpu'',
   p.91) overridden: a slot needs CPU 2. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

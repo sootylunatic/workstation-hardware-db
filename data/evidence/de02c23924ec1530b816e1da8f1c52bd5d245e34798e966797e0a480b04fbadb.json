@@ -1,7 +1,7 @@
 {
  "sha256": "de02c23924ec1530b816e1da8f1c52bd5d245e34798e966797e0a480b04fbadb",
  "url": "https://www.supermicro.com/manuals/motherboard/C620/MNL-2231.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "11:18cf5dff2495b1b1b4096a8b",
@@ -16,16 +16,17 @@
   "15:718072954eda095e6b8a6609",
   "15:9fcc1cb95eb00c1b7a137976",
   "15:c38c10ffbafa2c5751b08055",
+  "34:31ffca9f3a009f24c0cd4e97",
   "36:1e2ded1957c9bf0f803747a3",
   "36:aef3480f07c1d010373df097",
   "37:e288ff0c3782ecf708f8aec5",
   "3:718072954eda095e6b8a6609",
   "3:cef94cf385bd8294e08434a6",
-  "3:f4a9dfdc7f3330c59bd6ae36",
   "3:f52cf6a6dddd964c540933ee",
   "3:f93d2ff36e1b33b39af068dd",
   "60:18a141f07c77a103d8ac29d7",
+  "60:1a73c25b7d65c2c1112f2853",
   "61:480d17f7848b7c05e730fdc2",
-  "62:9958cf7287e6615c47f6e86a"
+  "62:ac9d9ef1444bd6edbd2144b1"
  ]
 }

@@ -211,6 +211,6 @@ variants:
     supported_module_types: *id001
   chipset: Intel Q67
   socket: LGA1155
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 3300
-  on p.66 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory
+  speed 3300 on p.66 (probable document typo)'

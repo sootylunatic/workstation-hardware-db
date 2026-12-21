@@ -273,7 +273,7 @@ variants:
     ecc: true
   form_factor: TOWER
   chassis_type: tower
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-manual-list. Not recorded: nonstandard memory speed 1067 on p.124
   (probable document typo). From the CPU vendor''s family specification: ECC from
   the module type (RDIMM); form factor (TOWER) from the model name'

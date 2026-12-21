@@ -221,7 +221,7 @@ variants:
   dimensions_mm: 42.8 x 482.6 x 572 mm (H x W x D)
   chipset: Intel C246
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: count-table, dell-spec-table. From the CPU vendor''s family specification:
-  socket (LGA1151) from the CPU family. Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. Patterns: count-table, dell-spec-table. From the CPU vendor''s family
+  specification: socket (LGA1151) from the CPU family. Slot labels PCIE1..n are DERIVED
+  (document order); the source lists slot groups without labels'

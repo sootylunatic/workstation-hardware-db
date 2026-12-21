@@ -1,11 +1,13 @@
 {
  "sha256": "3b6847de8e53b59663be55b29f3d4ff7d70045ff4b9bdbab4b7a7172d888c2ae",
  "url": "https://www.supermicro.com/manuals/motherboard/C202_C204/MNL-1270.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
-  "13:3ffb7a22c57e1fb8d1dcd0f1",
-  "13:9b886b915cbeff5ca64c0dab",
+  "13:5859ce703e221d3a942e38a3",
+  "13:7021969b06a7510a979f9311",
+  "13:b670bb33d2f06ea584f7c802",
+  "13:c26b9afd2f55820c400ef3f3",
   "16:02f23cee7fd1cc6b964ebd5f",
   "16:352b454f85f12b12e9019b6e",
   "16:43882931967660f3fddc8847",

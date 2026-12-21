@@ -111,7 +111,7 @@ variants:
   form_factor: 8U RACK
   chassis_type: rack
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: socket (LGA4710) from the
-  CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
+  unknown. Patterns: . From the CPU vendor''s family specification: socket (LGA4710)
+  from the CPU family'

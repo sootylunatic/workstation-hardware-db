@@ -196,6 +196,6 @@ variants:
     dimm_slots: 32
     max_capacity_gib: 1024
     supported_module_types: *id001
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT2'', ''SLOT3'',
-  ''SLOT4'', ''SLOT5'', ''SLOT6'']'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT2'', ''SLOT3'', ''SLOT4'', ''SLOT5'', ''SLOT6'']'

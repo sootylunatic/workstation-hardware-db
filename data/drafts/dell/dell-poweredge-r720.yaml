@@ -1071,7 +1071,7 @@ variants:
       chassis. for a list of'''
   dimensions_mm: 87.3 x 444.0 x 684.0 mm (H x W x D)
   chipset: Intel C602
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-manual-riser. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM); form factor (RACK) from the model name; socket (LGA2011)
   from the CPU family MERGED from 3 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r720_Reference-Guide_en-us.pdf;

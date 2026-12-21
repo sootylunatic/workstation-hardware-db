@@ -18,9 +18,31 @@ sources:
 variants:
 - id: q87t-csm
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 4
+    physical_width: null
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x4 slot
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x4 slot
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -29,12 +51,12 @@ variants:
     page: 6
     quote: ddr3
   - field: memory.max_mts
-    value: 3200
+    value: 1600
     status: source_supported
     method: parser
     source: doc
-    page: 46
-    quote: 3200mhz
+    page: 6
+    quote: 1600 / 1333 / 1066 mhz
   - field: memory.max_capacity_gib
     value: 16
     status: source_supported
@@ -84,6 +106,10 @@ variants:
     source: doc
     page: 11
     quote: socket lga1150
+  - field: topologies.all-slots
+    value: sha256:343175209f2cd48f
+    status: unverified
+    method: parser
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -286,7 +312,7 @@ variants:
     note: 'not in the row quote (p.1): read from the table layout'
   memory:
     type: DDR3
-    max_mts: 3200
+    max_mts: 1600
     max_capacity_gib: 16
     ecc: true
     supported_module_types: *id001
@@ -325,8 +351,7 @@ variants:
     kind: rj45
     count: 2
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/csm/q87tcsm/techspec/.
-  CONFLICTS (first document kept, all claims on record): memory.max_mts: 3200 here,
-  1600 in https://www.asus.com/motherboards-components/motherboards/csm/q87tcsm/techspec/.'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels MERGED from 2 documents; also:
+  product_page https://www.asus.com/motherboards-components/motherboards/csm/q87tcsm/techspec/.'

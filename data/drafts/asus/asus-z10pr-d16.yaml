@@ -171,13 +171,6 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''ddr4 2133* /
       1866 / 1600 / 1333 rdimm / lr-dimm/ nvdimm'', p.12); RDIMM modules carry ECC
       (module-type source)'
-  - field: storage.SATA.count
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 55
-    quote: 4 sata 6gb/s ports
   - field: storage.SATA3.count
     value: 10
     status: source_supported
@@ -223,12 +216,6 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
-  - label: SATA
-    kind: sata
-    count: 4
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 10
@@ -237,6 +224,6 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: SSI-EEB
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: slot-locations. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM)'

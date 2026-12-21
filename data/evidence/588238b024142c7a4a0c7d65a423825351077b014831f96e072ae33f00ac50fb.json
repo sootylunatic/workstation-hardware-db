@@ -1,14 +1,16 @@
 {
  "sha256": "588238b024142c7a4a0c7d65a423825351077b014831f96e072ae33f00ac50fb",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/EX-H310M-V3_R2.0/E14535_EX-H310M-V3_R2.0_UM_WEB.pdf",
- "verified_at": "2026-12-13T18:41:41+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:2e3f62bd86b3181607173da4",
+  "6:089540732bc8271cdbe59500",
   "6:580f31738b320114a3e0fe69",
   "6:718072954eda095e6b8a6609",
   "6:71a52000827f9435cfbd59cf",
   "6:998d97b527d2653a8f836d68",
+  "6:b56779c935236e2be83f75be",
   "6:b729ee861b6b94406e70767a",
   "6:de8108bd645ec9c3da0892de"
  ]

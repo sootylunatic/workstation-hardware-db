@@ -28,20 +28,13 @@ variants:
     source: doc
     page: 118
     quote: ecc ddr2
-  - field: storage.SATA.count
-    value: 14
-    status: source_supported
-    method: parser
-    source: doc
-    page: 8
-    quote: 14 sata connectors
   - field: cpu_socket_count
     value: 2
     status: source_supported
     method: parser
     source: doc
-    page: 17
-    quote: one or two logical processors
+    page: 7
+    quote: secondary processor connector
   - field: dimensions_mm
     value: 448 x 171 x 467 mm (H x W x D)
     status: source_supported
@@ -50,23 +43,16 @@ variants:
     page: 94
     quote: height 44.8 cm (17.6 inches) width 17.1 cm (6.8 inches) depth 46.7 cm (18.4
       inches)
-  - field: storage.SATA.count
-    value: 14
+  - field: cpu_socket_count
+    value: 2
     status: source_supported
     method: parser
     source: doc2
     page: 29
-    quote: 14 sata connectors
+    quote: secondary processor connector
   memory:
     ecc: true
-  storage:
-  - label: SATA
-    kind: sata
-    count: 14
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 448 x 171 x 467 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_dell_precision_workstation/precision-490-dt_reference%20guide_en-us.pdf.'

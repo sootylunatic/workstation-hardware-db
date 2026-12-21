@@ -1,11 +1,12 @@
 {
  "sha256": "c0d62d627325a81e676c5158571798f420a1cd7fced4ddcf6dbd2d25b3275f28",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/socket1151/P10S-M-DC/Manual/E13689_P10S-M-DC_UM_V4_WEB.pdf",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "11:05fa7352a48470e538a54ac6",
   "11:14aa43b67029b6d220d0fb64",
+  "11:4627a7a4d4f033359996a099",
   "11:5bdea71c02a6753cfe55f219",
   "11:718072954eda095e6b8a6609",
   "11:8607de7dc7eb1804636b251c",
@@ -14,7 +15,6 @@
   "11:cb0346f8ca8732ff5c905b3b",
   "11:da22822ec359ee528735a5d4",
   "11:e7bea09512b494402a423a69",
-  "12:24bb462eaeffa10a93e83e10",
   "15:a065cf2826efa5f0ea524808"
  ]
 }

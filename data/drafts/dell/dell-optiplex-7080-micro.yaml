@@ -172,7 +172,7 @@ variants:
   dimensions_mm: 182.00 x 36.00 x 178.56 mm (H x W x D)
   chipset: Intel Q470
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-groups, dell-spec-table. Not recorded: memory channels: ''4 channel''
   (p.23): the desktop CPU families have two. From the CPU vendor''s family specification:
   memory channels per CPU (2) from the CPU family; ECC (no) from the chipset (Intel

@@ -14,7 +14,11 @@
   source.
 - A field without a value may carry a `field_states` entry: `none`, `not_stated` or `unknown`.
   The maintainer sets these in the review editor, together with a `human_verified` claim with
-  value `null` that records the decision.
+  value `null` that records the decision. A draft may carry `none` only with a quoted claim
+  (value `null`): a closed slot list without a card slot, or a DC input instead of a power supply.
+- A field a product cannot have is "not applicable", not missing: the socket of a soldered CPU,
+  the chipset of an SoC, the DIMM slots of LPDDR memory, and proven `none` states. An empty field
+  alone never proves this.
 - Field status from canonical value V: null → `unknown`; human_verified claim for V →
   `human_verified` (disagreeing claims kept, flagged); any verified claim ≠ V →
   `conflicting`; source_supported claim for V → `source_supported`; else `unverified`.

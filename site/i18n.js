@@ -1,10 +1,10 @@
 /* UI strings (EN / DE / HU; English is primary). Technical engine texts (requirements, CPU notes) stay in English. */
 window.HWDB_I18N = {
   en: {
-    missing: "Missing", complete: "All field groups filled", grp_pcie: "PCIe topology", grp_memory: "memory",
+    missing: "Missing", complete: "All field groups filled", not_applicable: "Not applicable", na_soldered_cpu: "socket (soldered CPU)", na_soc: "chipset (part of the processor)", na_soldered_memory: "DIMM slots (soldered memory)", na_no_card_slot: "PCIe card slot (none)", na_dc_input: "power supply wattage (DC input)", grp_pcie: "PCIe topology", grp_memory: "memory",
     grp_cpu: "CPU / socket", grp_chipset: "chipset", grp_storage: "storage", grp_chassis: "chassis", grp_power: "power",
     cov_title: "Data coverage per vendor", cov_vendor: "Vendor", cov_records: "Records", cov_detailed: "Detailed",
-    cov_note: "Detailed = every field group of the category filled in one variant (boards: PCIe, memory, CPU, storage; systems: + chassis, power). Target: {n} detailed records per vendor.",
+    cov_note: "Detailed = every field group of the category filled in one variant (boards: PCIe, memory, CPU, storage; systems: + chassis, power). What a product cannot have is not counted. Target: {n} detailed records per vendor.",
     g_general: "General", g_cpu: "CPU", g_memory: "Memory", g_pcie: "PCIe / GPU", g_storage: "Storage", g_power: "Power",
     f_vendor: "Vendor", f_category: "Category", f_chassis: "Chassis", f_form_factor: "Form factor", f_status: "Data status",
     f_missing: "Missing data", f_cpu_maker: "CPU maker", f_socket: "Socket", f_cpu_count: "CPUs", f_cpu_family: "CPU family", f_cpu_gen: "CPU PCIe generation",
@@ -65,10 +65,10 @@ window.HWDB_I18N = {
     len_full: "full length", len_half: "half length",
   },
   de: {
-    missing: "Fehlt", complete: "Alle Feldgruppen gefüllt", grp_pcie: "PCIe-Topologie", grp_memory: "Speicher",
+    missing: "Fehlt", complete: "Alle Feldgruppen gefüllt", not_applicable: "Nicht zutreffend", na_soldered_cpu: "Sockel (CPU verlötet)", na_soc: "Chipsatz (im Prozessor integriert)", na_soldered_memory: "DIMM-Steckplätze (Speicher verlötet)", na_no_card_slot: "PCIe-Kartensteckplatz (keiner)", na_dc_input: "Netzteilleistung (Gleichspannungseingang)", grp_pcie: "PCIe-Topologie", grp_memory: "Speicher",
     grp_cpu: "CPU / Sockel", grp_chipset: "Chipsatz", grp_storage: "Massenspeicher", grp_chassis: "Gehäuse", grp_power: "Netzteil",
     cov_title: "Datenabdeckung je Hersteller", cov_vendor: "Hersteller", cov_records: "Einträge", cov_detailed: "Detailliert",
-    cov_note: "Detailliert = alle Feldgruppen der Kategorie in einer Variante gefüllt (Mainboards: PCIe, Speicher, CPU, Massenspeicher; Systeme: + Gehäuse, Netzteil). Ziel: {n} detaillierte Einträge je Hersteller.",
+    cov_note: "Detailliert = alle Feldgruppen der Kategorie in einer Variante gefüllt (Mainboards: PCIe, Speicher, CPU, Massenspeicher; Systeme: + Gehäuse, Netzteil). Was ein Produkt nicht haben kann, zählt nicht mit. Ziel: {n} detaillierte Einträge je Hersteller.",
     g_general: "Allgemein", g_cpu: "CPU", g_memory: "Speicher", g_pcie: "PCIe / GPU", g_storage: "Massenspeicher", g_power: "Netzteil",
     f_vendor: "Hersteller", f_category: "Kategorie", f_chassis: "Gehäuse", f_form_factor: "Formfaktor", f_status: "Datenstatus",
     f_missing: "Fehlende Daten", f_cpu_maker: "CPU-Hersteller", f_socket: "Sockel", f_cpu_count: "CPUs", f_cpu_family: "CPU-Familie", f_cpu_gen: "PCIe-Generation der CPU",
@@ -129,10 +129,10 @@ window.HWDB_I18N = {
     len_full: "volle Länge", len_half: "halbe Länge",
   },
   hu: {
-    missing: "Hiányzik", complete: "Minden mezőcsoport kitöltve", grp_pcie: "PCIe-topológia", grp_memory: "memória",
+    missing: "Hiányzik", complete: "Minden mezőcsoport kitöltve", not_applicable: "Nem értelmezhető", na_soldered_cpu: "foglalat (forrasztott CPU)", na_soc: "chipset (a processzor része)", na_soldered_memory: "DIMM-hely (forrasztott memória)", na_no_card_slot: "PCIe-kártyahely (nincs)", na_dc_input: "táp teljesítménye (egyenáramú bemenet)", grp_pcie: "PCIe-topológia", grp_memory: "memória",
     grp_cpu: "CPU / foglalat", grp_chipset: "lapkakészlet", grp_storage: "tároló", grp_chassis: "ház", grp_power: "táp",
     cov_title: "Adatlefedettség gyártónként", cov_vendor: "Gyártó", cov_records: "Rekord", cov_detailed: "Részletes",
-    cov_note: "Részletes = a kategória minden mezőcsoportja ki van töltve egy változatban (alaplap: PCIe, memória, CPU, tároló; rendszer: + ház, táp). Cél: gyártónként {n} részletes rekord.",
+    cov_note: "Részletes = a kategória minden mezőcsoportja ki van töltve egy változatban (alaplap: PCIe, memória, CPU, tároló; rendszer: + ház, táp). Ami a terméknél eleve nem létezhet, nem számít bele. Cél: gyártónként {n} részletes rekord.",
     g_general: "Általános", g_cpu: "CPU", g_memory: "Memória", g_pcie: "PCIe / GPU", g_storage: "Tároló", g_power: "Táp",
     f_vendor: "Gyártó", f_category: "Kategória", f_chassis: "Ház", f_form_factor: "Form factor", f_status: "Adatállapot",
     f_missing: "Hiányzó adat", f_cpu_maker: "CPU-gyártó", f_socket: "Foglalat", f_cpu_count: "CPU-k száma", f_cpu_family: "CPU-család", f_cpu_gen: "CPU PCIe-generációja",

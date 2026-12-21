@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-06T06:15:24+00:00'
 variants:
 - id: dell-precision-370
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots: []
   topologies: []
   claims:
@@ -25,29 +25,14 @@ variants:
     quote: 'type dual channel ddr2 400-mhz (pc2-3200) non-ecc and 533-mhz (pc2-4300)
       ecc sdram. note: ensure that you do not mix ecc and non-ecc memory. note: your
       computer does not support registered or buffered memory'
-  - field: storage.SATA.count
-    value: 3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 16
-    quote: 3 sata connectors
   - field: cpu_socket_count
-    value: 2
-    status: source_supported
+    value: 1
+    status: unverified
     method: parser
-    source: doc
-    page: 32
-    quote: one or two logical processors
+    note: 'inferred: singular socket ''processor socket'' (p.16) and no sign of a
+      second CPU in the document'
   memory:
     ecc: true
-  storage:
-  - label: SATA
-    kind: sata
-    count: 3
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table'

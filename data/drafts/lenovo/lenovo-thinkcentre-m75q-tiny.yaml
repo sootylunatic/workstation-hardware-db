@@ -234,7 +234,7 @@ variants:
   - field: dimensions_mm
     value: 63 x 188.4 x 185.38 mm (H x W x D)
     status: rejected
-    note: "These dimensions are for the package or the optional optical-drive assembly."
+    note: These dimensions are for the package or the optional optical-drive assembly.
     method: parser
     source: doc
     page: 4
@@ -1111,6 +1111,14 @@ variants:
     source: doc
     page: 6
     quote: dash 1.0 / 1.1
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 4
+    quote: two m.2 slots (one for wlan, one for ssd)
+    note: 'officially none: the document''s own list'
   memory:
     type: DDR4
     max_mts: 2666
@@ -1315,6 +1323,8 @@ variants:
   - label: Realtek ALC222-CG
     name: Realtek ALC222-CG
     kind: audio_codec
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, psref-layout. Notes: memory speeds per CPU model (processor

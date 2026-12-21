@@ -32,21 +32,23 @@ variants:
     quote: 2 dimm sockets
   - field: storage.SATA.count
     value: 2
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 171
     quote: 2 sata ports
+    note: The earlier quote is a condition in the setup menu ("for systems with 2
+      SATA ports"), not the count of this computer.
   memory:
     max_capacity_gib: 3
     dimm_slots: 2
   storage:
   - label: SATA
     kind: sata
-    count: 2
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

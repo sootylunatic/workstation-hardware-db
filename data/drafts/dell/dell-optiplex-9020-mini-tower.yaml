@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-05T20:39:10+00:00'
 variants:
 - id: dell-optiplex-9020-mini-tower
-  cpu_socket_count: null
+  cpu_socket_count: 1
   slots:
   - label: PCIE1
     generation: null
@@ -92,6 +92,13 @@ variants:
     source: doc
     page: 53
     quote: 'maximum memory: mini-tower, small form factor 32 gb'
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''insert the processor in the processor socket.
+      ensure the processor is properly seated.'' (p.21) and no sign of a second CPU
+      in the document'
   - field: power.max_psu_w
     value: 290
     status: source_supported
@@ -115,7 +122,7 @@ variants:
     quote: mini-tower 36.00 cm (14.17 inches) 17.50 cm (6.89 inches) 41.70 cm (16.42
       inches)
   - field: topologies.all-slots
-    value: sha256:0dfb57445af6c5fc
+    value: sha256:8444bc0579de5956
     status: unverified
     method: parser
   memory:
@@ -128,6 +135,6 @@ variants:
   form_factor: MINI-TOWER
   chassis_type: tower
   dimensions_mm: 360 x 175 x 417 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table. Slot labels PCIE1..n are
   DERIVED (document order); the source lists slot groups without labels'

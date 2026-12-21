@@ -147,7 +147,7 @@ variants:
     pcie_lanes: 4
     notes: auto-draft; label is generic
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size • up to 256 gb'' (p.13) contradicts
-  8192 GiB in 16 DIMM slots'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: largest module: ''dimm size • up to
+  256 gb'' (p.13) contradicts 8192 GiB in 16 DIMM slots'

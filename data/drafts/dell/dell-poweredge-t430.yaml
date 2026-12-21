@@ -694,7 +694,7 @@ variants:
     count: 1
     location: rear
   socket: LGA2011-3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: tables-ports, tables-slots. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); form factor (TOWER) from the model name; socket
   (LGA2011-3) from the CPU family MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-t430_reference%20guide_en-us.pdf.'

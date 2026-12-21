@@ -73,7 +73,8 @@ variants:
     supported_module_types: *id001
     ecc: true
   socket: SP6
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Slots dropped as belonging to another model: [''SLOT1'', ''SLOT5''].
-  From the CPU vendor''s family specification: ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Slots dropped as belonging to another model: [''SLOT1'',
+  ''SLOT5'']. From the CPU vendor''s family specification: ECC from the module type
+  (RDIMM)'

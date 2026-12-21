@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T18:52:40+00:00'
 variants:
 - id: c7z370-cg-iw
-  cpu_socket_count: 2
+  cpu_socket_count: 1
   slots:
   - label: SLOT7
     generation: 3
@@ -82,6 +82,13 @@ variants:
     source: doc
     page: 37
     quote: ecc ddr4
+  - field: memory.channels_per_cpu
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 16
+    quote: dual-channel memory
   - field: memory.dimm_slots
     value: 2
     status: source_supported
@@ -105,12 +112,12 @@ variants:
     page: 53
     quote: three m.2 connectors
   - field: cpu_socket_count
-    value: 2
+    value: 1
     status: source_supported
     method: parser
     source: doc
-    page: 24
-    quote: 2 socket e
+    page: 15
+    quote: motherboard supports a single 8th generation intel® coretm i7/i5/i3 processor
   - field: dimensions_mm
     value: 170.18 x 170.18 mm (board L x W)
     status: source_supported
@@ -133,7 +140,7 @@ variants:
     page: 15
     quote: lga1151 socket
   - field: topologies.all-slots
-    value: sha256:a6d50e2ef599f260
+    value: sha256:669cda316e2fcad5
     status: unverified
     method: parser
   memory:
@@ -141,6 +148,7 @@ variants:
     max_capacity_gib: 32
     max_mts: 2933
     ecc: true
+    channels_per_cpu: 2
     dimm_slots: 2
     supported_module_types: *id001
   storage:
@@ -152,9 +160,9 @@ variants:
   dimensions_mm: 170.18 x 170.18 mm (board L x W)
   chipset: Intel Z370
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory speed 1867
-  on p.84 (probable document typo); nonstandard memory speed 1867 on p.86 (probable
-  document typo); nonstandard memory speed 2200 on p.84 (probable document typo);
-  nonstandard memory speed 2200 on p.86 (probable document typo); nonstandard memory
-  speed 3733 on p.64 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-spec-table, supermicro. Not recorded: nonstandard memory
+  speed 1867 on p.84 (probable document typo); nonstandard memory speed 1867 on p.86
+  (probable document typo); nonstandard memory speed 2200 on p.84 (probable document
+  typo); nonstandard memory speed 2200 on p.86 (probable document typo); nonstandard
+  memory speed 3733 on p.64 (probable document typo)'

@@ -1,17 +1,21 @@
 {
  "sha256": "b4e2e5c3d3871c2e072d00c6040a89c033ef8d4f3f4586d4a7ad45051ea2c2e9",
  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "10:90f2035c446c74b42fdfdf03",
   "12:7099ce6a5691f266c5c879ed",
   "18:7d18946dfed79aef6687ad17",
+  "6:4dcf5603aad2763e67d5a03b",
   "6:718072954eda095e6b8a6609",
   "6:8308fb7c3a29dcbdb75f5edb",
   "6:8960b963b5207b2b4f3af089",
+  "6:b9cc83ba3fd4d78fbd7a8c59",
   "6:c52214fb3f434cdb70ba893b",
   "6:c9bcabfbb0d39910576214cf",
+  "6:d1b3de0a8fde74f2bf994c89",
+  "6:f11d97789e7f759198d6e1fd",
   "7:b2ab8771ce294a315876dd5f"
  ]
 }

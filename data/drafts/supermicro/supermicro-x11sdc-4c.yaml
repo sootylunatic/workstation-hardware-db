@@ -75,12 +75,12 @@ variants:
     page: 17
     quote: 2400mhz
   - field: memory.max_capacity_gib
-    value: 256
+    value: 512
     status: source_supported
     method: parser
     source: doc
     page: 17
-    quote: up to 256gb
+    quote: up to 256gb of rdimm or 512gb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -95,13 +95,6 @@ variants:
     source: doc
     page: 26
     quote: in four memory slots
-  - field: memory.max_module_gib
-    value: 64
-    status: source_supported
-    method: parser
-    source: doc
-    page: 17
-    quote: dimm size • 4gb, 8gb, 16gb, 32gb, 64gb
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -164,10 +157,9 @@ variants:
   memory:
     type: DDR4
     max_mts: 2400
-    max_capacity_gib: 256
+    max_capacity_gib: 512
     ecc: true
     dimm_slots: 4
-    max_module_gib: 64
     supported_module_types: *id001
   storage:
   - label: M.2
@@ -190,5 +182,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   dimensions_mm: 160 x 160 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  4gb, 8gb, 16gb, 32gb, 64gb'' (p.17) contradicts 512 GiB in 4 DIMM slots'

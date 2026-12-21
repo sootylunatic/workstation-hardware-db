@@ -30,6 +30,13 @@ variants:
     source: doc
     page: 7
     quote: two dimm slots
+  - field: memory.type
+    value: DDR3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 7
+    quote: ddr3l
   - field: dimensions_mm
     value: 352.90 x 154 x 294.40 mm (H x W x D)
     status: source_supported
@@ -41,7 +48,8 @@ variants:
   memory:
     max_mts: 1600
     dimm_slots: 2
+    type: DDR3
   dimensions_mm: 352.90 x 154 x 294.40 mm (H x W x D)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: '

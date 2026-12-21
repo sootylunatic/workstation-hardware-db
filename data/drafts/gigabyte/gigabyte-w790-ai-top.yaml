@@ -855,6 +855,6 @@ variants:
     count: 2
     location: rear
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte-manual. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels'

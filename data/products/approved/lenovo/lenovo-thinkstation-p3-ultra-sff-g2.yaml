@@ -129,12 +129,13 @@ variants:
     reviewed_by: maintainer
   - field: storage.M.2.count
     value: 1
-    status: human_verified
+    status: rejected
     method: parser
     source: doc
     page: 5
     quote: one m.2 slot
     reviewed_by: maintainer
+    note: rejected in the admin editor
   - field: cpu_socket_count
     value: 1
     status: human_verified
@@ -1582,6 +1583,387 @@ variants:
     reviewed_by: maintainer
     note: entered in the admin editor
     field: memory.module_sizes_gib
+    value:
+    - 8
+    - 16
+    - 32
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Graphics.name
+    value: Intel Graphics
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Graphics.kind
+    value: integrated
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.name
+    value: NVIDIA RTX PRO 4000 Blackwell SFF Edition
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 4000 Blackwell SFF Edition.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.name
+    value: NVIDIA RTX PRO 2000 Blackwell
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX PRO 2000 Blackwell.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.name
+    value: NVIDIA RTX 4000 SFF Ada Generation
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 4000 SFF Ada Generation.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 2000 Ada Generation.name
+    value: NVIDIA RTX 2000 Ada Generation
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX 2000 Ada Generation.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA T1000 8GB.name
+    value: NVIDIA T1000 8GB
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA T1000 8GB.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A1000.name
+    value: NVIDIA RTX A1000
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A1000.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A400.name
+    value: NVIDIA RTX A400
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.NVIDIA RTX A400.kind
+    value: discrete
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.name
+    value: Intel Arc Pro B50 Graphics 16GB GDDR6
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: gpu_options.Intel Arc Pro B50 Graphics 16GB GDDR6.kind
+    value: discrete
+  - field: gpu.max_slot_width
+    value: null
+    status: rejected
+    method: manual
+    reviewed_by: maintainer
+    note: not stated by the vendor | rejected in the admin editor
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: slots.SLOT1.connector_type
+    value: riser
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: storage.M.2.kind
+    value: m2
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: raid.Integrated NVMe controller.name
+    value: 'Integrated NVMe controller: RAID 0/1/5'
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.name
+    value: Gigabit Ethernet, Intel Ethernet Connection I219-LM, 1x RJ-45, supports Wake-on-LAN
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.onboard Gigabit Ethernet Intel Ethernet Connection I219-L.kind
+    value: onboard
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional One additional Ethernet adapter support up to two.name
+    value: One additional Ethernet adapter support, up to two additional 25GbE ports
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional One additional Ethernet adapter support up to two.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.name
+    value: Gigabit Ethernet, Intel I350-T2, 2x RJ-45, PCIe x4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T2 2x RJ-45 PCIe x4.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.name
+    value: Gigabit Ethernet, Intel I350-T4, 4x RJ-45, PCIe x4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Intel I350-T4 4x RJ-45 PCIe x4.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.name
+    value: Gigabit Ethernet, Broadcom BCM5719, 4x RJ-45, PCIe x4
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5719 4x RJ-45 PCIe.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.name
+    value: Gigabit Ethernet, Broadcom BCM5720, 2x RJ-45, PCIe x1
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional Gigabit Ethernet Broadcom BCM5720 2x RJ-45 PCIe.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.name
+    value: 10 Gigabit Ethernet, Intel X710-T2L, 2x RJ-45, PCIe x8
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 10 Gigabit Ethernet Intel X710-T2L 2x RJ-45 PCI.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2.name
+    value: 25 Gigabit Ethernet, NVIDIA Mellanox ConnectX-6, 2x SFP28, PCIe x8
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.optional 25 Gigabit Ethernet NVIDIA Mellanox ConnectX-6 2.kind
+    value: optional
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: network.wlan Intel Wi-Fi 7 BE200 802_11be 2x2 Wi-Fi + Bluetoot.name
+    value: Intel Wi-Fi 7 BE200, 802.11be 2x2 Wi-Fi + Bluetooth 5.4, Intel vPro technology support
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: management.Optional Aspeed AST2600 graphics / management processor I.name
+    value: (Optional) Aspeed AST2600 graphics / management processor, IPMI 2.0-compliant baseboard management controller (BMC)
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: management.Optional Intel vPro Enterprise with Intel AMT 16.name
+    value: (Optional) Intel vPro Enterprise with Intel AMT 16
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.170W-external.name
+    value: 170W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.230W-external.name
+    value: 230W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.245W-external.name
+    value: 245W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: psu_options.330W-external.name
+    value: 330W Adapter 90%
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: chassis_type
+    value: tower
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 225.name
+    value: Core Ultra 5 225
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 225T.name
+    value: Core Ultra 5 225T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 235.name
+    value: Core Ultra 5 235
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 235A.name
+    value: Core Ultra 5 235A
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 235TA.name
+    value: Core Ultra 5 235TA
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 245K.name
+    value: Core Ultra 5 245K
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 5 250K Plus.name
+    value: Core Ultra 5 250K Plus
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 265.name
+    value: Core Ultra 7 265
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 265K.name
+    value: Core Ultra 7 265K
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 265T.name
+    value: Core Ultra 7 265T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 7 270K Plus.name
+    value: Core Ultra 7 270K Plus
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 9 285.name
+    value: Core Ultra 9 285
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 9 285K.name
+    value: Core Ultra 9 285K
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: cpu_options.Core Ultra 9 285T.name
+    value: Core Ultra 9 285T
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: npu.name
+    value: Intel NPU 3
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: memory.max_module_gib
+    value: 32
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: entered in the admin editor
+    field: memory.module_sizes_gib
     value: &id001
     - 8
     - 16
@@ -1709,9 +2091,17 @@ variants:
   - status: human_verified
     method: manual
     reviewed_by: maintainer
+    source: doc
     note: entered in the admin editor
     field: storage.M.2.kind
     value: m2
+  - status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    source: doc
+    note: entered in the admin editor
+    field: storage.M.2.count
+    value: 3
   - status: human_verified
     method: manual
     reviewed_by: maintainer
@@ -1878,7 +2268,7 @@ variants:
   - notes: auto-draft; label is generic (connector group from the specification table)
     label: M.2
     kind: m2
-    count: 1
+    count: 3
   gpu:
     max_gpu_count: 2
     notes: 'vendor statement: ''supports up to one nvidia® rtx pro 4000 blackwell sff edition; or two nvidia rtx a1000'''
@@ -2096,4 +2486,4 @@ notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.06-10). Not revie
   psref-nosrc. Notes: memory speeds per CPU model (processor table): 6400, 7200 MT/s'
 release_year: 2026
 official_url: https://www.lenovo.com/at/de/p/workstations/thinkstationp/lenovo-thinkstation-p3-ultra-sff-gen-2-intel/30j5cto1wwat1#tech_specs
-approved_at: '2026-12-06T19:08:14Z'
+approved_at: '2026-12-19T19:07:05Z'

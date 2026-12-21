@@ -1,13 +1,13 @@
 {
  "sha256": "44fd8fbbf97f295d3ad1aaf2813b3a406c8a0f57126d866693800acd850a1aa7",
  "url": "https://www.supermicro.com/manuals/motherboard/Z170/MNL-1813.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
-  "105:04f34c1d8ae8c59877840e81",
   "10:718072954eda095e6b8a6609",
   "19:555dcbe5e63a580199532002",
   "20:02f23cee7fd1cc6b964ebd5f",
+  "20:1e7d4d59034cb3806cde1ed5",
   "20:376173bc310b505df064f906",
   "20:48225211e1d62eba5df56f4a",
   "20:78bf6a7d9f8c5f37d63904df",
@@ -18,6 +18,7 @@
   "26:b0b51ca8c5d9dad28f84ac0c",
   "26:b64ccc511132664eba7cb5dd",
   "26:ecd1cfe7c81462d8479bcb1a",
+  "27:28955f690a96cfab8f452531",
   "30:1151ffbc800a9c0c6f81e544",
   "39:2e3f62bd86b3181607173da4",
   "39:b0b51ca8c5d9dad28f84ac0c",

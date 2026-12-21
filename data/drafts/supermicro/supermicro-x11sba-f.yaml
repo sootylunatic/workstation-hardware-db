@@ -70,7 +70,7 @@ variants:
   memory:
     max_mts: 1600
     max_module_gib: 4
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: expansion-block. Slots dropped as belonging to another model: [''SLOT1''].
-  Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups
-  without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: expansion-block. Slots dropped as belonging to another model:
+  [''SLOT1'']. Slot labels PCIE1..n are DERIVED (document order); the source lists
+  slot groups without labels'

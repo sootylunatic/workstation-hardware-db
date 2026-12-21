@@ -557,7 +557,7 @@ variants:
     count: 1
     location: rear
   socket: SP5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: ports, server-slot-list. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

@@ -34,9 +34,128 @@ sources:
 variants:
 - id: pro-ws-c246-ace
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE2
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE3
+    generation: 3
+    electrical_lanes_max: 2
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE4
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  - label: PCIE5
+    generation: 3
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
+    - slot: PCIE2
+    - slot: PCIE3
+    - slot: PCIE4
+    - slot: PCIE5
+    notes: 'p.6: expansion
+
+      slots
+
+      2 x pcie 3.0/2.0 x16 slots (supports x16 or x8/x8)
+
+      1 x pcie 3.0/2.0 x16 slot (max.'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x16 slots (supports x16 or x8/x8)
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x16 slots (supports x16 or x8/x8)
+  - field: slots.PCIE2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x16 slots (supports x16 or x8/x8)
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x16 slots (supports x16 or x8/x8)
+  - field: slots.PCIE3.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pcie 3.0/2.0 x16 slot (max. at x2 mode)
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pcie 3.0/2.0 x16 slot (max. at x2 mode)
+  - field: slots.PCIE3.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pcie 3.0/2.0 x16 slot (max. at x2 mode)
+  - field: slots.PCIE4.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x1 slots
+  - field: slots.PCIE4.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x1 slots
+  - field: slots.PCIE5.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x1 slots
+  - field: slots.PCIE5.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pcie 3.0/2.0 x1 slots
   - field: cpu_support.Xeon E-2200
     value: true
     status: source_supported
@@ -134,6 +253,10 @@ variants:
     source: doc
     page: 13
     quote: lga1151 socket
+  - field: topologies.all-slots
+    value: sha256:f5f4ec4b30ce2cc1
+    status: unverified
+    method: parser
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -189,9 +312,9 @@ variants:
   form_factor: ATX
   chipset: Intel C246
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table. Not recorded: memory channels: ''8-channel'' (p.7): the
-  desktop CPU families have two. From the CPU vendor''s family specification: memory
-  channels per CPU (2) from the CPU family; ECC (yes) from the chipset (Intel C246)
-  MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c246-ace/techspec/.'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Not recorded: memory channels: ''8-channel''
+  (p.7): the desktop CPU families have two. From the CPU vendor''s family specification:
+  memory channels per CPU (2) from the CPU family; ECC (yes) from the chipset (Intel
+  C246). Slot labels PCIE1..n are DERIVED (document order); the source lists slot
+  groups without labels MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-c246-ace/techspec/.'

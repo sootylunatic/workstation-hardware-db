@@ -169,12 +169,12 @@ variants:
     page: 7
     quote: 8 channels per cpu
   - field: memory.max_capacity_gib
-    value: 512
+    value: 2048
     status: source_supported
     method: parser
     source: doc
     page: 7
-    quote: up to 512gb
+    quote: up to 512gb rdimm/ 1,024gb lrdimm/ 2,048gb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -233,12 +233,12 @@ variants:
   memory:
     type: DDR4
     channels_per_cpu: 8
-    max_capacity_gib: 512
+    max_capacity_gib: 2048
     ecc: true
     dimm_slots: 8
     supported_module_types: *id001
   form_factor: ATX
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.tyan1). Not reviewed.
   Patterns: dell-groups. Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'

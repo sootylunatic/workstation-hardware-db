@@ -269,6 +269,6 @@ variants:
   chassis_type: mini
   chipset: AMD B650E
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: dell-spec-table, gigabyte. From the CPU vendor''s family specification:
   socket (AM5) from the CPU family'

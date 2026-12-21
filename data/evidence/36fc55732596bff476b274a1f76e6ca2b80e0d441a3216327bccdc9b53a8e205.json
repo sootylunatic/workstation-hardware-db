@@ -1,11 +1,12 @@
 {
  "sha256": "36fc55732596bff476b274a1f76e6ca2b80e0d441a3216327bccdc9b53a8e205",
  "url": "https://download.gigabyte.com/FileList/Manual/server_manual__MC62-G40_e_1001.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "10:13641efa0fc14c9096a04b98",
   "10:18f3f04ce759566702ab36a6",
+  "10:3644422e326695ef877f85fa",
   "10:5ba852c2542a087a15d808f3",
   "10:5d97cfb1abdf98a577bad73a",
   "10:655db35bd502224958ec20bb",
@@ -18,7 +19,6 @@
   "10:e3a2ffcfdeaf6d77cb08e50e",
   "10:f4a9dfdc7f3330c59bd6ae36",
   "10:f99ce5a0fb5ceee57c0db41f",
-  "11:e173db5de71926b01adf4e6e",
   "19:1c9759ff2c83cd9cf64c8e4e",
   "7:624c4f27a4abcd19fcfe1c84"
  ]

@@ -151,12 +151,12 @@ variants:
 
       mt/s'
   - field: memory.max_capacity_gib
-    value: 512
+    value: 2048
     status: source_supported
     method: parser
     source: doc
     page: 3
-    quote: up to 512 gb
+    quote: up to 512 gb of ecc rdimm and 2 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -221,7 +221,7 @@ variants:
   memory:
     type: DDR5
     max_mts: 4800
-    max_capacity_gib: 512
+    max_capacity_gib: 2048
     ecc: true
     max_module_gib: 256
     supported_module_types: *id001
@@ -234,5 +234,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   form_factor: E-ATX
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro'

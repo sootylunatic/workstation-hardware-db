@@ -217,7 +217,7 @@ variants:
     status: source_supported
     method: parser
     source: doc
-    page: 3
+    page: 12
     quote: up to 8tb
   - field: memory.ecc
     value: true
@@ -265,6 +265,13 @@ variants:
     source: doc
     page: 12
     quote: m.2 pcie 3.0 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 60
+    quote: m.2 slot 2
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -302,12 +309,12 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   - label: SATA3
     kind: sata
     count: 8
@@ -315,6 +322,6 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-slots. From the CPU vendor''s family specification: socket (LGA4189)
-  from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-slots. From the CPU vendor''s family specification:
+  socket (LGA4189) from the CPU family'

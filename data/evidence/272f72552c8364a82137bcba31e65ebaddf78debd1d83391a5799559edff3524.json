@@ -1,13 +1,11 @@
 {
  "sha256": "272f72552c8364a82137bcba31e65ebaddf78debd1d83391a5799559edff3524",
  "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b650m-k-csm/techspec/",
- "verified_at": "2026-12-13T09:48:43+00:00",
+ "verified_at": "2026-12-20T17:45:53+00:00",
  "original_verified": true,
  "quotes": [
   "1:025239041c8f0b14035de0d8",
   "1:07966eda6da89c6174b33a1d",
-  "1:0ac60a25d0a48459562ca16d",
-  "1:1c76d6849086ff4bd942d31a",
   "1:2892af6cef2c0e30c1e47195",
   "1:3995e3b89c79afaf72e1f18b",
   "1:49d32c2fe52bb5345a5b3dd7",
@@ -22,7 +20,6 @@
   "1:94cfa1b33c8b835d334a794a",
   "1:9a2d6e1a76494006694c856d",
   "1:c6a72cb6e600a8130c207842",
-  "1:d2f0e188074f0f17d2e08373",
   "1:d52011d99d85c94fcb53a848",
   "1:d826f4d90a79877dda380069",
   "1:e882005dfad72c975a612fac",

@@ -64,12 +64,12 @@ variants:
     page: 10
     quote: 16 dimm slots
   - field: memory.max_capacity_gib
-    value: 512
+    value: 1024
     status: source_supported
     method: parser
     source: doc
     page: 10
-    quote: up to 512 gb
+    quote: up to 512 gb rdimm and 1 tb
   - field: memory.supported_module_types
     value: &id001
     - LRDIMM
@@ -145,7 +145,7 @@ variants:
     type: DDR4
     max_mts: 2666
     dimm_slots: 16
-    max_capacity_gib: 512
+    max_capacity_gib: 1024
     supported_module_types: *id001
     ecc: true
   storage:
@@ -163,7 +163,7 @@ variants:
   chassis_type: rack
   chipset: Intel C621
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table. Not recorded: memory channels: CPU family has 6, but
   16 DIMM slots / 2 CPU is not 1-3 DIMMs on every channel (board may wire fewer channels).

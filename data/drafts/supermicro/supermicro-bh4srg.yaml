@@ -157,8 +157,8 @@ variants:
     pcie_lanes: 2
     notes: auto-draft; label is generic, count not stated
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size l 16 gb, 24 gb, 32 gb, and
-  48 gb'' (p.15) contradicts 192 GiB in 2 DIMM slots. From the CPU vendor''s family
-  specification: memory channels per CPU (2) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: largest module: ''dimm size l 16 gb,
+  24 gb, 32 gb, and 48 gb'' (p.15) contradicts 192 GiB in 2 DIMM slots. From the CPU
+  vendor''s family specification: memory channels per CPU (2) from the CPU family'

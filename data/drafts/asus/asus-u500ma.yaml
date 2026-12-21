@@ -120,6 +120,13 @@ variants:
     source: doc
     page: 1
     quote: 4x ddr4 u-dimm slot, 4gb ddr4 u-dimm, memory max up to:64gb
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 1
+    quote: 2x m.2 connector for storage
   - field: power.max_psu_w
     value: 550
     status: source_supported
@@ -633,6 +640,12 @@ variants:
     type: DDR4
     dimm_slots: 4
     max_capacity_gib: 64
+  storage:
+  - label: M.2
+    kind: m2
+    count: 2
+    protocols: []
+    notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 550
   form_factor: TOWER
@@ -731,7 +744,7 @@ variants:
     name: Ryzen 3 5300G Desktop
   - label: Ryzen 3 4300G
     name: Ryzen 3 4300G
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   Slot labels PCIE1..n are DERIVED (document order); the source lists slot groups
   without labels'

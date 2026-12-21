@@ -597,7 +597,7 @@ variants:
     count: 1
     standard: USB 3.0
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-riser-configs, dell-spec-table, tables-ports. Notes: Dell riser configuration
   5-1 of 13 recorded (most x16 slots); the other configurations are alternatives.
   From the CPU vendor''s family specification: ECC from the module type (RDIMM); form

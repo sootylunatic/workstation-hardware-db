@@ -169,7 +169,7 @@ variants:
     pcie_lanes: 2
     notes: auto-draft; label is generic
   socket: LGA1718
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: largest module: ''dimm size • 8 gb, 16 gb, 32
-  gb'' (p.13) contradicts 192 GiB in 2 DIMM slots. From the CPU vendor''s family specification:
-  memory channels per CPU (2) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  8 gb, 16 gb, 32 gb'' (p.13) contradicts 192 GiB in 2 DIMM slots. From the CPU vendor''s
+  family specification: memory channels per CPU (2) from the CPU family'

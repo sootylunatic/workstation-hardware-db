@@ -140,7 +140,7 @@ variants:
   chassis_type: rack
   dimensions_mm: 87 x 435 x 813 mm (H x W x D)
   socket: SP5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . From the CPU vendor''s family specification: memory channels per CPU
-  (12) from the CPU family; socket (SP5) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
+  unknown. Patterns: . From the CPU vendor''s family specification: memory channels
+  per CPU (12) from the CPU family; socket (SP5) from the CPU family'

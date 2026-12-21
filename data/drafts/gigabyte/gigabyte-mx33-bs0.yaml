@@ -211,7 +211,7 @@ variants:
   - alias: 9MX33BS0NR-00-1
     type: oem_part_number
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: dell-spec-table, server-slot-list. From the CPU vendor''s family
   specification: memory channels per CPU (2) from the CPU family. Slot labels PCIE1..n
   are DERIVED (document order); the source lists slot groups without labels'

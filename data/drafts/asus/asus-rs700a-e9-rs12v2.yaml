@@ -182,6 +182,13 @@ variants:
     source: doc
     page: 2
     quote: m.2 connector (sata 6gb/s & pcie® gen3 x4
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x m.2 (22110
   - field: storage.SATA3.count
     value: 8
     status: source_supported
@@ -241,12 +248,12 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
     pcie_lanes: 4
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   - label: SATA3
     kind: sata
     count: 8
@@ -264,7 +271,7 @@ variants:
     max_psu_w: 800
   dimensions_mm: 686 x 444 x 44 mm (as stated, axis order not given)
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. From the CPU vendor''s family specification: ECC
   from the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

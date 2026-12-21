@@ -178,7 +178,8 @@ variants:
     max_module_gib: 128
     supported_module_types: *id001
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT4'',
-  ''SLOT5'', ''SLOT7'']. Not recorded: nonstandard memory speed 1000 on p.87 (probable
-  document typo); nonstandard memory speed 8400 on p.87 (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT4'', ''SLOT5'', ''SLOT7'']. Not recorded: nonstandard memory speed
+  1000 on p.87 (probable document typo); nonstandard memory speed 8400 on p.87 (probable
+  document typo)'

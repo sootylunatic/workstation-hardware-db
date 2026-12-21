@@ -12,96 +12,10 @@ sources:
   fetched_at: '2026-12-13T09:42:25+00:00'
 variants:
 - id: z97-ws
-  cpu_socket_count: null
-  slots:
-  - label: SLOT2
-    generation: 2
-    electrical_lanes_max: 1
-    physical_width: null
-    upstream_type: unknown
-  - label: SLOT4
-    generation: 2
-    electrical_lanes_max: 4
-    physical_width: null
-    upstream_type: unknown
-  - label: SLOT6
-    generation: 2
-    electrical_lanes_max: 1
-    physical_width: null
-    upstream_type: unknown
-  topologies:
-  - name: all-slots
-    slots:
-    - slot: SLOT2
-    - slot: SLOT4
-    - slot: SLOT6
+  cpu_socket_count: 1
+  slots: []
+  topologies: []
   claims:
-  - field: slots.SLOT2.generation
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 26
-    quote: 'slot
-
-      2
-
-      pcie 2.0 x1'
-  - field: slots.SLOT2.electrical_lanes_max
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 26
-    quote: 'slot
-
-      2
-
-      pcie 2.0 x1'
-  - field: slots.SLOT4.generation
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 26
-    quote: 'slot
-
-      4
-
-      pcie 2.0 x4'
-  - field: slots.SLOT4.electrical_lanes_max
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 26
-    quote: 'slot
-
-      4
-
-      pcie 2.0 x4'
-  - field: slots.SLOT6.generation
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 26
-    quote: 'slot
-
-      6
-
-      pcie 2.0 x1'
-  - field: slots.SLOT6.electrical_lanes_max
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 26
-    quote: 'slot
-
-      6
-
-      pcie 2.0 x1'
   - field: memory.type
     value: DDR3
     status: source_supported
@@ -110,12 +24,14 @@ variants:
     page: 9
     quote: ddr3
   - field: memory.max_mts
-    value: 2133
+    value: 1600
     status: source_supported
     method: parser
     source: doc
-    page: 25
-    quote: 2133mhz
+    page: 9
+    quote: '1600 / 1333
+
+      mhz'
   - field: memory.max_capacity_gib
     value: 32
     status: source_supported
@@ -137,6 +53,12 @@ variants:
     source: doc
     page: 9
     quote: 2 x sata 6 gb/s ports
+  - field: cpu_socket_count
+    value: 1
+    status: unverified
+    method: parser
+    note: 'inferred: singular socket ''3. lga1150 cpu socket'' (p.22) and no sign
+      of a second CPU in the document'
   - field: form_factor
     value: ATX
     status: source_supported
@@ -160,13 +82,9 @@ variants:
     source: doc
     page: 9
     quote: lga1150 socket
-  - field: topologies.all-slots
-    value: sha256:7aff54acbe386053
-    status: unverified
-    method: parser
   memory:
     type: DDR3
-    max_mts: 2133
+    max_mts: 1600
     max_capacity_gib: 32
     ecc: true
   storage:
@@ -179,5 +97,7 @@ variants:
   form_factor: ATX
   chipset: Intel Z97
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: dell-spec-table, supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
+  Patterns: dell-spec-table. Not recorded: slot list not read: p.9 states link widths
+  per number of cards (single / dual / triple)'

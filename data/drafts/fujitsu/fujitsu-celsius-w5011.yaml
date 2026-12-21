@@ -225,7 +225,7 @@ variants:
   dimensions_mm: 375 x 180 x 304 mm (H x W x D)
   chipset: Intel W580
   socket: LGA1200
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: count-table, dell-spec-table. From the CPU vendor''s family specification:
-  ECC (yes) from the chipset (Intel W580). Slot labels PCIE1..n are DERIVED (document
-  order); the source lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. Patterns: count-table, dell-spec-table. From the CPU vendor''s family
+  specification: ECC (yes) from the chipset (Intel W580). Slot labels PCIE1..n are
+  DERIVED (document order); the source lists slot groups without labels'

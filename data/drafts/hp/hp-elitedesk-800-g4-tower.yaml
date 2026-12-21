@@ -82,15 +82,23 @@ variants:
     page: 10
     quote: ddr4
   - field: memory.max_mts
-    value: 4000
+    value: 2666
     status: source_supported
+    method: llm
+    source: doc
+    page: 16
+    quote: ddr4-2666 (transfer rates up to 2666 mt/s), 64 gb
+  - field: memory.max_mts
+    value: 4000
+    status: rejected
     method: parser
     source: doc
     page: 61
     quote: 4000 mhz
+    note: 4000 MHz is the memory clock of a graphics card.
   memory:
     type: DDR4
-    max_mts: 4000
+    max_mts: 2666
     dimm_slots: 4
     max_capacity_gib: 128
   form_factor: TOWER

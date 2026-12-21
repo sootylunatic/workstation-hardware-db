@@ -39,13 +39,6 @@ variants:
     source: doc
     page: 66
     quote: 533-mhz ddr2 udimm;
-  - field: memory.type
-    value: DDR3
-    status: source_supported
-    method: parser
-    source: doc2
-    page: 3
-    quote: ddr3
   - field: memory.supported_module_types
     value:
     - UDIMM
@@ -57,7 +50,6 @@ variants:
   memory:
     ecc: false
     supported_module_types: *id001
-    type: DDR3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_inspiron_desktop/inspiron-zino-hd_user%27s%20guide_en-us.pdf.'

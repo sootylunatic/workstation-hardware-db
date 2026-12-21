@@ -176,12 +176,12 @@ variants:
     page: 18
     quote: 16 dimm slots
   - field: memory.max_capacity_gib
-    value: 512
+    value: 4096
     status: source_supported
     method: parser
     source: doc
     page: 18
-    quote: up to 512 gb
+    quote: up to 512 gb mrdimm with speeds up to 8000 mt/s (1dpc) or 4 tb
   - field: memory.channels_per_cpu
     value: 8
     status: unverified
@@ -260,7 +260,7 @@ variants:
     type: DDR5
     max_mts: 8000
     dimm_slots: 16
-    max_capacity_gib: 512
+    max_capacity_gib: 4096
     channels_per_cpu: 8
     supported_module_types: *id001
     ecc: true
@@ -279,6 +279,6 @@ variants:
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4710
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: memory channels
-  per CPU (8) from the CPU family; ECC from the module type (RDIMM)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  memory channels per CPU (8) from the CPU family; ECC from the module type (RDIMM)'

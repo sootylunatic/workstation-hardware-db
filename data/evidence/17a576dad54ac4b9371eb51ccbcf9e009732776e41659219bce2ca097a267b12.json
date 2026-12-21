@@ -1,7 +1,7 @@
 {
  "sha256": "17a576dad54ac4b9371eb51ccbcf9e009732776e41659219bce2ca097a267b12",
  "url": "https://dlcdnwebimgs.asus.com/files/media/f239adfd-773f-416c-adad-7228339ab7e0/pe200u-datasheet.pdf",
- "verified_at": "2026-12-14T12:52:53+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "1:5d2976b4abee31c9ef181582",
@@ -12,6 +12,7 @@
   "1:9f9ff60ac0fdf7e85419a0eb",
   "1:aa091371f84fc3be18d78af8",
   "1:c6bf6317e74295dddbec4737",
-  "1:d11f70003844b53acb368f67"
+  "1:d11f70003844b53acb368f67",
+  "1:dde8266229653d6ca177553f"
  ]
 }

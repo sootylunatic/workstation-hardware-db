@@ -32,11 +32,13 @@ variants:
     quote: 1333 mhz
   - field: storage.SATA.count
     value: 1
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 3
     quote: 1 sata port
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: power.max_psu_w
     value: 300
     status: source_supported
@@ -64,10 +66,10 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 1
+    count: null
     protocols:
     - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
+    notes: auto-draft; label is generic; count not stated
   power:
     max_psu_w: 300
   form_factor: TOWER (MICROTOWER)

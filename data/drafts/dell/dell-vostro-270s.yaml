@@ -121,7 +121,7 @@ variants:
   chipset: Intel B75
   power:
     max_psu_w: 220
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
   order); the source lists slot groups without labels MERGED from 2 documents; also:
   manual https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_vostro_desktop/vostro-270s_setup%20guide_en-us.pdf.'

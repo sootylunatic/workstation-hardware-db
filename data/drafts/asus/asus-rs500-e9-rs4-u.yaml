@@ -30,7 +30,7 @@ variants:
   - label: PCIE2
     generation: 3
     electrical_lanes_max: 8
-    physical_width: null
+    physical_width: 8
     upstream_type: unknown
   topologies:
   - name: all-slots
@@ -56,6 +56,13 @@ variants:
     source: doc
     page: 2
     quote: 1x pcie 3.0 x16 slot (x16 link) fh, hl
+  - field: slots.PCIE1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1x pcie 3.0 x16 slot (x16 link) fh, hl
   - field: slots.PCIE2.generation
     value: 3
     status: source_supported
@@ -64,6 +71,13 @@ variants:
     page: 2
     quote: 1x pcie 3.0 x8 slot (x8 link) fl,hl
   - field: slots.PCIE2.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 1x pcie 3.0 x8 slot (x8 link) fl,hl
+  - field: slots.PCIE2.physical_width
     value: 8
     status: source_supported
     method: parser
@@ -188,7 +202,7 @@ variants:
     page: 2
     quote: socket p0 (lga 3647
   - field: topologies.all-slots
-    value: sha256:d2e514dd10cbdfdf
+    value: sha256:29fc37572e015380
     status: unverified
     method: parser
   cpu_support:
@@ -226,7 +240,7 @@ variants:
   power:
     max_psu_w: 770
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups. From the CPU vendor''s family specification: ECC from the
   module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'

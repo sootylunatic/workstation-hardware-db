@@ -22,7 +22,8 @@ variants:
     method: llm
     source: doc
     page: 52
-    quote: maximum memory support, you can populate the system board with up to 32-GB of memory
+    quote: maximum memory support, you can populate the system board with up to 32-GB
+      of memory
     section: System maximum memory
   - field: memory.ecc
     value: false
@@ -63,12 +64,23 @@ variants:
     page: 52
     quote: four dimm sockets
   - field: storage.SATA.count
-    value: 31
+    value: 4
     status: source_supported
+    method: llm
+    source: doc
+    page: 60
+    quote: labeled sata0. ● connect secondary hard drives and optical drives to any
+      of the light blue sata connectors on the system board (labeled sata1, sata2,
+      and sata3)
+  - field: storage.SATA.count
+    value: 31
+    status: rejected
     method: parser
     source: doc
     page: 242
     quote: 31 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -102,7 +114,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 31
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

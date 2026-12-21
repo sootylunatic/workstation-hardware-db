@@ -47,7 +47,8 @@ variants:
     method: llm
     source: doc
     page: 22
-    quote: The Intel Q45 Express chipset consists of a Graphics Memory Controller Hub
+    quote: The Intel Q45 Express chipset consists of a Graphics Memory Controller
+      Hub
     section: Manual – System architecture
   - field: memory.type
     value: DDR3
@@ -71,12 +72,20 @@ variants:
     page: 32
     quote: ddr3-1333
   - field: storage.SATA.count
-    value: 3
+    value: 2
     status: source_supported
+    method: llm
+    source: doc
+    page: 21
+    quote: 2 sata ports in usdt
+  - field: storage.SATA.count
+    value: 3
+    status: rejected
     method: parser
     source: doc
     page: 21
     quote: 3 sata ports
+    note: The earlier quote counts the ports of another case.
   memory:
     type: DDR3
     ecc: true
@@ -88,7 +97,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 3
+    count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

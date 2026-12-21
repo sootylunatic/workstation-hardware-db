@@ -121,6 +121,13 @@ variants:
     source: doc
     page: 1
     quote: m.2 (ngff, gen3 x2
+  - field: storage.M.2.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 2 x m.2 (ngff
   - field: storage.SATA.count
     value: 6
     status: source_supported
@@ -182,12 +189,12 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: null
+    count: 2
     protocols:
     - pcie
     pcie_generation: 3
     pcie_lanes: 2
-    notes: auto-draft; label is generic, count not stated
+    notes: auto-draft; label is generic
   - label: SATA
     kind: sata
     count: 6
@@ -206,6 +213,6 @@ variants:
   form_factor: 1U
   dimensions_mm: 615 x 444 x 44 mm (as stated, axis order not given)
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-server-datasheet. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

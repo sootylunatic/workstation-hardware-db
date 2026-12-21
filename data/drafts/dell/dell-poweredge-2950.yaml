@@ -85,5 +85,5 @@ variants:
     notes: auto-draft; label is generic (connector group from the specification table)
   power:
     max_psu_w: 750
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-slots MERGED from 2 documents; also: manual https://dl.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-2950_setup%20guide_en-us.pdf.'

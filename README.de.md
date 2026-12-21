@@ -24,23 +24,23 @@ Formfaktor. Die Seite zeigt die aktuellen Zahlen. Fehlt ein Rechner? Öffne ein
 **„Neues Produkt“**-Issue.
 
 <!-- coverage:start -->
-Stand: 2026-12-19.
+Stand: 2026-12-21.
 
 | Hersteller | Datensätze | Abdeckung | Ausgefüllt | Geprüft |
 |---|--:|---|---|---|
-| Dell | 506 | `██░░░░░░░░` 16% | `███░░░░░░░` 26% | `░░░░░░░░░░` 0% |
-| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 23% | `░░░░░░░░░░` 0% |
-| Lenovo | 269 | `██████████` 100% | `████████░░` 81% | `░░░░░░░░░░` 4% |
-| Supermicro | 635 | `█████░░░░░` 50% | `█████░░░░░` 48% | `░░░░░░░░░░` 0% |
-| ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 54% | `█░░░░░░░░░` 12% |
-| GIGABYTE | 819 | `██████████` 100% | `█████░░░░░` 49% | `░░░░░░░░░░` 0% |
-| ASUS | 690 | `██████░░░░` 64% | `█████░░░░░` 52% | `░░░░░░░░░░` 0% |
-| MSI | 16 | `░░░░░░░░░░` 0% | `██████░░░░` 55% | `░░░░░░░░░░` 0% |
+| Dell | 502 | `██░░░░░░░░` 20% | `██░░░░░░░░` 25% | `░░░░░░░░░░` 0% |
+| HP | 207 | `█░░░░░░░░░` 12% | `██░░░░░░░░` 21% | `░░░░░░░░░░` 0% |
+| Lenovo | 269 | `██████████` 100% | `████████░░` 82% | `░░░░░░░░░░` 4% |
+| Supermicro | 635 | `██████░░░░` 56% | `█████░░░░░` 50% | `░░░░░░░░░░` 0% |
+| ASRock Rack | 16 | `░░░░░░░░░░` 2% | `█████░░░░░` 49% | `█░░░░░░░░░` 12% |
+| GIGABYTE | 819 | `██████████` 100% | `██████░░░░` 59% | `░░░░░░░░░░` 0% |
+| ASUS | 691 | `███████░░░` 66% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
+| MSI | 16 | `░░░░░░░░░░` 0% | `█████░░░░░` 53% | `░░░░░░░░░░` 0% |
 | Fujitsu | 53 | `░░░░░░░░░░` 4% | `██████░░░░` 60% | `░░░░░░░░░░` 0% |
-| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 54% | `░░░░░░░░░░` 0% |
-| TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 80% | `░░░░░░░░░░` 0% |
+| HPE | 95 | `█░░░░░░░░░` 8% | `█████░░░░░` 53% | `░░░░░░░░░░` 0% |
+| TYAN | 1 | `░░░░░░░░░░` 0% | `████████░░` 75% | `░░░░░░░░░░` 0% |
 
-*Abdeckung*: detaillierte Datensätze gemessen am Ziel von 50 je Hersteller. *Ausgefüllt*: Anteil der Feldgruppen (PCIe, Speicher, CPU, Chipsatz, Laufwerke; bei Systemen auch Gehäuse und Stromversorgung), die durch ein im Dokument gefundenes Zitat oder eine manuelle Prüfung belegt sind. *Geprüft*: vom Maintainer Feld für Feld geprüfte Datensätze; der Rest sind automatische Entwürfe.
+*Abdeckung*: detaillierte Datensätze gemessen am Ziel von 50 je Hersteller. *Ausgefüllt*: Anteil der Feldgruppen (PCIe, Speicher, CPU, Chipsatz, Laufwerke; bei Systemen auch Gehäuse und Stromversorgung), die durch ein im Dokument gefundenes Zitat oder eine manuelle Prüfung belegt sind; was ein Produkt nicht haben kann (z. B. ein Sockel bei verlöteter CPU), zählt nicht mit. *Geprüft*: vom Maintainer Feld für Feld geprüfte Datensätze; der Rest sind automatische Entwürfe.
 <!-- coverage:end -->
 
 ## Warum

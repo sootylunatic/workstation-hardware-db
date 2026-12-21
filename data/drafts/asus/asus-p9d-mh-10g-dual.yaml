@@ -162,13 +162,20 @@ variants:
     source: doc
     page: 12
     quote: ddr3 1333/1600 ecc udimm
-  - field: storage.SATA.count
+  - field: storage.SATA2.count
     value: 2
     status: source_supported
     method: parser
     source: doc
     page: 12
-    quote: 2 x sata 3gb/s ports
+    quote: 2 x sata 3gb/s ports - 4 x sata 6gb/s ports
+  - field: storage.SATA3.count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 12
+    quote: 2 x sata 3gb/s ports - 4 x sata 6gb/s ports
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -198,13 +205,18 @@ variants:
     dimm_slots: 4
     supported_module_types: *id001
   storage:
-  - label: SATA
+  - label: SATA2
     kind: sata
     count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
+  - label: SATA3
+    kind: sata
+    count: 4
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA1150
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: slot-locations. Not recorded: nonstandard memory speed 1067 on p.84 (probable
-  document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: slot-locations'

@@ -18,9 +18,78 @@ sources:
 variants:
 - id: prime-h310m-k-r2-0-csm
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: PCIE2
+    generation: 2
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  - label: PCIE3
+    generation: 2
+    electrical_lanes_max: 1
+    physical_width: null
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
+    - slot: PCIE2
+    - slot: PCIE3
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0 / 2.0 x16 slot (at x16 mode)
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0 / 2.0 x16 slot (at x16 mode)
+  - field: slots.PCIE1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0 / 2.0 x16 slot (at x16 mode)
+  - field: slots.PCIE2.generation
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 2.0 x1 slots
+  - field: slots.PCIE2.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 2.0 x1 slots
+  - field: slots.PCIE3.generation
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 2.0 x1 slots
+  - field: slots.PCIE3.electrical_lanes_max
+    value: 1
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 2 x pci express 2.0 x1 slots
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -83,6 +152,10 @@ variants:
     source: doc
     page: 6
     quote: lga1151 socket
+  - field: topologies.all-slots
+    value: sha256:6ef1ceecb11e19e9
+    status: unverified
+    method: parser
   - field: memory.max_capacity_gib
     value: 32
     status: source_supported
@@ -108,6 +181,7 @@ variants:
   chipset: Intel H310
   socket: LGA1151
   dimensions_mm: 226 x 185 mm (board L x W)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-h310m-k-r2-0-csm/techspec/.'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels MERGED from 2 documents; also:
+  product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-h310m-k-r2-0-csm/techspec/.'

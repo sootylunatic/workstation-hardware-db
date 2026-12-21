@@ -20,7 +20,7 @@ sources:
   sha256: fc91f41a1ced4976e882a43d175ac3f943e578d67fc4fffe57685518da3b25fe
 variants:
 - id: x11qph
-  cpu_socket_count: null
+  cpu_socket_count: 4
   slots: []
   topologies: []
   claims:
@@ -59,13 +59,6 @@ variants:
     source: doc
     page: 3
     quote: 48 dimm slots
-  - field: memory.max_capacity_gib
-    value: 18432
-    status: source_supported
-    method: parser
-    source: doc
-    page: 3
-    quote: up to 18 tb
   - field: memory.ecc
     value: true
     status: source_supported
@@ -73,6 +66,23 @@ variants:
     source: doc
     page: 3
     quote: rdimm ecc
+  - field: memory.max_capacity_gib
+    value: 12288
+    status: source_supported
+    method: parser
+    source: doc
+    page: 14
+    quote: up to 12 tb
+  - field: memory.channels_per_cpu
+    value: 6
+    status: unverified
+    method: parser
+    source: intel-xeon-sp-gen2-brief
+    page: 3
+    quote: six memory channels versus four memory channels of previous generation
+    note: 'inferred, derived from the CPU family (Xeon Scalable Gen2): 6 channels
+      per CPU (CPU vendor), 12 DIMM slots per CPU = 2 per channel; the board''s channel
+      wiring is not stated'
   - field: memory.supported_module_types
     value: &id001
     - 3DS-LRDIMM
@@ -91,6 +101,13 @@ variants:
     source: doc
     page: 14
     quote: eight (8) sata 3.0 ports
+  - field: cpu_socket_count
+    value: 4
+    status: source_supported
+    method: parser
+    source: doc
+    page: 3
+    quote: motherboard supports four intel xeon
   - field: socket
     value: LGA3647
     status: source_supported
@@ -108,8 +125,9 @@ variants:
     type: DDR4
     max_mts: 2933
     dimm_slots: 48
-    max_capacity_gib: 18432
     ecc: true
+    max_capacity_gib: 12288
+    channels_per_cpu: 6
     supported_module_types: *id001
   storage:
   - label: SATA3
@@ -119,9 +137,9 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: . Not recorded: largest module: ''dimm size • up to 128 gb'' (p.14) contradicts
-  18432 GiB in 48 DIMM slots; nonstandard memory speed 2993 on p.18 (probable document
-  typo). From the CPU vendor''s family specification: socket (LGA3647) from the CPU
-  family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: . Not recorded: largest module: ''dimm size • up to
+  128 gb'' (p.14) contradicts 12288 GiB in 48 DIMM slots; nonstandard memory speed
+  2993 on p.18 (probable document typo). From the CPU vendor''s family specification:
+  memory channels per CPU (6) from the CPU family; socket (LGA3647) from the CPU family'

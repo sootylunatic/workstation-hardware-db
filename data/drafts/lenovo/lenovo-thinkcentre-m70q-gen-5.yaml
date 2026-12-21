@@ -25,118 +25,124 @@ variants:
   slots: []
   topologies: []
   claims:
-  - field: "other_hardware.Realtek ALC233VB.notes"
-    value: "Alternative audio codec, depending on configuration."
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+  - field: other_hardware.Realtek ALC233VB.notes
+    value: Alternative audio codec, depending on configuration.
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Realtek® ALC233VB or Conexant CX11771 codec"
-    section: "Audio Chip"
-  - field: "other_hardware.Conexant CX11771.notes"
-    value: "Alternative audio codec, depending on configuration."
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB or Conexant CX11771 codec
+    section: Audio Chip
+  - field: other_hardware.Conexant CX11771.notes
+    value: Alternative audio codec, depending on configuration.
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Realtek® ALC233VB or Conexant CX11771 codec"
-    section: "Audio Chip"
-  - field: "power.psu_watts"
-    value: [65,90,135,300]
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB or Conexant CX11771 codec
+    section: Audio Chip
+  - field: power.psu_watts
+    value:
+    - 65
+    - 90
+    - 135
+    - 300
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "65W Adapter 89% Autosensing 90W Adapter 89% Autosensing 135W Adapter 89% Autosensing 300W[2] Adapter 90%"
-    section: "Power Supply"
-  - field: "power.psu_type"
-    value: "External adapter"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: 65W Adapter 89% Autosensing 90W Adapter 89% Autosensing 135W Adapter 89%
+      Autosensing 300W[2] Adapter 90%
+    section: Power Supply
+  - field: power.psu_type
+    value: External adapter
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "65W Adapter 89%"
-    section: "Power Supply"
-  - field: "storage.M.2.form_factors"
-    value: ["2280"]
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: 65W Adapter 89%
+    section: Power Supply
+  - field: storage.M.2.form_factors
+    value:
+    - '2280'
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "M.2 2280 SSD"
-    section: "Storage Type"
-  - field: "other_hardware.Realtek ALC233VB"
+    quote: M.2 2280 SSD
+    section: Storage Type
+  - field: other_hardware.Realtek ALC233VB
     value: true
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Realtek® ALC233VB"
-    section: "Audio"
-  - field: "other_hardware.Realtek ALC233VB.name"
-    value: "Realtek ALC233VB"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB
+    section: Audio
+  - field: other_hardware.Realtek ALC233VB.name
+    value: Realtek ALC233VB
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Realtek® ALC233VB"
-    section: "Audio"
-  - field: "other_hardware.Realtek ALC233VB.kind"
-    value: "audio_codec"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Realtek® ALC233VB
+    section: Audio
+  - field: other_hardware.Realtek ALC233VB.kind
+    value: audio_codec
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Realtek® ALC233VB"
-    section: "Audio"
-  - field: "other_hardware.Conexant CX11771"
+    quote: Realtek® ALC233VB
+    section: Audio
+  - field: other_hardware.Conexant CX11771
     value: true
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Conexant CX11771"
-    section: "Audio"
-  - field: "other_hardware.Conexant CX11771.name"
-    value: "Conexant CX11771"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Conexant CX11771
+    section: Audio
+  - field: other_hardware.Conexant CX11771.name
+    value: Conexant CX11771
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Conexant CX11771"
-    section: "Audio"
-  - field: "other_hardware.Conexant CX11771.kind"
-    value: "audio_codec"
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Conexant CX11771
+    section: Audio
+  - field: other_hardware.Conexant CX11771.kind
+    value: audio_codec
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "Conexant CX11771"
-    section: "Audio"
-  - field: "memory.max_module_gib"
+    quote: Conexant CX11771
+    section: Audio
+  - field: memory.max_module_gib
     value: 32
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 3
-    quote: "Up to 64GB (2x 32GB DDR5 SODIMM)"
-    section: "Max Memory"
-  - field: "psu_options.300W-external.notes"
-    value: "Special bid only, for external hardware."
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    quote: Up to 64GB (2x 32GB DDR5 SODIMM)
+    section: Max Memory
+  - field: psu_options.300W-external.notes
+    value: Special bid only, for external hardware.
+    status: source_supported
+    method: llm
+    source: doc
     page: 4
-    quote: "300W adapter is for special bid request to support external hardware"
-    section: "Power Supply"
-  - field: "ports.rear USB-A Hi-Speed USB / USB 2_0 with smart power-on.speed_gbps"
+    quote: 300W adapter is for special bid request to support external hardware
+    section: Power Supply
+  - field: ports.rear USB-A Hi-Speed USB / USB 2_0 with smart power-on.speed_gbps
     value: 0.48
-    status: "source_supported"
-    method: "llm"
-    source: "doc"
+    status: source_supported
+    method: llm
+    source: doc
     page: 6
-    quote: "USB 2.0: 480 Mbit/s"
-    section: "Ports (nominal transfer rate)"
+    quote: 'USB 2.0: 480 Mbit/s'
+    section: Ports (nominal transfer rate)
   - field: cpu_support.Core Gen13
     value: true
     status: source_supported
@@ -256,7 +262,8 @@ variants:
     source: doc
     page: 4
     quote: 135w adapter
-    note: the 300W adapter is a special-bid option for external hardware (p.4), not the system's own maximum
+    note: the 300W adapter is a special-bid option for external hardware (p.4), not
+      the system's own maximum
   - field: form_factor
     value: Tiny (1L)
     status: source_supported
@@ -1320,6 +1327,14 @@ variants:
     quote: s-processor lga1700
     note: 'derived from the CPU family (Core Gen13, Core Gen14): socket stated by
       the CPU vendor; the board document names no socket'
+  - field: slots
+    value: null
+    status: source_supported
+    method: parser
+    source: doc
+    page: 5
+    quote: three m.2 slots (one for wlan, two for ssd)
+    note: 'officially none: the document''s own list'
   cpu_support:
   - family: Core Gen13
     pcie_gen: 5
@@ -1344,12 +1359,17 @@ variants:
     pcie_generation: 4
     pcie_lanes: 4
     notes: auto-draft; label is generic
-    form_factors: ["2280"]
+    form_factors:
+    - '2280'
   power:
     max_psu_w: 135
     builtin: false
-    psu_watts: [65,90,135,300]
-    psu_type: "External adapter"
+    psu_watts:
+    - 65
+    - 90
+    - 135
+    - 300
+    psu_type: External adapter
   form_factor: Tiny (1L)
   chassis_type: mini
   dimensions_mm: 36.5 x 179 x 182.9 mm (H x W x D)
@@ -1438,7 +1458,7 @@ variants:
     watts: 300
     kind: external
     efficiency_pct: 90
-    notes: "Special bid only, for external hardware."
+    notes: Special bid only, for external hardware.
   network:
   - label: onboard Gigabit Ethernet Intel Ethernet Connection I219-L
     name: Gigabit Ethernet, Intel Ethernet Connection I219-LM, 1x RJ-45, supports
@@ -1536,14 +1556,16 @@ variants:
     name: Intel vPro Enterprise
   socket: LGA1700
   other_hardware:
-  - label: "Realtek ALC233VB"
-    name: "Realtek ALC233VB"
-    kind: "audio_codec"
-    notes: "Alternative audio codec, depending on configuration."
-  - label: "Conexant CX11771"
-    name: "Conexant CX11771"
-    kind: "audio_codec"
-    notes: "Alternative audio codec, depending on configuration."
+  - label: Realtek ALC233VB
+    name: Realtek ALC233VB
+    kind: audio_codec
+    notes: Alternative audio codec, depending on configuration.
+  - label: Conexant CX11771
+    name: Conexant CX11771
+    kind: audio_codec
+    notes: Alternative audio codec, depending on configuration.
+  field_states:
+    slots: none
 notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not reviewed.
   PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
   Patterns: dell-spec-table, psref-layout. From the CPU vendor''s family specification:

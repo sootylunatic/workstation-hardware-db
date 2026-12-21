@@ -22,7 +22,8 @@ variants:
     method: llm
     source: doc
     page: 33
-    quote: memory sockets on the system board can be populated with up to four industry-standard DIMMs
+    quote: memory sockets on the system board can be populated with up to four industry-standard
+      DIMMs
     section: System memory sockets
   - field: memory.ecc
     value: false
@@ -97,19 +98,38 @@ variants:
     quote: VGA Monitor Connector
     section: Rear panel components
   - field: memory.type
-    value: DDR3
+    value: DDR4
     status: source_supported
+    method: llm
+    source: doc
+    page: 33
+    quote: ddr4-sdram dimms
+  - field: memory.type
+    value: DDR3
+    status: rejected
     method: parser
     source: doc
     page: 17
     quote: ddr3
+    note: The earlier quote is not about the memory modules of this computer.
+  - field: storage.SATA.count
+    value: 5
+    status: source_supported
+    method: llm
+    source: doc
+    page: 43
+    quote: labeled sata0. ● connect secondary hard drives and optical drives to any
+      of the light blue sata connectors on the system board (labeled sata1, sata2,
+      sata3, and sata5)
   - field: storage.SATA.count
     value: 13
-    status: source_supported
+    status: rejected
     method: parser
     source: doc
     page: 156
     quote: 13 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: power.max_psu_w
     value: 400
     status: source_supported
@@ -132,13 +152,13 @@ variants:
     page: 152
     quote: chassis height width depth 15.3 in 6.7 in 16.7 in 389 mm 170 mm 425 mm
   memory:
-    type: DDR3
+    type: DDR4
     dimm_slots: 4
     ecc: false
   storage:
   - label: SATA
     kind: sata
-    count: 13
+    count: 5
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

@@ -50,13 +50,6 @@ variants:
     source: doc
     page: 3
     quote: up to 4gb
-  - field: memory.type
-    value: DDR3
-    status: source_supported
-    method: parser
-    source: doc
-    page: 30
-    quote: ddr3
   - field: memory.max_mts
     value: 1333
     status: source_supported
@@ -92,7 +85,6 @@ variants:
     method: parser
   memory:
     max_capacity_gib: 4
-    type: DDR3
     max_mts: 1333
     ecc: true
     supported_module_types: *id001
@@ -103,6 +95,6 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro-nogen. Not recorded: nonstandard memory speed 1666 on p.30
-  (probable document typo)'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro-nogen. Not recorded: nonstandard memory speed
+  1666 on p.30 (probable document typo)'

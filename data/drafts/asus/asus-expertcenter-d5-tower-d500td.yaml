@@ -154,12 +154,12 @@ variants:
     note: 'derived from the chipset: the document names Intel B660 (''chipset intel®
       b660 chipset'', p.1); the chipset vendor states no ECC memory support'
   - field: storage.M.2.count
-    value: 1
+    value: 2
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1x m.2 connector
+    quote: 2x m.2 connector for storage
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -835,7 +835,7 @@ variants:
   storage:
   - label: M.2
     kind: m2
-    count: 1
+    count: 2
     protocols: []
     notes: auto-draft; label is generic (connector group from the specification table)
   power:
@@ -957,7 +957,7 @@ variants:
     cores: 2
     threads: 2
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-techspec-cpu, asus-techspec-ports, asus-techspec-slots, dell-spec-table.
   From the CPU vendor''s family specification: ECC (no) from the chipset (Intel B660);
   socket (LGA1700) from the CPU family. Slot labels PCIE1..n are DERIVED (document

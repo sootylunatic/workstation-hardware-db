@@ -142,12 +142,22 @@ variants:
     page: 34
     quote: two dimm sockets
   - field: storage.SATA.count
-    value: 12
+    value: 2
     status: source_supported
+    method: llm
+    source: doc
+    page: 38
+    quote: labeled sata0. ● connect an optical drive to the light blue sata connector
+      on the system board labeled sata1
+  - field: storage.SATA.count
+    value: 12
+    status: rejected
     method: parser
     source: doc
     page: 130
     quote: 12 sata connectors
+    note: The number in the earlier quote is a page, figure or menu number, not the
+      number of SATA ports.
   - field: power.max_psu_w
     value: 180
     status: source_supported
@@ -178,7 +188,7 @@ variants:
   storage:
   - label: SATA
     kind: sata
-    count: 12
+    count: 2
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)

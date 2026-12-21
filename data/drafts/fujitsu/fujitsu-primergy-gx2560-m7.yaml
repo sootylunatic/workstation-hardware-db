@@ -226,7 +226,7 @@ variants:
   form_factor: 4U RACK
   chassis_type: rack
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: count-table. From the CPU vendor''s family specification: socket (LGA4677)
-  from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.fujitsu1). Not
+  reviewed. Patterns: count-table. From the CPU vendor''s family specification: socket
+  (LGA4677) from the CPU family. Slot labels PCIE1..n are DERIVED (document order);
+  the source lists slot groups without labels'

@@ -30,6 +30,16 @@ variants:
 - id: r272-z31
   cpu_socket_count: 1
   slots:
+  - label: SLOT1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  - label: SLOT2
+    generation: 3
+    electrical_lanes_max: 8
+    physical_width: 8
+    upstream_type: unknown
   - label: SLOT3
     generation: 4
     electrical_lanes_max: 16
@@ -53,11 +63,60 @@ variants:
   topologies:
   - name: all-slots
     slots:
+    - slot: SLOT1
+    - slot: SLOT2
     - slot: SLOT3
     - slot: SLOT4
     - slot: SLOT5
     - slot: SLOT6
+    notes: 'p.2: slot_2: 1 x pcie x8 (gen3 x0 or x8) slot | p.2: slot_1: 1 x pcie
+      x16 (gen3 x16 or x8) slot; shared with slot_2'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
+  - field: slots.SLOT1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 'slot_1: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 'slot_1: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT1.physical_width
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 'slot_1: 1 x pcie x16 (gen3 x16 or x8) slot'
+  - field: slots.SLOT2.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 'slot_2: 1 x pcie x8 (gen3 x0 or x8) slot'
+  - field: slots.SLOT2.electrical_lanes_max
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 'slot_2: 1 x pcie x8 (gen3 x0 or x8) slot'
+  - field: slots.SLOT2.physical_width
+    value: 8
+    status: source_supported
+    method: parser
+    source: doc
+    page: 2
+    quote: 'slot_2: 1 x pcie x8 (gen3 x0 or x8) slot'
   - field: slots.SLOT3.generation
     value: 4
     status: source_supported
@@ -285,7 +344,7 @@ variants:
     note: 'derived from the CPU family (EPYC 7001, EPYC 7002): socket stated by the
       CPU vendor; the board document names no socket'
   - field: topologies.all-slots
-    value: sha256:23357d0dc07cd498
+    value: sha256:9b1be58ebe5c6cb7
     status: unverified
     method: parser
   cpu_support:
@@ -324,6 +383,6 @@ variants:
   power:
     max_psu_w: 800
   socket: SP3
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM); socket (SP3) from the CPU family'

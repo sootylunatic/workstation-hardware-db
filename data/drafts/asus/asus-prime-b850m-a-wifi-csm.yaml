@@ -29,11 +29,6 @@ variants:
     upstream_type: direct_cpu
   - label: PCIE2
     generation: 4
-    electrical_lanes_max: 8
-    physical_width: 16
-    upstream_type: direct_cpu
-  - label: PCIE3
-    generation: 4
     electrical_lanes_max: 1
     physical_width: 16
     upstream_type: chipset
@@ -42,7 +37,11 @@ variants:
     slots:
     - slot: PCIE1
     - slot: PCIE2
-    - slot: PCIE3
+    notes: 'p.1: 1 x pcie 4.0 x16 slot (supports x8/x4 mode)** (with another processor
+      family)'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
   - field: slots.PCIE1.generation
     value: 5
@@ -80,52 +79,28 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x8/x4 mode)**
+    quote: 'amd b850 chipset
+
+      1 x pcie 4.0 x16 slot (supports x1 mode)'
   - field: slots.PCIE2.electrical_lanes_max
-    value: 8
+    value: 1
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x8/x4 mode)**
+    quote: 'amd b850 chipset
+
+      1 x pcie 4.0 x16 slot (supports x1 mode)'
   - field: slots.PCIE2.physical_width
     value: 16
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x8/x4 mode)**
-  - field: slots.PCIE2.upstream_type
-    value: direct_cpu
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 'amd ryzentm 8000 series desktop processors
+    quote: 'amd b850 chipset
 
-      1 x pcie 4.0 x16 slot (supports x8/x4 mode)**'
-  - field: slots.PCIE3.generation
-    value: 4
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x1 mode)
-  - field: slots.PCIE3.electrical_lanes_max
-    value: 1
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x1 mode)
-  - field: slots.PCIE3.physical_width
-    value: 16
-    status: source_supported
-    method: parser
-    source: doc
-    page: 1
-    quote: 1 x pcie 4.0 x16 slot (supports x1 mode)
-  - field: slots.PCIE3.upstream_type
+      1 x pcie 4.0 x16 slot (supports x1 mode)'
+  - field: slots.PCIE2.upstream_type
     value: chipset
     status: source_supported
     method: parser
@@ -435,7 +410,7 @@ variants:
     page: 1
     quote: socket am5
   - field: topologies.all-slots
-    value: sha256:a0d7e9a8088445fa
+    value: sha256:77d5beaf2089de0f
     status: unverified
     method: parser
   cpu_support:
@@ -500,6 +475,6 @@ variants:
     count: 3
     location: rear
   socket: AM5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
   Patterns: asus-groups, asus-techspec-ports, dell-spec-table. Slot labels PCIE1..n
   are DERIVED (document order); the source lists slot groups without labels'

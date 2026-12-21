@@ -32,6 +32,14 @@ variants:
     slots:
     - slot: SLOT1
   claims:
+  - field: storage.M.2.count
+    value: 3
+    status: source_supported
+    method: llm
+    source: doc
+    page: 5
+    quote: Three M.2 PCIe® Gen 4x4 slots (for SSD)
+    section: Expansion Slots
   - field: memory.max_module_gib
     value: 32
     status: source_supported
@@ -212,12 +220,12 @@ variants:
     reviewed_by: maintainer
   - field: storage.M.2.count
     value: 1
-    status: human_verified
+    status: rejected
+    note: The earlier quote counts the separate WLAN slot.
     method: parser
     source: doc
     page: 5
     quote: one m.2 slot
-    reviewed_by: maintainer
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -1622,19 +1630,33 @@ variants:
     note: entered in the admin editor
     field: raid.RAID 0/1 support RAID preset only available via special bid.name
     value: RAID 0/1 support (RAID preset only available via special bid models)
+  - field: storage.M.2.count
+    value: 3
+    source: doc
+    page: 5
+    quote: Three M.2 PCIe® Gen 4x4 slots (for SSD)
+    section: Expansion Slots
+    status: human_verified
+    method: manual
+    reviewed_by: maintainer
+    note: checked in the admin editor (proposed by an LLM)
   - status: human_verified
     method: manual
     reviewed_by: maintainer
+    source: doc
     note: entered in the admin editor
     field: storage.M.2.kind
     value: m2
   - status: human_verified
     method: manual
     reviewed_by: maintainer
+    source: doc
     note: entered in the admin editor
     field: storage.M.2.protocols
     value: &id002
     - pcie
+    page: 5
+    quote: Three M.2 PCIe® Gen 4x4 slots (for SSD)
   - field: gpu.max_slot_width
     value: null
     status: human_verified
@@ -1771,7 +1793,7 @@ variants:
   - notes: auto-draft; label is generic
     label: M.2
     kind: m2
-    count: 1
+    count: 3
     protocols: *id002
     pcie_generation: 4
     pcie_lanes: 4
@@ -1984,4 +2006,4 @@ notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.09-1). Not review
   Notes: memory speeds per CPU model (processor table): 6400 MT/s. From the CPU vendor''s family specification: ECC (no) from
   the chipset (Intel Q870); socket (LGA1851) from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source
   lists slot groups without labels'
-approved_at: '2026-12-10T16:13:24Z'
+approved_at: '2026-12-19T19:06:28Z'

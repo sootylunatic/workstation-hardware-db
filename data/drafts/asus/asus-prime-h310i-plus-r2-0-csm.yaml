@@ -18,9 +18,31 @@ sources:
 variants:
 - id: prime-h310i-plus-r2-0-csm
   cpu_socket_count: 1
-  slots: []
-  topologies: []
+  slots:
+  - label: PCIE1
+    generation: 3
+    electrical_lanes_max: 16
+    physical_width: 16
+    upstream_type: unknown
+  topologies:
+  - name: all-slots
+    slots:
+    - slot: PCIE1
   claims:
+  - field: slots.PCIE1.generation
+    value: 3
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slot
+  - field: slots.PCIE1.electrical_lanes_max
+    value: 16
+    status: source_supported
+    method: parser
+    source: doc
+    page: 6
+    quote: 1 x pci express 3.0/2.0 x16 slot
   - field: memory.type
     value: DDR4
     status: source_supported
@@ -99,6 +121,10 @@ variants:
     source: doc
     page: 6
     quote: lga1151 socket
+  - field: topologies.all-slots
+    value: sha256:3bf9f0f0d7481d4d
+    status: unverified
+    method: parser
   - field: memory.max_capacity_gib
     value: 32
     status: source_supported
@@ -141,8 +167,9 @@ variants:
   chassis_type: mini
   chipset: Intel H310
   socket: LGA1151
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: dell-spec-table MERGED from 2 documents; also: product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-h310i-plus-r2-0-csm/techspec/.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-groups, dell-spec-table. Slot labels PCIE1..n are DERIVED (document
+  order); the source lists slot groups without labels MERGED from 2 documents; also:
+  product_page https://www.asus.com/motherboards-components/motherboards/prime/prime-h310i-plus-r2-0-csm/techspec/.
   CONFLICTS (first document kept, all claims on record): storage.SATA.count: 4 here,
   2 in https://www.asus.com/motherboards-components/motherboards/prime/prime-h310i-plus-r2-0-csm/techspec/.'

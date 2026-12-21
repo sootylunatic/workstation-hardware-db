@@ -75,6 +75,12 @@ variants:
     - slot: SLOT5
     - slot: SLOT6
     - slot: SLOT7
+    notes: 'p.10: slot_6: 1 x pcie x16 (gen5 x16 or x8 bus) slot, shared with slot_5
+      | p.10: slot_4: 1 x pcie x16 (gen5 x16 or x8 bus) slot, shared with slot_3 |
+      p.10: slot_2: 1 x pcie x16 (gen5 x16 or x8 bus) slot, shared with slot_1'
+    requirements:
+      other:
+      - possible slot sharing described in the source (auto-draft, not analysed)
   claims:
   - field: slots.SLOT1.generation
     value: 5
@@ -373,7 +379,7 @@ variants:
     note: 'derived from the CPU family (Xeon Scalable Gen4, Xeon Scalable Gen5): socket
       stated by the CPU vendor; the board document names no socket'
   - field: topologies.all-slots
-    value: sha256:e3fa4a27f2aa6b16
+    value: sha256:dba82aca6c7b8595
     status: unverified
     method: parser
   cpu_support:
@@ -413,6 +419,6 @@ variants:
   power:
     max_psu_w: 500
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigabyte, gigabyte-legend. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM); socket (LGA4677) from the CPU family'

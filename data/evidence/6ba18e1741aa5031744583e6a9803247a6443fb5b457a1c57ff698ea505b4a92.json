@@ -1,15 +1,15 @@
 {
  "sha256": "6ba18e1741aa5031744583e6a9803247a6443fb5b457a1c57ff698ea505b4a92",
  "url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-c6520-technical-guide.pdf",
- "verified_at": "2026-12-06T19:09:13+00:00",
+ "verified_at": "2026-12-20T14:58:16+00:00",
  "original_verified": true,
  "quotes": [
   "11:7708b5c1653086dbc4ef766f",
+  "13:21efca3dc260708cffdf9db2",
   "13:3b6b945c5569508db9962bdf",
   "5:718072954eda095e6b8a6609",
   "5:a043a13a6db62b637e25561f",
   "5:a58a97dbb3340fc79aebe613",
-  "5:e55140863b5bd5b48470e8ae",
   "7:de923f287bac8561a5677327",
   "8:8576be3fbf64bda9e00ee2c0"
  ]

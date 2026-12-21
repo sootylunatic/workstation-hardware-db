@@ -284,13 +284,20 @@ variants:
     note: 'derived from the module type: the document names RDIMM (''c621 pch, this
       motherboard supports up to 2tb of 3ds lrdimm/lrdimm/rdimm/nv-dimm'', p.3); RDIMM
       modules carry ECC (module-type source)'
+  - field: storage.S-SATA.count
+    value: 2
+    status: source_supported
+    method: parser
+    source: doc
+    page: 51
+    quote: eight i-sata 3.0 ports (i-sata0~7) and two s-sata 3.0 ports
   - field: storage.SATA3.count
     value: 8
     status: source_supported
     method: parser
     source: doc
     page: 51
-    quote: eight i-sata 3.0 ports
+    quote: eight i-sata 3.0 ports (i-sata0~7) and two s-sata 3.0 ports
   - field: cpu_socket_count
     value: 2
     status: source_supported
@@ -324,6 +331,12 @@ variants:
     supported_module_types: *id001
     ecc: true
   storage:
+  - label: S-SATA
+    kind: sata
+    count: 2
+    protocols:
+    - sata
+    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
     count: 8
@@ -331,8 +344,8 @@ variants:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA3647
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. Not recorded: largest module: ''dimm size • up to 128gb''
-  (p.13) contradicts 2048 GiB in 8 DIMM slots; nonstandard memory speed 2934 on p.80
-  (probable document typo). From the CPU vendor''s family specification: ECC from
-  the module type (RDIMM); socket (LGA3647) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Not recorded: largest module: ''dimm size •
+  up to 128gb'' (p.13) contradicts 2048 GiB in 8 DIMM slots; nonstandard memory speed
+  2934 on p.80 (probable document typo). From the CPU vendor''s family specification:
+  ECC from the module type (RDIMM); socket (LGA3647) from the CPU family'

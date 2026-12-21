@@ -287,7 +287,7 @@ variants:
     method: parser
     source: doc
     page: 1
-    quote: 3 x m.2 slots
+    quote: 3 x m.2 slots for storage
   - field: cpu_socket_count
     value: 1
     status: source_supported
@@ -342,6 +342,6 @@ variants:
     notes: auto-draft; label is generic
   form_factor: ATX
   chipset: Intel W790
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: dell-spec-table, gigabyte. From the CPU vendor''s family specification:
   ECC from the module type (RDIMM)'

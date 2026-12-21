@@ -85,6 +85,6 @@ variants:
   chassis_type: tower
   dimensions_mm: 408 x 187 x 433 mm (H x W x D)
   chipset: Intel G41
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-board-legend, dell-cases, dell-spec-table. Not recorded: nonstandard
   memory speed 1067 on p.37 (probable document typo)'

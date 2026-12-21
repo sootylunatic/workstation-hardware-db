@@ -78,12 +78,12 @@ variants:
     page: 3
     quote: ecc rdimm
   - field: memory.max_capacity_gib
-    value: 256
+    value: 512
     status: source_supported
     method: parser
     source: doc
     page: 13
-    quote: up to 256gb
+    quote: up to 256gb of rdimm and 512gb
   - field: memory.dimm_slots
     value: 4
     status: source_supported
@@ -150,7 +150,7 @@ variants:
     type: DDR4
     max_mts: 2933
     ecc: true
-    max_capacity_gib: 256
+    max_capacity_gib: 512
     dimm_slots: 4
     max_module_gib: 128
     channels_per_cpu: 4
@@ -158,6 +158,6 @@ variants:
   power:
     max_psu_w: 500
   socket: LGA2066
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro. From the CPU vendor''s family specification: memory channels
-  per CPU (4) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. From the CPU vendor''s family specification:
+  memory channels per CPU (4) from the CPU family'

@@ -1,7 +1,7 @@
 {
  "sha256": "8ae076feb31eb7f690948a9ba525364717d8a721ea9a94cdf71e722cdfacb0bb",
  "url": "https://dlcdnets.asus.com/pub/ASUS/DataSheet_EG520-E11-RS6-F_20240527.pdf",
- "verified_at": "2026-12-14T12:52:53+00:00",
+ "verified_at": "2026-12-20T23:24:35+00:00",
  "original_verified": true,
  "quotes": [
   "1:10a95d4ce03f771fd13603f5",
@@ -12,6 +12,7 @@
   "2:0e4eee80a606a265aff15aae",
   "2:130f6e013d87cc9ac2f124da",
   "2:2360d28aaf9e451cb6f91c69",
+  "2:3bdf9022c5014258b58133c6",
   "2:415fb082d2714176e91058aa",
   "2:620e31d83d972e28deeca11d",
   "2:7ff697bff310ecba1bf077c3",

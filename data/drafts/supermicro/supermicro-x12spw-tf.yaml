@@ -98,20 +98,14 @@ variants:
     source: doc
     page: 54
     quote: one m.2 slot
-  - field: storage.SATA.count
-    value: 2
-    status: source_supported
-    method: parser
-    source: doc
-    page: 54
-    quote: two s-sata ports
   - field: storage.SATA3.count
-    value: 8
+    value: 10
     status: source_supported
     method: parser
     source: doc
     page: 15
-    quote: eight sata 3.0 ports
+    quote: • eight sata 3.0 ports at 6 gb/s (i-sata0-i-sata7 with raid 0, 1, 5, 10)
+      • two sata 3.0 ports
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -145,19 +139,13 @@ variants:
     pcie_generation: 3
     pcie_lanes: 4
     notes: auto-draft; label is generic
-  - label: SATA
-    kind: sata
-    count: 2
-    protocols:
-    - sata
-    notes: auto-draft; label is generic (connector group from the specification table)
   - label: SATA3
     kind: sata
-    count: 8
+    count: 10
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
   socket: LGA4189
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  PARTIAL: no PCIe slot table recognised in the document, slots and topology unknown.
-  Patterns: '
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and
+  topology unknown. Patterns: '

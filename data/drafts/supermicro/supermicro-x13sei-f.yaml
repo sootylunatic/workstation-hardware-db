@@ -124,7 +124,7 @@ variants:
   memory:
     max_mts: 5600
   socket: LGA4677
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: dell-slots. Slots dropped as belonging to another model: [''SLOT1'', ''SLOT2'',
-  ''SLOT4'', ''SLOT6'', ''SLOT7'']. From the CPU vendor''s family specification: socket
-  (LGA4677) from the CPU family'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: dell-slots. Slots dropped as belonging to another model:
+  [''SLOT1'', ''SLOT2'', ''SLOT4'', ''SLOT6'', ''SLOT7'']. From the CPU vendor''s
+  family specification: socket (LGA4677) from the CPU family'

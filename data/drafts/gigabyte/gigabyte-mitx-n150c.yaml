@@ -429,6 +429,6 @@ variants:
     count: 6
     standard: USB 2.0
     location: rear
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. Patterns: gigaipc-page. Slot labels PCIE1..n are DERIVED (document order);
   the source lists slot groups without labels'

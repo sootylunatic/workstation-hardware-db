@@ -12,7 +12,7 @@ sources:
   fetched_at: '2026-12-01T16:08:53+00:00'
 variants:
 - id: x10qbi
-  cpu_socket_count: 2
+  cpu_socket_count: 4
   slots:
   - label: SLOT1
     generation: 3
@@ -316,14 +316,14 @@ variants:
     page: 22
     quote: six (6) sata ports
   - field: cpu_socket_count
-    value: 2
+    value: 4
     status: source_supported
     method: parser
     source: doc
-    page: 17
-    quote: one or two populated memory cards for each cpu
+    page: 3
+    quote: baseboard sup-ports up to four intel e7 series processors
   - field: topologies.all-slots
-    value: sha256:4ac37cd2a3f53c3f
+    value: sha256:648b176be03f2846
     status: unverified
     method: parser
   memory:
@@ -338,5 +338,6 @@ variants:
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
-  Patterns: supermicro'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.supermicro3).
+  Not reviewed. Patterns: supermicro. Notes: socket count 2 (''one or two populated
+  memory cards for each cpu'', p.17) replaced: the document states 4'

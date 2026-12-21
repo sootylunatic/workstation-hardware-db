@@ -97,12 +97,12 @@ variants:
     quote: the processor pci express* port supports gen 4 at 16gt/s uses a 128b/130b
       encoding and gen 5 at 32 gt/s
   - field: memory.type
-    value: DDR4
+    value: DDR5
     status: source_supported
     method: parser
     source: doc
     page: 1
-    quote: ddr4
+    quote: ddr5
   - field: memory.max_mts
     value: 4800
     status: source_supported
@@ -251,7 +251,7 @@ variants:
   - family: Core Gen12
     pcie_gen: 5
   memory:
-    type: DDR4
+    type: DDR5
     max_mts: 4800
     dimm_slots: 4
     supported_module_types: *id001
@@ -275,8 +275,9 @@ variants:
   - label: Ryzen 9 7845HX Mobile
     name: Ryzen 9 7845HX Mobile
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus4). Not reviewed.
-  Patterns: asus-techspec-cpu, asus-techspec-slots, dell-spec-table. From the CPU
-  vendor''s family specification: ECC (no) from the chipset (Intel B660); socket (LGA1700)
-  from the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source
-  lists slot groups without labels'
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.asus8). Not reviewed.
+  Patterns: asus-techspec-cpu, asus-techspec-slots, dell-spec-table. Not recorded:
+  memory type DDR4 on p.1 contradicts 4800 MT/s: DDR5 taken. From the CPU vendor''s
+  family specification: ECC (no) from the chipset (Intel B660); socket (LGA1700) from
+  the CPU family. Slot labels PCIE1..n are DERIVED (document order); the source lists
+  slot groups without labels'

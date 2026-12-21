@@ -458,7 +458,7 @@ variants:
     count: 5
     location: rear
   socket: SWRX8
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte2). Not
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.gigabyte6). Not
   reviewed. PARTIAL: no PCIe slot table recognised in the document, slots and topology
   unknown. Patterns: gigabyte-manual. Not recorded: expansion slots: a line of the
   specification row was not understood, no slots recorded; nonstandard memory speed

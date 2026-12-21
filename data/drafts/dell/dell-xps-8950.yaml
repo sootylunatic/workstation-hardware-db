@@ -130,12 +130,12 @@ variants:
     page: 14
     quote: four udimm slots
   - field: storage.SATA3.count
-    value: 3
+    value: 4
     status: source_supported
     method: parser
     source: doc
     page: 15
-    quote: three sata 3.0 slots
+    quote: three sata 3.0 slots for 3.5-inch hard drives ● one sata 3.0 slot for
   - field: cpu_socket_count
     value: 1
     status: unverified
@@ -407,7 +407,7 @@ variants:
   storage:
   - label: SATA3
     kind: sata
-    count: 3
+    count: 4
     protocols:
     - sata
     notes: auto-draft; label is generic (connector group from the specification table)
@@ -457,7 +457,7 @@ variants:
     count: 1
     standard: DisplayPort 1.4
   socket: LGA1700
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.dell5). Not reviewed.
   Patterns: dell-internal-slots, dell-spec-table, ports. From the CPU vendor''s family
   specification: socket (LGA1700) from the CPU family. Slot labels PCIE1..n are DERIVED
   (document order); the source lists slot groups without labels'

@@ -203,7 +203,7 @@ variants:
     max_psu_w: 1500
   dimensions_mm: 43 x 438.5 x 770 mm (H x W x D)
   socket: SP5
-notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2). Not reviewed.
+notes: 'AUTO-DRAFT by hwdb pipeline (rule-based parser 2026.12.12-2.msi1). Not reviewed.
   Patterns: expansion-list. From the CPU vendor''s family specification: ECC from
   the module type (RDIMM). Slot labels PCIE1..n are DERIVED (document order); the
   source lists slot groups without labels'
