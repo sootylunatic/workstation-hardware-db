@@ -18,12 +18,18 @@ evil.record.id = "evil-x";
 evil.record.sources[0].url = "javascript:window.PWNED=2";
 catalog.products.push(evil);
 
+// one window at a time: every boot gets its own copy of the catalog, so the previous window is closed first
+// (13 open windows of a ~74 MB catalog went past the 6 GB heap on the Pages runner)
+let lastWindow = null, catalogText = null;
 function boot(hash) {
+  if (lastWindow) lastWindow.close();
+  if (catalogText === null) catalogText = JSON.stringify(catalog);
   const dom = new JSDOM(read("index.html").replace(/<script src="[^"]+"><\/script>/g, ""), {
     url: "https://example.test/" + (hash || ""), runScripts: "outside-only", pretendToBeVisual: true,
   });
   const w = dom.window;
-  w.fetch = () => Promise.resolve({ ok: true, json: () => Promise.resolve(JSON.parse(JSON.stringify(catalog))) });
+  lastWindow = w;
+  w.fetch = () => Promise.resolve({ ok: true, json: () => Promise.resolve(JSON.parse(catalogText)) });
   for (const f of ["config.js", "i18n.js", "engine.js", "facets.js", "app.js"]) w.eval(read(f));
   return new Promise((res) => setTimeout(() => res(w), 1500));
 }
@@ -45,6 +51,8 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
 (async () => {
   let w = await boot("#browse=0");
   let d = w.document;
+  // each section is a block: DOM constants would otherwise keep their closed window (and its catalog copy) alive
+  {
   const cards = d.querySelectorAll("article.card");
   const count = d.querySelector(".count").textContent;
   console.log("default (EN, 2x Gen4 x16):", count, "| cards", cards.length,
@@ -84,10 +92,12 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   // market links
   const m = [...d.querySelectorAll(".market a")].slice(0, 5).map((a) => a.href);
   console.log("market:", m.join("  "));
+  }
 
   // XSS probe: search for the hostile record, open its details
   w = await boot("#browse=0&min_slots=1&min_lanes=8&min_gen=3&unk=1&text=evil");
   d = w.document;
+  {
   const evilCard = [...d.querySelectorAll("article.card")].find((c) => c.textContent.includes("EVILMODEL"));
   if (!evilCard) fail("hostile record not found by search");
   else {
@@ -98,6 +108,7 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   const jsLinks = [...d.querySelectorAll("a")].filter((a) => (a.getAttribute("href") || "").startsWith("javascript:")).length;
   console.log("xss probe: <img> elements", imgs, "| javascript: links", jsLinks, "| PWNED", w.PWNED);
   if (imgs || jsLinks || w.PWNED) fail("hostile content was interpreted");
+  }
 
   // browse mode: every model without a PCIe condition (also those no PCIe filter can reach)
   const nRows = catalog.products.reduce((n, p) => n + Object.keys(p.derived).length, 0);
@@ -106,7 +117,10 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   if (plain !== nRows) fail(`the default view shows ${plain} of ${nRows} rows (expected Browse)`);
   w = await boot("#browse=1");
   d = w.document;
+  let btitles;  // card titles as text: this window is closed later
+  {
   const bcards = d.querySelectorAll("article.card");
+  btitles = [...bcards].map((c) => c.querySelector("h3").textContent);
   console.log("browse:", d.querySelector(".count").textContent, "| cards", bcards.length, "of", nRows, "rows");
   if (bcards.length !== nRows) fail(`browse shows ${bcards.length} of ${nRows} rows`);
   if (d.querySelector("select")) {
@@ -116,6 +130,7 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   // coverage: per-vendor table in browse mode, a "missing" / "complete" line on every card, missing-group filter
   if (catalog.coverage && !d.querySelector(".coverage table")) fail("browse mode shows no coverage table");
   if (d.querySelectorAll("article.card .missing").length !== bcards.length) fail("not every card states its missing groups");
+  }
   const rowsOf = (pred) => catalog.products.reduce((n, p) => n + Object.values(p.derived).filter(pred).length, 0);
   const nMem = rowsOf((v) => v.coverage && v.coverage.memory === false);
   const nFull = rowsOf((v) => v.coverage && !Object.values(v.coverage).includes(false));
@@ -125,8 +140,8 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   if (mem !== nMem || full !== nFull) fail(`missing filter: ${mem}/${nMem} memory, ${full}/${nFull} complete`);
   // open filter table: every value's count = the result count after clicking it (browse mode, no other filter)
   w = await boot("#browse=1");
-  const rowsTr = [...w.document.querySelectorAll(".ftable tr")];
-  if (rowsTr.length < 10) fail(`filter table has only ${rowsTr.length} rows`);
+  const nTr = w.document.querySelectorAll(".ftable tr").length;
+  if (nTr < 10) fail(`filter table has only ${nTr} rows`);
   for (const label of ["vendor", "mem_type", "cap_min", "slot_gen"]) {
     w = await boot("#browse=1");
     const th = [...w.document.querySelectorAll(".ftable th")].find((x) => x.textContent === w.HWDB_I18N.en["f_" + label]);
@@ -146,7 +161,8 @@ const fail = (m) => { console.error("FAIL:", m); process.exitCode = 1; };
   if (!w.document.querySelector(".drawer table.spec") || !w.location.hash.includes("item=")) fail("model side panel did not open");
   const loose = await boot("#browse=0&min_slots=1&min_lanes=8&min_gen=3&unk=1&cond=1");
   const reach = new Set([...loose.document.querySelectorAll("article.card h3")].map((h) => h.textContent));
-  const hidden = [...bcards].map((c) => c.querySelector("h3").textContent).filter((x) => !reach.has(x));
+  loose.close();
+  const hidden = btitles.filter((x) => !reach.has(x));
   console.log("browse-only models (not reachable by the loosest PCIe search):", hidden.length);
   if (hidden.length) {
     const name = hidden[0].split(" · ")[0];
